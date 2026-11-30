@@ -1236,6 +1236,137 @@
     "not-enough-animations"
    ],
    "text": "Kompatibel: Touch'n Motion übernimmt bei Bedarf automatisch die Ruder- und Reit-Animationen von Not Enough Animations, ohne dass sich beide stören."
+  },
+  {
+   "art": "K",
+   "mods": [
+    "offgrid",
+    "reconnectible-chains"
+   ],
+   "text": "Offgrid schließt Connectible Chains ab Version 2.6 in der fabric.mod.json (breaks) technisch aus."
+  },
+  {
+   "art": "K",
+   "mods": [
+    "rrls",
+    "dark-loading-screen"
+   ],
+   "text": "Remove Reloading Screen (RRLS) und Dark Loading Screen schließen sich ab Version 1.6.18 laut fabric.mod.json (conflicts) gegenseitig aus."
+  },
+  {
+   "art": "S",
+   "mods": [
+    "horseman",
+    "icys-better-horses"
+   ],
+   "text": "Kombinierbar: Der Inventar-Umschalter in Horseman wird automatisch angepasst, sodass Icy's Better Horses (Bindung, Zucht & Ausrüstung) und Horseman (ruhigeres Reiten, Schwimmen & Anbinden) zusammenarbeiten."
+  },
+  {
+   "art": "S",
+   "mods": [
+    "coolrain",
+    "gentler-weather-sounds"
+   ],
+   "text": "Kombinierbar: Die Regenlautstärke in Cool Rain wird automatisch harmonisiert – Cool Rain liefert die Aufprallgeräusche auf Blech, Glas, Holz & Laub, Gentler Weather Sounds macht Grundregen und Donner sanfter."
+  },
+  {
+   "art": "S",
+   "mods": [
+    "animated-doors",
+    "double-doors"
+   ],
+   "text": "Kombinierbar: Die Doppeltür-Automatik in Animated Doors wird automatisch abgeschaltet, damit Double Doors beide Türflügel synchron öffnet und Animated Doors die Bewegung animiert."
+  },
+  {
+   "art": "T",
+   "mods": [
+    "double-doors",
+    "spooky-doors"
+   ],
+   "text": "Beide greifen in das Öffnen von Türen ein; Spooky Doors öffnet Türen schrittweise, Double Doors beide Türflügel gleichzeitig."
+  },
+  {
+   "art": "D",
+   "mods": [
+    "xaeros-world-map",
+    "journeymap",
+    "diorama-map"
+   ],
+   "text": "JourneyMap und Diorama bringen bereits eine eigene Vollbild-Weltkarte mit; Xaero's World Map wäre daneben doppelt."
+  },
+  {
+   "art": "D",
+   "mods": [
+    "universal-graves",
+    "reworked-keep-inventory"
+   ],
+   "text": "Beide regeln, was beim Tod mit deinem Inventar passiert (Grabstein vs. Ausrüstung behalten mit Allay-Wächter)."
+  },
+  {
+   "art": "S",
+   "mods": [
+    "betterdays",
+    "sleep-warp-updated"
+   ],
+   "text": "Kombinierbar: Das Schlaf-Vorspulen in Better Days wird automatisch deaktiviert, sodass Better Days die Tag-/Nachtlänge steuert und SleepWarp die Nacht flüssig vorspult."
+  },
+  {
+   "art": "T",
+   "mods": [
+    "sleep-warp-updated",
+    "serversleep"
+   ],
+   "text": "SleepWarp spult die Nacht flüssig vor und bringt eine eigene Mehrspieler-Schlafschwelle mit; ein separates ServerSleep-Datapack ist meist nicht zusätzlich nötig."
+  },
+  {
+   "art": "S",
+   "mods": [
+    "peek",
+    "shulkerboxtooltip",
+    "easy-shulker-boxes"
+   ],
+   "text": "Kombinierbar: Doppelte Shulkerkisten-Tooltips werden in den Configs automatisch ausgeblendet, sodass Vorschau und Rechtsklick-Auspacken im Inventar sauber zusammenarbeiten."
+  },
+  {
+   "art": "D",
+   "mods": [
+    "terralith",
+    "wwoo"
+   ],
+   "text": "Beide überarbeiten die Oberwelt-Biome umfassend; in den Entscheidungen wählst du eines davon."
+  },
+  {
+   "art": "T",
+   "mods": [
+    "terratonic",
+    "terralith",
+    "tectonic"
+   ],
+   "text": "Seit Tectonic 3.0 sind Terralith und Tectonic als Mods direkt miteinander kompatibel; das zusätzliche Terratonic-Datapack wird nicht mehr benötigt."
+  },
+  {
+   "art": "S",
+   "mods": [
+    "notenoughrecipebook",
+    "rei"
+   ],
+   "text": "Ergänzen sich ideal: NERB entfernt das langsame Vanilla-Rezeptbuch und spart RAM, während REI sein eigenes schnelles Rezept- und Item-Menü mitbringt."
+  },
+  {
+   "art": "S",
+   "mods": [
+    "first-person-model",
+    "punchy-fpa"
+   ],
+   "text": "Kombinierbar: In First-Person Model wird automatisch der dynamische Hand-Modus aktiviert (Körper beim Runterschauen, animierte Punchy-Hände beim Halten von Items)."
+  },
+  {
+   "art": "T",
+   "mods": [
+    "enhanced-audio",
+    "sound"
+   ],
+   "text": "Beide verfeinern Inventar-, Block- und Umgebungsgeräusche; kombinierbar, bei einzelnen UI- und Schritt-Sounds gewinnt das obere Pack bzw. die Mod-Einstellung."
   }
  ],
  "gruppen": [
@@ -1619,15 +1750,6 @@
     "xk-redstone-display"
    ],
    "text": "Beide ändern, wie Redstone-Bauteile ihren Zustand zeigen."
-  },
-  {
-   "id": "horses",
-   "titel": "Pferde-Überarbeitung",
-   "mods": [
-    "icys-better-horses",
-    "horseman"
-   ],
-   "text": "Beide überarbeiten Pferde grundlegend."
   },
   {
    "id": "anvil",

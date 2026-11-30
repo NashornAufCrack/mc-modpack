@@ -26,6 +26,9 @@ concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
 jobs:
   pruefen:
     name: "Qualitätsprüfung, Build & E2E"
@@ -82,24 +85,27 @@ jobs:
           path: qa/out/e2e-report.json
           if-no-files-found: ignore
 
-      - name: "Testseite veröffentlichen (nur wenn alle Tests grün sind)"
+      - name: "Testseite & Vorschau veröffentlichen (nur wenn alle Tests grün sind)"
         if: success() && github.ref == 'refs/heads/main'
         run: |
-          git add test
+          VITE_OUT=../neu npm --prefix app run build
+          git add test neu
           if git diff --cached --quiet; then
             echo "Testseite unverändert."
             exit 0
           fi
           git -c user.name=website-build -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
             commit -q -m "Testseite gebaut ($(git rev-parse --short HEAD))"
+          git checkout -- .
           for i in 1 2 3 4 5; do
             if git push origin HEAD:main; then
               echo "Testseite erfolgreich veröffentlicht."
               exit 0
             fi
             echo "Push abgewiesen, hole neuesten Stand..."
+            git checkout -- .
             git fetch origin main
-            CHANGED_NON_TEST=$(git diff --name-only HEAD origin/main -- ':!test/')
+            CHANGED_NON_TEST=$(git diff --name-only HEAD origin/main -- ':!test/' ':!neu/')
             if [ -n "$CHANGED_NON_TEST" ]; then
               echo "origin/main hat Nicht-test/-Änderungen seit dem Testlauf; breche ab, damit CI den neuen Stand prüft:"
               echo "$CHANGED_NON_TEST"
@@ -107,13 +113,15 @@ jobs:
             fi
             git reset --hard origin/main
             VITE_OUT=../test npm --prefix app run build
-            git add test
+            VITE_OUT=../neu npm --prefix app run build
+            git add test neu
             if git diff --cached --quiet; then
               echo "Testseite unverändert."
               exit 0
             fi
             git -c user.name=website-build -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
               commit -q -m "Testseite gebaut ($(git rev-parse --short HEAD))"
+            git checkout -- .
             sleep $((i * 5))
           done
           echo "Veröffentlichen fehlgeschlagen"

@@ -46,16 +46,34 @@ if os.path.exists("data/updates.json"):
         except Exception:
             prev = {}
 
+def _req_json(url, data=None):
+    import time, urllib.error
+    headers = {**UA, "Content-Type": "application/json"} if data is not None else UA
+    last_err = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, data=data, headers=headers)
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as e:
+            last_err = e
+            if e.code == 429 or e.code >= 500:
+                ra = e.headers.get("Retry-After") if e.headers else None
+                wait_s = float(ra) if ra and str(ra).isdigit() else (attempt + 1) * 2
+                time.sleep(wait_s)
+                continue
+            raise
+        except Exception as e:
+            last_err = e
+            if attempt < 2:
+                time.sleep((attempt + 1) * 2)
+    raise last_err
+
 def post_json(url, body):
-    data = json.dumps(body).encode("utf-8")
-    req = urllib.request.Request(url, data=data, headers={**UA, "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp)
+    return _req_json(url, data=json.dumps(body).encode("utf-8"))
 
 def get_json(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp)
+    return _req_json(url)
 
 LOADERS = {
     "m": ["fabric"],
@@ -294,20 +312,23 @@ for s in list(stand.keys()):
 
 # Nächste Minecraft-Version prüfen
 next_mc = None
+def _ver_tuple(v):
+    return tuple(int(x) for x in v.split(".")) if re.fullmatch(r"\d+\.\d+(?:\.\d+)*", str(v)) else None
+
 try:
+    cur_t = _ver_tuple(MC)
     rel_tags = [t["version"] for t in get_json(f"{A}/tag/game_version") if t.get("version_type") == "release"]
-    if MC in rel_tags:
-        idx = rel_tags.index(MC)
-        if idx > 0:
-            nv = rel_tags[idx - 1]
-            kern = [m["slug"] for m in mods if m.get("rolle") == "K" and m["slug"] in files and is_mr(m["slug"])]
-            missing = []
-            for i in range(0, len(kern), 80):
-                chunk = kern[i:i + 80]
-                for p in get_json(f"{A}/projects?ids={urllib.parse.quote(json.dumps(chunk))}"):
-                    if nv not in p.get("game_versions", []):
-                        missing.append(p["slug"])
-            next_mc = {"version": nv, "total": len(kern), "ready": len(kern) - len(missing), "missing": missing}
+    newer = sorted([v for v in rel_tags if cur_t and _ver_tuple(v) and _ver_tuple(v) > cur_t], key=_ver_tuple)
+    if newer:
+        nv = newer[0]
+        kern = [m["slug"] for m in mods if m.get("rolle") == "K" and m["slug"] in files and is_mr(m["slug"])]
+        missing = []
+        for i in range(0, len(kern), 80):
+            chunk = kern[i:i + 80]
+            for p in get_json(f"{A}/projects?ids={urllib.parse.quote(json.dumps(chunk))}"):
+                if nv not in p.get("game_versions", []):
+                    missing.append(p["slug"])
+        next_mc = {"version": nv, "total": len(kern), "ready": len(kern) - len(missing), "missing": missing}
 except Exception as e:
     print(f"Info zu nächster MC-Version übersprungen: {e}")
 
@@ -316,13 +337,31 @@ for u in updates:
     app["files"][u["slug"]] = files[u["slug"]]
 for s in neu_lib:
     app["files"][s] = files[s]
+for m in mods:
+    if m.get("slug") in files and len(files[m["slug"]]) > 6 and files[m["slug"]][6]:
+        m["vn"] = files[m["slug"]][6]
+for m in app.get("mods", []):
+    if m.get("slug") in files and len(files[m["slug"]]) > 6 and files[m["slug"]][6]:
+        m["vn"] = files[m["slug"]][6]
 
 with open("data/files.json", "w", encoding="utf-8") as f:
     json.dump(files, f, ensure_ascii=False, separators=(',', ':'))
 
+with open("data/mods.json", "w", encoding="utf-8") as f:
+    json.dump(mods, f, ensure_ascii=False, separators=(',', ':'))
+
 if os.path.exists("quelle/files.json"):
     with open("quelle/files.json", "w", encoding="utf-8") as f:
         json.dump(files, f, ensure_ascii=False, separators=(',', ':'))
+
+if os.path.exists("quelle/mods.json"):
+    with open("quelle/mods.json", "r", encoding="utf-8") as f:
+        q_mods = json.load(f)
+    for m in q_mods:
+        if m.get("slug") in files and len(files[m["slug"]]) > 6 and files[m["slug"]][6]:
+            m["vn"] = files[m["slug"]][6]
+    with open("quelle/mods.json", "w", encoding="utf-8") as f:
+        json.dump(q_mods, f, ensure_ascii=False, separators=(',', ':'))
 
 with open("data/app-data.json", "w", encoding="utf-8") as f:
     json.dump(app, f, ensure_ascii=False, separators=(',', ':'))

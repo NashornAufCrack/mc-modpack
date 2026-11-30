@@ -194,6 +194,24 @@ export async function exportPackwiz(name: string, st: Status) {
   await save(await zip.generateAsync({ type: "blob", compression: "DEFLATE" }), safe(name) + "-packwiz.zip");
   st(`packwiz-Ordner heruntergeladen (${all.length} Dateien). Anleitung in LIES-MICH-packwiz.txt.`);
 }
+async function fetchWithRetry(url: string, attempts = 3, timeoutMs = 30000): Promise<ArrayBuffer> {
+  let lastErr: unknown;
+  for (let i = 0; i < attempts; i++) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+      const res = await fetch(url, { signal: ctrl.signal });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return await res.arrayBuffer();
+    } catch (e) {
+      lastErr = e;
+      if (i < attempts - 1) await new Promise(r => setTimeout(r, 600 * (i + 1)));
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  throw lastErr;
+}
 export async function exportPrism(name: string, st: Status) {
   const { r, all } = exportSet(false); const zip = await createZip();
   const cfgName = name.replace(/[\r\n]+/g, " ");
@@ -201,7 +219,7 @@ export async function exportPrism(name: string, st: Status) {
   zip.file("mmc-pack.json", JSON.stringify({ components: [{ uid: "net.minecraft", version: projectCfg.minecraftVersion, important: true }, { uid: "net.fabricmc.fabric-loader", version: projectCfg.loaderVersion }], formatVersion: 1 }, null, 1));
   for (const [p, c] of Object.entries(packFiles())) zip.file(".minecraft/" + safeRelPath(p), c);
   const list = [...all].filter(s => !!pack.data.files[s]); let done = 0; const fail: string[] = [];
-  const q = [...list]; await Promise.all(Array.from({ length: 6 }, async () => { while (q.length) { const s = q.shift()!; try { const res = await fetch(pack.data.files[s][0]); if (!res.ok) throw 0; zip.file(".minecraft/" + safeRelPath(pathOf(s)), await res.arrayBuffer()); } catch { fail.push(pack.name(s)); } st(`Lade Dateien: ${++done} von ${list.length} …`); } }));
+  const q = [...list]; await Promise.all(Array.from({ length: 6 }, async () => { while (q.length) { const s = q.shift()!; try { zip.file(".minecraft/" + safeRelPath(pathOf(s)), await fetchWithRetry(pack.data.files[s][0])); } catch { fail.push(pack.name(s)); } st(`Lade Dateien: ${++done} von ${list.length} …`); } }));
   if (fail.length) { st(`${fail.length} Dateien nicht ladbar (${fail.slice(0, 4).join(", ")}). Nimm stattdessen die .mrpack-Datei.`); return; }
   st("Packe die Instanz …"); await save(await zip.generateAsync({ type: "blob", compression: "STORE" }), safe(name) + "-Prism.zip");
   st(`Fertig. Prism: Instanz hinzufügen › Importieren › Datei wählen. Arbeitsspeicher (${pack.ramGB(r)} GB) ist schon eingestellt.`);

@@ -3,19 +3,20 @@
   import { loadUpdates, type Updates } from "../lib/data";
   import { pack } from "../lib/pack.svelte";
   import { ui } from "../lib/ui.svelte";
+  import projectCfg from "../../../config/project.json";
   let u = $state<Updates | null>(null); let done = $state(false); let q = $state("");
   onMount(async () => { u = await loadUpdates(); done = true; });
   const T: Record<string, string> = { m: "Mod", r: "Resource Pack", s: "Shader", d: "Datapack" };
   const fmt = (d: string) => new Date(d).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" });
   const week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
-  const recent = $derived(u ? u.verlauf.filter(v => v.datum >= week).flatMap(v => v.updates.map(x => ({ ...x, tag: v.datum }))).reverse() : []);
-  const old = $derived(u ? u.ohneNeue.filter(o => pack.BY[o.slug] && (!q || o.name.toLowerCase().includes(q.toLowerCase()))) : []);
+  const recent = $derived(u ? (u.verlauf || []).filter(v => v.datum >= week).flatMap(v => (v.updates || []).map(x => ({ ...x, tag: v.datum }))).reverse() : []);
+  const old = $derived(u ? (u.ohneNeue || []).filter(o => pack.BY[o.slug] && (!q || o.name.toLowerCase().includes(q.toLowerCase()))) : []);
   const days = (d: string) => Math.round((Date.now() - new Date(d).getTime()) / 864e5);
 </script>
 
 <section class="wrap">
   <h1>Update-Stand</h1>
-  <p class="muted lead">Jeden Tag prüft die Website alle Mods, Shader, Resource Packs und Datapacks auf neue Versionen für Minecraft 26.3 und übernimmt sie automatisch. Dein nächster Download hat also immer die neuesten Dateien.</p>
+  <p class="muted lead">Jeden Tag prüft die Website alle Mods, Shader, Resource Packs und Datapacks auf neue Versionen für Minecraft {projectCfg.minecraftVersion} und übernimmt sie automatisch. Dein nächster Download hat also immer die neuesten Dateien.</p>
   <p class="small"><a href="https://nashornaufcrack.github.io/mc-modpack/data/updates.xml" target="_blank" rel="noopener">RSS-Feed abonnieren</a> <span class="muted">· neue Versionen jeden Tag im Feed-Reader</span></p>
   {#if !done}<p class="muted">Lade …</p>
   {:else if !u}<p class="muted">Der Update-Stand ist nur auf der Website sichtbar (oder der erste Lauf steht noch aus).</p>
@@ -50,7 +51,7 @@
 
     {#if u.verfuegbar?.length}
       <h2>Verfügbar, aber bewusst nicht übernommen</h2>
-      <p class="muted small">Festgelegte Versionen (Sodium, Iris, Voxy, Photon) und Sprünge von einer stabilen Version auf eine Beta wechseln nie automatisch. Updates, deren neue Pflicht-Abhängigkeit es für 26.3 nicht gibt, werden ebenfalls zurückgehalten.</p>
+      <p class="muted small">Sprünge von einer stabilen Version auf eine Beta sowie Updates, deren neue Pflicht-Abhängigkeit, Minecraft-Version oder Core-Modpack-Verträglichkeit nicht passt, werden automatisch zurückgehalten und täglich neu geprüft.</p>
       <ul class="list">{#each u.verfuegbar as v}
         <li class="upd-card">
           <div class="upd-head">
@@ -81,14 +82,14 @@
     {/if}
 
     {#if pack.ohneBasis.length}
-      <h2>Ausgeblendet: Basis fehlt für 26.3</h2>
-      <p class="muted small">Diese Einträge brauchen etwas, das es für 26.3 noch nicht gibt. Sie erscheinen wieder, sobald es eine passende Version gibt.</p>
+      <h2>Ausgeblendet: Basis fehlt für {projectCfg.minecraftVersion}</h2>
+      <p class="muted small">Diese Einträge brauchen etwas, das es für {projectCfg.minecraftVersion} noch nicht gibt. Sie erscheinen wieder, sobald es eine passende Version gibt.</p>
       <ul class="list">{#each pack.ohneBasis as o}<li><b>{o.name}</b> <span class="muted small">braucht {o.fehlt.join(", ")}</span></li>{/each}</ul>
     {/if}
 
     {#if pack.outdated.length}
       <h2>Ausgeblendete Resource Packs</h2>
-      <p class="muted small">Ihre Datei unterstützt 26.3 laut pack.mcmeta nicht. Sie erscheinen wieder, sobald der Autor aktualisiert.</p>
+      <p class="muted small">Ihre Datei unterstützt {projectCfg.minecraftVersion} laut pack.mcmeta nicht. Sie erscheinen wieder, sobald der Autor aktualisiert.</p>
       <p class="small">{pack.outdated.join(", ")}</p>
     {/if}
 

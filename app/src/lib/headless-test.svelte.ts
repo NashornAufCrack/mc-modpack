@@ -108,7 +108,7 @@ export class HeadlessTester {
         if (rRes.ok) {
           const data = await rRes.json();
           const runs = data.workflow_runs || [];
-          const recentRun = runs.find((r: any) => new Date(r.created_at).getTime() >= startTime - 20000);
+          const recentRun = runs.find((r: any) => new Date(r.created_at).getTime() >= startTime - 120000);
           if (recentRun) {
             runId = recentRun.id;
             this.runUrl = recentRun.html_url;
@@ -126,14 +126,12 @@ export class HeadlessTester {
 
       // Live-Polling des Runs bis zum Abschluss mit echten Schritt-Informationen & Live-Uhr
       this.state = "running";
-      let pollCount = 0;
 
       while (true) {
         await new Promise(r => setTimeout(r, 3500));
-        pollCount++;
 
         // Timeout nach 10 Minuten
-        if (pollCount > 150) {
+        if (Date.now() - startTime > 600_000) {
           this.state = "failed";
           this.error = "Zeitüberschreitung (10 Min) beim Warten auf das Testergebnis.";
           break;

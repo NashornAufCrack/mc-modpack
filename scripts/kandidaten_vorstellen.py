@@ -15,6 +15,8 @@ if hasattr(sys.stdout, "reconfigure"):
 from pathlib import Path
 
 REPO_DIR = Path(__file__).resolve().parent.parent
+with open(REPO_DIR / "config" / "project.json", "r", encoding="utf-8") as _pf:
+    MC_VERSION = json.load(_pf)["minecraftVersion"]
 CANDIDATES_PATH = REPO_DIR / "data" / "candidates.json"
 SOCIAL_PATH = REPO_DIR / "data" / "social-hype.json"
 APP_PATH = REPO_DIR / "data" / "app-data.json"
@@ -110,7 +112,7 @@ datapacks = [c for c in cand_items if c.get("pt") in ("d", "datapack")]
 datapacks.sort(key=lambda x: x.get("follows", 0) * 10 + x.get("dl", 0), reverse=True)
 
 print("=" * 70)
-print("  🚀 MOD- & HYPE-KANDIDATEN FÜR MINECRAFT 26.3 (FABRIC)")
+print(f"  🚀 MOD- & HYPE-KANDIDATEN FÜR MINECRAFT {MC_VERSION} (FABRIC)")
 print("=" * 70 + "\n")
 
 if social_items:
@@ -126,7 +128,7 @@ if social_items:
         print(f"    Modrinth: https://modrinth.com/{c.get('pt', 'mod')}/{c['slug']}")
         print(f"    👉 Hinzufügen mit: 'Ja, füge {c['slug']} hinzu'\n")
 
-print("\n🎮 2. TOP GAMEPLAY- & QOL-MODS (Beliebteste Fabric 26.3 Mods)")
+print(f"\n🎮 2. TOP GAMEPLAY- & QOL-MODS (Beliebteste Fabric {MC_VERSION} Mods)")
 print("-" * 65)
 for i, c in enumerate(gameplay_mods[:5], 1):
     print(f" {i}. {c['name']} (Slug: {c['slug']})")
@@ -135,7 +137,7 @@ for i, c in enumerate(gameplay_mods[:5], 1):
     print(f"    Modrinth: https://modrinth.com/mod/{c['slug']}")
     print(f"    👉 Hinzufügen mit: 'Ja, füge {c['slug']} hinzu'\n")
 
-print("\n🎨 3. TOP RESOURCE PACKS (Texturen & Visuals 26.3)")
+print(f"\n🎨 3. TOP RESOURCE PACKS (Texturen & Visuals {MC_VERSION})")
 print("-" * 65)
 for i, c in enumerate(resource_packs[:4], 1):
     print(f" {i}. {c['name']} (Slug: {c['slug']})")
@@ -144,7 +146,7 @@ for i, c in enumerate(resource_packs[:4], 1):
     print(f"    Modrinth: https://modrinth.com/resourcepack/{c['slug']}")
     print(f"    👉 Hinzufügen mit: 'Ja, füge {c['slug']} hinzu'\n")
 
-print("\n🌟 4. TOP SHADERPACKS (Iris 26.3)")
+print(f"\n🌟 4. TOP SHADERPACKS (Iris {MC_VERSION})")
 print("-" * 65)
 for i, c in enumerate(shaders[:4], 1):
     print(f" {i}. {c['name']} (Slug: {c['slug']})")

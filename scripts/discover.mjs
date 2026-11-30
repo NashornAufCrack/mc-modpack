@@ -2,6 +2,7 @@
 // Schreibt data/cf.json (CurseForge-Metadaten inkl. Dateien) und data/candidates.json.
 import fs from "node:fs";
 const UA = "NashornAufCrack/mc-modpack discover (github.com/NashornAufCrack/mc-modpack)";
+const MC = JSON.parse(fs.readFileSync("config/project.json", "utf8")).minecraftVersion;
 const CF = process.env.CURSEFORGE_API_KEY;
 const mods = JSON.parse(fs.readFileSync("data/mods.json", "utf8"));
 const have = new Set(mods.map(m => m.slug));
@@ -15,8 +16,8 @@ const out = { modrinth: [], curseforge: [] };
 // ---- Modrinth: Top nach Downloads je Typ ----
 for (const [pt, n] of [["mod", 600], ["resourcepack", 200], ["shader", 60], ["datapack", 100]]) {
   for (let off = 0; off < n; off += 100) {
-    const facets = [["versions:26.3"], ["project_type:" + pt]]; if (pt === "mod") facets.push(["categories:fabric"]);
-    const r = await fetch(`https://api.modrinth.com/v2/search?index=downloads&limit=100&offset=${off}&facets=${encodeURIComponent(JSON.stringify(facets))}`, { headers: { "User-Agent": UA } });
+    const facets = [[`versions:${MC}`], ["project_type:" + pt]]; if (pt === "mod") facets.push(["categories:fabric"]);
+    const r = await fetch(`https://api.modrinth.com/v2/search?index=downloads&limit=100&offset=${off}&facets=${encodeURIComponent(JSON.stringify(facets))}`, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30000) });
     if (!r.ok) break; const hits = (await r.json()).hits; if (!hits.length) break;
     for (const h of hits) {
       if (have.has(h.slug) || haveNames.has(norm(h.title))) continue;
@@ -29,19 +30,19 @@ for (const [pt, n] of [["mod", 600], ["resourcepack", 200], ["shader", 60], ["da
 
 // ---- CurseForge ----
 const H = { "x-api-key": CF, Accept: "application/json", "Content-Type": "application/json" };
-async function cf(path, body) { const r = await fetch("https://api.curseforge.com" + path, body ? { method: "POST", headers: H, body: JSON.stringify(body) } : { headers: H }); if (!r.ok) throw new Error(path + " " + r.status); return r.json(); }
+async function cf(path, body) { const r = await fetch("https://api.curseforge.com" + path, body ? { method: "POST", headers: H, body: JSON.stringify(body), signal: AbortSignal.timeout(30000) } : { headers: H, signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error(path + " " + r.status); return r.json(); }
 if (CF) {
   const found = new Map();
   // classId 6 = Mods, modLoaderType 4 = Fabric, sortField 2 = Popularität
   for (let i = 0; i < 1000; i += 50) {
-    let d; try { d = await cf(`/v1/mods/search?gameId=432&classId=6&gameVersion=26.3&modLoaderType=4&sortField=2&sortOrder=desc&pageSize=50&index=${i}`); } catch (e) { console.log(String(e)); break; }
+    let d; try { d = await cf(`/v1/mods/search?gameId=432&classId=6&gameVersion=${encodeURIComponent(MC)}&modLoaderType=4&sortField=2&sortOrder=desc&pageSize=50&index=${i}`); } catch (e) { console.log(String(e)); break; }
     if (!d.data.length) break; d.data.forEach(m => found.set(m.id, m)); await sleep(200);
   }
   for (const q of ["Studious Keybinds", "Cinematic Interactions", "Studious"]) {
     try { const d = await cf(`/v1/mods/search?gameId=432&classId=6&searchFilter=${encodeURIComponent(q)}&pageSize=20`); d.data.forEach(m => found.set(m.id, m)); } catch {}
   }
-  // passende Datei für 26.3 + Fabric
-  const pick = m => (m.latestFilesIndexes || []).find(f => f.gameVersion === "26.3" && (f.modLoader === 4 || f.modLoader == null));
+  // passende Datei für MC + Fabric
+  const pick = m => (m.latestFilesIndexes || []).find(f => f.gameVersion === MC && (f.modLoader === 4 || f.modLoader == null));
   const ids = [...found.values()].map(m => pick(m)?.fileId).filter(Boolean);
   const files = new Map();
   for (let i = 0; i < ids.length; i += 50) { try { const d = await cf("/v1/mods/files", { fileIds: ids.slice(i, i + 50) }); d.data.forEach(f => files.set(f.id, f)); } catch (e) { console.log(String(e)); } await sleep(200); }

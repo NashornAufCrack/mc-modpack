@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import crypto from "node:crypto";
 const UA = "NashornAufCrack/mc-modpack expand (github.com/NashornAufCrack/mc-modpack)";
+const MC = JSON.parse(fs.readFileSync("config/project.json", "utf8")).minecraftVersion;
 const CF = process.env.CURSEFORGE_API_KEY;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const cand = JSON.parse(fs.readFileSync("data/candidates.json", "utf8"));
@@ -39,7 +40,7 @@ const pickMR = cand.modrinth.filter(m => {
 });
 log.push(`Modrinth: ${pickMR.length} von ${cand.modrinth.length} Kandidaten passen`);
 // Gezielt gewünschte Modrinth-Projekte (kleine, aber gehypte Mods unter der Download-Schwelle + Leistungs-Kern)
-const WANT_MR = (process.env.WANT_MR || "kerria,kerria-opt,material-rule-compiler,servercore,animaticam,fresh-block-animations,cpa,animated-gui,exordium,ebe,enhancedblockentities,figura,ears,true-darkness,cave-dust,enhanced-attack-indicator,lumina,interactic,no-fade,better-third-person,leawind-third-person,shoulder-surfing-reloaded,cit-resewn,sodium-dynamic-lights,nyfs-spiders,bettermounthud,wavey-capes,do-a-barrel-roll,effective,illuminations,auditory,drip-sounds,euphonium,model-gap-fix,item-borders,raised,leaves-be-gone,sounds,ambientenvironment,immersive-thunder,naturally-trimmed,blur,fancymenu,optigui,mixintrace,camera-utils,better-animations-collection,blockanimations,lambdabettergrass,animated-items,spyglass-improvements,clear-despawn,sodium-shadowy-path-blocks,mobplaques,first-person-model,client-tweaks,trade-cycling,itemswapper,held-item-info,tool-stats,highlight,voxy-seam-fix,wandering-traveler,ar1-animated-typing,icb,olafs-relatively-placed-blocks,clickoptimizer,ancient-cities,qraftys-dappled-villages,better-candles,better-moss,hanging-leaves,simple-overlays,jutting-ores,lumenite-shaders,beautify-shaders,lumarit,shiroi-visuals,komorebi-shaders").split(",");
+const WANT_MR = (process.env.WANT_MR || "kerria,kerria-opt,material-rule-compiler,servercore,animaticam,fresh-block-animations,cpa,animated-gui,exordium,ebe,enhancedblockentities,figura,ears,true-darkness,cave-dust,enhanced-attack-indicator,lumina,interactic,no-fade,better-third-person,leawind-third-person,shoulder-surfing-reloaded,cit-resewn,sodium-dynamic-lights,nyfs-spiders,bettermounthud,wavey-capes,do-a-barrel-roll,effective,illuminations,auditory,drip-sounds,euphonium,model-gap-fix,item-borders,raised,leaves-be-gone,sounds,ambientenvironment,immersive-thunder,naturally-trimmed,blur,fancymenu,optigui,mixintrace,camera-utils,better-animations-collection,blockanimations,lambdabettergrass,animated-items,spyglass-improvements,clear-despawn,sodium-shadowy-path-blocks,mobplaques,first-person-model,client-tweaks,trade-cycling,itemswapper,held-item-info,tool-stats,highlight,voxy-seam-fix,wandering-traveler,ar1-animated-typing,icb,olafs-relatively-placed-blocks,ancient-cities,qraftys-dappled-villages,better-candles,better-moss,hanging-leaves,simple-overlays,jutting-ores,lumenite-shaders,beautify-shaders,lumarit,shiroi-visuals,komorebi-shaders").split(",");
 const pickSet = new Set(pickMR.map(m => m.slug));
 for (const id of WANT_MR) {
   try { const p = await mr(`/project/${id}`); if (have.has(p.slug) || pickSet.has(p.slug)) continue;
@@ -55,7 +56,7 @@ const cfWish = [];
 const CF_SLUG = { "Weather Glass": "weather-glass", "Timber Tales": "timber-tales-dynamic-tree-system" };
 for (const q of WANT_Q) {
   try {
-    const r = await mr(`/search?limit=10&query=${encodeURIComponent(q)}&facets=${encodeURIComponent(JSON.stringify([["versions:26.3"]]))}`); const h = r.hits.find(x => fits(q, x.title) || fits(q, x.slug));
+    const r = await mr(`/search?limit=10&query=${encodeURIComponent(q)}&facets=${encodeURIComponent(JSON.stringify([[`versions:${MC}`]]))}`); const h = r.hits.find(x => fits(q, x.title) || fits(q, x.slug));
     if (h) {
       if (pickSet.has(h.slug)) { const x = pickMR.find(m => m.slug === h.slug); if (x) x.want = true; log.push(`Wunsch: ${q} -> ${h.slug}`); continue; }
       if (have.has(h.slug)) { log.push(`Wunsch schon im Katalog: ${q} -> ${h.slug}`); continue; }
@@ -66,14 +67,14 @@ for (const q of WANT_Q) {
     let cfHit = null;
     const cfSlug = CF_SLUG[q];
     if (CF && cfSlug) { const sr = await fetch(`https://api.curseforge.com/v1/mods/search?gameId=432&slug=${cfSlug}`, { headers: { "x-api-key": CF } }); const c = sr.ok ? (await sr.json()).data[0] : null;
-      if (c) { const fr = await fetch(`https://api.curseforge.com/v1/mods/${c.id}/files?gameVersion=26.3&pageSize=50`, { headers: { "x-api-key": CF } }); const fl = fr.ok ? (await fr.json()).data : [];
+      if (c) { const fr = await fetch(`https://api.curseforge.com/v1/mods/${c.id}/files?gameVersion=${encodeURIComponent(MC)}&pageSize=50`, { headers: { "x-api-key": CF } }); const fl = fr.ok ? (await fr.json()).data : [];
         const f = fl.filter(f => f.releaseType !== 3 && (c.classId !== 6 || f.gameVersions.includes("Fabric"))).sort((a, b) => b.id - a.id)[0];
         if (f) cfHit = { slug: c.slug, name: c.name, dl: c.downloadCount, desc: c.summary, url: c.links?.websiteUrl, bilder: (c.screenshots || []).map(x => x.url), verteilen: c.allowModDistribution, pt: c.classId === 12 ? "r" : c.classId === 6552 ? "s" : "m",
           datei: { id: f.id, url: f.downloadUrl, name: f.fileName, sha1: (f.hashes || []).find(x => x.algo === 1)?.value, size: f.fileLength, versionen: f.gameVersions } };
         else log.push(`Wunsch ${q}: CurseForge-Projekt ${c.slug} hat keine 26.3-Fabric-Datei`); } }
     if (CF && !cfHit) { const cr = await fetch(`https://api.curseforge.com/v1/mods/search?gameId=432&searchFilter=${encodeURIComponent(q)}&pageSize=20&sortField=2&sortOrder=desc`, { headers: { "x-api-key": CF } });
       if (cr.ok) for (const c of (await cr.json()).data) { if (!fits(q, c.name) && !fits(q, c.slug)) continue;
-        const f = (c.latestFiles || []).filter(f => f.gameVersions.includes("26.3") && (c.classId !== 6 || f.gameVersions.includes("Fabric"))).sort((a, b) => b.id - a.id)[0];
+        const f = (c.latestFiles || []).filter(f => f.gameVersions.includes(MC) && (c.classId !== 6 || f.gameVersions.includes("Fabric"))).sort((a, b) => b.id - a.id)[0];
         if (f) { cfHit = { slug: c.slug, name: c.name, dl: c.downloadCount, desc: c.summary, url: c.links?.websiteUrl, bilder: (c.screenshots || []).map(x => x.url), verteilen: c.allowModDistribution, pt: c.classId === 12 ? "r" : c.classId === 6552 ? "s" : "m",
           datei: { id: f.id, url: f.downloadUrl, name: f.fileName, sha1: (f.hashes || []).find(x => x.algo === 1)?.value, size: f.fileLength, versionen: f.gameVersions } }; break; } } }
     if (cfHit) { cfWish.push(cfHit); log.push(`Wunsch: ${q} -> CurseForge ${cfHit.slug}`); continue; }
@@ -90,12 +91,12 @@ const depIds = new Set();
 for (const m of pickMR) {
   try {
     const q = m.pt === "mod" ? `&loaders=${encodeURIComponent('["fabric"]')}` : m.pt === "datapack" ? `&loaders=${encodeURIComponent('["datapack"]')}` : "";
-    const vs = await mr(`/project/${m.slug}/version?game_versions=${encodeURIComponent('["26.3"]')}${q}`);
+    const vs = await mr(`/project/${m.slug}/version?game_versions=${encodeURIComponent(JSON.stringify([MC]))}${q}`);
     const v = vs.find(x => x.version_type === "release") || vs[0]; if (!v) { log.push("keine 26.3-Datei: " + m.slug); continue; }
     const f = v.files.find(x => x.primary) || v.files[0];
     const deps = v.dependencies.filter(d => d.dependency_type === "required" && d.project_id).map(d => d.project_id); deps.forEach(d => depIds.add(d));
     const [cat, sub] = place(m); const pt = { mod: "m", resourcepack: "r", shader: "s", datapack: "d" }[m.pt];
-    out.mods.push({ slug: m.slug, name: m.name, cat, sub, ampel: m.server === "required" ? "R" : m.server === "optional" ? "Y" : "G", rolle: "O", downloadsK: Math.round(m.dl / 1000), notiz: m.desc, quellen: ["AUTO"], mc: "26.3", loader: pt === "m" ? "fabric" : "", einstellungen: null, ueberschneidung: "", pt, gal: m.gallery.length, vn: v.version_number, img: m.gallery, neu: true, want: !!m.want });
+    out.mods.push({ slug: m.slug, name: m.name, cat, sub, ampel: m.server === "required" ? "R" : m.server === "optional" ? "Y" : "G", rolle: "O", downloadsK: Math.round(m.dl / 1000), notiz: m.desc, quellen: ["AUTO"], mc: MC, loader: pt === "m" ? "fabric" : "", einstellungen: null, ueberschneidung: "", pt, gal: m.gallery.length, vn: v.version_number, img: m.gallery, neu: true, want: !!m.want });
     out.files[m.slug] = [f.url, f.filename, f.hashes.sha1, f.hashes.sha512, f.size, deps, v.version_number, "", pt];
   } catch (e) { log.push(String(e)); }
   await sleep(220);
@@ -107,7 +108,7 @@ for (let i = 0; i < missing.length; i += 80) { try { for (const p of await mr(`/
 for (const f of Object.values(out.files)) f[5] = f[5].map(id => idSlug[id]?.slug || id);
 for (const p of Object.values(idSlug)) {
   if (have.has(p.slug) || out.files[p.slug] || files0[p.slug]) continue;
-  try { const vs = await mr(`/project/${p.slug}/version?game_versions=${encodeURIComponent('["26.3"]')}&loaders=${encodeURIComponent('["fabric"]')}`); const v = vs[0]; if (!v) continue; const f = v.files.find(x => x.primary) || v.files[0];
+  try { const vs = await mr(`/project/${p.slug}/version?game_versions=${encodeURIComponent(JSON.stringify([MC]))}&loaders=${encodeURIComponent('["fabric"]')}`); const v = vs[0]; if (!v) continue; const f = v.files.find(x => x.primary) || v.files[0];
     out.files[p.slug] = [f.url, f.filename, f.hashes.sha1, f.hashes.sha512, f.size, v.dependencies.filter(d => d.dependency_type === "required" && d.project_id).map(d => d.project_id), v.version_number, p.title, "m"]; } catch {}
   await sleep(200);
 }
@@ -117,19 +118,18 @@ for (let i = 0; i < rest.length; i += 80) { try { for (const p of await mr(`/pro
 for (const f of Object.values(out.files)) f[5] = f[5].map(id => idSlug[id]?.slug || id);
 
 // ---------- CurseForge: nur was es nicht auf Modrinth gibt ----------
-const cfC = cand.curseforge.filter(c => c.datei && c.datei.versionen.includes("26.3") && c.datei.versionen.includes("Fabric"));
+const cfC = cand.curseforge.filter(c => c.datei && c.datei.versionen.includes(MC) && c.datei.versionen.includes("Fabric"));
 const onMR = new Set();
 for (let i = 0; i < cfC.length; i += 100) { try { for (const p of await mr(`/projects?ids=${encodeURIComponent(JSON.stringify(cfC.slice(i, i + 100).map(c => c.slug)))}`)) onMR.add(p.slug); } catch {} await sleep(200); }
 // Nur gezielt gewünschte CurseForge-Mods (Namensabgleich mit Modrinth ist zu unzuverlässig für Automatik)
-const cfPick = cand.curseforge.filter(c => WANT_CF.has(c.slug) && c.datei);
-for (const c of cfWish) if (!cfPick.some(x => x.slug === c.slug)) cfPick.push(c);
-log.push(`CurseForge: ${cfC.length} mit 26.3-Fabric-Datei, ${cfC.length - onMR.size} nicht auf Modrinth, ausgewählt: ${cfPick.map(c => c.slug).join(", ")}`);
+const cfPick = cand.curseforge.filter(c => WANT_CF.has(c.slug) && c.datei && c.verteilen !== false);
+for (const c of cfWish) if (c.verteilen !== false && !cfPick.some(x => x.slug === c.slug)) cfPick.push(c);
+log.push(`CurseForge: ${cfC.length} mit ${MC}-Fabric-Datei, ${cfC.length - onMR.size} nicht auf Modrinth, ausgewählt: ${cfPick.map(c => c.slug).join(", ")}`);
 fs.mkdirSync("cf", { recursive: true }); // vorhandene Spiegel bleiben erhalten (Katalog verweist darauf)
 for (const c of cfPick) {
+  if (c.verteilen === false) { log.push("Weitergabe nicht erlaubt: " + c.slug); continue; }
   const f = c.datei; let url = f.url, sha1 = f.sha1, sha512 = null, size = f.size;
-  // Autor sperrt die API-Weitergabe: privates Projekt, Datei direkt vom CurseForge-CDN holen
-  if (!f.url && f.id) f.url = `https://mediafilez.forgecdn.net/files/${Math.floor(f.id / 1000)}/${f.id % 1000}/${encodeURIComponent(f.name)}`;
-  if (f.url) { // privates Projekt: gewünschte Mods werden immer gespiegelt
+  if (f.url) {
     try { const r = await fetch(f.url); if (!r.ok) throw new Error(r.status); const buf = Buffer.from(await r.arrayBuffer());
       const name = f.name.replace(/[^\w.+-]+/g, "_"); fs.writeFileSync("cf/" + name, buf);
       sha1 = crypto.createHash("sha1").update(buf).digest("hex"); sha512 = crypto.createHash("sha512").update(buf).digest("hex"); size = buf.length;
@@ -138,7 +138,7 @@ for (const c of cfPick) {
   } else url = null;
   const deps = [];
   const cpt = c.pt || "m";
-  if (!have.has(c.slug)) out.mods.push({ want: cfWish.includes(c), slug: c.slug, name: c.name, cat: "V", sub: cpt === "r" ? "Resource Packs" : cpt === "s" ? "Shader" : "HUD & Bedienung", ampel: "G", rolle: "O", downloadsK: Math.round(c.dl / 1000), notiz: c.desc, quellen: ["CF"], mc: "26.3", loader: cpt === "m" ? "fabric" : "", einstellungen: null, ueberschneidung: "", pt: cpt, gal: c.bilder.length, vn: f.name, img: c.bilder.slice(0, 6), cf: c.url, neu: true, cfVerteilen: c.verteilen });
+  if (!have.has(c.slug)) out.mods.push({ want: cfWish.includes(c), slug: c.slug, name: c.name, cat: "V", sub: cpt === "r" ? "Resource Packs" : cpt === "s" ? "Shader" : "HUD & Bedienung", ampel: "G", rolle: "O", downloadsK: Math.round(c.dl / 1000), notiz: c.desc, quellen: ["CF"], mc: MC, loader: cpt === "m" ? "fabric" : "", einstellungen: null, ueberschneidung: "", pt: cpt, gal: c.bilder.length, vn: f.name, img: c.bilder.slice(0, 6), cf: c.url, neu: true, cfVerteilen: c.verteilen });
   if (url) out.files[c.slug] = [url, f.name.replace(/[^\w.+-]+/g, "_"), sha1, sha512, size, deps, f.name, "", cpt];
 }
 fs.writeFileSync("data/auto.json", JSON.stringify(out));

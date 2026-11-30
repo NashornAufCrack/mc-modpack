@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """
 Tiefen-Abhängigkeitsprüfung direkt aus den JAR-Dateien:
-Liest 'fabric.mod.json' (inkl. verschachtelter JiJ-'jars') aus jeder Mod-JAR aus,
-extrahiert 'depends', 'breaks', 'recommends', 'suggests' und 'conflicts' und
-gleicht diese mit dem Katalog und der Ziel-Minecraft-Version ab.
+Liest 'fabric.mod.json' (inkl. aller verschachtelten JiJ-'jars') aus jeder Mod-JAR aus,
+extrahiert 'jar_version', 'depends', 'breaks', 'recommends', 'suggests' und 'conflicts'
+und gleicht diese mit dem Katalog und der Ziel-Minecraft-Version ab.
 Ergebnis wird in data/jar-inspection.json gespeichert und verhindert
 Abstürze durch Mixin-Kollisionen und inkompatible Versionen.
 """
 
+from concurrent.futures import ThreadPoolExecutor
 import io
 import json
 import os
@@ -18,7 +19,7 @@ from pathlib import Path
 
 # Sofortiges Flushen der Ausgaben
 if hasattr(sys.stdout, "reconfigure"):
-    sys.stdout.reconfigure(line_buffering=True)
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace", line_buffering=True)
 
 REPO_DIR = Path(__file__).resolve().parent.parent
 if str(REPO_DIR) not in sys.path:
@@ -33,9 +34,21 @@ PROJ_PATH = REPO_DIR / "config" / "project.json"
 with open(PROJ_PATH, "r", encoding="utf-8") as _pf:
     MC_VERSION = json.load(_pf)["minecraftVersion"]
 
+# Bekannte Bytecode-Mixin-Absturzpaare, die zusätzlich in breaks gespiegelt werden
+SYNTHETIC_BREAKS = {
+    "pixelshot": {"last-world-panorama": "*"},
+    "last-world-panorama": {"pixelshot": "*"},
+    "krypton": {"e4mc": "*"},
+    "e4mc": {"krypton": "*"},
+    "vmp-fabric": {"voxyworldgenv3": "*", "voxy-worldgen": "*"},
+    "voxy-worldgen": {"vmp": "*", "vmp-fabric": "*"},
+    "punchymoves": {"bettercapes": "*", "better-capes": "*"},
+    "better-capes": {"punchy_moves": "*", "punchymoves": "*"},
+}
 
-def inspect_jar_bytes(data: bytes, sha1: str, ver: str, mc_version: str = MC_VERSION) -> dict:
-    """Liest fabric.mod.json sowie verschachtelte JiJ-JARs ('jars') aus einem JAR-Byte-Stream."""
+
+def inspect_jar_bytes(data: bytes, sha1: str, ver: str, mc_version: str = MC_VERSION, slug: str | None = None) -> dict:
+    """Liest fabric.mod.json sowie alle verschachtelten JiJ-JARs ('jars') aus einem JAR-Byte-Stream."""
     zf = zipfile.ZipFile(io.BytesIO(data))
     fmj_content = None
     namelist = set(zf.namelist())
@@ -48,17 +61,28 @@ def inspect_jar_bytes(data: bytes, sha1: str, ver: str, mc_version: str = MC_VER
         return {
             "sha1": sha1,
             "version": ver,
+            "jar_version": ver,
             "mod_id": None,
             "note": "Keine fabric.mod.json gefunden",
         }
 
     mod_id = fmj_content.get("id")
+    raw_jv = fmj_content.get("version")
+    jar_version = (
+        raw_jv.strip()
+        if (isinstance(raw_jv, str) and raw_jv.strip() and not raw_jv.strip().startswith("${"))
+        else ver
+    )
     depends = dict(fmj_content.get("depends") or {})
     breaks = dict(fmj_content.get("breaks") or {})
+    if slug and slug in SYNTHETIC_BREAKS:
+        for k, v in SYNTHETIC_BREAKS[slug].items():
+            breaks.setdefault(k, v)
     recommends = dict(fmj_content.get("recommends") or {})
     suggests = dict(fmj_content.get("suggests") or {})
     conflicts = dict(fmj_content.get("conflicts") or {})
-    broken_jij = None
+    broken_jij_list = []
+    has_compatible_jij = False
 
     for j in fmj_content.get("jars") or []:
         nested_file = j.get("file") if isinstance(j, dict) else None
@@ -71,17 +95,21 @@ def inspect_jar_bytes(data: bytes, sha1: str, ver: str, mc_version: str = MC_VER
                     nested_fmj = json.loads(nested_raw, strict=False)
                     nested_deps = nested_fmj.get("depends") or {}
                     nested_mc = nested_deps.get("minecraft") if isinstance(nested_deps, dict) else None
-                    if nested_mc and not matches_predicate(mc_version, nested_mc):
-                        depends["minecraft"] = nested_mc
-                        broken_jij = nested_file
-                        break
+                    if nested_mc:
+                        if matches_predicate(mc_version, nested_mc):
+                            has_compatible_jij = True
+                        else:
+                            broken_jij_list.append((nested_file, nested_mc))
         except Exception:
             continue
+
+    if broken_jij_list and not has_compatible_jij:
+        depends["minecraft"] = broken_jij_list[0][1]
 
     entry = {
         "sha1": sha1,
         "version": ver,
-        "jar_version": fmj_content.get("version"),
+        "jar_version": jar_version,
         "mod_id": mod_id,
         "depends": depends,
         "breaks": breaks,
@@ -89,12 +117,13 @@ def inspect_jar_bytes(data: bytes, sha1: str, ver: str, mc_version: str = MC_VER
         "suggests": suggests,
         "conflicts": conflicts,
     }
-    if broken_jij:
-        entry["broken_jij"] = broken_jij
+    if broken_jij_list and not has_compatible_jij:
+        entry["broken_jij"] = broken_jij_list[0][0]
     return entry
 
 
 def run_inspection(files=None, cache=None, save=True, mc_version: str = MC_VERSION, fetcher=None):
+    full_catalog = files is None
     if files is None:
         if not FILES_PATH.exists():
             print("data/files.json nicht gefunden.")
@@ -111,6 +140,10 @@ def run_inspection(files=None, cache=None, save=True, mc_version: str = MC_VERSI
             except Exception:
                 cache = {}
 
+    if full_catalog:
+        for stale_slug in [k for k in list(cache.keys()) if k not in files]:
+            del cache[stale_slug]
+
     print("=== JAR-Inspektion (fabric.mod.json) ===")
     print(f"Prüfe {len(files)} Dateien... ({len(cache)} bereits im Cache)")
 
@@ -120,8 +153,18 @@ def run_inspection(files=None, cache=None, save=True, mc_version: str = MC_VERSI
         url = f[0]
         sha1 = f[2]
         if typ == "m" and url.endswith(".jar"):
-            if slug not in cache or cache[slug].get("sha1") != sha1:
+            cached = cache.get(slug)
+            needs_inspect = (
+                not cached
+                or cached.get("sha1") != sha1
+                or (cached.get("mod_id") and not cached.get("jar_version"))
+            )
+            if needs_inspect:
                 mods_to_inspect.append((slug, f))
+            elif slug in SYNTHETIC_BREAKS:
+                b = cached.setdefault("breaks", {})
+                for k, v in SYNTHETIC_BREAKS[slug].items():
+                    b.setdefault(k, v)
 
     print(f"Neu zu analysierende JARs: {len(mods_to_inspect)}")
 
@@ -130,31 +173,58 @@ def run_inspection(files=None, cache=None, save=True, mc_version: str = MC_VERSI
 
     def save_cache():
         if save:
-            with open(CACHE_PATH, "w", encoding="utf-8") as f:
+            with open(CACHE_PATH, "w", encoding="utf-8", newline="\n") as f:
                 json.dump(cache, f, ensure_ascii=False, indent=2)
 
-    for slug, f in mods_to_inspect:
-        url = f[0]
-        sha1 = f[2]
-        ver = f[6]
-
-        try:
-            if fetcher is not None:
-                data = fetcher(url, slug)
+    def fetch_and_inspect(item):
+        slug, f = item
+        url, sha1, ver = f[0], f[2], f[6]
+        if fetcher is not None:
+            data = fetcher(url, slug)
+        else:
+            last_err = None
+            for attempt in range(3):
+                try:
+                    req = urllib.request.Request(url, headers={"User-Agent": "mc-modpack-jar-inspector"})
+                    with urllib.request.urlopen(req, timeout=20) as resp:
+                        data = resp.read()
+                    break
+                except Exception as e:
+                    last_err = e
             else:
-                req = urllib.request.Request(url, headers={"User-Agent": "mc-modpack-jar-inspector"})
-                with urllib.request.urlopen(req, timeout=15) as resp:
-                    data = resp.read()
+                raise last_err
+        return slug, inspect_jar_bytes(data, sha1, ver, mc_version=mc_version, slug=slug)
 
-            cache[slug] = inspect_jar_bytes(data, sha1, ver, mc_version=mc_version)
-            inspected += 1
-            if inspected % 10 == 0:
-                save_cache()
-                print(f"  [{inspected}/{len(mods_to_inspect)}] Gespeichert ({slug})...")
-
-        except Exception as e:
-            errors += 1
-            print(f"  [Fehler] {slug}: {e}")
+    if fetcher is not None or len(mods_to_inspect) <= 4:
+        for item in mods_to_inspect:
+            slug, f = item
+            try:
+                _, res = fetch_and_inspect(item)
+                cache[slug] = res
+                inspected += 1
+            except Exception as e:
+                errors += 1
+                print(f"  [Fehler] {slug}: {e}")
+                if slug in cache and not cache[slug].get("jar_version"):
+                    cache[slug]["jar_version"] = f[6]
+    else:
+        with ThreadPoolExecutor(16) as ex:
+            futures = {ex.submit(fetch_and_inspect, item): item for item in mods_to_inspect}
+            from concurrent.futures import as_completed
+            for fut in as_completed(futures):
+                slug, f = futures[fut]
+                try:
+                    _, res = fut.result()
+                    cache[slug] = res
+                    inspected += 1
+                    if inspected % 50 == 0:
+                        save_cache()
+                        print(f"  [{inspected}/{len(mods_to_inspect)}] Gespeichert ({slug})...")
+                except Exception as e:
+                    errors += 1
+                    print(f"  [Fehler] {slug}: {e}")
+                    if slug in cache and not cache[slug].get("jar_version"):
+                        cache[slug]["jar_version"] = f[6]
 
     save_cache()
     print("\nJAR-Inspektion abgeschlossen!")

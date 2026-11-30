@@ -8,6 +8,7 @@ Speichert Früh-Releases in data/github-early-releases.json.
 
 import urllib.request
 import urllib.parse
+import urllib.error
 import json
 import re
 import os
@@ -17,6 +18,10 @@ REPO_DIR = Path(__file__).resolve().parent.parent
 MEDIA_PATH = REPO_DIR / "data" / "media.json"
 FILES_PATH = REPO_DIR / "data" / "files.json"
 OUT_PATH = REPO_DIR / "data" / "github-early-releases.json"
+PROJ_PATH = REPO_DIR / "config" / "project.json"
+
+with open(PROJ_PATH, "r", encoding="utf-8") as f:
+    MC = json.load(f)["minecraftVersion"]
 
 with open(MEDIA_PATH, "r", encoding="utf-8") as f:
     media = json.load(f)
@@ -59,13 +64,13 @@ print(f"Überwache {len(all_repos)} GitHub-Repositories...")
 
 early_releases = []
 
-# Prüfe zuerst alle PRIO_MODS
-for slug, repo in list(all_repos.items())[:30]:
+# Prüfe alle Repositories (PRIO_MODS zuerst)
+for slug, repo in all_repos.items():
     cur_ver = files.get(slug, [None]*7)[6] or ""
     url = f"https://api.github.com/repos/{repo}/releases?per_page=3"
     req = urllib.request.Request(url, headers=HEADERS)
     try:
-        with urllib.request.urlopen(req, timeout=5) as resp:
+        with urllib.request.urlopen(req, timeout=8) as resp:
             releases = json.load(resp)
         for r in releases:
             tag = r.get("tag_name") or ""
@@ -73,12 +78,16 @@ for slug, repo in list(all_repos.items())[:30]:
             body = r.get("body") or ""
             date = (r.get("published_at") or "")[:10]
             assets = r.get("assets") or []
-            
-            # Relevanz für 26.3
-            is_26_3 = any("26.3" in x for x in [tag, name, body] + [a.get("name") or "" for a in assets])
-            
-            # Prüfe, ob das Release neuer als die Modrinth-Version ist
-            if is_26_3:
+
+            # Relevanz für aktuelle MC-Version
+            is_target_mc = any(MC in x for x in [tag, name, body] + [a.get("name") or "" for a in assets])
+
+            # Prüfe, ob das Release neuer/anders als die aktuelle Modrinth-Version ist
+            norm_cur = cur_ver.lstrip("v")
+            norm_tag = tag.lstrip("v")
+            is_newer = not norm_cur or (norm_tag != norm_cur and name != cur_ver)
+
+            if is_target_mc and is_newer:
                 jar_assets = [a for a in assets if (a.get("name") or "").endswith(".jar")]
                 early_releases.append({
                     "slug": slug,
@@ -93,11 +102,17 @@ for slug, repo in list(all_repos.items())[:30]:
                 })
                 print(f"  [GEFUNDEN] {slug} ({repo}): Release '{name or tag}' (vom {date})")
                 break
-    except Exception as e:
-        # Rate-Limit oder nicht öffentlich: überspringen
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            rem = e.headers.get("X-RateLimit-Remaining") if e.headers else None
+            if e.code == 429 or rem == "0":
+                print(f"  [Rate-Limit erreicht ({e.code})] Beende GitHub-Release-Scan vorzeitig.")
+                break
+        continue
+    except Exception:
         continue
 
-print(f"\nScan abgeschlossen. {len(early_releases)} relevante 26.3 GitHub-Releases erfasst.")
+print(f"\nScan abgeschlossen. {len(early_releases)} relevante {MC} GitHub-Releases erfasst.")
 
 with open(OUT_PATH, "w", encoding="utf-8") as f:
     json.dump(early_releases, f, ensure_ascii=False, indent=2)

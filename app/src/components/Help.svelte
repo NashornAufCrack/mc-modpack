@@ -1,9 +1,12 @@
 <script lang="ts">
   import { ui } from "../lib/ui.svelte";
+  import projectCfg from "../../../config/project.json";
+
+  const isLocal = typeof location !== "undefined" && (location.hostname === "localhost" || location.hostname === "127.0.0.1" || location.protocol === "file:");
 
   const G: [string, string][] = [
     ["Mod", "Eine Erweiterung, die das Spiel selbst verändert, z. B. schneller macht oder neue Funktionen bringt. Läuft über Fabric."],
-    ["Fabric", "Das Grundgerüst, das Mods lädt. Alle Mods hier sind für Fabric und Minecraft 26.3."],
+    ["Fabric", `Das Grundgerüst, das Mods lädt. Alle Mods hier sind für Fabric und Minecraft ${projectCfg.minecraftVersion}.`],
     ["Shader", "Berechnet Licht, Schatten, Wasser und Himmel neu. Braucht Iris (kommt automatisch). Es ist immer nur ein Shader aktiv."],
     ["Resource Pack", "Tauscht Texturen, 3D-Modelle oder Sounds aus. Mehrere gleichzeitig möglich, die Reihenfolge entscheidet, welches gewinnt."],
     ["Datapack", "Ändert Regeln oder die Welt-Generierung. Wirkt in neuen Welten bzw. neuen Gebieten."],
@@ -28,16 +31,18 @@
     <a class="btn primary sm" href="#crash" onclick={() => (ui.view = "crash")}>Zur Absturz-Hilfe →</a>
   </div>
 
-  <div class="card-surface crash-banner" style="background: var(--surface-2); border-color: var(--line-2);">
-    <div>
-      <b>Fotos &amp; Videos kuratieren</b>
-      <p class="muted">Mit unserem interaktiven Prüf-Werkzeug kannst du alle Mod-Bilder und YouTube-Videos durchklicken, unpassende Bilder rauswerfen und deine Auswahl speichern.</p>
+  {#if isLocal}
+    <div class="card-surface crash-banner" style="background: var(--surface-2); border-color: var(--line-2);">
+      <div>
+        <b>Fotos &amp; Videos kuratieren</b>
+        <p class="muted">Mit unserem interaktiven Prüf-Werkzeug kannst du alle Mod-Bilder und YouTube-Videos durchklicken, unpassende Bilder rauswerfen und deine Auswahl speichern.</p>
+      </div>
+      <a class="btn sm" href="../pruefung/seite.html" target="_blank" rel="noopener">Zur Medien-Prüfung ↗</a>
     </div>
-    <a class="btn sm" href="../pruefung/seite.html" target="_blank" rel="noopener">Zur Medien-Prüfung ↗</a>
-  </div>
+  {/if}
 
   <h2>Schritt-für-Schritt Launcher-Anleitungen</h2>
-  <p class="muted">Wähle deinen Launcher. Alle Packs aus dem Mod-Katalog sind für <b>Fabric</b> und <b>Minecraft 26.3</b> vorkonfiguriert.</p>
+  <p class="muted">Wähle deinen Launcher. Alle Packs aus dem Mod-Katalog sind für <b>Fabric</b> und <b>Minecraft {projectCfg.minecraftVersion}</b> vorkonfiguriert.</p>
 
   <div class="launcher-cards">
     <!-- Modrinth App -->
@@ -52,8 +57,8 @@
         <li><b>Arbeitsspeicher (RAM) prüfen:</b> Klicke beim neuen Profil auf das Zahnrad ⚙️ (Optionen) › <i>Java / Memory</i> und stelle den von der Website empfohlenen RAM-Wert ein (z. B. 4–6 GB).</li>
         <li><b>Starten:</b> Auf das grüne <i>„Spielen“</i>-Dreieck klicken – alle Mods, Shader und Configs laden automatisch!</li>
       </ol>
-      <div class="placeholder-img" title="Bilder-Vorschau (kann später mit Screenshots ergänzt werden)">
-        <span>🖼️ Screenshot-Bereich: Modrinth App Drag &amp; Drop</span>
+      <div class="launcher-tip">
+        <b>💡 Tipp (Java 25 &amp; Startfehler):</b> Minecraft {projectCfg.minecraftVersion} benötigt <b>Java 25</b>. Die Modrinth App lädt die passende Java-Version beim ersten Start automatisch herunter. Startet das Spiel nicht, prüfe in den Profil-Einstellungen unter <i>Java</i> den zugewiesenen RAM.
       </div>
     </div>
 
@@ -82,8 +87,8 @@
         </ol>
         <p class="muted small pt-note"><i>Hinweis: Dieses Feature funktioniert nur mit Prism Launcher oder MultiMC. Die Modrinth App erlaubt aus Sandbox-Sicherheitsgründen keine benutzerdefinierten Start-Befehle – dort bleibt der Weg über den regulären <code>.mrpack</code>-Download.</i></p>
       </div>
-      <div class="placeholder-img" title="Bilder-Vorschau (kann später mit Screenshots ergänzt werden)">
-        <span>🖼️ Screenshot-Bereich: Prism Launcher Import</span>
+      <div class="launcher-tip">
+        <b>💡 Tipp (Java 25 in Prism):</b> Falls Prism beim Start einen Java-Versionsfehler meldet, klicke auf <i>Bearbeiten › Java › Automatisch erkennen</i> und wähle eine <b>Java 25</b>-Installation (z.&nbsp;B. Eclipse Temurin 25 oder Microsoft OpenJDK 25). Alternativ kannst du in Prism auch direkt die kleinere <code>.mrpack</code>-Datei unter <i>Importieren</i> nutzen.
       </div>
     </div>
 
@@ -94,13 +99,13 @@
         <h3>CurseForge App</h3>
       </div>
       <ol class="steps">
-        <li><b>Eigenes Profil anlegen:</b> In der CurseForge-App auf <i>„Eigenes Profil erstellen“</i> klicken (Minecraft 26.3, Modloader: Fabric).</li>
+        <li><b>Eigenes Profil anlegen:</b> In der CurseForge-App auf <i>„Eigenes Profil erstellen“</i> klicken (Minecraft {projectCfg.minecraftVersion}, Modloader: Fabric).</li>
         <li><b>Ordner öffnen:</b> Rechtsklick auf das erstellte Profil › <i>„Ordner öffnen“</i>.</li>
         <li><b>Dateien einfügen:</b> Kopiere deine heruntergeladenen Mod-Dateien in den Ordner <code>mods</code> und eventuelle Shader in <code>shaderpacks</code>.</li>
         <li><b>Spielen:</b> Auf <i>„Spielen“</i> klicken und Minecraft startet mit deinen ausgewählten Inhalten.</li>
       </ol>
-      <div class="placeholder-img" title="Bilder-Vorschau (kann später mit Screenshots ergänzt werden)">
-        <span>🖼️ Screenshot-Bereich: CurseForge Profil</span>
+      <div class="launcher-tip">
+        <b>💡 Tipp (Resource Packs &amp; Configs):</b> Wenn du statt eines einzelnen Mods ein komplettes Pack exportierst, nutze am besten die <b>Modrinth App</b> oder <b>Prism Launcher</b> – dort werden alle <code>config/</code>-Feinabstimmungen und die Resource-Pack-Reihenfolge automatisch übernommen.
       </div>
     </div>
   </div>
@@ -113,7 +118,6 @@
   .wrap { max-width: 880px; padding: 1.8rem 0; } h1 { margin: 0 0 1rem; } h2 { font-size: 1.05rem; margin: 1.6rem 0 .6rem; }
   .crash-banner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.2rem; border-radius: var(--radius); border: 1px solid var(--accent); background: var(--accent-soft); margin-bottom: 1.5rem; flex-wrap: wrap; }
   .crash-banner p { margin: .25rem 0 0; font-size: .88rem; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: .7rem; } .it { padding: .9rem; } .it p { margin: .3rem 0 0; font-size: .9rem; }
   dl { display: grid; gap: .6rem; margin: 0; } dt { font-weight: 600; } dd { margin: .1rem 0 0; font-size: .9rem; }
 
   .launcher-cards { display: grid; gap: 1.2rem; margin: 1rem 0 2rem; }
@@ -132,5 +136,6 @@
   .code-block { display: block; margin: .3rem 0 .2rem; padding: .4rem .6rem; border-radius: 6px; background: var(--bg); border: 1px solid var(--line); font-family: var(--mono); font-size: .82rem; word-break: break-all; }
   .pt-note { margin: .2rem 0 0; }
   .small { font-size: .8rem; }
-  .placeholder-img { border: 1px dashed var(--line-2); border-radius: 8px; padding: 1rem; text-align: center; color: var(--muted); font-size: .85rem; background: var(--bg-2); }
+  .launcher-tip { border: 1px solid var(--line-2); border-radius: 8px; padding: .75rem .9rem; color: var(--muted); font-size: .84rem; background: var(--bg-2); line-height: 1.45; }
+  .launcher-tip b { color: var(--fg); }
 </style>

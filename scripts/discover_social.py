@@ -18,9 +18,13 @@ from pathlib import Path
 REPO_DIR = Path(__file__).resolve().parent.parent
 APP_PATH = REPO_DIR / "data" / "app-data.json"
 OUT_PATH = REPO_DIR / "data" / "social-hype.json"
+PROJ_PATH = REPO_DIR / "config" / "project.json"
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
 MR_UA = {"User-Agent": "mc-modpack-social-scout (github.com/NashornAufCrack/mc-modpack)"}
+
+with open(PROJ_PATH, "r", encoding="utf-8") as f:
+    MC = json.load(f)["minecraftVersion"]
 
 with open(APP_PATH, "r", encoding="utf-8") as f:
     app_data = json.load(f)
@@ -31,12 +35,12 @@ existing_names = {norm(m["name"]) for m in app_data["mods"]}
 existing_mods = {norm(m["name"]) for m in app_data["mods"] if (m.get("pt") or "m") == "m"}
 
 SEARCH_QUERIES = [
-    ("minecraft mods 26.3 showcase", "mod"),
-    ("minecraft viral mods tiktok 26.3", "mod"),
-    ("minecraft aesthetic mods 26.3 fabric", "mod"),
-    ("best minecraft shaders 26.3 iris", "shader"),
-    ("minecraft 26.3 resource packs showcase", "resourcepack"),
-    ("minecraft 26.3 datapacks", "datapack")
+    (f"minecraft mods {MC} showcase", "mod"),
+    (f"minecraft viral mods tiktok {MC}", "mod"),
+    (f"minecraft aesthetic mods {MC} fabric", "mod"),
+    (f"best minecraft shaders {MC} iris", "shader"),
+    (f"minecraft {MC} resource packs showcase", "resourcepack"),
+    (f"minecraft {MC} datapacks", "datapack")
 ]
 
 print("=== Social Media & Video Hype Scout gestartet ===", flush=True)
@@ -66,7 +70,7 @@ for query, target_pt in SEARCH_QUERIES:
         seen_titles.add(full_title)
         
         # Säubere Titel von typischen Boilerplate-Wörtern
-        cleaned = re.sub(r'(?i)\b(minecraft|mods?|fabric|forge|neoforge|showcase|top \d+|best \d+|\d{4}|26\.3|\(fabric\)|\(neoforge\)|part \d+|update|trailer|review)\b', '', full_title)
+        cleaned = re.sub(rf'(?i)\b(minecraft|mods?|fabric|forge|neoforge|showcase|top \d+|best \d+|\d{{4}}|{re.escape(MC)}|\(fabric\)|\(neoforge\)|part \d+|update|trailer|review)\b', '', full_title)
         cleaned = re.sub(r'[|:!?-]+', ' ', cleaned).strip()
         words = [w for w in cleaned.split() if len(w) > 2]
         if words:
@@ -76,7 +80,7 @@ for query, target_pt in SEARCH_QUERIES:
             break
 
     for vid, full_title, candidate_name in unique_candidates:
-        facets = [["versions:26.3"]]
+        facets = [[f"versions:{MC}"]]
         if target_pt == "mod":
             facets.append(["project_type:mod"])
             facets.append(["categories:fabric"])

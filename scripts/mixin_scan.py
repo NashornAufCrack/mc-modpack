@@ -337,7 +337,7 @@ def load(p, default=None):
 
 
 def save(p, obj, compact=True):
-    (REPO / p).write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
+    (REPO / p).write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
 
 
 def mod_files(files):

@@ -127,7 +127,7 @@ def selection(plus):
         if s in out or s not in F: continue
         out.add(s)
         alt = ONE_OF.get(s)
-        alt_dep = ([alt[0]] if alt and not any(a in sel for a in alt) else [])
+        alt_dep = ([alt[0]] if alt and not any(st.get(a) != "weg" and a in sel for a in alt) else [])
         carry_dep = (["dont-punch-my-tacz"] if s in ("carry-on", "punchy-fpa") and "carry-on" in sel and "punchy-fpa" in sel else [])
         stack += F[s][5] + IMPLICIT.get(s, []) + alt_dep + carry_dep + (["iris"] if BY.get(s, {}).get("pt") == "s" else ["globalpacks"] if BY.get(s, {}).get("pt") == "d" else [])
     return out

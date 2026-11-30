@@ -1,0 +1,906 @@
+{
+  "generated": "2026-11-30T20:48:56.767255+00:00",
+  "mc": "26.3",
+  "counts": {
+    "m": 8,
+    "r": 6,
+    "s": 4,
+    "d": 3
+  },
+  "proposals": {
+    "m": [
+      {
+        "slug": "sound-physics-remastered",
+        "name": "Sound Physics Remastered",
+        "pt": "m",
+        "desc": "A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.",
+        "dl": 58148878,
+        "follows": 9888,
+        "cats": [
+          "adventure",
+          "fabric",
+          "forge",
+          "neoforge",
+          "quilt",
+          "utility"
+        ],
+        "client": "required",
+        "server": "optional",
+        "icon": "https://cdn.modrinth.com/data/qyVF9oeo/798fbfae58ec95ad51f3e1d522b43227306c326c.png",
+        "gallery": [],
+        "updated": "2026-11-18T07:11:35.788091+00:00",
+        "sources": [
+          "modrinth:follows",
+          "modrinth:downloads"
+        ],
+        "url": "https://modrinth.com/mod/sound-physics-remastered",
+        "cat": "V",
+        "sub": "Sound",
+        "score": 230.659,
+        "version": "fabric-1.5.4+26.3",
+        "download_url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/29UOgzLw/sound-physics-remastered-fabric-1.5.4%2B26.3.jar",
+        "filename": "sound-physics-remastered-fabric-1.5.4+26.3.jar",
+        "sha1": "7b5241deca8a6e7a9535cb381ae8fc2da45569a8",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel (JAR geprüft)",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "inventory-profiles-next",
+        "name": "Inventory Profiles Next",
+        "pt": "m",
+        "desc": "Take control over your inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more.",
+        "dl": 43017052,
+        "follows": 8403,
+        "cats": [
+          "fabric",
+          "forge",
+          "neoforge",
+          "quilt",
+          "storage",
+          "utility"
+        ],
+        "client": "required",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/O7RBXm3n/04cdecd37b4c7409f70d36fcdc85722ebf14aab8_96.webp",
+        "gallery": [],
+        "updated": "2026-09-27T13:31:57.062428+00:00",
+        "sources": [
+          "modrinth:follows"
+        ],
+        "url": "https://modrinth.com/mod/inventory-profiles-next",
+        "cat": "B",
+        "sub": "Anzeigen & Menüs",
+        "score": 226.749,
+        "version": "fabric-26.3-2.3.8",
+        "download_url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/y8vT21Sb/InventoryProfilesNext-fabric-26.3-2.3.8.jar",
+        "filename": "InventoryProfilesNext-fabric-26.3-2.3.8.jar",
+        "sha1": "2e0c90e7a1e7aab6cd6d65349f55b69f79995a9e",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel (JAR geprüft)",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "reimagined-intro",
+        "name": "Reimagined Intro v3",
+        "pt": "m",
+        "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
+        "dl": 557573,
+        "follows": 659,
+        "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
+        "gallery": [],
+        "source_video": {
+          "id": "fn3vIQmTg6E",
+          "url": "https://www.youtube.com/watch?v=fn3vIQmTg6E",
+          "title": "Intro"
+        },
+        "query": "minecraft viral mods tiktok 26.3",
+        "sources": [
+          "social"
+        ],
+        "cat": "G",
+        "sub": "Neue Inhalte",
+        "score": 186.521,
+        "version": "4.0.0-fabric-26.3",
+        "download_url": "https://cdn.modrinth.com/data/BsnF5g7E/versions/aEvKcB2K/reimagined-intro-fabric-26.3-4.0.0.jar",
+        "filename": "reimagined-intro-fabric-26.3-4.0.0.jar",
+        "sha1": "2777e37bf456b9cbe94fa33c2b5c6173d8568179",
+        "compat": {
+          "ok": true,
+          "status": "ungeprüft",
+          "badge": "✅ Core-kompatibel (Metadaten)",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "landmines",
+        "name": "Landmines",
+        "pt": "m",
+        "desc": "Landmines adds landmines that can explode, teleport, throw potions, and much more!",
+        "dl": 133277,
+        "follows": 48,
+        "icon": "https://cdn.modrinth.com/data/umx3sWHn/6c789b76e035d5585b09e8a351db00d2e7bec57c_96.webp",
+        "gallery": [],
+        "source_video": {
+          "id": "Wk7b_VCPuBU",
+          "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+          "title": "Landmines (NeoForge, Fabric)"
+        },
+        "query": "minecraft mods 26.3 showcase",
+        "sources": [
+          "social"
+        ],
+        "cat": "G",
+        "sub": "Neue Inhalte",
+        "score": 151.18,
+        "version": "1.0.7-fabric-mc26.3",
+        "download_url": "https://cdn.modrinth.com/data/umx3sWHn/versions/bmVce8Bz/landmines-1.0.7-fabric-mc26.3.jar",
+        "filename": "landmines-1.0.7-fabric-mc26.3.jar",
+        "sha1": "4794125832dfe67f5454e1072e347cf859fb9833",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel (JAR geprüft)",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "craftable-gunpowder",
+        "name": "Craftable Gunpowder",
+        "pt": "m",
+        "desc": "Craft gunpowder with sand, charcoal and magma blocks (1.20+) or potent sulfur, bone meal and charcoal (26.2+).",
+        "dl": 71630,
+        "follows": 64,
+        "icon": "https://cdn.modrinth.com/data/SKou4IHt/04d408e95add6ab68f71475bd4bda9c5833ab790_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/SKou4IHt/images/48d67673b83e758634ffa2f38c42586ef0a28851_350.webp"
+        ],
+        "source_video": {
+          "id": "6rJchjEiTLc",
+          "url": "https://www.youtube.com/watch?v=6rJchjEiTLc",
+          "title": "Top 20 Minecraft 26.2/26.3 Mods (Fabric/NeoForge)"
+        },
+        "query": "minecraft aesthetic mods 26.3 fabric",
+        "sources": [
+          "social"
+        ],
+        "cat": "G",
+        "sub": "Neue Inhalte",
+        "score": 150.847,
+        "version": "2.0+mod",
+        "download_url": "https://cdn.modrinth.com/data/SKou4IHt/versions/614fYPql/craftable-gunpowder-2.0.jar",
+        "filename": "craftable-gunpowder-2.0.jar",
+        "sha1": "9ac12f38ed2a88a70da2e3081a5e8266154752f9",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel (JAR geprüft)",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "weatherrefind",
+        "name": "WeatherRefind",
+        "pt": "m",
+        "desc": "Replaces vanilla rain & snow with improved, more polished particles. Less visual clutter, more atmosphere.",
+        "dl": 48451,
+        "follows": 44,
+        "icon": "https://cdn.modrinth.com/data/Qyzsewil/708c58dfc8848bad7dc7022b53615c632f9b4e8f_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/Qyzsewil/images/e78defc53bb3b0c151c2075c3e174343fa8a368b_350.webp",
+          "https://cdn.modrinth.com/data/Qyzsewil/images/2e9b7a2db8fe5c01f0e30d129163ff855bc97607_350.webp",
+          "https://cdn.modrinth.com/data/Qyzsewil/images/2b03b4c86b47ff97fdbd7667617de43b37870b2d_350.webp",
+          "https://cdn.modrinth.com/data/Qyzsewil/images/051ffbdee4444a23e190930be1d178fef725f070_350.webp"
+        ],
+        "source_video": {
+          "id": "Wk7b_VCPuBU",
+          "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+          "title": "Clutter No More (NeoForge, Fabric)"
+        },
+        "query": "minecraft mods 26.3 showcase",
+        "sources": [
+          "social"
+        ],
+        "cat": "G",
+        "sub": "Neue Inhalte",
+        "score": 150.521,
+        "version": "2.0",
+        "download_url": "https://cdn.modrinth.com/data/Qyzsewil/versions/2gJPck5u/WeatherRefind-fabric-26.3-v2.0.jar",
+        "filename": "WeatherRefind-fabric-26.3-v2.0.jar",
+        "sha1": "f12e5ac1a702f6700f10d00e0dfc91c29caddb10",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel (JAR geprüft)",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "enderscape-polymer",
+        "name": "Polymer Patch for Enderscape",
+        "pt": "m",
+        "desc": "A Polymer Patch mod for Enderscape, allowing it to work fully server side!",
+        "dl": 11986,
+        "follows": 20,
+        "icon": "https://cdn.modrinth.com/data/pR93ykIA/924a2732218a2912877cc2b36636825a2d62e7ef.png",
+        "gallery": [
+          "https://cdn.modrinth.com/data/pR93ykIA/images/31b9bc1a29c874f0ee11705377eb68a303bc037d_350.webp"
+        ],
+        "source_video": {
+          "id": "Wk7b_VCPuBU",
+          "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+          "title": "Enderscape (NeoForge, Fabric)"
+        },
+        "query": "minecraft mods 26.3 showcase",
+        "sources": [
+          "social"
+        ],
+        "cat": "G",
+        "sub": "Neue Inhalte",
+        "score": 127.177,
+        "version": "3.0.3.0+26.3",
+        "download_url": "https://cdn.modrinth.com/data/pR93ykIA/versions/iDuGWP5Z/enderscape-polymer-patch-3.0.3.0%2B26.3.jar",
+        "filename": "enderscape-polymer-patch-3.0.3.0+26.3.jar",
+        "sha1": "3be5b38c0fbb47ad3d6de05a3cfb4050acff298c",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel (JAR geprüft)",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "return-my-gold-farm",
+        "name": "Return my XP farm",
+        "pt": "m",
+        "desc": "Always drop experience from zombified piglins if they were angry at player",
+        "dl": 7727,
+        "follows": 35,
+        "icon": "https://cdn.modrinth.com/data/kuRpWzg6/1b8786a186a512597a8c061cfb52d76c09b825b0.png",
+        "gallery": [],
+        "source_video": {
+          "id": "Wk7b_VCPuBU",
+          "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+          "title": "Zombified Player (NeoForge, Fabric)"
+        },
+        "query": "minecraft mods 26.3 showcase",
+        "sources": [
+          "social"
+        ],
+        "cat": "G",
+        "sub": "Neue Inhalte",
+        "score": 126.24,
+        "version": "2.1.1",
+        "download_url": "https://cdn.modrinth.com/data/kuRpWzg6/versions/AGwgY1Vh/return-my-gold-farm-fabric-mc26.1-2.1.1.jar",
+        "filename": "return-my-gold-farm-fabric-mc26.1-2.1.1.jar",
+        "sha1": "f612539526e802cd0ed7988ddd7697605bca2457",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel (JAR geprüft)",
+          "reasons": []
+        },
+        "overlaps": []
+      }
+    ],
+    "r": [
+      {
+        "slug": "shrimps-immersive-interfaces",
+        "name": "Immersive Interfaces",
+        "pt": "r",
+        "desc": "Shrimp's Immersive Interfaces is a complete graphical revamp of Minecraft's GUI,  brings variety and charm to the previously grey boxes.",
+        "dl": 1704120,
+        "follows": 2974,
+        "cats": [
+          "16x",
+          "core-shaders",
+          "gui",
+          "minecraft",
+          "themed",
+          "utility",
+          "vanilla-like"
+        ],
+        "client": "required",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/3sV1gvyJ/94e543bad6d9a3745deb5354703d2babe066badd.png",
+        "gallery": [
+          "https://cdn.modrinth.com/data/3sV1gvyJ/images/fc9c0251490d70a002328e6927b4db6746d46e31.png",
+          "https://cdn.modrinth.com/data/3sV1gvyJ/images/1496070506b3c1b32547f4f3a0ce4f123a25016e_350.webp",
+          "https://cdn.modrinth.com/data/3sV1gvyJ/images/363cc731ec302c3a5d1e3a98a88479b3f74b0c51_350.webp",
+          "https://cdn.modrinth.com/data/3sV1gvyJ/images/8da74d0aaefe4f9401006916820b27ef599566fa_350.webp"
+        ],
+        "updated": "2026-11-25T20:28:05.142663+00:00",
+        "sources": [
+          "modrinth:follows"
+        ],
+        "url": "https://modrinth.com/resourcepack/shrimps-immersive-interfaces",
+        "cat": "V",
+        "sub": "Resource Packs",
+        "score": 199.597,
+        "version": "0.8.3",
+        "download_url": "https://cdn.modrinth.com/data/3sV1gvyJ/versions/O3yjKBEp/%C2%A76Immersive%C2%A78_%C2%A76Interfaces%C2%A78.zip",
+        "filename": "§6Immersive§8_§6Interfaces§8.zip",
+        "sha1": "81336f9d8f08e05003010f6bbe54572ba9d7f5e0",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "tool-trims",
+        "name": "Tool Trims",
+        "pt": "r",
+        "desc": "Allows you to trim your weapons and tools on a Smithing Table. There are almost 2000 trim combinations!",
+        "dl": 1990001,
+        "follows": 2306,
+        "cats": [
+          "adventure",
+          "datapack",
+          "decoration",
+          "equipment",
+          "fabric",
+          "forge",
+          "game-mechanics",
+          "minecraft",
+          "neoforge",
+          "quilt"
+        ],
+        "client": "optional",
+        "server": "required",
+        "icon": "https://cdn.modrinth.com/data/uXeEiQk1/e0fd40280e8769c83dce9847ed8523e382a2e4e9_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/uXeEiQk1/images/abf2e6e9e5384ad54e86279d4da4cde5c9313c99_350.webp",
+          "https://cdn.modrinth.com/data/uXeEiQk1/images/8150414aa8b293eb6b2abe28423810c6c2afbb65_350.webp",
+          "https://cdn.modrinth.com/data/uXeEiQk1/images/38156c8012fa7cda33d882a07c072cc02d858c7b_350.webp",
+          "https://cdn.modrinth.com/data/uXeEiQk1/images/71e552963d3322af25968959ec508befa08d8fe9_350.webp"
+        ],
+        "updated": "2026-11-28T19:37:07.428895+00:00",
+        "sources": [
+          "modrinth:follows",
+          "modrinth:downloads"
+        ],
+        "url": "https://modrinth.com/resourcepack/tool-trims",
+        "cat": "V",
+        "sub": "Resource Packs",
+        "score": 198.383,
+        "version": "3.0.8",
+        "download_url": "https://cdn.modrinth.com/data/uXeEiQk1/versions/WBWY4Jug/tool-trims-v3.0.8-for-1.21.11%2B.zip",
+        "filename": "tool-trims-v3.0.8-for-1.21.11+.zip",
+        "sha1": "17cb6585709e6a9fb0680a2c881ae27c46659fa4",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "bare-bones-pbr-x-fresh-animations",
+        "name": "Bare Bones PBR x Fresh Animations",
+        "pt": "r",
+        "desc": "This pack adds specular texture to Fresh Animations | Reflective and emissive like the trailers !",
+        "dl": 22233,
+        "follows": 21,
+        "icon": "https://cdn.modrinth.com/data/8K3B1T4J/befc1dd4c62b08c347aeee40b60d183a231a2432_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/8K3B1T4J/images/71fccf576e299fdf9268c8a459ae81dcf7e336af_350.webp",
+          "https://cdn.modrinth.com/data/8K3B1T4J/images/1a6ee29f1c29d414caef95179e5e44eb4a81166c_350.webp",
+          "https://cdn.modrinth.com/data/8K3B1T4J/images/dc436e36fb1e1ece7a9dfc79afa41f7dfd7be1ef_350.webp",
+          "https://cdn.modrinth.com/data/8K3B1T4J/images/b3f9ff36e61b08f9f24b295ad0332fe4fd7184d0_350.webp"
+        ],
+        "source_video": {
+          "id": "32YTDalzJvY",
+          "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
+          "title": "Fresh Animations Texture Pack"
+        },
+        "query": "minecraft 26.3 resource packs showcase",
+        "sources": [
+          "social"
+        ],
+        "cat": "V",
+        "sub": "Resource Packs",
+        "score": 138.379,
+        "version": "1.2.1",
+        "download_url": "https://cdn.modrinth.com/data/8K3B1T4J/versions/ekpbh2D0/Bare%20Bones%20PBR%20x%20Fresh%20Animations.zip",
+        "filename": "Bare Bones PBR x Fresh Animations.zip",
+        "sha1": "3fef9af3e748ac80229ef5ccb4541dc932d55c89",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": [
+          {
+            "id": "creeper",
+            "titel": "Creeper-Aussehen"
+          }
+        ]
+      },
+      {
+        "slug": "faithful-64x-fusion-glowing-ores-addon",
+        "name": "Faithful Fusion Glowing Ores 64x Addon",
+        "pt": "r",
+        "desc": "Addon for Faithful 64x texture pack. Make Ores Glow for non-Optifine users.",
+        "dl": 6794,
+        "follows": 5,
+        "icon": "https://cdn.modrinth.com/data/ph2BmwYS/58244d682337aef22242af72ff8d5c4cf87a8f2d_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/ph2BmwYS/images/d566153125f3d6c9fad3dc72c184bec9706897fa_350.webp",
+          "https://cdn.modrinth.com/data/ph2BmwYS/images/5d114b241580ca16a79a5823ebd6c6bf0c4ad3af_350.webp"
+        ],
+        "source_video": {
+          "id": "32YTDalzJvY",
+          "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
+          "title": "Faithful 64x Texture Pack"
+        },
+        "query": "minecraft 26.3 resource packs showcase",
+        "sources": [
+          "social"
+        ],
+        "cat": "V",
+        "sub": "Resource Packs",
+        "score": 115.99,
+        "version": "1.0.0-mc1.21.9-1.26.3",
+        "download_url": "https://cdn.modrinth.com/data/ph2BmwYS/versions/8cSu2Szo/Faithful%20Fusion%20Glowing%20Ore%2064x%20v1.0.0.zip",
+        "filename": "Faithful Fusion Glowing Ore 64x v1.0.0.zip",
+        "sha1": "07453a5ee461e9f724773fa3fb018c5a09ee6de9",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": [
+          {
+            "id": "faithful",
+            "titel": "Komplett-Texturen"
+          }
+        ]
+      },
+      {
+        "slug": "clearer-lava-water",
+        "name": "Clear Water and Lava",
+        "pt": "r",
+        "desc": "Removes water and lava fog: see clearly underwater and in lava. Land fog stays vanilla.",
+        "dl": 196,
+        "follows": 0,
+        "cats": [
+          "core-shaders",
+          "environment",
+          "minecraft",
+          "tweaks",
+          "utility",
+          "vanilla",
+          "vanilla-like"
+        ],
+        "client": "required",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/TvcJANtv/05e0a7e66cbbada90b4fe0837c5d298c4d476cfe.png",
+        "gallery": [
+          "https://cdn.modrinth.com/data/TvcJANtv/images/0b89deadb6465709de9b4d58669789c657b1db41_350.webp",
+          "https://cdn.modrinth.com/data/TvcJANtv/images/d5be523282bfcfd1137b4104110b3a0973603d22_350.webp",
+          "https://cdn.modrinth.com/data/TvcJANtv/images/c22a485bd062d4e5717bf3a145737bbd153b1c4b_350.webp",
+          "https://cdn.modrinth.com/data/TvcJANtv/images/a60c4d759783dccddeb446994f322eb4ed712686.png"
+        ],
+        "updated": "2026-11-18T10:45:59.812754+00:00",
+        "sources": [
+          "modrinth:newest"
+        ],
+        "url": "https://modrinth.com/resourcepack/clearer-lava-water",
+        "cat": "V",
+        "sub": "Resource Packs",
+        "score": 68.027,
+        "version": "1.0.0",
+        "download_url": "https://cdn.modrinth.com/data/TvcJANtv/versions/dSDTwdHK/Clear-Water-and-Lava-1.0.0.zip",
+        "filename": "Clear-Water-and-Lava-1.0.0.zip",
+        "sha1": "b60300026da0258f71d52fc77cc12b75ac6989c3",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "bushy-leaves-plus",
+        "name": "Bushy Leaves+",
+        "pt": "r",
+        "desc": "Bushier, fuller and more natural-looking vanilla leaves. Four random leaf shapes, random rotation, shader friendly. Made by BlockCraftStudio.",
+        "dl": 126,
+        "follows": 2,
+        "cats": [
+          "16x",
+          "blocks",
+          "environment",
+          "minecraft",
+          "models",
+          "realistic",
+          "tweaks",
+          "vanilla-like"
+        ],
+        "client": "required",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/AdeaSFz6/6b281cec31199900918e636a559231d7a1caa223_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/AdeaSFz6/images/912e55e9cdcd23601bdf856273d8b47393813ffa_350.webp",
+          "https://cdn.modrinth.com/data/AdeaSFz6/images/bd8f3a50f0f6516113e095321e00df88b2d92cd0_350.webp",
+          "https://cdn.modrinth.com/data/AdeaSFz6/images/4862daccca06f5176a78c722bce2da0867949b8b_350.webp",
+          "https://cdn.modrinth.com/data/AdeaSFz6/images/acb9938a79eca637181067edd37049e6eed673e8_350.webp"
+        ],
+        "updated": "2026-11-27T03:20:27.759163+00:00",
+        "sources": [
+          "modrinth:newest"
+        ],
+        "url": "https://modrinth.com/resourcepack/bushy-leaves-plus",
+        "cat": "V",
+        "sub": "Resource Packs",
+        "score": 67.996,
+        "version": "26.3",
+        "download_url": "https://cdn.modrinth.com/data/AdeaSFz6/versions/xPdpe6Jb/Bushy%20Leaves%2B%20v1%20%2826.3%29.zip",
+        "filename": "Bushy Leaves+ v1 (26.3).zip",
+        "sha1": "21f0bdb9d8b8d97c490e6010c496c4b2fd939997",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": [
+          {
+            "id": "leaves",
+            "titel": "Blätter"
+          }
+        ]
+      }
+    ],
+    "s": [
+      {
+        "slug": "lethal-shaders",
+        "name": "Lethal Shaders",
+        "pt": "s",
+        "desc": "A simple shaderpack which aims to recreate the visual style of Lethal Company.",
+        "dl": 228352,
+        "follows": 240,
+        "cats": [
+          "cartoon",
+          "cursed",
+          "iris",
+          "low",
+          "potato"
+        ],
+        "client": "required",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/kih5VmNo/d2d6216e798be2858f4eda25b62bc707f5e7be78.png",
+        "gallery": [
+          "https://cdn.modrinth.com/data/kih5VmNo/images/e63a18a1090c530b29f789a55c947addeb08843e_350.webp",
+          "https://cdn.modrinth.com/data/kih5VmNo/images/78e329f040322175cade335b5bd6f677333934e0_350.webp",
+          "https://cdn.modrinth.com/data/kih5VmNo/images/21f56739de2ec2d050ad26ec22b629c551f14c6a_350.webp",
+          "https://cdn.modrinth.com/data/kih5VmNo/images/bdd51f2f5850da2e57f4de5afa8b78b74132a0ec_350.webp"
+        ],
+        "updated": "2024-08-18T17:44:06.828306+00:00",
+        "sources": [
+          "modrinth:follows",
+          "modrinth:downloads"
+        ],
+        "url": "https://modrinth.com/shader/lethal-shaders",
+        "cat": "V",
+        "sub": "Shader",
+        "score": 160.017,
+        "version": "1.0.0",
+        "download_url": "https://cdn.modrinth.com/data/kih5VmNo/versions/IkDUL8uy/LethalShaders.zip",
+        "filename": "LethalShaders.zip",
+        "sha1": "5189ffa7f8b78f4f2678ff72c2f80ec161c3b799",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "pixelcraft-shaders",
+        "name": "PixelCraft Shaders",
+        "pt": "s",
+        "desc": "PixelCraft Shaders is a Complementary Shaders edit aiming to replicate pixel art. Every screenshot is a new piece of art brought to life!",
+        "dl": 173874,
+        "follows": 160,
+        "cats": [
+          "atmosphere",
+          "bloom",
+          "cartoon",
+          "colored-lighting",
+          "foliage",
+          "iris",
+          "low",
+          "medium",
+          "optifine",
+          "pbr",
+          "reflections",
+          "shadows"
+        ],
+        "client": "required",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/3cdrsl5X/5f0b2ecf93df1b5001c9b9d0ddb95f01a57596f2_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/3cdrsl5X/images/908c41fe7ce1118fe6550f0c5c683f195980554c_350.webp",
+          "https://cdn.modrinth.com/data/3cdrsl5X/images/123a6f8fc268e8d915a6a784ac267b3586fdfad0_350.webp",
+          "https://cdn.modrinth.com/data/3cdrsl5X/images/5fb6f17f2abedd9201c297977c3e6a550c6c0346_350.webp",
+          "https://cdn.modrinth.com/data/3cdrsl5X/images/484db25dbec842eba4a2bb096e95f1b60c90ba8f_350.webp"
+        ],
+        "updated": "2025-02-08T10:32:01.436401+00:00",
+        "sources": [
+          "modrinth:follows",
+          "modrinth:downloads"
+        ],
+        "url": "https://modrinth.com/shader/pixelcraft-shaders",
+        "cat": "V",
+        "sub": "Shader",
+        "score": 154.109,
+        "version": "r1.2",
+        "download_url": "https://cdn.modrinth.com/data/3cdrsl5X/versions/M8PnRxP6/PixelCraftShaders_r1.2.zip",
+        "filename": "PixelCraftShaders_r1.2.zip",
+        "sha1": "2df28ba9d6a76347260569bfae6b73d4b52d4e83",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "sildurs-enhanced-default-shaders",
+        "name": "Sildur's Enhanced Default Shaders",
+        "pt": "s",
+        "desc": "Improves the look of vanilla MC with shadows, reflections and more. Runs on any Potato!",
+        "dl": 301324,
+        "follows": 95,
+        "cats": [
+          "atmosphere",
+          "foliage",
+          "iris",
+          "low",
+          "medium",
+          "optifine",
+          "pbr",
+          "potato",
+          "reflections",
+          "semi-realistic",
+          "shadows",
+          "vanilla-like"
+        ],
+        "client": "required",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/2jvH1Rcl/cfc0e40e25b06f6632274bda27df55746bd2e9a9_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/2jvH1Rcl/images/e235be0ce8176124f8b4fc2a74d495aba0f2a8f0_350.webp",
+          "https://cdn.modrinth.com/data/2jvH1Rcl/images/fee7ea9e241b05440df982e4dbca6fdf0b5590b1_350.webp",
+          "https://cdn.modrinth.com/data/2jvH1Rcl/images/4009d44c3ca3643d6a21242a1f5b9960d8463153_350.webp",
+          "https://cdn.modrinth.com/data/2jvH1Rcl/images/eb950b1d4f34d3a3e588c25097f63bd8c47b27c1_350.webp"
+        ],
+        "updated": "2026-09-15T19:21:21.819409+00:00",
+        "sources": [
+          "modrinth:follows",
+          "modrinth:downloads"
+        ],
+        "url": "https://modrinth.com/shader/sildurs-enhanced-default-shaders",
+        "cat": "V",
+        "sub": "Shader",
+        "score": 153.623,
+        "version": "1.20",
+        "download_url": "https://cdn.modrinth.com/data/2jvH1Rcl/versions/va1R00mK/Sildur%27s%20Enhanced%20Default%20v1.20%20Fancy.zip",
+        "filename": "Sildur's Enhanced Default v1.20 Fancy.zip",
+        "sha1": "cd57d34cb3dd49fc225a19bc001458c298d17049",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "night-vision-shaders",
+        "name": "Night Vision Shaders",
+        "pt": "s",
+        "desc": "A shaderpack that aims on giving brightness everywhere while keeping the game aesthetic.",
+        "dl": 237268,
+        "follows": 74,
+        "cats": [
+          "potato",
+          "vanilla",
+          "vanilla-like"
+        ],
+        "client": "required",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/XuGx9Ezb/c22fc1ee66fb16a281cdbd2a883e3b584fa9796a.png",
+        "gallery": [
+          "https://cdn.modrinth.com/data/XuGx9Ezb/images/5ff5dde691b70ffe917dbcc4d383b7207a4d211b_350.webp",
+          "https://cdn.modrinth.com/data/XuGx9Ezb/images/8892c227a9d122548087ecac565f756ea963d35d_350.webp",
+          "https://cdn.modrinth.com/data/XuGx9Ezb/images/ca01bea179e85aae2c845ebdd526400d14fee7a9_350.webp",
+          "https://cdn.modrinth.com/data/XuGx9Ezb/images/5571a4df91ad82f162c16a6fa5dcfaf44d44fba7_350.webp"
+        ],
+        "updated": "2026-09-28T19:23:48.739301+00:00",
+        "sources": [
+          "modrinth:downloads"
+        ],
+        "url": "https://modrinth.com/shader/night-vision-shaders",
+        "cat": "V",
+        "sub": "Shader",
+        "score": 149.502,
+        "version": "1.0.37",
+        "download_url": "https://cdn.modrinth.com/data/XuGx9Ezb/versions/c6SviNsR/Night%20Vision%20Shaders%20%5BJava%5D%20v.%201.0.37.zip",
+        "filename": "Night Vision Shaders [Java] v. 1.0.37.zip",
+        "sha1": "a08dbd5e825fd030870094f4bb35360049b75469",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      }
+    ],
+    "d": [
+      {
+        "slug": "explorify",
+        "name": "Explorify",
+        "pt": "d",
+        "desc": "A simplistic, vanilla-friendly collection of new structures.",
+        "dl": 10235841,
+        "follows": 3295,
+        "cats": [
+          "adventure",
+          "datapack",
+          "fabric",
+          "forge",
+          "neoforge",
+          "quilt",
+          "worldgen"
+        ],
+        "client": "optional",
+        "server": "required",
+        "icon": "https://cdn.modrinth.com/data/HSfsxuTo/e036a417f857abd937326db5c131296ad88bad5b_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/HSfsxuTo/images/3299eba2e77e49ae812bd81e766eb1bb0af5f261_350.webp",
+          "https://cdn.modrinth.com/data/HSfsxuTo/images/278adc1fef24355d7160e532457ce13526a671a2_350.webp",
+          "https://cdn.modrinth.com/data/HSfsxuTo/images/0cc3e69a1833012c81216aba81b6260eb79dd5d1_350.webp",
+          "https://cdn.modrinth.com/data/HSfsxuTo/images/8d98154623fba550b5b865417fdb87e5edf44dbf_350.webp"
+        ],
+        "updated": "2026-11-08T12:29:02.060553+00:00",
+        "sources": [
+          "modrinth:follows",
+          "modrinth:downloads"
+        ],
+        "url": "https://modrinth.com/datapack/explorify",
+        "cat": "T",
+        "sub": "Terrain",
+        "score": 214.59,
+        "version": "v1.6.6",
+        "download_url": "https://cdn.modrinth.com/data/HSfsxuTo/versions/aQ2oh7MS/Explorify%20v1.6.6.dp.zip",
+        "filename": "Explorify v1.6.6.dp.zip",
+        "sha1": "383face9181f81ecf285deb1d9e6ca18b023b746",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "true-ending",
+        "name": "True Ending - Ender Dragon Overhaul",
+        "pt": "d",
+        "desc": "An Ender Dragon overhaul with progressing difficulty, new attacks, and elegant particle animation.",
+        "dl": 6677830,
+        "follows": 1952,
+        "cats": [
+          "datapack",
+          "fabric",
+          "forge",
+          "magic",
+          "mobs",
+          "neoforge",
+          "quilt"
+        ],
+        "client": "optional",
+        "server": "required",
+        "icon": "https://cdn.modrinth.com/data/MCnBYP0b/7c5a3e36e2509d4de48eabd29824d53ef4fb3158_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/MCnBYP0b/images/5b6babe2e770f43f1ad31cde7d058e81ae43459f_350.webp",
+          "https://cdn.modrinth.com/data/MCnBYP0b/images/b9b636008fbb0a25cafc5cdab5412fb0c378630e_350.webp",
+          "https://cdn.modrinth.com/data/MCnBYP0b/images/08af3f8e521b69188f17794a256857ee73158e3d_350.webp",
+          "https://cdn.modrinth.com/data/MCnBYP0b/images/aedb887bdfacd722ee6a089795f5802ea4815167.gif"
+        ],
+        "updated": "2026-11-27T15:31:41.799940+00:00",
+        "sources": [
+          "modrinth:follows",
+          "modrinth:downloads"
+        ],
+        "url": "https://modrinth.com/datapack/true-ending",
+        "cat": "G",
+        "sub": "Neue Inhalte",
+        "score": 206.258,
+        "version": "1.1.4d",
+        "download_url": "https://cdn.modrinth.com/data/MCnBYP0b/versions/MXuwvh7a/tru.e-ending-1.1.4d.zip",
+        "filename": "tru.e-ending-1.1.4d.zip",
+        "sha1": "b06b23ad8816e47d5e30af698a3dd5cfaf0b2b50",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
+        "slug": "lithosphere",
+        "name": "Lithosphere",
+        "pt": "d",
+        "desc": "Lithosphere aims to change the overworld worldgen to be more cinematic, polished and beautiful.",
+        "dl": 1318949,
+        "follows": 1717,
+        "cats": [
+          "adventure",
+          "datapack",
+          "fabric",
+          "forge",
+          "neoforge",
+          "quilt",
+          "worldgen"
+        ],
+        "client": "optional",
+        "server": "required",
+        "icon": "https://cdn.modrinth.com/data/iv9jp2k9/cf102db0e089fb2e772093640aa469dc2ad6dc29_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/iv9jp2k9/images/99f3f9addc9e53855426455b501116f5027d858e_350.webp",
+          "https://cdn.modrinth.com/data/iv9jp2k9/images/e8a8cc4de7e2d3a9bda196bb5ecec440baccc598_350.webp",
+          "https://cdn.modrinth.com/data/iv9jp2k9/images/b76f118dc3edc45c73e957d29cf9bfbe9d97fb99_350.webp",
+          "https://cdn.modrinth.com/data/iv9jp2k9/images/5bc202b4f0c326522a8749ac24069db0884fe5a3_350.webp"
+        ],
+        "updated": "2026-11-10T13:05:56.543753+00:00",
+        "sources": [
+          "modrinth:follows",
+          "modrinth:downloads"
+        ],
+        "url": "https://modrinth.com/datapack/lithosphere",
+        "cat": "T",
+        "sub": "Terrain",
+        "score": 192.357,
+        "version": "1.9",
+        "download_url": "https://cdn.modrinth.com/data/iv9jp2k9/versions/swmH4itU/lithosphere%201.9%2010.11.2026.zip",
+        "filename": "lithosphere 1.9 10.11.2026.zip",
+        "sha1": "9bef8ee0614771058f568d7c7935be407cbb7af8",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      }
+    ]
+  },
+  "excluded_incompatible": []
+}

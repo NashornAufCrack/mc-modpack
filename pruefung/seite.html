@@ -147,6 +147,7 @@
   };
 
   const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
   let serverConnected = false;
   let saveTimer = null;
@@ -166,11 +167,16 @@
           if (rUrteile.ok) {
             const serverUrteile = await rUrteile.json();
             for (const [slug, list] of Object.entries(serverUrteile.rejected_imgs || {})) {
-              const cur = storage.rejected_imgs[slug] || [];
-              storage.rejected_imgs[slug] = Array.from(new Set([...cur, ...list]));
+              if (Array.isArray(list) && list.length) {
+                const cur = storage.rejected_imgs[slug] || [];
+                storage.rejected_imgs[slug] = Array.from(new Set([...cur, ...list]));
+              } else {
+                delete storage.rejected_imgs[slug];
+              }
             }
             for (const [k, st] of Object.entries(serverUrteile.video_status || {})) {
-              if (!storage.video_status[k]) storage.video_status[k] = st;
+              if (st) storage.video_status[k] = st;
+              else delete storage.video_status[k];
             }
             saveStorage(false);
           }
@@ -248,7 +254,7 @@
       filterList();
     } catch (e) {
       $("mods-grid").innerHTML = `<div class="empty-note">
-        <p><b>Daten konnten nicht geladen werden:</b> ${e.message}</p>
+        <p><b>Daten konnten nicht geladen werden:</b> ${esc(e.message)}</p>
         <p>Wenn du die Datei direkt im Browser geöffnet hast (file://), stelle sicher, dass <code>daten-embed.js</code> im selben Ordner existiert.</p>
       </div>`;
     }
@@ -309,14 +315,15 @@
       // Kopf
       const head = document.createElement("div");
       head.className = "mod-head";
+      const mrType = m.pt === "s" ? "shader" : m.pt === "r" ? "resourcepack" : m.pt === "d" ? "datapack" : "mod";
       head.innerHTML = `
         <div class="mod-title">
-          <span>${m.name}</span>
-          <span class="badge cat">${m.sub || m.cat}</span>
+          <span>${esc(m.name)}</span>
+          <span class="badge cat">${esc(m.sub || m.cat)}</span>
           <span class="badge">${m.pt === "s" ? "Shader" : m.pt === "r" ? "Resource Pack" : m.pt === "d" ? "Datapack" : "Mod"}</span>
         </div>
         <div class="mod-meta">
-          <a href="https://modrinth.com/mod/${m.slug}" target="_blank" rel="noopener" class="badge">Modrinth ↗</a>
+          <a href="https://modrinth.com/${mrType}/${encodeURIComponent(m.slug)}" target="_blank" rel="noopener" class="badge">Modrinth ↗</a>
         </div>
       `;
 
@@ -389,7 +396,7 @@
           const vThumb = document.createElement("div");
           vThumb.className = "vid-thumb";
           vThumb.innerHTML = `
-            <img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" loading="lazy" alt="" />
+            <img src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/mqdefault.jpg" loading="lazy" alt="" />
             <span class="vid-play">▶</span>
           `;
           vThumb.onclick = () => openModalVid(v.id, v.titel || m.name);
@@ -397,8 +404,8 @@
           const vInfo = document.createElement("div");
           vInfo.className = "vid-info";
           vInfo.innerHTML = `
-            <h4>${v.titel || "Video ansehen"}</h4>
-            <div class="vid-meta">${v.kanal ? v.kanal + " · " : ""}${v.minuten ? Math.round(v.minuten) + " Min" : ""}</div>
+            <h4>${esc(v.titel || "Video ansehen")}</h4>
+            <div class="vid-meta">${v.kanal ? esc(v.kanal) + " · " : ""}${v.minuten ? Math.round(v.minuten) + " Min" : ""}</div>
           `;
 
           const vActs = document.createElement("div");
@@ -479,14 +486,14 @@
 
   // Großansicht
   window.openModalImg = (url, title) => {
-    $("modal-box").innerHTML = `<img src="${url}" alt="${title}" /><h3>${title}</h3>`;
+    $("modal-box").innerHTML = `<img src="${esc(url)}" alt="${esc(title)}" /><h3>${esc(title)}</h3>`;
     $("modal").classList.add("open");
   };
 
   window.openModalVid = (id, title) => {
     $("modal-box").innerHTML = `
-      <iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
-      <h3>${title}</h3>
+      <iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      <h3>${esc(title)}</h3>
     `;
     $("modal").classList.add("open");
   };

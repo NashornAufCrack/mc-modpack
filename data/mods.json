@@ -1203,7 +1203,7 @@
     "ampel": "G",
     "rolle": "O",
     "downloadsK": 8250,
-    "notiz": "Regen klingt je nach Block anders (Blech, Holz, Laub). Doppelt mit Gentler Weather Sounds.",
+    "notiz": "Regen klingt je nach Block anders (Blech, Glas, Holz, Laub). Wird mit Gentler Weather Sounds automatisch in der Lautstärke abgestimmt.",
     "quellen": [
       "DU"
     ],
@@ -1931,7 +1931,7 @@
     "ampel": "G",
     "rolle": "A",
     "downloadsK": 14860,
-    "notiz": "Eigener Körper in der Ego-Sicht. Überschneidet sich mit Punchy.",
+    "notiz": "Eigener Körper in der Ego-Sicht. Mit Punchy wird automatisch der dynamische Hand-Modus aktiviert (F6 zum Umschalten).",
     "quellen": [
       "J"
     ],
@@ -11376,7 +11376,7 @@
     "cat": "V",
     "sub": "Animation & Modelle",
     "ampel": "G",
-    "rolle": "K",
+    "rolle": "O",
     "downloadsK": 241,
     "notiz": "Ein Schwein „Technoblade“ nennen und es trägt seine Krone.",
     "quellen": [
@@ -13240,7 +13240,7 @@
     "slug": "enhancedvisuals",
     "name": "EnhancedVisuals",
     "cat": "V",
-    "sub": "Effekte & Partikel",
+    "sub": "Welt & Licht",
     "ampel": "R",
     "rolle": "O",
     "downloadsK": 20145,
@@ -13726,28 +13726,6 @@
     ],
     "neu": true,
     "notiz_en": "A simple mod that adds a lot of bridges!"
-  },
-  {
-    "slug": "no-resource-pack-warnings",
-    "name": "No Resource Pack Warnings",
-    "cat": "V",
-    "sub": "HUD & Bedienung",
-    "ampel": "G",
-    "rolle": "O",
-    "downloadsK": 9670,
-    "notiz": "Blendet Warnungen für veraltete Resource- und Datapacks aus.",
-    "quellen": [
-      "AUTO"
-    ],
-    "mc": "26.3",
-    "loader": "fabric",
-    "einstellungen": null,
-    "ueberschneidung": "",
-    "pt": "m",
-    "gal": 0,
-    "vn": "1.5.0",
-    "img": [],
-    "neu": true
   },
   {
     "slug": "stendhal",
@@ -15351,7 +15329,7 @@
     "slug": "smooth-skies",
     "name": "Smooth Skies",
     "cat": "V",
-    "sub": "HUD & Bedienung",
+    "sub": "Welt & Licht",
     "ampel": "G",
     "rolle": "O",
     "downloadsK": 2221,
@@ -17154,8 +17132,8 @@
   {
     "slug": "texture-builder",
     "name": "Texture Builder",
-    "cat": "V",
-    "sub": "HUD & Bedienung",
+    "cat": "P",
+    "sub": "Basis & Werkzeuge",
     "ampel": "G",
     "rolle": "O",
     "downloadsK": 27,
@@ -17567,32 +17545,6 @@
     ],
     "neu": true,
     "want": true
-  },
-  {
-    "slug": "clickoptimizer",
-    "name": "ClickOptimizer",
-    "cat": "P",
-    "sub": "Performance",
-    "ampel": "R",
-    "rolle": "O",
-    "downloadsK": 6,
-    "notiz": "Crash auf 26.3: NoSuchFieldError KEYSYM (vom Mod-Autor fälschlicherweise für 26.3 deklariert).",
-    "quellen": [
-      "AUTO"
-    ],
-    "mc": "26.3",
-    "loader": "fabric",
-    "einstellungen": null,
-    "ueberschneidung": "",
-    "pt": "m",
-    "gal": 2,
-    "vn": "1.0.0",
-    "img": [
-      "https://cdn.modrinth.com/data/cTPK9sBU/images/37d44a4a65425afbef21b3febd89c455ecfda5a3.png",
-      "https://cdn.modrinth.com/data/cTPK9sBU/images/e6709a181eb26ce19f4fca2280ce0fd365595540.png"
-    ],
-    "neu": true,
-    "want": false
   },
   {
     "slug": "ancient-cities",

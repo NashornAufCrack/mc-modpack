@@ -1,5 +1,6 @@
 <script lang="ts">
   import { pack } from "../lib/pack.svelte";
+  import projectCfg from "../../../config/project.json";
 
   let input = $state("");
   let loading = $state(false);
@@ -78,7 +79,7 @@
         ok: false,
         type: "java" as const,
         title: "Java-Version zu alt",
-        details: "Minecraft 26.3 und seine Mods setzen eine moderne Java-Laufzeitumgebung (Java 25+) voraus.",
+        details: `Minecraft ${projectCfg.minecraftVersion} und seine Mods setzen eine moderne Java-Laufzeitumgebung (Java 25+) voraus.`,
         solution: "Wähle im Launcher unter den Java-Einstellungen eine Java 25-Laufzeitumgebung aus (z. B. Eclipse Temurin oder Microsoft OpenJDK)."
       };
     }
@@ -147,11 +148,12 @@
     // 7. Allgemeiner Absturz mit bekannter Mod im Stacktrace
     const stackMod = t.match(/at net\.fabricmc\..+?\((.+?\.jar)\)/) || t.match(/-- Affected level --[\s\S]+?at (.+?)\./);
     if (/Crash Report/i.test(t)) {
+      const hint = stackMod?.[1] ? ` Auffällige Mod-Datei im Stacktrace: „${stackMod[1]}“.` : "";
       return {
         ok: false,
         type: "other" as const,
         title: "Absturzbericht erkannt",
-        details: "Ein Minecraft-Absturzbericht wurde erkannt, aber kein eindeutiger einzelner Mod-Auslöser gefunden.",
+        details: `Ein Minecraft-Absturzbericht wurde erkannt, aber kein eindeutiger einzelner Mod-Auslöser gefunden.${hint}`,
         solution: "Prüfe in der Pack-Leiste des Katalogs den „Start-Check“. Stelle sicher, dass du genügend RAM zugewiesen hast (4–6 GB) und teste das Pack ggf. mit der Vorlage „Nur Performance“."
       };
     }

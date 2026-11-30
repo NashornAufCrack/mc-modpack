@@ -100,6 +100,27 @@ def rng(m, include_overlays=True):
     return lo, hi
 
 
+def _download_with_retry(url, retries=3):
+    import time, urllib.error
+    last_err = None
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "mc-modpack rpcheck"})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            last_err = e
+            if e.code == 429 or e.code >= 500:
+                time.sleep((attempt + 1) * 2)
+                continue
+            raise
+        except Exception as e:
+            last_err = e
+            if attempt < retries - 1:
+                time.sleep((attempt + 1) * 2)
+    raise last_err
+
+
 def main():
     with open("config/project.json", encoding="utf-8") as _pf:
         _proj = json.load(_pf)
@@ -124,13 +145,18 @@ def main():
             out[s] = old[s]
             continue
         try:
-            data = urllib.request.urlopen(urllib.request.Request(f[0], headers={"User-Agent": "mc-modpack rpcheck"}), timeout=60).read()
+            data = _download_with_retry(f[0], retries=3)
             z = zipfile.ZipFile(io.BytesIO(data))
-            name = next(n for n in z.namelist() if n.rsplit("/", 1)[-1] == "pack.mcmeta" and n.count("/") <= 1)
+            name = next((n for n in z.namelist() if n.rsplit("/", 1)[-1] == "pack.mcmeta" and n.count("/") <= 1), None)
+            if not name:
+                out[s] = {"sha1": f[2], "ok": False, "grund": "pack.mcmeta fehlt im Resource-Pack-ZIP"}
+                continue
             m = json.loads(re.sub(r"^\ufeff", "", z.read(name).decode("utf-8", "replace")))
             lo, hi = rng(m)
             ok = lo <= FMT <= hi
             out[s] = {"sha1": f[2], "ok": ok, "von": fmt_str(lo), "bis": fmt_str(hi), "grund": "" if ok else f"Pack-Format {fmt_str(lo)}–{fmt_str(hi)}, {MC_VERSION} braucht {fmt_str(FMT)}"}
+        except zipfile.BadZipFile as e:
+            out[s] = {"sha1": f[2], "ok": False, "grund": "beschädigtes ZIP: " + str(e)[:80]}
         except Exception as e:
             n = old.get(s, {}).get("versuche", 0) + 1 if old.get(s, {}).get("sha1") == f[2] else 1
             out[s] = {"sha1": f[2], "ok": True, "grund": "nicht prüfbar: " + str(e)[:80], "versuche": n}

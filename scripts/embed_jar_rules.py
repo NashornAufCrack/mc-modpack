@@ -1,14 +1,56 @@
 import json
+import sys
 from pathlib import Path
 
 REPO_DIR = Path(__file__).resolve().parent.parent
+if str(REPO_DIR) not in sys.path:
+    sys.path.insert(0, str(REPO_DIR))
+
+from scripts.mixin_scan import COOPERATING_PAIRS, _KNOWN_MOD_ID_ALIASES
+
 APP_PATH = REPO_DIR / "data" / "app-data.json"
 INSP_PATH = REPO_DIR / "data" / "jar-inspection.json"
 FILES_PATH = REPO_DIR / "data" / "files.json"
+MIXIN_CONFLICTS_PATH = REPO_DIR / "data" / "mixin-conflicts.json"
 
 
-def build_jar_rules(app_data, insp, files):
+def build_mixin_crashes(mc_data=None):
+    """Extrahiert alle nicht-kooperierenden Bytecode-Mixin-Absturzpaare als sortierte Liste [[modA, modB], ...]."""
+    if mc_data is None:
+        if MIXIN_CONFLICTS_PATH.exists():
+            try:
+                with open(MIXIN_CONFLICTS_PATH, "r", encoding="utf-8") as f:
+                    mc_data = json.load(f)
+            except Exception:
+                mc_data = {}
+        else:
+            mc_data = {}
+    pairs = set()
+    for c in (mc_data or {}).get("kollisionen", []):
+        if c.get("stufe") != "absturz":
+            continue
+        mods = c.get("mods", [])
+        if len(mods) == 2:
+            p = tuple(sorted(mods))
+            if p not in COOPERATING_PAIRS:
+                pairs.add(p)
+    return [list(p) for p in sorted(pairs)]
+
+
+def build_jar_rules(app_data, insp, files, mc_data=None):
     """Build jar_rules mapping for app-data.json from non-stale jar-inspection entries."""
+    id_to_slug = {}
+    for slug, item in files.items():
+        if len(item) > 8 and item[8] != "m":
+            continue
+        id_to_slug[slug] = slug
+        info = insp.get(slug, {})
+        if info and (len(item) <= 2 or info.get("sha1") == item[2]) and info.get("mod_id"):
+            id_to_slug[info["mod_id"]] = slug
+    for mid, slug in _KNOWN_MOD_ID_ALIASES.items():
+        if slug in files:
+            id_to_slug.setdefault(mid, slug)
+
     jar_rules = {}
     for slug, item in files.items():
         if len(item) > 8 and item[8] != "m":
@@ -18,11 +60,22 @@ def build_jar_rules(app_data, insp, files):
             continue
         breaks = info.get("breaks", {})
         conflicts = info.get("conflicts", {})
-        mc = info.get("depends", {}).get("minecraft")
+        raw_deps = info.get("depends") or {}
+        mc = raw_deps.get("minecraft")
         mid = info.get("mod_id") or slug
         jar_ver = info.get("jar_version")
 
-        if breaks or conflicts or mc or (mid and mid != slug) or jar_ver:
+        deps = {}
+        for dep_id, constraint in raw_deps.items():
+            if dep_id in ("minecraft", "fabricloader", "fabric-loader", "java", "fabric"):
+                continue
+            if dep_id.startswith("fabric-") and dep_id != "fabric-api" and dep_id not in id_to_slug:
+                continue
+            target_slug = "fabric-api" if dep_id == "fabric-api" else id_to_slug.get(dep_id)
+            if target_slug and target_slug in files and target_slug != slug and constraint and constraint != "*":
+                deps[target_slug] = constraint
+
+        if breaks or conflicts or mc or deps or (mid and mid != slug) or jar_ver:
             rule = {
                 "id": mid,
                 "mc": mc,
@@ -31,7 +84,12 @@ def build_jar_rules(app_data, insp, files):
             }
             if jar_ver:
                 rule["ver"] = jar_ver
+            if deps:
+                rule["deps"] = deps
             jar_rules[slug] = rule
+
+    if isinstance(app_data, dict):
+        app_data["mixin_crashes"] = build_mixin_crashes(mc_data)
     return jar_rules
 
 
@@ -47,18 +105,21 @@ def main():
 
     jar_rules = build_jar_rules(app_data, insp, files)
     app_data["jar_rules"] = jar_rules
+    app_data["mixin_crashes"] = build_mixin_crashes()
 
-    with open(APP_PATH, "w", encoding="utf-8") as f:
-        json.dump(app_data, f, ensure_ascii=False, indent=2)
+    with open(APP_PATH, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(app_data, f, ensure_ascii=False, separators=(",", ":"))
 
     # Update daten-embed.js
     with open(REPO_DIR / "data" / "media.json", "r", encoding="utf-8") as f:
         media_d = json.load(f)
 
-    with open(REPO_DIR / "pruefung" / "daten-embed.js", "w", encoding="utf-8") as f:
+    with open(REPO_DIR / "pruefung" / "daten-embed.js", "w", encoding="utf-8", newline="\n") as f:
         f.write("window.CATALOG_EMBED = " + json.dumps({"appData": app_data, "mediaData": media_d}, ensure_ascii=False) + ";\n")
 
-    print(f"Erfolgreich {len(jar_rules)} JAR-Kompatibilitätsregeln in app-data.json und daten-embed.js eingebettet!")
+    print(
+        f"Erfolgreich {len(jar_rules)} JAR-Kompatibilitätsregeln und {len(app_data['mixin_crashes'])} Mixin-Absturzpaare in app-data.json und daten-embed.js eingebettet!"
+    )
 
 
 if __name__ == "__main__":

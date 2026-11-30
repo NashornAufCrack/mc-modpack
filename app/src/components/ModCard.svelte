@@ -39,7 +39,7 @@
       {#if snd.length}<button class="tag-btn snd-tag" onclick={(e) => { e.stopPropagation(); toggle(); }} title="Hörprobe abspielen">♪ Hörprobe</button>{/if}
       {#if m.ampel !== "R" && m.cat !== "S" && (m.pt || "m") === "m"}<button class="tag-btn van-tag" onclick={(e) => { e.stopPropagation(); toggleFilter('van'); }} title="Läuft auf Vanilla-Servern">Vanilla</button>{/if}
       {#if (m as any).neu}<span class="badge info">neu</span>{/if}
-      {#if m.cf}<span class="badge plain" title="Datei liegt gespiegelt im Projekt und wird automatisch mitgeladen">CurseForge</span>{/if}
+      {#if m.cf}<span class="badge plain" title={pack.data.files[m.slug] ? "Datei liegt gespiegelt im Projekt und wird automatisch mitgeladen" : "Wird beim Export als Link zum manuellen Download genannt"}>CurseForge</span>{/if}
       {#if m.cf && !pack.data.files[m.slug]}<span class="badge warn">nur manuell</span>{/if}
       {#if m.ampel === "R"}<span class="badge bad">Server nötig</span>{/if}
       {#if pack.cost(m.slug) >= 5}<span class="badge warn">kostet FPS</span>{/if}

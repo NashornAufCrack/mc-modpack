@@ -219,6 +219,11 @@
                         </div>
                       </div>
                     </div>
+                  {:else}
+                    <div class="locked-note">
+                      <span class="badge locked-badge">Pflicht</span>
+                      <span class="locked-text">Beide Einträge (<b>{pack.name(iss.modA)}</b> &amp; <b>{pack.name(iss.modB)}</b>) gehören zum Pflicht-Leistungspaket und können nicht entfernt werden.</span>
+                    </div>
                   {/if}
                 {:else}
                   <div class="err-fallback">{iss.detail}</div>

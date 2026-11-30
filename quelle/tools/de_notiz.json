@@ -358,7 +358,6 @@
 "netherportalfix":"Sorgt im Multiplayer für die richtigen Ziele, wenn du durch Netherportale hin und her reist.",
 "enhancedvisuals":"Spür den Schmerz: Blutspritzer, Risse und andere Bildschirm-Effekte, wenn du Schaden nimmst.",
 "alternate-current":"Effizientere Berechnung von Redstone-Staub: weniger Lag bei großen Schaltungen.",
-"no-resource-pack-warnings":"Blendet Warnungen für veraltete Resource- und Datapacks aus.",
 "animal_feeding_trough":"Tiere fressen selbstständig aus einem Futtertrog.",
 "emotecraft":"Eigene Emotes erstellen und im Spiel abspielen.",
 "tool-stats":"Zeigt im Tooltip zusätzliche Infos zu Items an.",
@@ -414,5 +413,7 @@
 "jacaranda":"Verleiht verzauberten Items und Rüstungen anpassbare leuchtende Umrandungen, Schimmer-Effekte, Partikel und farbiges Licht.",
 "having-a-blast":"Macht Explosionen zu einer Cartoon-Physikshow mit fliegenden, abprallenden Blöcken; optionale Selbstreparatur für Creeper- und TNT-Krater.",
 "touch-and-motion":"Prozedurale Spieler-Animationen über EMF: Füße auf Stufen und Treppen, Hände an Hebeln, Türen und Zäunen, Rumpfbeugung und Reaktionen auf Geräusche.",
-"default-style-christmas-pack":"Weihnachtliches Resource Pack im klassischen Vanilla-Stil mit Lichterketten, Lebkuchen-Creepern, Zuckerstangen und winterlicher Welt."
+"default-style-christmas-pack":"Weihnachtliches Resource Pack im klassischen Vanilla-Stil mit Lichterketten, Lebkuchen-Creepern, Zuckerstangen und winterlicher Welt.",
+"coolrain":"Regen klingt je nach Block anders (Blech, Glas, Holz, Laub). Wird mit Gentler Weather Sounds automatisch in der Lautstärke abgestimmt.",
+"first-person-model":"Eigener Körper in der Ego-Sicht. Mit Punchy wird automatisch der dynamische Hand-Modus aktiviert (F6 zum Umschalten)."
 }

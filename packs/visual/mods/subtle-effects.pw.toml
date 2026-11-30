@@ -1,13 +1,13 @@
 name = "Subtle Effects"
-filename = "SubtleEffects-fabric-26.3-1.15.1-hotfix.1.jar"
+filename = "SubtleEffects-fabric-26.3-1.15.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4q8UOK1d/versions/kxxX36ei/SubtleEffects-fabric-26.3-1.15.1-hotfix.1.jar"
+url = "https://cdn.modrinth.com/data/4q8UOK1d/versions/igsrd43g/SubtleEffects-fabric-26.3-1.15.3.jar"
 hash-format = "sha512"
-hash = "9d17ce4f4621fecaa9877d5d626de01ae3fab16489e772df220fe812b464013718c1cfcca34f3dabaf40f18cc3c8dbce3872da14e4a66e2b539fd89e14ce84b0"
+hash = "8f8dec70514af9a5622cec5dbeb464d5c2435017d8212a3af6f8f91907177b97875ed2fbcd362193f16320023c0773e55cd916486088fa260c787f69a14a4b4d"
 
 [update]
 [update.modrinth]
 mod-id = "4q8UOK1d"
-version = "kxxX36ei"
+version = "igsrd43g"

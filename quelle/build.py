@@ -16,7 +16,7 @@ _F = json.load(open('files.json', encoding='utf-8'))
 _ids = _fx.get('ids', {})
 for _k, _v in _fx.get('files', {}).items(): _F.setdefault(_k, _v)
 for _v in _F.values(): _v[5] = list(dict.fromkeys(_ids.get(x, x) for x in _v[5] if _ids.get(x, x) not in DEP_IGNORE))
-json.dump(_F, open('files.json', 'w', encoding='utf-8'), ensure_ascii=False)
+json.dump(_F, open('files.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False)
 # Einträge, denen eine Pflicht-Abhängigkeit für 26.3 fehlt (z. B. Addon ohne Basis-Pack), werden ausgeblendet
 def _missing(s):
     out, st, seen = [], [s], set()
@@ -32,12 +32,12 @@ d = lambda f: json.dumps(json.load(open(f, encoding='utf-8')), ensure_ascii=Fals
 h = open('page_head.html', encoding='utf-8').read()
 b = open('page_body.html', encoding='utf-8').read()
 body = b.replace('__DATA__', d('mods.json')).replace('__SETTINGS__', d('settings.json')).replace('__DECISIONS__', d('decisions.json')).replace('__TPL__', json.dumps({f: open('tpl/' + f, encoding='utf-8').read() for f in sorted(os.listdir('tpl'))}, ensure_ascii=False)).replace('__EXTRA__', json.dumps({'cfgs': json.load(open('cfgs.json', encoding='utf-8')), 'tpl': json.load(open('cfgtpl.json', encoding='utf-8')), 'details': json.load(open('details.json', encoding='utf-8')), 'keys': json.load(open('keys.json', encoding='utf-8')), 'rpo': json.load(open('rpo.json', encoding='utf-8')), 'prules': json.load(open('prules.json', encoding='utf-8'))}, ensure_ascii=False, separators=(',', ':'))).replace('__FILES__', open('files.json', encoding='utf-8').read())
-open('mod-katalog.html', 'w', encoding='utf-8').write(h + body)
+open('mod-katalog.html', 'w', encoding='utf-8', newline='\n').write(h + body)
 hh = h.replace('<meta name="claude:viewport-fit-sides" content="cover">', '')
-open(str(REPO / 'index.html'), 'w', encoding='utf-8').write('<!doctype html>\n<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n<style>*{box-sizing:border-box}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>\n' + hh + '</head><body>\n' + body + '\n</body></html>\n')
+open(str(REPO / 'index.html'), 'w', encoding='utf-8', newline='\n').write('<!doctype html>\n<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n<style>*{box-sizing:border-box}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>\n' + hh + '</head><body>\n' + body + '\n</body></html>\n')
 os.makedirs(str(REPO / 'data'), exist_ok=True)
 for f in ('mods.json', 'decisions.json', 'settings.json', 'files.json'):
-    open(str(REPO / 'data' / f), 'w', encoding='utf-8').write(open(f, encoding='utf-8').read())
+    open(str(REPO / 'data' / f), 'w', encoding='utf-8', newline='\n').write(open(f, encoding='utf-8').read())
 print('ok')
 # Daten für die neue App
 L = lambda f: json.load(open(f, encoding='utf-8'))
@@ -49,5 +49,5 @@ if str(REPO / 'scripts') not in sys.path:
     sys.path.insert(0, str(REPO / 'scripts'))
 from embed_jar_rules import build_jar_rules
 app['jar_rules'] = build_jar_rules(app, _insp, app['files'])
-open(str(REPO / 'data' / 'app-data.json'), 'w', encoding='utf-8').write(json.dumps(app, ensure_ascii=False, separators=(',', ':')))
+open(str(REPO / 'data' / 'app-data.json'), 'w', encoding='utf-8', newline='\n').write(json.dumps(app, ensure_ascii=False, separators=(',', ':')))
 print('app-data', os.path.getsize(str(REPO / 'data' / 'app-data.json')))

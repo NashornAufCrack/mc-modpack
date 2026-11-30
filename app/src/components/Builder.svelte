@@ -162,7 +162,7 @@
   }
   function hotkey(e: KeyboardEvent) {
     const t = e.target as HTMLElement; const typing = t?.closest?.("input, textarea, select, [contenteditable]");
-    if ((e.key === "/" && !typing) || (e.key.toLowerCase() === "k" && (e.ctrlKey || e.metaKey))) {
+    if ((e.key === "/" && !e.ctrlKey && !e.altKey && !e.metaKey && !typing) || (e.key.toLowerCase() === "k" && (e.ctrlKey || e.metaKey))) {
       if (document.querySelector("dialog[open]")) return;
       e.preventDefault(); search?.focus(); search?.select();
     }
@@ -232,11 +232,11 @@
           {/each}
         </div>
       {/if}
-      <p class="note muted">{ui.tab === "m" && ui.sub ? CATS[ui.sub].n : TABNOTE[ui.tab]}</p>
+      <p class="note muted">{ui.tab === "m" && ui.sub ? CATS[ui.sub]?.n || TABNOTE[ui.tab] : TABNOTE[ui.tab]}</p>
     </div>
 
     <!-- Festes Leistungspaket: wird ausgeblendet wenn aktiv gefiltert oder gesucht wird -->
-    <div style:display={ui.tab === "m" && (!ui.sub || ui.sub === "P") && !ui.q && !ui.filters.size ? "" : "none"}>
+    <div style:display={ui.tab === "m" && (!ui.sub || ui.sub === "P") && !ui.sub2 && !ui.q && !ui.filters.size ? "" : "none"}>
       <PerfPack />
     </div>
 

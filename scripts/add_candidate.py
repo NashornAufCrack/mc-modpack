@@ -28,6 +28,8 @@ slug = sys.argv[1].strip().lower()
 chosen_cat = sys.argv[2].strip().upper() if len(sys.argv) > 2 else "G"
 
 REPO_DIR = Path(__file__).resolve().parent.parent
+with open(REPO_DIR / "config" / "project.json", "r", encoding="utf-8") as _pf:
+    MC_VERSION = json.load(_pf)["minecraftVersion"]
 UA = {"User-Agent": "mc-modpack-candidate-adder"}
 
 print(f"=== Kandidat hinzufügen: {slug} ===")
@@ -50,10 +52,10 @@ gallery = proj.get("gallery", [])
 
 print(f"Projekt gefunden: {title} ({pt})")
 
-# 2. Version für 26.3 holen
+# 2. Version für aktuelle Minecraft-Version holen
 loaders = ["iris", "optifine"] if pt == "shader" else ["minecraft"] if pt == "resourcepack" else ["datapack"] if pt == "datapack" else ["fabric"]
 loaders_param = urllib.parse.quote(json.dumps(loaders))
-gv_param = urllib.parse.quote(json.dumps(["26.3"]))
+gv_param = urllib.parse.quote(json.dumps([MC_VERSION]))
 
 try:
     v_url = f"https://api.modrinth.com/v2/project/{slug}/version?game_versions={gv_param}&loaders={loaders_param}"
@@ -65,7 +67,7 @@ except Exception as e:
     sys.exit(1)
 
 if not versions:
-    print(f"Keine passende 26.3-Version für Loader {loaders} gefunden.")
+    print(f"Keine passende {MC_VERSION}-Version für Loader {loaders} gefunden.")
     sys.exit(1)
 
 # Bevorzuge Release, sonst neueste Version
@@ -150,7 +152,7 @@ mod_entry = {
     "downloadsK": int(proj.get("downloads", 0) / 1000),
     "notiz": desc[:180] if desc else title,
     "quellen": ["MR"],
-    "mc": "26.3",
+    "mc": MC_VERSION,
     "loader": "fabric",
     "einstellungen": None,
     "ueberschneidung": "",
@@ -170,6 +172,11 @@ with open(app_path, "w", encoding="utf-8") as f:
 mods_path = REPO_DIR / "data" / "mods.json"
 if mods_path.exists():
     with open(mods_path, "w", encoding="utf-8") as f:
+        json.dump(app_d["mods"], f, ensure_ascii=False, indent=2)
+
+q_mods_path = REPO_DIR / "quelle" / "mods.json"
+if q_mods_path.exists():
+    with open(q_mods_path, "w", encoding="utf-8") as f:
         json.dump(app_d["mods"], f, ensure_ascii=False, indent=2)
 
 # 5. Medien in data/media.json und data/media-app.json eintragen

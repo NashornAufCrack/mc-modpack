@@ -1,9 +1,9 @@
 // Abhängigkeiten reparieren: Projekt-IDs → Slugs übersetzen und fehlende Abhängigkeiten (26.3) samt Datei holen.
 // Ergebnis: data/deps-fix.json { ids: {projektId: slug}, files: {slug: fileEntry}, fehlt: [..] }
 import fs from "node:fs";
-const A = "https://api.modrinth.com/v2", MC = "26.3";
+const A = "https://api.modrinth.com/v2", MC = JSON.parse(fs.readFileSync("config/project.json", "utf8")).minecraftVersion;
 const UA = { "User-Agent": "NashornAufCrack/mc-modpack fixdeps (github.com/NashornAufCrack/mc-modpack)" };
-const get = async u => { const r = await fetch(A + u, { headers: UA }); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); };
+const get = async u => { const r = await fetch(A + u, { headers: UA, signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const files = JSON.parse(fs.readFileSync("data/files.json", "utf8"));
 const out = { ids: {}, files: {}, fehlt: [], log: [] };
@@ -26,7 +26,7 @@ for (let round = 0; round < 4; round++) {
       const loaders = LOADERS[p.project_type] || ["fabric"];
       const vs = await get(`/project/${p.slug}/version?game_versions=${encodeURIComponent(JSON.stringify([MC]))}&loaders=${encodeURIComponent(JSON.stringify(loaders))}`);
       const v = vs.find(x => x.version_type === "release") || vs[0];
-      if (!v) { tot.add(p.slug); tot.add(d); out.fehlt.push(p.slug + " (keine 26.3-Datei)"); continue; }
+      if (!v) { tot.add(p.slug); tot.add(d); out.fehlt.push(`${p.slug} (keine ${MC}-Datei)`); continue; }
       const f = v.files.find(x => x.primary) || v.files[0];
       const deps = v.dependencies.filter(x => x.dependency_type === "required" && x.project_id).map(x => x.project_id);
       out.files[p.slug] = [f.url, f.filename, f.hashes.sha1, f.hashes.sha512, f.size, deps, v.version_number, p.title, T[p.project_type] || "m"];

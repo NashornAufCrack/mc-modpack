@@ -1,5 +1,6 @@
 // KI-Schleife: Prompt aus Pack + Messung erzeugen, JSON-Antwort prüfen und anwenden
 import { pack } from "./pack.svelte";
+import projectCfg from "../../../config/project.json";
 
 export type Fps = { avg: number; low1: number; low01: number; frames: number; stutter: number };
 export function parseFps(txt: string): Fps | null {
@@ -12,7 +13,7 @@ export function parseFps(txt: string): Fps | null {
 }
 export function prompt(t: Fps | null, link: string, note: string) {
   const r = pack.resolve(); const w = pack.wiz;
-  return `Du hilfst beim Optimieren eines Minecraft-Modpacks (Fabric, MC 26.3).
+  return `Du hilfst beim Optimieren eines Minecraft-Modpacks (Fabric, MC ${projectCfg.minecraftVersion}).
 
 HARDWARE: Grafikkarte ${w.vendor || "?"} ${w.gpu || "?"}, RAM ${w.ram || "?"} GB, Monitor ${w.w || "?"}x${w.h || "?"} @ ${w.hz || "?"} Hz, G-Sync/FreeSync: ${w.sync || "?"}
 MESSUNG (3-Minuten-Flug, gleiche Strecke): ${t ? `Ø ${t.avg} FPS, 1 %-Tief ${t.low1}, 0,1 %-Tief ${t.low01}, ${t.stutter} Ruckler über 50 ms` : "keine"}${link ? `\nSPARK-PROFIL: ${link}` : ""}${note ? `\nBEOBACHTUNG: ${note}` : ""}

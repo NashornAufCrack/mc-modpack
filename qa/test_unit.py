@@ -16,8 +16,18 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
 from scripts.fabric_semver import compare_sem_ver, matches_predicate, normalize_target_version, parse_sem_ver
+from scripts.embed_jar_rules import build_jar_rules, build_mixin_crashes
 from scripts.inspect_jar_deps import inspect_jar_bytes, run_inspection
 from scripts.mixin_scan import INDEX_VERSION, check_core_jar_compatibility, core_pack, guard_updates
+from scripts.discover_weekly import (
+    check_core_compatibility,
+    detect_group_overlaps,
+    filter_candidates,
+    is_library_only,
+    rank_candidates,
+    render_proposals_markdown,
+    suggest_placement,
+)
 
 
 def load_json(rel_path):
@@ -423,6 +433,134 @@ class TestCoreModpackGuardAndJijInspection(unittest.TestCase):
         with open(os.path.join(ROOT, "scripts", "check_updates.py"), encoding="utf-8") as fp:
             py_src = fp.read()
         self.assertIn("PIN = set()", py_src)
+
+    def test_gitattributes_eol_clean(self):
+        proc = subprocess.run(
+            ["git", "ls-files", "--eol"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        mismatches = []
+        for line in proc.stdout.splitlines():
+            if "\t" not in line:
+                continue
+            meta, path = line.split("\t", 1)
+            parts = meta.split()
+            i_eol, w_eol = parts[0], parts[1]
+            attr = " ".join(parts[2:])
+            if i_eol == "i/crlf":
+                mismatches.append(f"{path}: index has CRLF ({meta})")
+            elif "eol=crlf" in attr and w_eol == "w/lf":
+                mismatches.append(f"{path}: eol=crlf file has LF in working tree ({meta})")
+            elif "eol=lf" in attr and w_eol == "w/crlf":
+                mismatches.append(f"{path}: eol=lf file has CRLF in working tree ({meta})")
+        self.assertEqual(mismatches, [], "EOL mismatches found:\n" + "\n".join(mismatches[:20]))
+
+    def test_jar_inspection_all_entries_have_jar_version(self):
+        insp = load_json("data/jar-inspection.json")
+        self.assertGreater(len(insp), 700)
+        missing = [slug for slug, info in insp.items() if info.get("mod_id") and not info.get("jar_version")]
+        self.assertEqual(missing, [], f"Entries missing jar_version: {missing[:20]}")
+
+    def test_embed_jar_rules_embeds_mixin_crashes_and_deps(self):
+        app_data = load_json("data/app-data.json")
+        self.assertIn("mixin_crashes", app_data)
+        self.assertIsInstance(app_data["mixin_crashes"], list)
+        for pair in app_data["mixin_crashes"]:
+            self.assertEqual(len(pair), 2)
+            self.assertEqual(pair, sorted(pair))
+
+        synth_app = {}
+        synth_files = {
+            "mod-a": ["https://cdn.modrinth.com/a.jar", "a.jar", "a" * 40, "a" * 128, 100, ["mod-b"], "1.0.0", "Mod A", "m"],
+            "mod-b": ["https://cdn.modrinth.com/b.jar", "b.jar", "b" * 40, "b" * 128, 100, [], "2.0.0", "Mod B", "m"],
+        }
+        synth_insp = {
+            "mod-a": {
+                "sha1": "a" * 40,
+                "mod_id": "moda",
+                "jar_version": "1.0.0",
+                "depends": {"minecraft": "26.3", "modb": ">=2.0.0"},
+                "breaks": {},
+                "conflicts": {},
+            },
+            "mod-b": {
+                "sha1": "b" * 40,
+                "mod_id": "modb",
+                "jar_version": "2.0.0",
+                "depends": {"minecraft": "26.3"},
+                "breaks": {},
+                "conflicts": {},
+            },
+        }
+        synth_mc = {
+            "kollisionen": [
+                {"mods": ["mod-b", "mod-a"], "art": "redirect", "stufe": "absturz", "wo": "Test.foo"},
+                {"mods": ["ferrite-core", "lithium"], "art": "overwrite", "stufe": "absturz", "wo": "Cooperating"},
+            ]
+        }
+        jr = build_jar_rules(synth_app, synth_insp, synth_files, mc_data=synth_mc)
+        self.assertEqual(jr["mod-a"].get("deps"), {"mod-b": ">=2.0.0"})
+        self.assertEqual(synth_app.get("mixin_crashes"), [["mod-a", "mod-b"]])
+
+    def test_discover_weekly_filtering_ranking_and_core_compat(self):
+        existing_mods = [
+            {"slug": "sodium", "name": "Sodium", "cat": "P", "rolle": "K", "pt": "m"},
+            {"slug": "xaeros-minimap", "name": "Xaero's Minimap", "cat": "V", "rolle": "O", "pt": "m"},
+        ]
+        state = {"rejected": ["bad-rejected-mod"], "postponed": {}, "notes": {}}
+        raw_candidates = [
+            {"slug": "sodium", "name": "Sodium", "pt": "m", "cats": ["fabric", "optimization"], "dl": 900000, "follows": 5000},
+            {"slug": "bad-rejected-mod", "name": "Bad Rejected", "pt": "m", "cats": ["fabric", "utility"], "dl": 50000, "follows": 500},
+            {"slug": "some-kotlin-api-lib", "name": "Some Kotlin API Library", "pt": "m", "cats": ["fabric", "library"], "dl": 80000, "follows": 400},
+            {"slug": "cool-ambient-birds", "name": "Cool Ambient Birds", "pt": "m", "cats": ["fabric", "atmosphere"], "dl": 120000, "follows": 2500, "desc": "Ambient bird sounds and particle effects"},
+            {"slug": "cool-ambient-birds-dp", "name": "Cool Ambient Birds", "pt": "d", "cats": ["atmosphere"], "dl": 20000, "follows": 100},
+            {"slug": "crisp-gui-pack", "name": "Crisp Dark GUI", "pt": "r", "cats": ["gui"], "dl": 45000, "follows": 900, "desc": "Dark UI resource pack"},
+        ]
+        self.assertTrue(is_library_only(raw_candidates[2]))
+        filtered = filter_candidates(raw_candidates, existing_mods, discovery_state=state)
+        filtered_slugs = [c["slug"] for c in filtered]
+        self.assertEqual(filtered_slugs, ["cool-ambient-birds", "crisp-gui-pack"])
+
+        cat, sub = suggest_placement(filtered[0])
+        self.assertIn(cat, ("V", "G", "B", "P", "T", "S"))
+        self.assertTrue(sub)
+
+        ranked = rank_candidates(filtered, limits={"m": 2, "r": 2, "s": 1, "d": 1})
+        self.assertEqual(len(ranked["m"]), 1)
+        self.assertEqual(ranked["m"][0]["slug"], "cool-ambient-birds")
+        self.assertEqual(len(ranked["r"]), 1)
+
+        # Core compatibility check against a candidate JAR that breaks sodium
+        bad_jar = self._build_jar(
+            {
+                "schemaVersion": 1,
+                "id": "anti_sodium",
+                "version": "1.0.0",
+                "depends": {"minecraft": "26.3"},
+                "breaks": {"sodium": "*"},
+            }
+        )
+        core_files = {
+            "sodium": ["https://cdn.modrinth.com/sodium.jar", "sodium.jar", "1" * 40, "1" * 128, 100, [], "0.9.2", "Sodium", "m"],
+        }
+        core_insp = {
+            "sodium": {"sha1": "1" * 40, "mod_id": "sodium", "jar_version": "0.9.2", "depends": {"minecraft": "26.3"}, "breaks": {}},
+        }
+        compat = check_core_compatibility(
+            {"slug": "anti-sodium", "name": "Anti Sodium", "pt": "m"},
+            {"sodium"},
+            core_files,
+            core_insp,
+            mc_version="26.3",
+            jar_bytes=bad_jar,
+        )
+        self.assertFalse(compat["ok"])
+
+        md = render_proposals_markdown("26.3", ranked)
+        self.assertIn("Cool Ambient Birds", md)
 
 
 if __name__ == "__main__":

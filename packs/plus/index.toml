@@ -6,7 +6,7 @@ hash = "9c2add2ebcc269ef72fbae37c3c56b3178d3d800b0b2301873ec829408526f9d"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "b4c2b9ddcd9e104f7edf08681cf7f8cd970efa1f918203ed0cc2744e0d40a07a"
+hash = "b7a73ce3882ebeec43c6a8ac679d4d6306c71f27f110b0688c07647c911b9ba6"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -59,7 +59,8 @@ hash = "3f529d5fd5e99dbcba1364cfc68eefc9235e6956dcd05f4c6554116f89d9c9c9"
 metafile = true
 
 [[files]]
-hash = "04f904d413aed422638f0c19ac93c9ca75c5d06fd796ee39527cfd90be46104a"
+file = "mods/better-render-distance.pw.toml"
+hash = "82472e25d6f26a8ea86c7f02265164587f678368e84ab5dd6e9d8531a86bf58b"
 metafile = true
 
 [[files]]
@@ -69,12 +70,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "0b72389d7853265e10f1ab7c785aecd1672716b17578d1f619cd3fd5a93f6306"
-metafile = true
-
-[[files]]
-file = "mods/clickoptimizer.pw.toml"
-hash = "edc1810445b54cda4d630633640a866413230cb4cf64e702749bc95ead1389ae"
+hash = "11d819b902fa7bb514c794ad9eb296c3bc1fa64930f177b69c549b7e26a910c3"
 metafile = true
 
 [[files]]
@@ -129,12 +125,12 @@ metafile = true
 
 [[files]]
 file = "mods/diorama-map.pw.toml"
-hash = "ef339d47cf1befddce52b6dcc4c990ac16827af998161c27c6ec95d83443ec5f"
+hash = "3054ce0372613574974d12017c3e26e33cf264747dcb7c234b5f27f869a811dd"
 metafile = true
 
 [[files]]
 file = "mods/dungeons-and-taverns.pw.toml"
-hash = "6f1b4c4dcdeaee92a42a749c5295a39c23ae72e500fb6e4a8baf65fde0f6f84a"
+hash = "769d23f88efc89fa454620d53716fe19ee090421818daffed5ba21676e874af2"
 metafile = true
 
 [[files]]
@@ -154,7 +150,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "29f920b8bdac98a1a1d9e6454d0c3b4d0eb1f3779f2fea7b7df177b2163e5d61"
+hash = "3d70571a3f55ab9d923addc371e87440286436b15141abf1ae780fa90dcbcf7d"
 metafile = true
 
 [[files]]
@@ -164,7 +160,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "f83ce3ae77036e262c360052c101291836a8cb6559c27f18ea91e2943a97ec49"
+hash = "fb72a70cb53c63f1da4520c25c8a7d806cc1c733e827016615623b65d751852d"
 metafile = true
 
 [[files]]
@@ -229,7 +225,7 @@ metafile = true
 
 [[files]]
 file = "mods/jamlib.pw.toml"
-hash = "8605f25c98a6c59048affef9c5af079cf09184e7f3f1bd60c75be86be3e6d244"
+hash = "0740632b9c855fa3df5fecf109a646af2db1e8feacbb55d45389b205d6449fab"
 metafile = true
 
 [[files]]
@@ -284,7 +280,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "cd05db76d670773ace1184abdd46126e7b7c75c2b70da82e1764cff9544c4269"
+hash = "3feb5af047a7aabdcbae76e59f0c6603c61ef093d19c44f6d3ad76b48272a6dc"
 metafile = true
 
 [[files]]
@@ -314,12 +310,12 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "2a6615d3cbc53dda79d62fab4a0b0c433eaa323b35efa00f3da893d65c5a03dd"
+hash = "444b53f7fddfdd46479c2a7852bd78d508f557b264f695a96af96e033b4ad2be"
 metafile = true
 
 [[files]]
 file = "mods/packed-packs.pw.toml"
-hash = "c83b172bd86772707c7dc67b91050dac52c5b1f25893b00950845a5dcc47a787"
+hash = "a29f1cc2c5b977a8420aa76a3f32c6b68e8bcc82f9bfbbea1680d3c21069e026"
 metafile = true
 
 [[files]]
@@ -344,12 +340,12 @@ metafile = true
 
 [[files]]
 file = "mods/punchy-fpa.pw.toml"
-hash = "0e9e54ca048f3d8e444ac2fe4e770a8caa1c0e5ef369c199a55ab62f9cfa94ad"
+hash = "0d3a998403deb41fd23ef0bed98fe7ec5cfeea92a265c39fe235b05d7a275b19"
 metafile = true
 
 [[files]]
 file = "mods/punchymoves.pw.toml"
-hash = "d528900088fb0e92111bb8de649a821f90f2284403f04ce6fbb2b75d5b9301e0"
+hash = "d8e47198d82533b05e9848bbe6079b81bd8bb6c078ca4f5d738a77bf7c04100b"
 metafile = true
 
 [[files]]
@@ -374,12 +370,12 @@ metafile = true
 
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
-hash = "c0464621140cfc12b4b7b7c87cfd46e869f3656e4804361846198ef04c3a92c7"
+hash = "da737c61ebfa5818c3b9fc1bba15779f632cba8f63c738652ee81260c8e0a76f"
 metafile = true
 
 [[files]]
 file = "mods/rsls.pw.toml"
-hash = "e3ae95d0bbd0fa7fba448e55bf35628aa94ca01d6464ab0969ec2bb702e658ef"
+hash = "6e42f66400535dc18004c1e3ee14bcdf510436150191f18d9a51a70896705af1"
 metafile = true
 
 [[files]]
@@ -439,17 +435,12 @@ metafile = true
 
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
-hash = "44905c34030688d3054a99f2fc07253c41332b3ead73fb0120d6936c3b050489"
+hash = "02c24475423504bfa93de855a122772e80b30b153e43c142b925e9d2487700ff"
 metafile = true
 
 [[files]]
 file = "mods/subtle-effects.pw.toml"
-hash = "8daea38b615d83c241f126e3f18348be1e6428f1f6fe35fcb57af0898db45861"
-metafile = true
-
-[[files]]
-file = "mods/technomodel.pw.toml"
-hash = "e078ef21154ef3b3eecc3393274199481ab487568635be97be90049b10bc4695"
+hash = "17f407c246c153e1b1fe5719ba5260a7bbecbf4b91cd8b989cdd028b12e578c7"
 metafile = true
 
 [[files]]
@@ -499,7 +490,7 @@ metafile = true
 
 [[files]]
 file = "mods/zfastnoise.pw.toml"
-hash = "cf91f2e90c6b5ee044754e70bcbb574dc4a182604b42398bd2476ed1d68df1f5"
+hash = "37ef000a222ca997af5e219e79f0725db78fe21e09d4adca187adf3e9ccd2981"
 metafile = true
 
 [[files]]

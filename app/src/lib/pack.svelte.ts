@@ -9,7 +9,7 @@ import LZString from "lz-string";
 
 const MC_VERSION = projectConfig.minecraftVersion;
 
-export const IMPLICIT: Record<string, string[]> = {"sunbathing-godrays":["polytone"],"visual-effects-plus":["polytone"],"connected-rocks":["continuity"],"rainbows-foliage":["polytone"],"fresh-animations":["entity-model-features","entitytexturefeatures"],"fresh-animations-extensions":["fresh-animations"],"fa-player-extension":["fresh-animations"],"just-expressions":["entity-model-features"],"hyper-punchy":["punchy-fpa"],"fresh-food-for-hyper-punchy":["hyper-punchy"],"punchymoves":["fluid-foolish"],"connected-paths":["continuity"],"new-glowing-ores":["continuity"],"detailed-animations":["entity-model-features","entitytexturefeatures"],"als-piglins-revamped-x-fresh-animations":["fresh-animations"],"als-zombies-revamped-x-fresh-animations":["fresh-animations"],"als-enderman-revamped-x-fresh-animations":["fresh-animations"],"als-skeletons-revamped-x-fresh-animations":["fresh-animations"],"assorted-allays-x-fresh-animations":["fresh-animations"],"bare-bones-x-fresh-animations":["fresh-animations"],"fresh-skeleton-physics":["fresh-animations"],"brays-zombie-overhaul-fresh-animations":["fresh-animations"],"whimscape-x-fresh-animations":["fresh-animations","whimscape"],"als-boss-rush-x-fresh-animations":["fresh-animations"],"fresh-animations-quivers":["fresh-animations"],"excalibur-fresh-animations":["fresh-animations","excal"],"3d-harnesses-x-fresh-animations":["fresh-animations"],"fresh-flower-pots-rotated":["fresh-flower-pots"],"drigo-3d-lanterns-x-punchy":["hyper-punchy"],"3d-flint-steel-for-punchy":["hyper-punchy"],"animated-3d-wind-charge-compatible-with-punchy":["hyper-punchy"]};
+export const IMPLICIT: Record<string, string[]> = {"sunbathing-godrays":["polytone"],"visual-effects-plus":["polytone"],"connected-rocks":["continuity"],"rainbows-foliage":["polytone"],"fresh-animations":["entity-model-features","entitytexturefeatures"],"fresh-animations-extensions":["fresh-animations"],"fa-player-extension":["fresh-animations"],"just-expressions":["entity-model-features"],"hyper-punchy":["punchy-fpa"],"fresh-food-for-hyper-punchy":["hyper-punchy"],"punchymoves":["fluid-foolish"],"connected-paths":["continuity"],"new-glowing-ores":["continuity"],"detailed-animations":["entity-model-features","entitytexturefeatures"],"als-piglins-revamped-x-fresh-animations":["fresh-animations"],"als-zombies-revamped-x-fresh-animations":["fresh-animations"],"als-enderman-revamped-x-fresh-animations":["fresh-animations"],"als-skeletons-revamped-x-fresh-animations":["fresh-animations"],"assorted-allays-x-fresh-animations":["fresh-animations"],"bare-bones-x-fresh-animations":["fresh-animations"],"fresh-skeleton-physics":["fresh-animations"],"brays-zombie-overhaul-fresh-animations":["fresh-animations"],"whimscape-x-fresh-animations":["fresh-animations","whimscape"],"als-boss-rush-x-fresh-animations":["fresh-animations"],"fresh-animations-quivers":["fresh-animations"],"excalibur-fresh-animations":["fresh-animations","excal"],"3d-harnesses-x-fresh-animations":["fresh-animations"],"fresh-flower-pots-rotated":["fresh-flower-pots"],"drigo-3d-lanterns-x-punchy":["hyper-punchy"],"3d-flint-steel-for-punchy":["hyper-punchy"],"animated-3d-wind-charge-compatible-with-punchy":["hyper-punchy"],"touch-and-motion":["entity-model-features","emf-compat-core"]};
 /** Abhängigkeiten aus den Modrinth-Angaben, die für Fabric 26.3 keine Rolle spielen (Quilt, Forge-Brücke, Backports) */
 export const DEP_IGNORE = new Set(["qsl", "quilted-fabric-api", "connector", "modefite-item-definition-backport"]);
 /** Eine dieser Alternativen reicht: kommt nur dazu, wenn keine davon gewählt ist (Euphoria Patches läuft mit Reimagined oder Unbound) */
@@ -84,7 +84,7 @@ class Pack {
     const PT: Record<string, string> = Object.fromEntries(data.mods.map(m => [m.slug, m.pt || "m"]));
     const extra = (x: string) => {
       const alt = ONE_OF[x];
-      const base = alt ? (alt.some(a => data.files[a]) ? [] : [alt[0]]) : (IMPLICIT[x] || []);
+      const base = (IMPLICIT[x] || []).concat(alt ? (alt.some(a => data.files[a]) ? [] : [alt[0]]) : []);
       return base
         .concat(PT[x] === "s" ? ["iris"] : PT[x] === "d" ? ["globalpacks"] : [])
         .concat(data.x.rpo[x] ? ["respackopts"] : []);
@@ -171,7 +171,7 @@ class Pack {
   implicit(s: string, sel: Set<string> = this.sel) {
     const t = this.typ(s);
     const alt = ONE_OF[s];
-    let base = alt ? (alt.some(a => sel.has(a)) ? [] : [alt[0]]) : (IMPLICIT[s] || []);
+    let base = (IMPLICIT[s] || []).concat(alt ? (alt.some(a => sel.has(a)) ? [] : [alt[0]]) : []);
     if ((s === "carry-on" || s === "punchy-fpa") && sel.has("carry-on") && sel.has("punchy-fpa")) {
       base = base.concat(["dont-punch-my-tacz"]);
     }
@@ -333,6 +333,37 @@ class Pack {
           });
         }
       }
+      if (rule.deps && !Array.isArray(rule.deps)) {
+        for (const [targetMid, constraint] of Object.entries(rule.deps)) {
+          if (DEP_IGNORE.has(targetMid) || !activeModIds.has(targetMid)) continue;
+          const targetSlug = activeModIds.get(targetMid)!;
+          if (targetSlug === s) continue;
+          checkedDeps++;
+          const targetFile = this.data.files[targetSlug];
+          const targetVer = jarRules[targetSlug]?.ver || targetFile?.[6] || "";
+          const normVer = normTargetVer(targetVer);
+          if (constraint && constraint !== "*" && !matchesPredicate(normVer, constraint)) {
+            const msg = `Inkompatible Abhängigkeits-Version: „${this.name(s)}“ erfordert „${this.name(targetSlug)}“ (${constraint}), installiert ist aber Version ${targetVer}!`;
+            errors.push(msg);
+            const k = `depver-${s}-${targetSlug}`;
+            if (!seenIssueKeys.has(k)) {
+              seenIssueKeys.add(k);
+              issues.push({
+                id: k,
+                type: "conflict",
+                title: `Versionskonflikt: „${this.name(s)}“ braucht „${this.name(targetSlug)}“ (${constraint})`,
+                detail: msg,
+                modA: s,
+                modB: targetSlug,
+                isLockedA: this.LOCKED.has(s),
+                isLockedB: this.LOCKED.has(targetSlug),
+                cascadeA: this.cascadeDependentsOf(s),
+                cascadeB: this.cascadeDependentsOf(targetSlug)
+              });
+            }
+          }
+        }
+      }
       if (rule.breaks) {
         for (const [targetMid, constraint] of Object.entries(rule.breaks)) {
           if (activeModIds.has(targetMid)) {
@@ -396,6 +427,32 @@ class Pack {
             }
           }
         }
+      }
+    }
+    for (const pair of this.data.mixin_crashes || []) {
+      const [a, b] = pair;
+      if (!a || !b || a === b) continue;
+      const slugA = activeModIds.get(a);
+      const slugB = activeModIds.get(b);
+      if (slugA && slugB && slugA !== slugB) {
+        const pairKey = [slugA, slugB].sort().join("|");
+        if (seenConflictPairs.has(pairKey)) continue;
+        seenConflictPairs.add(pairKey);
+        const msg = `Mixin-Absturz-Kollision zwischen „${this.name(slugA)}“ und „${this.name(slugB)}“!`;
+        errors.push(msg);
+        const k = "mixin-" + [slugA, slugB].sort().join("-");
+        issues.push({
+          id: k,
+          type: "conflict",
+          title: `Mixin-Konflikt: „${this.name(slugA)}“ vs. „${this.name(slugB)}“`,
+          detail: `Beide Mods verändern dieselbe Minecraft-Funktion inkompatibel (@Redirect/@Overwrite) und führen gemeinsam zum Spielabsturz.`,
+          modA: slugA,
+          modB: slugB,
+          isLockedA: this.LOCKED.has(slugA),
+          isLockedB: this.LOCKED.has(slugB),
+          cascadeA: this.cascadeDependentsOf(slugA),
+          cascadeB: this.cascadeDependentsOf(slugB)
+        });
       }
     }
     if (fnameFn) {
@@ -517,7 +574,7 @@ class Pack {
   applyPreset(id: string) {
     this.snapshot(); const n = new Set(this.LOCKED); const D = this.data;
     if (id === "perf") PERF_SET.forEach(s => this.BY[s] && n.add(s));
-    else { for (const m of D.mods) { if (m.rolle !== "K" || m.cat === "S" || m.pt === "s") continue; if (id === "visual" && (m.cat === "G" || m.cat === "T" || m.ampel === "R")) continue; if (!this.clashes(m.slug, n).length) n.add(m.slug); } if (this.BY["photon-shader"]) n.add("photon-shader"); }
+    else { for (const m of D.mods) { if (m.rolle !== "K" || m.cat === "S" || m.pt === "s") continue; if (id === "visual" && (m.cat === "G" || m.cat === "T" || m.ampel === "R")) continue; if (!this.clashes(m.slug, n).length) n.add(m.slug); } if (this.BY["photon-shader"] && !this.clashes("photon-shader", n).length) n.add("photon-shader"); }
     this.sel = n; this.preset = { id, base: [...n] }; this.save();
   }
   presetDiff() { if (!this.preset) return null; const b = new Set(this.preset.base); return { plus: [...this.sel].filter(s => !b.has(s)), minus: [...b].filter(s => !this.sel.has(s)) }; }
@@ -536,7 +593,7 @@ class Pack {
   srvTools(r = this.resolve()) { return this.data.mods.filter(m => m.cat === "S" && this.data.files[m.slug] && (m.slug !== "voxy-server-side" || r.mods.has("voxy"))); }
   srvDefault(s: string, r = this.resolve()) { return r.mods.has(s) || !this.BY[s]?.nichtAuto; }
   srvOn(s: string, r = this.resolve()) { const o = this.cfg._srv?.[s]; return typeof o === "boolean" ? o : this.srvDefault(s, r); }
-  setSrv(s: string, on: boolean) { const c = { ...(this.cfg._srv || {}) }; if (on === this.srvDefault(s)) delete c[s]; else c[s] = on; this.cfg = { ...this.cfg, _srv: c }; this.save(); }
+  setSrv(s: string, on: boolean) { const r = this.resolve(); const c = { ...(this.cfg._srv || {}) }; if (on === this.srvDefault(s, r)) delete c[s]; else c[s] = on; this.cfg = { ...this.cfg, _srv: c }; this.save(); }
   // Speicherung
   save() { try { localStorage.setItem("mk-v3", JSON.stringify({ s: [...this.sel], c: this.cfg, w: this.wiz, p: this.preset })); } catch {} }
   load() {

@@ -322,8 +322,8 @@ async function download(p, buttonText) {
       const lies = await z.file('overrides/LIES-MICH.txt').async('string'); R.info.liesMich = lies.slice(0, 600);
       if (!/NACH DEM ERSTEN START/.test(lies)) fail('LIES-MICH ohne Tipps');
       if (!/Datapacks liegen im Ordner datapacks/.test(lies)) fail('LIES-MICH ohne Datapack-Hinweis');
-      const tb = idx.files.map(f => f.path).filter(x => /talkbubbles/i.test(x)); R.info.dupNames = tb;
-      if (tb.length < 2) fail('Herds Panic und TalkBubbles nicht beide im Pack', tb);
+      const tb = idx.files.map(f => f.path).filter(x => /talkbubbles|herdspanic/i.test(x)); R.info.dupNames = tb;
+      if (!slugs.has('herdspanic') || !slugs.has('talkbubbles')) fail('Herds Panic und TalkBubbles nicht beide im Pack', [...slugs]);
       const sv = await validateMrpack((await download(p, 'Server-Pack (.mrpack)')).buf, 'server Datapack', { server: true });
       if (!sv.idx.files.some(f => f.path.startsWith('datapacks/'))) fail('Datapack fehlt im Server-Pack');
       if (!sv.slugs.has('globalpacks')) fail('Global Packs fehlt im Server-Pack');

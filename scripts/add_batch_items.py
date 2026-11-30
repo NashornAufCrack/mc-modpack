@@ -4,7 +4,9 @@ import json
 import re
 from pathlib import Path
 
-REPO_DIR = Path("a:/Claude Projekt 1/mc-modpack")
+REPO_DIR = Path(__file__).resolve().parent.parent
+with open(REPO_DIR / "config" / "project.json", "r", encoding="utf-8") as _pf:
+    MC_VERSION = json.load(_pf)["minecraftVersion"]
 UA = {"User-Agent": "mc-modpack-batch-adder (github.com/NashornAufCrack/mc-modpack)"}
 
 # Define the 13 new items with their target category, subcategory, and any custom basis requirements
@@ -142,10 +144,10 @@ for item in ITEMS_TO_ADD:
     vids = re.findall(r'(?:youtube\.com/watch\?v=|youtu\.be/|youtube\.com/embed/)([a-zA-Z0-9_-]{11})', body)
     vids = list(dict.fromkeys(vids))
 
-    # 2. Version für 26.3
+    # 2. Version für aktuelle Minecraft-Version
     loaders = ["iris", "optifine"] if pt_char == "s" else ["minecraft"] if pt_char == "r" else ["datapack"] if pt_char == "d" else ["fabric"]
     loaders_param = urllib.parse.quote(json.dumps(loaders))
-    gv_param = urllib.parse.quote(json.dumps(["26.3"]))
+    gv_param = urllib.parse.quote(json.dumps([MC_VERSION]))
 
     v_url = f"https://api.modrinth.com/v2/project/{slug}/version?game_versions={gv_param}&loaders={loaders_param}"
     req = urllib.request.Request(v_url, headers=UA)
@@ -165,7 +167,7 @@ for item in ITEMS_TO_ADD:
             versions = []
 
     if not versions:
-        print(f"WARNUNG: Keine 26.3 Version für {slug} gefunden!")
+        print(f"WARNUNG: Keine {MC_VERSION} Version für {slug} gefunden!")
         continue
 
     # Pick version
@@ -229,7 +231,7 @@ for item in ITEMS_TO_ADD:
         "downloadsK": int(proj.get("downloads", 0) / 1000),
         "notiz": desc[:180] if desc else title,
         "quellen": ["MR"],
-        "mc": "26.3",
+        "mc": MC_VERSION,
         "loader": "fabric",
         "einstellungen": None,
         "ueberschneidung": "",
@@ -277,6 +279,10 @@ with open(REPO_DIR / "data" / "app-data.json", "w", encoding="utf-8") as f:
 
 with open(REPO_DIR / "data" / "mods.json", "w", encoding="utf-8") as f:
     json.dump(mods_list, f, ensure_ascii=False, indent=2)
+
+if (REPO_DIR / "quelle" / "mods.json").exists():
+    with open(REPO_DIR / "quelle" / "mods.json", "w", encoding="utf-8") as f:
+        json.dump(mods_list, f, ensure_ascii=False, indent=2)
 
 with open(REPO_DIR / "data" / "media.json", "w", encoding="utf-8") as f:
     json.dump(media_d, f, ensure_ascii=False, indent=2)

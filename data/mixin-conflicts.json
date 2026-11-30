@@ -38,15 +38,6 @@
     },
     {
       "mods": [
-        "no-resource-pack-warnings",
-        "shuttfup"
-      ],
-      "art": "redirect",
-      "stufe": "absturz",
-      "wo": "TransferableSelectionList$PackEntry.handlePackSelection → isCompatible()Z"
-    },
-    {
-      "mods": [
         "vmp-fabric",
         "voxy-worldgen"
       ],

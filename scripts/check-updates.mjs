@@ -11,8 +11,30 @@ const app = JSON.parse(fs.readFileSync("data/app-data.json", "utf8"));
 const mods = JSON.parse(fs.readFileSync("data/mods.json", "utf8"));
 const NAME = Object.fromEntries(mods.map(m => [m.slug, m.name]));
 const prev = fs.existsSync("data/updates.json") ? JSON.parse(fs.readFileSync("data/updates.json", "utf8")) : {};
-const post = async (url, body) => { const r = await fetch(url, { method: "POST", headers: { ...UA, "Content-Type": "application/json" }, body: JSON.stringify(body) }); if (!r.ok) throw new Error(url + " " + r.status); return r.json(); };
-const get = async url => { const r = await fetch(url, { headers: UA }); if (!r.ok) throw new Error(url + " " + r.status); return r.json(); };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function reqJson(url, opts = {}) {
+  let lastErr;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const r = await fetch(url, { ...opts, signal: AbortSignal.timeout(30000) });
+      if (r.ok) return await r.json();
+      if (r.status === 429 || r.status >= 500) {
+        const ra = Number(r.headers.get("retry-after"));
+        const waitMs = Number.isFinite(ra) && ra > 0 ? ra * 1000 : (attempt + 1) * 2000;
+        lastErr = new Error(url + " " + r.status);
+        await sleep(waitMs);
+        continue;
+      }
+      throw new Error(url + " " + r.status);
+    } catch (e) {
+      lastErr = e;
+      if (attempt < 2) await sleep((attempt + 1) * 2000);
+    }
+  }
+  throw lastErr;
+}
+const post = (url, body) => reqJson(url, { method: "POST", headers: { ...UA, "Content-Type": "application/json" }, body: JSON.stringify(body) });
+const get = url => reqJson(url, { headers: UA });
 const LOADERS = { m: ["fabric"], r: ["minecraft"], s: ["iris", "optifine"], d: ["datapack"] };
 const isMR = s => String(files[s][0]).startsWith("https://cdn.modrinth.com/");
 const today = new Date().toISOString().slice(0, 10);
@@ -91,21 +113,32 @@ for (const s of Object.keys(stand)) if (!files[s]) delete stand[s];
 
 // Nächste Minecraft-Version: wie viele empfohlene Inhalte sind schon bereit?
 let next = null;
+const verTuple = v => (/^\d+\.\d+(?:\.\d+)*$/.test(v) ? v.split(".").map(Number) : null);
+const cmpTuple = (a, b) => { for (let i = 0; i < Math.max(a.length, b.length); i++) { const d = (a[i] || 0) - (b[i] || 0); if (d) return d; } return 0; };
 try {
+  const curT = verTuple(MC);
   const rel = (await get(`${A}/tag/game_version`)).filter(t => t.version_type === "release").map(t => t.version);
-  const idx = rel.indexOf(MC);
-  if (idx > 0) {
-    const nv = rel[idx - 1]; const kern = mods.filter(m => m.rolle === "K" && files[m.slug] && isMR(m.slug)).map(m => m.slug); const missing = [];
+  const newer = curT ? rel.filter(v => { const vt = verTuple(v); return vt && cmpTuple(vt, curT) > 0; }).sort((a, b) => cmpTuple(verTuple(a), verTuple(b))) : [];
+  if (newer.length > 0) {
+    const nv = newer[0]; const kern = mods.filter(m => m.rolle === "K" && files[m.slug] && isMR(m.slug)).map(m => m.slug); const missing = [];
     for (let i = 0; i < kern.length; i += 80) for (const p of await get(`${A}/projects?ids=${encodeURIComponent(JSON.stringify(kern.slice(i, i + 80)))}`)) if (!p.game_versions.includes(nv)) missing.push(p.slug);
     next = { version: nv, total: kern.length, ready: kern.length - missing.length, missing };
   }
 } catch {}
 
 // Ergebnis: Updates werden sofort wirksam (Website liest app-data.json)
+for (const m of mods) if (files[m.slug]?.[6]) m.vn = files[m.slug][6];
+if (Array.isArray(app.mods)) for (const m of app.mods) if (files[m.slug]?.[6]) m.vn = files[m.slug][6];
 app.files = { ...app.files, ...Object.fromEntries([...updates.map(u => u.slug), ...neuLib].map(x => [x, files[x]])) };
 fs.writeFileSync("data/files.json", JSON.stringify(files));
+fs.writeFileSync("data/mods.json", JSON.stringify(mods));
 // Katalog-Quelle mitziehen, damit ein lokaler Build die Updates nicht zurückdreht
 if (fs.existsSync("quelle/files.json")) fs.writeFileSync("quelle/files.json", JSON.stringify(files));
+if (fs.existsSync("quelle/mods.json")) {
+  const qMods = JSON.parse(fs.readFileSync("quelle/mods.json", "utf8"));
+  for (const m of qMods) if (files[m.slug]?.[6]) m.vn = files[m.slug][6];
+  fs.writeFileSync("quelle/mods.json", JSON.stringify(qMods));
+}
 fs.writeFileSync("data/app-data.json", JSON.stringify(app));
 const heute = [...((prev.verlauf || []).find(x => x.datum === today)?.updates || []).filter(u => !updates.some(n => n.slug === u.slug)), ...updates];
 const verlauf = [...(prev.verlauf || []).filter(x => x.datum !== today), ...(heute.length ? [{ datum: today, updates: heute }] : [])].slice(-60);
