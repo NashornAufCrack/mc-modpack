@@ -35,7 +35,7 @@ metafile = true
 
 [[files]]
 file = "mods/async.pw.toml"
-hash = "1a2f93b06f7f844eaa8d5e100e1f187015aa5766fa4f2ac420909e718a735da8"
+hash = "4864f6906d17c30f783af9dc1b171bb5233b7f318bfc8c7d89634e8c18017256"
 metafile = true
 
 [[files]]

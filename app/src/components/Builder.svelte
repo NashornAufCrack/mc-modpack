@@ -141,13 +141,13 @@
   let dragOver = $state(false);
   let dragDepth = 0;
   function onDragEnter(e: DragEvent) {
-    if (!e.dataTransfer?.types?.includes("Files")) return;
+    if (!e.dataTransfer?.types?.includes("Files") || document.querySelector("dialog[open]")) return;
     e.preventDefault();
     dragDepth++;
     dragOver = true;
   }
   function onDragOver(e: DragEvent) {
-    if (!e.dataTransfer?.types?.includes("Files")) return;
+    if (!e.dataTransfer?.types?.includes("Files") || document.querySelector("dialog[open]")) return;
     e.preventDefault();
   }
   function onDragLeave() {
@@ -155,9 +155,10 @@
     if (dragDepth === 0) dragOver = false;
   }
   async function onDrop(e: DragEvent) {
-    e.preventDefault();
     dragDepth = 0;
     dragOver = false;
+    if (!e.dataTransfer?.types?.includes("Files") || document.querySelector("dialog[open]")) return;
+    e.preventDefault();
     const f = e.dataTransfer?.files?.[0];
     if (!f) return;
     if (!/\.(mrpack|zip)$/i.test(f.name)) {
@@ -253,7 +254,7 @@
   function resetFilters() { clearTimeout(qTimer); qInput = ""; ui.filters = new Set(); ui.q = ""; ui.sub = null; ui.sub2 = null; }
 </script>
 
-<svelte:window onkeydown={hotkey} />
+<svelte:window onkeydown={hotkey} ondragenter={onDragEnter} ondragover={onDragOver} ondragleave={onDragLeave} ondrop={onDrop} />
 
 <section class="hero">
   <div class="intro">
@@ -273,7 +274,7 @@
 </section>
 
 <div class="layout">
-  <div class="main" class:dragover={dragOver} ondragenter={onDragEnter} ondragover={onDragOver} ondragleave={onDragLeave} ondrop={onDrop}>
+  <div class="main" class:dragover={dragOver}>
     {#if dragOver}
       <div class="drop-overlay" aria-hidden="true">📥 .mrpack hier ablegen zum Importieren / Updaten</div>
     {/if}

@@ -99,7 +99,7 @@ jobs:
           VITE_OUT=../neu npm --prefix app run build
           rm -rf _site && mkdir -p _site
           for item in index.html .nojekyll neu test data media sounds downloads packs pruefung review fonts options.txt; do
-            [ -e "$item" ] && cp -r "$item" _site/
+            if [ -e "$item" ]; then cp -r "$item" _site/; fi
           done
 
       - name: "Pages-Artifact hochladen"

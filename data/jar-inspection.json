@@ -3665,9 +3665,9 @@
     "conflicts": {}
   },
   "async": {
-    "sha1": "dcd5e91086be942192f37942e44e833035c5eafd",
-    "version": "0.2.6-hotfix+alpha-26.3",
-    "jar_version": "0.2.6-hotfix",
+    "sha1": "bde225ad18d305d4a4d3e51a09c17b1de7be38e2",
+    "version": "0.2.5+alpha-26.3",
+    "jar_version": "0.2.5+alpha-26.3",
     "mod_id": "async",
     "depends": {
       "fabricloader": "*",
