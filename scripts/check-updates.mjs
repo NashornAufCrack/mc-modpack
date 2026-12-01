@@ -2,15 +2,20 @@
 // automatisch übernehmen (data/files.json + data/app-data.json), und festhalten, was keine neue Version hat.
 // Schreibt data/updates.json (für die Website) und UPDATES.md (Update-Datei).
 import fs from "node:fs";
+import crypto from "node:crypto";
 import { writeRss } from "./rss.mjs";
 const A = "https://api.modrinth.com/v2";
 const MC = JSON.parse(fs.readFileSync("config/project.json", "utf8")).minecraftVersion;
+const PACK_RULES = JSON.parse(fs.readFileSync("config/pack-rules.json", "utf8"));
 const UA = { "User-Agent": "NashornAufCrack/mc-modpack update-check (github.com/NashornAufCrack/mc-modpack)" };
 const files = JSON.parse(fs.readFileSync("data/files.json", "utf8"));
 const app = JSON.parse(fs.readFileSync("data/app-data.json", "utf8"));
 const mods = JSON.parse(fs.readFileSync("data/mods.json", "utf8"));
 const NAME = Object.fromEntries(mods.map(m => [m.slug, m.name]));
 const prev = fs.existsSync("data/updates.json") ? JSON.parse(fs.readFileSync("data/updates.json", "utf8")) : {};
+const QUARANTINE_PATH = "data/quarantine.json";
+const quarantine = fs.existsSync(QUARANTINE_PATH) ? JSON.parse(fs.readFileSync(QUARANTINE_PATH, "utf8")) : {};
+let quarantineDirty = false;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function reqJson(url, opts = {}) {
   let lastErr;
@@ -44,6 +49,26 @@ const PIN = new Set();
 const isPre = v => /alpha|beta|pre|rc|snapshot/i.test(String(v));
 const verfuegbar = [];
 
+const IGNORE = new Set(PACK_RULES.depIgnore); // für Fabric 26.3 bedeutungslos
+function computeCoreHash(modsList, filesObj) {
+  const locked = modsList.filter(m => (m.cat === "P" && m.rolle === "K") || m.pflicht).map(m => m.slug);
+  const core = new Set();
+  const st = locked.filter(s => filesObj[s]);
+  while (st.length) {
+    const y = st.pop();
+    if (core.has(y) || IGNORE.has(y) || !filesObj[y]) continue;
+    core.add(y);
+    const f = filesObj[y];
+    const t = f[8] || "m";
+    for (const d of (f[5] || [])) if (!core.has(d) && !IGNORE.has(d)) st.push(d);
+    if (t === "s") st.push("iris");
+    else if (t === "d") st.push("globalpacks");
+  }
+  const parts = [...core].sort().map(s => `${s}:${filesObj[s]?.[2] || ""}`);
+  return crypto.createHash("sha1").update(parts.join("\n"), "utf8").digest("hex");
+}
+const currentCoreHash = computeCoreHash(mods, files);
+
 const updates = [], stand = prev.stand || {};
 // Art der aktuell verwendeten Datei (release/beta/alpha), damit Beta-only-Projekte weiter automatisch laufen
 const curType = {}; const allMR = Object.keys(files).filter(s => isMR(s) && files[s][2]);
@@ -55,14 +80,19 @@ for (const [t, loaders] of Object.entries(LOADERS)) {
     const upd = await post(`${A}/version_files/update`, { hashes: part.map(s => files[s][2]), algorithm: "sha1", loaders, game_versions: [MC] });
     for (const s of part) {
       const v = upd[files[s][2]];
-      if (v && v.files?.length && v.version_number !== files[s][6] && (PIN.has(s) || (v.version_type !== "release" && (curType[s] || (isPre(files[s][6]) ? "beta" : "release")) === "release"))) {
+      const fPrim = v?.files?.length ? (v.files.find(x => x.primary) || v.files[0]) : null;
+      const candSha1 = fPrim?.hashes?.sha1 || "";
+      const qEntry = candSha1 ? quarantine[s]?.[candSha1] : null;
+      if (v && fPrim && v.version_number !== files[s][6] && (PIN.has(s) || (v.version_type !== "release" && (curType[s] || (isPre(files[s][6]) ? "beta" : "release")) === "release"))) {
         verfuegbar.push({ slug: s, name: NAME[s] || s, typ: t, aktuell: files[s][6], neu: v.version_number, art: v.version_type, grund: PIN.has(s) ? "festgelegte Version" : "nur als " + v.version_type, changelog: v.changelog ? v.changelog.trim() : null });
         if (!stand[s] || stand[s].version !== files[s][6]) stand[s] = { version: files[s][6], seit: stand[s]?.seit || null };
-      } else if (v && v.files?.length && v.version_number !== files[s][6]) {
-        const f = v.files.find(x => x.primary) || v.files[0];
+      } else if (v && fPrim && v.version_number !== files[s][6] && qEntry && (qEntry.intrinsic === true || qEntry.core_hash === currentCoreHash)) {
+        verfuegbar.push({ slug: s, name: NAME[s] || s, typ: t, aktuell: files[s][6], neu: v.version_number, art: v.version_type, grund: "Quarantäne: " + (qEntry.reason || "inkompatibel"), changelog: v.changelog ? v.changelog.trim() : null });
+        if (!stand[s] || stand[s].version !== files[s][6]) stand[s] = { version: files[s][6], seit: stand[s]?.seit || null };
+      } else if (v && fPrim && v.version_number !== files[s][6]) {
         const deps = v.dependencies.filter(d => d.dependency_type === "required" && d.project_id).map(d => d.project_id);
         updates.push({ slug: s, name: NAME[s] || files[s][7] || s, typ: t, von: files[s][6], auf: v.version_number, art: v.version_type, datum: v.date_published.slice(0, 10), deps, alt: files[s], altStand: stand[s], changelog: v.changelog ? v.changelog.trim() : null });
-        files[s] = [f.url, f.filename, f.hashes.sha1, f.hashes.sha512, f.size, files[s][5], v.version_number, files[s][7], t];
+        files[s] = [fPrim.url, fPrim.filename, fPrim.hashes.sha1, fPrim.hashes.sha512, fPrim.size, files[s][5], v.version_number, files[s][7], t];
         stand[s] = { version: v.version_number, seit: v.date_published.slice(0, 10) };
       } else if (!stand[s] || stand[s].version !== files[s][6]) stand[s] = { version: files[s][6], seit: stand[s]?.seit || null };
     }
@@ -70,7 +100,6 @@ for (const [t, loaders] of Object.entries(LOADERS)) {
 }
 // Abhängigkeiten neuer Versionen: Projekt-IDs → Slugs, fehlende Bibliotheken für 26.3 nachladen (auch deren Abhängigkeiten).
 // Gibt es eine neue Pflicht-Abhängigkeit für 26.3 nicht, wird das Update zurückgehalten, sonst startet das Pack nicht.
-const IGNORE = new Set(["qsl", "quilted-fabric-api", "connector", "modefite-item-definition-backport"]); // für Fabric 26.3 bedeutungslos
 const PT = { mod: "m", resourcepack: "r", shader: "s", datapack: "d" };
 const LD = { mod: ["fabric"], resourcepack: ["minecraft"], shader: ["iris", "optifine"], datapack: ["datapack"] };
 const idInfo = {}, neuLib = [];
@@ -110,6 +139,14 @@ for (let i = 0; i < noDate.length; i += 300) {
     for (const s of noDate.slice(i, i + 300)) { const v = r[files[s][2]]; if (v) stand[s].seit = v.date_published.slice(0, 10); } } catch {}
 }
 for (const s of Object.keys(stand)) if (!files[s]) delete stand[s];
+for (const u of updates) if (quarantine[u.slug]) { delete quarantine[u.slug]; quarantineDirty = true; }
+for (const s of Object.keys(quarantine)) {
+  if (!files[s] || !quarantine[s] || typeof quarantine[s] !== "object" || Object.keys(quarantine[s]).length === 0) {
+    delete quarantine[s];
+    quarantineDirty = true;
+  }
+}
+if (quarantineDirty) fs.writeFileSync(QUARANTINE_PATH, JSON.stringify(quarantine, null, 2) + "\n");
 
 // Nächste Minecraft-Version: wie viele empfohlene Inhalte sind schon bereit?
 let next = null;

@@ -26,7 +26,7 @@ Aufrufe (im Repo-Ordner):
   python3 scripts/mixin_scan.py guard            Nach dem Update-Check & JAR-Inspektion: Schutzprüfung
   python3 scripts/mixin_scan.py local <ordner>   Einen lokalen mods-Ordner prüfen (z. B. eine Modrinth-Instanz)
 """
-import datetime, html, io, json, os, struct, subprocess, sys, urllib.request, zipfile
+import datetime, hashlib, html, io, json, os, struct, subprocess, sys, urllib.request, zipfile
 from collections import defaultdict
 from pathlib import Path
 
@@ -57,33 +57,12 @@ COOPERATING_PAIRS = {
     tuple(sorted(("lithium", "slabbed"))),
 }
 
-IGNORE = {"qsl", "quilted-fabric-api", "connector", "modefite-item-definition-backport"}
+with open(REPO / "config" / "pack-rules.json", "r", encoding="utf-8") as _prf:
+    _PACK_RULES = json.load(_prf)
 
-_KNOWN_MOD_ID_ALIASES = {
-    "ferritecore": "ferrite-core",
-    "modernfix": "modernfix-mvus",
-    "c2me": "c2me-fabric",
-    "dynamic_fps": "dynamic-fps",
-    "shieldfixes": "complete-shield-fixes",
-    "stfu": "shuttfup",
-    "rpc": "resourcepackcached",
-    "packed_packs": "packed-packs",
-    "languagereload": "language-reload",
-    "betterrenderdistance": "better-render-distance",
-    "fastipping": "fast-ip-ping",
-    "xxlpackets": "xxl-packets",
-    "defaultoptions": "default-options",
-    "fullscreenfix": "borderless-fullscreen",
-    "cwb": "cubes-without-borders",
-    "nochatreports": "no-chat-reports",
-    "sodiumextrainformation": "sodium-extra-information",
-    "better_end_sky": "better-end-sky",
-    "subtle_effects": "subtle-effects",
-    "crash_assistant": "crash-assistant",
-    "hold_that_chunk_2": "hold-that-chunk-v2",
-    "smart_particles": "smart-particles",
-    "structure_layout_optimizer": "structure-layout-optimizer",
-}
+IGNORE = set(_PACK_RULES["depIgnore"])
+
+_KNOWN_MOD_ID_ALIASES = _PACK_RULES["knownModIdAliases"]
 
 
 # ---------------------------------------------------------------- Class-Datei lesen
@@ -419,6 +398,43 @@ def core_pack(app, files=None):
     return out
 
 
+def compute_core_hash(app, files=None):
+    """SHA1 über sortierte slug:sha1-Paare des aktuellen Core-Modpacks."""
+    if files is None:
+        files = app.get("files", {})
+    core = core_pack(app, files)
+    parts = [f"{s}:{files[s][2] if len(files[s]) > 2 else ''}" for s in sorted(core) if s in files]
+    return hashlib.sha1("\n".join(parts).encode("utf-8")).hexdigest()
+
+
+def record_quarantine_entries(quarantine, held, core_hash, today=None):
+    """Protokolliert zurückgehaltene SHA1-Kandidaten in quarantine[slug][sha1]."""
+    if quarantine is None or not held:
+        return quarantine
+    today = today or datetime.date.today().isoformat()
+    for h in held:
+        s = h["slug"]
+        sha1 = h.get("sha1") or ""
+        if not sha1:
+            continue
+        art = h.get("art") or ""
+        reason = h.get("grund") or ""
+        is_intrinsic = (
+            art in ("mc-version", "corrupt")
+            or "erfordert Minecraft" in reason
+            or "erfordert Fabric Loader" in reason
+            or "beschädigt" in reason
+        )
+        quarantine.setdefault(s, {})[sha1] = {
+            "version": h.get("neu"),
+            "reason": reason,
+            "date": today,
+            "intrinsic": is_intrinsic,
+            "core_hash": core_hash,
+        }
+    return quarantine
+
+
 def check_core_jar_compatibility(core_slugs, files, insp, mc_ver, loader_ver=None):
     """
     Prüft alle Mods im Core-Modpack gegeneinander (CORE vs. CORE) anhand von fabric.mod.json:
@@ -609,7 +625,7 @@ def sync_updates_artifacts(upd, mods):
     (REPO / "UPDATES.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8")
 
 
-def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, proj=None, fetch_missing=True):
+def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, proj=None, fetch_missing=True, quarantine=None):
     """
     Prüft geänderte/neue Mods in files gegenüber old_files:
       Step A: Minecraft-Kompatibilität (depends.minecraft inkl. JiJ) für alle aktualisierten/neuen Mods
@@ -642,6 +658,8 @@ def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, pr
     held = []
 
     def rollback(s, entry):
+        rejected_sha1 = files[s][2] if s in files and len(files[s]) > 2 else ""
+        entry["sha1"] = rejected_sha1
         if s in changed:
             files[s] = old_files[s]
             if s in old_index and old_index[s].get("sha1") == old_files[s][2]:
@@ -775,6 +793,8 @@ def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, pr
                 "grund": h["grund"],
             })
         app["files"] = app_files
+        if quarantine is not None:
+            record_quarantine_entries(quarantine, held, compute_core_hash(app, files))
 
     for s in list(idx):
         index[s] = idx[s]
@@ -831,8 +851,23 @@ def cmd_guard():
     insp = load("data/jar-inspection.json", {}) or {}
     upd = load("data/updates.json", {}) or {}
     proj = load("config/project.json", {}) or {}
+    quarantine = load("data/quarantine.json", {}) or {}
 
-    held, index, changed, added = guard_updates(files, old_files, app, old_app, index, insp=insp, upd=upd, proj=proj, fetch_missing=True)
+    held, index, changed, added = guard_updates(files, old_files, app, old_app, index, insp=insp, upd=upd, proj=proj, fetch_missing=True, quarantine=quarantine)
+
+    held_slugs = {h["slug"] for h in held}
+    quarantine_changed = bool(held)
+    for s in changed:
+        if s not in held_slugs and s in quarantine:
+            quarantine.pop(s, None)
+            quarantine_changed = True
+    for s in list(quarantine.keys()):
+        if s not in files or not isinstance(quarantine[s], dict) or not quarantine[s]:
+            quarantine.pop(s, None)
+            quarantine_changed = True
+
+    if quarantine_changed:
+        save("data/quarantine.json", quarantine, compact=False)
 
     if held:
         old_insp = git_show("data/jar-inspection.json") or {}

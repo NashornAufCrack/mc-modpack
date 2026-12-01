@@ -5,5 +5,9 @@ __pycache__/
 run/
 config/*
 !config/project.json
+!config/pack-rules.json
 options.txt
+/test/
+/neu/
+/_site/
 

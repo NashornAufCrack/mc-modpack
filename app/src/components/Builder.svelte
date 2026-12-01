@@ -2,6 +2,7 @@
   import { pack, PT_T, CATS, PRESETS, normQ } from "../lib/pack.svelte";
   import { tick } from "svelte";
   import { ui } from "../lib/ui.svelte";
+  import { importMrpackFile } from "../lib/import";
   import ModCard from "./ModCard.svelte";
   import Decision from "./Decision.svelte";
   import PackBar from "./PackBar.svelte";
@@ -95,6 +96,82 @@
     }
     return out;
   });
+
+  let cardLimit = $state(80);
+  $effect(() => {
+    void [ui.tab, ui.sub, ui.sub2, ui.filters];
+    cardLimit = 80;
+  });
+  const effectiveLimit = $derived(ui.q.trim() ? Infinity : cardLimit);
+  const paged = $derived.by(() => {
+    let left = effectiveLimit;
+    const out: { title: string; total: number; list: Mod[] }[] = [];
+    let total = 0;
+    let shown = 0;
+    for (const s of sections) {
+      total += s.list.length;
+      if (left <= 0) continue;
+      const list = left === Infinity ? s.list : s.list.slice(0, left);
+      if (list.length > 0) {
+        out.push({ title: s.title, total: s.list.length, list });
+        shown += list.length;
+        if (left !== Infinity) left -= list.length;
+      }
+    }
+    return { sections: out, total, shown, remaining: Math.max(0, total - shown) };
+  });
+
+  let sentinel: HTMLElement | null = $state(null);
+  $effect(() => {
+    const el = sentinel;
+    if (!el || paged.remaining <= 0) return;
+    if (typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some(e => e.isIntersecting)) {
+          cardLimit += 80;
+        }
+      },
+      { rootMargin: "600px" }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  });
+
+  let dragOver = $state(false);
+  let dragDepth = 0;
+  function onDragEnter(e: DragEvent) {
+    if (!e.dataTransfer?.types?.includes("Files")) return;
+    e.preventDefault();
+    dragDepth++;
+    dragOver = true;
+  }
+  function onDragOver(e: DragEvent) {
+    if (!e.dataTransfer?.types?.includes("Files")) return;
+    e.preventDefault();
+  }
+  function onDragLeave() {
+    if (dragDepth > 0) dragDepth--;
+    if (dragDepth === 0) dragOver = false;
+  }
+  async function onDrop(e: DragEvent) {
+    e.preventDefault();
+    dragDepth = 0;
+    dragOver = false;
+    const f = e.dataTransfer?.files?.[0];
+    if (!f) return;
+    if (!/\.(mrpack|zip)$/i.test(f.name)) {
+      ui.say("Bitte eine .mrpack- oder .zip-Datei hineinziehen.", false, 5000);
+      return;
+    }
+    try {
+      const report = await importMrpackFile(f);
+      pack.applyImportedMrpack(report);
+      ui.say(`„${report.packName}“ importiert (${report.matchedSelectableSlugs.length} erkannt, ${report.updated.length} aktualisiert)`, true, 6000);
+    } catch (err: any) {
+      ui.say(`Import fehlgeschlagen: ${err?.message || err}`, false, 7000);
+    }
+  }
 
   // Zähler je Tab einmal pro Auswahländerung berechnen
   const counts = $derived.by(() => {
@@ -196,7 +273,10 @@
 </section>
 
 <div class="layout">
-  <div class="main">
+  <div class="main" class:dragover={dragOver} ondragenter={onDragEnter} ondragover={onDragOver} ondragleave={onDragLeave} ondrop={onDrop}>
+    {#if dragOver}
+      <div class="drop-overlay" aria-hidden="true">📥 .mrpack hier ablegen zum Importieren / Updaten</div>
+    {/if}
     <div class="tabs" role="tablist" aria-label="Art" bind:this={tabsEl}>
       {#each Object.entries(PT_T) as [k, l] (k)}
         {@const [s, n] = counts[k]}
@@ -245,10 +325,16 @@
       <div class="dgrid">{#each groups as g (g.id)}<Decision {g} {itemSet} />{/each}</div>
     {/if}
 
-    {#each sections as s (s.title)}
-      <h2 class="sec">{s.title} <span class="muted">{s.list.length}</span></h2>
+    {#each paged.sections as s (s.title)}
+      <h2 class="sec">{s.title} <span class="muted">{s.total}</span></h2>
       <div class="grid">{#each s.list as m (m.slug)}<ModCard {m} />{/each}</div>
     {/each}
+
+    {#if paged.remaining > 0}
+      <div class="more-sentinel" bind:this={sentinel}>
+        <button class="btn" onclick={() => (cardLimit += 80)}>Weitere Einträge anzeigen (noch {paged.remaining})</button>
+      </div>
+    {/if}
 
     {#if !items.length}<p class="empty muted">Nichts gefunden. Nimm einen Filter heraus oder ändere die Suche.</p>{/if}
   </div>
@@ -299,4 +385,8 @@
   @media (max-width: 640px) { .presets { grid-template-columns: minmax(0, 1fr); } .dgrid { grid-template-columns: minmax(0, 1fr); } .grid { grid-template-columns: minmax(0, 1fr); } }
   .sugchip { border-color: var(--preset); }
   .sub2 { padding-left: .6rem; border-left: 2px solid var(--accent); } .chip.sm { font-size: .8rem; padding: .25rem .6rem; }
+  .main { position: relative; }
+  .main.dragover { outline: 2px dashed var(--accent); outline-offset: 4px; border-radius: var(--radius); }
+  .drop-overlay { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(4px); font-size: 1.2rem; font-weight: 700; color: var(--fg); border: 3px dashed var(--accent); pointer-events: none; }
+  .more-sentinel { display: flex; justify-content: center; padding: 1.5rem 0 .5rem; }
 </style>

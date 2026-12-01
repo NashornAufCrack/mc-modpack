@@ -407,6 +407,64 @@ async function download(p, buttonText) {
       await ctx.close();
     }
 
+    // ---------- 4d. .mrpack Import & Update-Diff + Xray Ultimate Warnung ----------
+    {
+      const { ctx, p } = await newPage(browser, { viewport: { width: 1440, height: 1000 } });
+      await ready(p);
+      await p.locator('.preset', { hasText: 'Vanilla Visual' }).click(); await p.waitForTimeout(300);
+      const exported = await download(p, 'Modpack-Datei (.mrpack)');
+      const zExp = await JSZip.loadAsync(exported.buf);
+      const idxExp = JSON.parse(await zExp.file('modrinth.index.json').async('string'));
+      const mrFile = idxExp.files.find(f => (f.downloads || []).some(u => /cdn\.modrinth\.com\/data\//.test(u)) && (() => { const s = Object.keys(DATA.files).find(k => DATA.files[k][2] === f.hashes.sha1); return s && BY[s] && !((BY[s].cat === 'P' && BY[s].rolle === 'K') || BY[s].pflicht); })());
+      if (mrFile) {
+        mrFile.hashes.sha1 = '0'.repeat(40);
+        mrFile.hashes.sha512 = '0'.repeat(128);
+      }
+      idxExp.name = 'Mein Import-Testpack';
+      idxExp.files.push({
+        path: 'mods/custom-extra-1.0.jar',
+        hashes: { sha1: '1'.repeat(40), sha512: '1'.repeat(128) },
+        env: { client: 'required', server: 'optional' },
+        downloads: ['https://example.com/custom-extra-1.0.jar'],
+        fileSize: 12345
+      });
+      zExp.file('modrinth.index.json', JSON.stringify(idxExp, null, 2));
+      const importPath = path.join(OUT, 'reimport-updated.mrpack');
+      fs.writeFileSync(importPath, await zExp.generateAsync({ type: 'nodebuffer' }));
+
+      await p.locator('input[aria-label=".mrpack-Datei importieren"]').setInputFiles(importPath);
+      await p.waitForSelector('.import-report', { timeout: 10000 });
+      const impTxt = await p.locator('.import-report').innerText();
+      R.info.importReport = impTxt.slice(0, 300);
+      if (!impTxt.includes('Mein Import-Testpack')) fail('.mrpack Import-Name fehlt', impTxt);
+      if (mrFile && !impTxt.includes('aktualisiert')) fail('.mrpack Update-Diff fehlt', impTxt);
+      if (!impTxt.includes('Unbekannte eigene Dateien beim Export behalten (1)')) fail('.mrpack Extra-Dateien-Checkbox fehlt', impTxt);
+
+      const reexp = await download(p, 'Modpack-Datei (.mrpack)');
+      const zRe = await JSZip.loadAsync(reexp.buf);
+      const idxRe = JSON.parse(await zRe.file('modrinth.index.json').async('string'));
+      if (!idxRe.files.some(f => f.path === 'mods/custom-extra-1.0.jar')) fail('.mrpack Re-Export behält eigene Extra-Datei nicht');
+
+      if (BY['xray-ultimate'] && DATA.files['xray-ultimate']) {
+        await p.getByRole('tab', { name: /^Resource Packs/ }).click(); await p.waitForTimeout(250);
+        await p.fill('input[type=search]', BY['xray-ultimate'].name); await p.waitForTimeout(200);
+        const xc = cardOf(p, BY['xray-ultimate'].name);
+        if (!(await xc.locator('.badge.warn', { hasText: 'Server-Hinweis' }).count())) fail('Xray Ultimate ohne Server-Hinweis-Badge');
+        await xc.locator('.hit').click(); await p.waitForTimeout(250);
+        const toastTxt = await p.locator('.toast').textContent().catch(() => '');
+        if (!toastTxt || !toastTxt.includes('Xray Ultimate')) fail('Xray Ultimate Toast-Warnung fehlt', toastTxt);
+        if (!(await p.locator('.warnbox.note-warn').count())) fail('Xray Ultimate PackBar-Warnbox fehlt');
+        await axe(p, 'Xray Warnung');
+        if (R.axe['Xray Warnung']?.length) fail('Xray Warnung axe-Fehler', R.axe['Xray Warnung']);
+        const xm = await download(p, 'Modpack-Datei (.mrpack)');
+        const xz = await JSZip.loadAsync(xm.buf);
+        const xlies = await xz.file('overrides/LIES-MICH.txt').async('string');
+        if (!/WICHTIGE HINWEISE/.test(xlies) || !/Xray Ultimate/.test(xlies)) fail('LIES-MICH.txt ohne Xray-Warnhinweis');
+      }
+      if (p._errs.length) fail('Fehler im Import/Warnung-Ablauf', p._errs);
+      await ctx.close();
+    }
+
     // ---------- 5. Handy ----------
     {
       const { ctx, p } = await newPage(browser, { ...devices['iPhone 13'] });

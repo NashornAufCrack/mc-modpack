@@ -1,5 +1,28 @@
 {
   "rejected": [],
   "postponed": {},
-  "notes": {}
+  "notes": {},
+  "seen_counts": {
+    "sound-physics-remastered": 1,
+    "inventory-profiles-next": 1,
+    "mielons-the-sift": 1,
+    "client-maps": 1,
+    "moogs-glow-up": 1,
+    "enhanced-skyrecipes": 1,
+    "canyons_and_cliffs_and_biomes": 1,
+    "packs": 1,
+    "tool-trims": 1,
+    "fullbright-sp": 1,
+    "bare-bones-pbr-x-fresh-animations": 1,
+    "faithful-64x-fusion-glowing-ores-addon": 1,
+    "clearer-lava-water": 1,
+    "bushy-leaves-plus": 1,
+    "lethal-shaders": 1,
+    "pixelcraft-shaders": 1,
+    "sildurs-enhanced-default-shaders": 1,
+    "taa": 1,
+    "explorify": 1,
+    "true-ending": 1,
+    "stellarity": 1
+  }
 }

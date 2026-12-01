@@ -1367,6 +1367,14 @@
     "sound"
    ],
    "text": "Beide verfeinern Inventar-, Block- und Umgebungsgeräusche; kombinierbar, bei einzelnen UI- und Schritt-Sounds gewinnt das obere Pack bzw. die Mod-Einstellung."
+  },
+  {
+   "art": "T",
+   "mods": [
+    "sodium",
+    "xray-ultimate"
+   ],
+   "text": "Damit Xray Ultimate eingeschlossene Erze zeigt, in den Grafikeinstellungen unter Leistung „Blockseiten-Ausblendung“ (Use Block Face Culling) ausschalten."
   }
  ],
  "gruppen": [
@@ -1533,7 +1541,8 @@
     "unique-dark",
     "cozyui-plus",
     "mindful-darkness",
-    "dark-smooth-gui"
+    "dark-smooth-gui",
+    "shrimps-immersive-interfaces"
    ],
    "text": "Alle färben bzw. ersetzen die Menü-Texturen; zusammen überdecken sie sich."
   },
@@ -1840,10 +1849,11 @@
   {
    "titel": "Kontinente & Großterrain",
    "id": "continents",
-   "text": "Tectonic formt seit Version 3 selbst Kontinente und Ozeane; zusammen doppelt.",
+   "text": "Alle drei formen das große Oberwelt-Gelände (Kontinente, Berge, Höhenlinien) neu; wähle eins davon.",
    "mods": [
     "tectonic",
-    "continents"
+    "continents",
+    "lithosphere"
    ]
   },
   {

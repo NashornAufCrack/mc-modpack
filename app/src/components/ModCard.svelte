@@ -10,7 +10,7 @@
   const bl = $derived(pack.BLOCKED.get(m.slug));
   const imgs = $derived(pack.img(m.slug).slice(0, 3));
   const ico = $derived(imgs.length ? "" : pack.icon(m.slug));
-  const fromPreset = $derived(!!pack.preset && pack.preset.base.includes(m.slug));
+  const fromPreset = $derived(pack.presetSet.has(m.slug));
   const vids = $derived(pack.videos(m.slug).length);
   const snd = $derived(pack.proben(m.slug));
   let audio: HTMLAudioElement | null = null; let playing = $state(false);
@@ -42,6 +42,7 @@
       {#if m.cf}<span class="badge plain" title={pack.data.files[m.slug] ? "Datei liegt gespiegelt im Projekt und wird automatisch mitgeladen" : "Wird beim Export als Link zum manuellen Download genannt"}>CurseForge</span>{/if}
       {#if m.cf && !pack.data.files[m.slug]}<span class="badge warn">nur manuell</span>{/if}
       {#if m.ampel === "R"}<span class="badge bad">Server nötig</span>{/if}
+      {#if m.warnung}<span class="badge warn" title={m.warnung}>⚠️ Server-Hinweis</span>{/if}
       {#if pack.cost(m.slug) >= 5}<span class="badge warn">kostet FPS</span>{/if}
     </div>
   </div>

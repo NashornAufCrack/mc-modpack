@@ -265,7 +265,9 @@ def main():
             all_mods = json.load(f)
 
         LOCKED = {m["slug"] for m in all_mods if (m.get("cat") == "P" and m.get("rolle") == "K") or m.get("pflicht")}
-        PERF_SET = ["dynamic-fps", "entityculling", "moreculling", "immediatelyfast", "modernfix-mvus", "badoptimizations", "lithium", "ferrite-core", "c2me-fabric", "scalablelux", "sodium-extra", "reeses-sodium-options", "sodium"]
+        with open(BASE_DIR / "config" / "pack-rules.json", "r", encoding="utf-8") as f:
+            _pack_rules = json.load(f)
+        PERF_SET = list(_pack_rules["perfSet"]) + ["sodium"]
 
         if args.preset == "perf":
             selected_mods = list(LOCKED | set(PERF_SET))

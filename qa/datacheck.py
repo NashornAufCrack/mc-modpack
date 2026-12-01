@@ -13,7 +13,9 @@ A = json.load(open('data/app-data.json', encoding='utf-8')); F = A['files']; M =
 Me = json.load(open('data/media.json', encoding='utf-8')) if os.path.exists('data/media.json') else {}
 S = json.load(open('data/sounds.json', encoding='utf-8')) if os.path.exists('data/sounds.json') else {}
 x = A.get('x', {}); rpbad = set(x.get('rpbad', [])); basis = set((x.get('basisfehlt') or {}).keys())
-IGNORE = {'qsl', 'quilted-fabric-api', 'connector', 'modefite-item-definition-backport'}
+with open('config/pack-rules.json', encoding='utf-8') as f_rules:
+    _PACK_RULES = json.load(f_rules)
+IGNORE = set(_PACK_RULES['depIgnore'])
 ALLOWED = {'cdn.modrinth.com', 'github.com', 'raw.githubusercontent.com', 'gitlab.com'}
 ALLOWED_MR_GROUPS = {'playeranim', 'guitex', 'bettergrass', 'grasslook'}
 err, note = collections.defaultdict(list), collections.defaultdict(list)
@@ -65,31 +67,7 @@ for b in D['beziehungen']:
         err['Konflikt mit festem Leistungspaket (Eintrag entfernen)'].append(' + '.join(b['mods']))
 
 # 2c JAR-Inspektion: Breaks gegen das feste Leistungspaket und Minecraft Kompatibilität
-_KNOWN_MOD_ID_ALIASES = {
-    'ferritecore': 'ferrite-core',
-    'modernfix': 'modernfix-mvus',
-    'c2me': 'c2me-fabric',
-    'dynamic_fps': 'dynamic-fps',
-    'shieldfixes': 'complete-shield-fixes',
-    'stfu': 'shuttfup',
-    'rpc': 'resourcepackcached',
-    'packed_packs': 'packed-packs',
-    'languagereload': 'language-reload',
-    'betterrenderdistance': 'better-render-distance',
-    'fastipping': 'fast-ip-ping',
-    'xxlpackets': 'xxl-packets',
-    'defaultoptions': 'default-options',
-    'fullscreenfix': 'borderless-fullscreen',
-    'cwb': 'cubes-without-borders',
-    'nochatreports': 'no-chat-reports',
-    'sodiumextrainformation': 'sodium-extra-information',
-    'better_end_sky': 'better-end-sky',
-    'subtle_effects': 'subtle-effects',
-    'crash_assistant': 'crash-assistant',
-    'hold_that_chunk_2': 'hold-that-chunk-v2',
-    'smart_particles': 'smart-particles',
-    'structure_layout_optimizer': 'structure-layout-optimizer',
-}
+_KNOWN_MOD_ID_ALIASES = _PACK_RULES['knownModIdAliases']
 if os.path.exists('data/jar-inspection.json'):
     with open('data/jar-inspection.json', encoding='utf-8') as f_insp:
         INSP = json.load(f_insp)

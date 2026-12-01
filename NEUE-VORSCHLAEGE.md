@@ -10,9 +10,9 @@ Stand: **2026-12-01** · Geprüfte kompatible Vorschläge: **21**
 ### [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) (`sound-physics-remastered`)
 <img src="https://cdn.modrinth.com/data/qyVF9oeo/798fbfae58ec95ad51f3e1d522b43227306c326c.png" alt="Sound Physics Remastered" width="48" height="48" />
 
-- **Typ & Einordnung:** Mod → `V` / _Sound_ · **Version (26.3):** `–`
-- **Beliebtheit:** 159,101,580 Downloads · 9,894 Follower · **Quellen:** modrinth:follows, modrinth:downloads, curseforge
-- **Core-Modpack-Check:** ⚠️ Ungeprüft (CurseForge) · **Gruppen-Überschneidung:** keine
+- **Typ & Einordnung:** Mod → `V` / _Sound_ · **Version (26.3):** `fabric-1.5.4+26.3`
+- **Beliebtheit:** 58,203,032 Downloads · 9,894 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Core-Modpack-Check:** ✅ Core-kompatibel (JAR geprüft) · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.
 - **Aktion:**
   - Übernehmen: `python scripts/add_candidate.py sound-physics-remastered`
@@ -41,39 +41,6 @@ Stand: **2026-12-01** · Geprüfte kompatible Vorschläge: **21**
   - Übernehmen: `python scripts/add_candidate.py mielons-the-sift`
   - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"mielons-the-sift"`).
 
-### [Bookshelf](https://www.curseforge.com/minecraft/mc-mods/bookshelf) (`bookshelf`)
-<img src="https://media.forgecdn.net/avatars/981/432/638488256947873195.png" alt="Bookshelf" width="48" height="48" />
-
-- **Typ & Einordnung:** Mod → `V` / _Welt & Licht_ · **Version (26.3):** `–`
-- **Beliebtheit:** 431,879,881 Downloads · 0 Follower · **Quellen:** curseforge
-- **Core-Modpack-Check:** ⚠️ Ungeprüft (CurseForge) · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** An open source library for other mods!
-- **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py bookshelf`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"bookshelf"`).
-
-### [[ETF] Entity Texture Features - [Fabric & Forge]](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric) (`entity-texture-features-fabric`)
-<img src="https://media.forgecdn.net/avatars/983/279/638491557830728907.png" alt="[ETF] Entity Texture Features - [Fabric & Forge]" width="48" height="48" />
-
-- **Typ & Einordnung:** Mod → `V` / _Animation & Modelle_ · **Version (26.3):** `–`
-- **Beliebtheit:** 168,090,649 Downloads · 0 Follower · **Quellen:** curseforge
-- **Core-Modpack-Check:** ⚠️ Ungeprüft (CurseForge) · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** Custom, Emissive and Varied mobs like Optifine and so much more.. +Player skin features!)
-- **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py entity-texture-features-fabric`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"entity-texture-features-fabric"`).
-
-### [Cupboard](https://www.curseforge.com/minecraft/mc-mods/cupboard) (`cupboard`)
-<img src="https://media.forgecdn.net/avatars/852/567/638255508280634753.png" alt="Cupboard" width="48" height="48" />
-
-- **Typ & Einordnung:** Mod → `V` / _Welt & Licht_ · **Version (26.3):** `–`
-- **Beliebtheit:** 221,106,947 Downloads · 0 Follower · **Quellen:** curseforge
-- **Core-Modpack-Check:** ⚠️ Ungeprüft (CurseForge) · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** Cupboard provides code, frameworks, and utilities for minecraft mods
-- **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py cupboard`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"cupboard"`).
-
 ### [Client Maps](https://modrinth.com/mod/client-maps) (`client-maps`)
 <img src="https://cdn.modrinth.com/data/K7BL4mb2/9761dc774ba2b5c0fc74e9327497779bf1931f24.png" alt="Client Maps" width="48" height="48" />
 
@@ -99,18 +66,42 @@ Useful with Map In Slot, Minihud, Tweakeroo and other in inventory map display m
   - Übernehmen: `python scripts/add_candidate.py moogs-glow-up`
   - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"moogs-glow-up"`).
 
-## Resource Packs (6)
+### [Enhanced SkyRecipes](https://modrinth.com/mod/enhanced-skyrecipes) (`enhanced-skyrecipes`)
+<img src="https://cdn.modrinth.com/data/Q7VEfkvq/11a086b3b455db9804636f3cba26e08174b16d44.webp" alt="Enhanced SkyRecipes" width="48" height="48" />
 
-### [Immersive Interfaces](https://modrinth.com/resourcepack/shrimps-immersive-interfaces) (`shrimps-immersive-interfaces`)
-<img src="https://cdn.modrinth.com/data/3sV1gvyJ/94e543bad6d9a3745deb5354703d2babe066badd.png" alt="Immersive Interfaces" width="48" height="48" />
-
-- **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `0.8.3`
-- **Beliebtheit:** 1,707,418 Downloads · 2,976 Follower · **Quellen:** modrinth:follows
-- **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** Shrimp's Immersive Interfaces is a complete graphical revamp of Minecraft's GUI,  brings variety and charm to the previously grey boxes.
+- **Typ & Einordnung:** Mod → `G` / _Neue Inhalte_ · **Version (26.3):** `v0.6.0-mc26.3`
+- **Beliebtheit:** 682,506 Downloads · 6 Follower · **Quellen:** social
+- **Core-Modpack-Check:** ✅ Core-kompatibel (JAR geprüft) · **Gruppen-Überschneidung:** keine
+- **Kurzbeschreibung:** Browse 8,000+ Hypixel SkyBlock items with crafting recipes, forge recipes, mob drops, NPC shops, essence upgrades, reforges, garden mutations and more. Smart search, autocomplete, and stat filters included.
+- **Social/Video-Showcase:** [Search filters](https://www.youtube.com/watch?v=NPFx3DG10A0)
 - **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py shrimps-immersive-interfaces`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"shrimps-immersive-interfaces"`).
+  - Übernehmen: `python scripts/add_candidate.py enhanced-skyrecipes`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"enhanced-skyrecipes"`).
+
+### [Canyons_and_Cliffs_and_Biomes](https://modrinth.com/mod/canyons_and_cliffs_and_biomes) (`canyons_and_cliffs_and_biomes`)
+<img src="https://cdn.modrinth.com/data/yMddyJ3X/a7d296b383f4a96dd7ceacb87fd6455c68a72f82_96.webp" alt="Canyons_and_Cliffs_and_Biomes" width="48" height="48" />
+
+- **Typ & Einordnung:** Mod → `G` / _Neue Inhalte_ · **Version (26.3):** `1.5.0.14978.0`
+- **Beliebtheit:** 4,044 Downloads · 7 Follower · **Quellen:** social
+- **Core-Modpack-Check:** ✅ Core-kompatibel (JAR geprüft) · **Gruppen-Überschneidung:** keine
+- **Kurzbeschreibung:** The generation probability of canyons has been adjusted, and their size has been increased, while height limits have been optimized. The maximum height limit is now 1664, and the minimum height limit is -256. The resulting terrain generation will be improv
+- **Social/Video-Showcase:** [Result](https://www.youtube.com/watch?v=tOAXyCXY7ig)
+- **Aktion:**
+  - Übernehmen: `python scripts/add_candidate.py canyons_and_cliffs_and_biomes`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"canyons_and_cliffs_and_biomes"`).
+
+### [Packs](https://modrinth.com/mod/packs) (`packs`)
+<img src="https://cdn.modrinth.com/data/luIt8aWe/cfd6144ed17b8e3e2090008d55d1ad920455c44e.png" alt="Packs" width="48" height="48" />
+
+- **Typ & Einordnung:** Mod → `B` / _Anzeigen & Menüs_ · **Version (26.3):** `1.0.0+fabric-26.3`
+- **Beliebtheit:** 255 Downloads · 9 Follower · **Quellen:** modrinth:newest
+- **Core-Modpack-Check:** ✅ Core-kompatibel (JAR geprüft) · **Gruppen-Überschneidung:** keine
+- **Kurzbeschreibung:** Discover and apply thousands of texture packs across any Minecraft version, right in game.
+- **Aktion:**
+  - Übernehmen: `python scripts/add_candidate.py packs`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"packs"`).
+
+## Resource Packs (6)
 
 ### [Tool Trims](https://modrinth.com/resourcepack/tool-trims) (`tool-trims`)
 <img src="https://cdn.modrinth.com/data/uXeEiQk1/e0fd40280e8769c83dce9847ed8523e382a2e4e9_96.webp" alt="Tool Trims" width="48" height="48" />
@@ -122,28 +113,6 @@ Useful with Map In Slot, Minihud, Tweakeroo and other in inventory map display m
 - **Aktion:**
   - Übernehmen: `python scripts/add_candidate.py tool-trims`
   - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"tool-trims"`).
-
-### [Fresh Waystones Texture](https://www.curseforge.com/minecraft/texture-packs/fresh-waystones-texture) (`fresh-waystones-texture`)
-<img src="https://media.forgecdn.net/avatars/816/952/638194382358087643.png" alt="Fresh Waystones Texture" width="48" height="48" />
-
-- **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `–`
-- **Beliebtheit:** 30,311,468 Downloads · 0 Follower · **Quellen:** curseforge
-- **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** Resource pack that improve textures from the waystones mod.
-- **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py fresh-waystones-texture`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"fresh-waystones-texture"`).
-
-### [Xray Ultimate](https://www.curseforge.com/minecraft/texture-packs/xray-ultimate-1-11-compatible) (`xray-ultimate-1-11-compatible`)
-<img src="https://media.forgecdn.net/avatars/824/59/638208888555552105.png" alt="Xray Ultimate" width="48" height="48" />
-
-- **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `–`
-- **Beliebtheit:** 82,743,625 Downloads · 0 Follower · **Quellen:** curseforge · ⚠️ _CurseForge: nur manueller Download (verteilen=false)_
-- **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** Xray For java
-- **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py xray-ultimate-1-11-compatible`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"xray-ultimate-1-11-compatible"`).
 
 ### [Fullbright SP](https://modrinth.com/resourcepack/fullbright-sp) (`fullbright-sp`)
 <img src="https://cdn.modrinth.com/data/RgVos2bo/625bf2722e27eb6b50a8eff3eb03c3842437241d_96.webp" alt="Fullbright SP" width="48" height="48" />
@@ -157,16 +126,51 @@ Useful with Map In Slot, Minihud, Tweakeroo and other in inventory map display m
   - Übernehmen: `python scripts/add_candidate.py fullbright-sp`
   - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"fullbright-sp"`).
 
-### [Excalibur](https://www.curseforge.com/minecraft/texture-packs/excalibur) (`excalibur`)
-<img src="https://media.forgecdn.net/avatars/473/850/637766076580792794.png" alt="Excalibur" width="48" height="48" />
+### [Bare Bones PBR x Fresh Animations](https://modrinth.com/resourcepack/bare-bones-pbr-x-fresh-animations) (`bare-bones-pbr-x-fresh-animations`)
+<img src="https://cdn.modrinth.com/data/8K3B1T4J/befc1dd4c62b08c347aeee40b60d183a231a2432_96.webp" alt="Bare Bones PBR x Fresh Animations" width="48" height="48" />
 
-- **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `–`
-- **Beliebtheit:** 17,863,586 Downloads · 0 Follower · **Quellen:** curseforge
-- **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** 16x Medieval Adventure
+- **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `1.2.1`
+- **Beliebtheit:** 24,206 Downloads · 22 Follower · **Quellen:** social
+- **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** `creeper` (Creeper-Aussehen)
+- **Kurzbeschreibung:** This pack adds specular texture to Fresh Animations | Reflective and emissive like the trailers !
+- **Social/Video-Showcase:** [Fresh Animations Texture Pack](https://www.youtube.com/watch?v=32YTDalzJvY)
 - **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py excalibur`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"excalibur"`).
+  - Übernehmen: `python scripts/add_candidate.py bare-bones-pbr-x-fresh-animations`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"bare-bones-pbr-x-fresh-animations"`).
+
+### [Faithful Fusion Glowing Ores 64x Addon](https://modrinth.com/resourcepack/faithful-64x-fusion-glowing-ores-addon) (`faithful-64x-fusion-glowing-ores-addon`)
+<img src="https://cdn.modrinth.com/data/ph2BmwYS/58244d682337aef22242af72ff8d5c4cf87a8f2d_96.webp" alt="Faithful Fusion Glowing Ores 64x Addon" width="48" height="48" />
+
+- **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `1.0.0-mc1.21.9-1.26.3`
+- **Beliebtheit:** 7,023 Downloads · 5 Follower · **Quellen:** social
+- **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** `faithful` (Komplett-Texturen)
+- **Kurzbeschreibung:** Addon for Faithful 64x texture pack. Make Ores Glow for non-Optifine users.
+- **Social/Video-Showcase:** [Faithful 64x Texture Pack](https://www.youtube.com/watch?v=32YTDalzJvY)
+- **Aktion:**
+  - Übernehmen: `python scripts/add_candidate.py faithful-64x-fusion-glowing-ores-addon`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"faithful-64x-fusion-glowing-ores-addon"`).
+
+### [Clear Water and Lava](https://modrinth.com/resourcepack/clearer-lava-water) (`clearer-lava-water`)
+<img src="https://cdn.modrinth.com/data/TvcJANtv/05e0a7e66cbbada90b4fe0837c5d298c4d476cfe.png" alt="Clear Water and Lava" width="48" height="48" />
+
+- **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `1.0.0`
+- **Beliebtheit:** 262 Downloads · 0 Follower · **Quellen:** modrinth:newest
+- **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
+- **Kurzbeschreibung:** Removes water and lava fog: see clearly underwater and in lava. Land fog stays vanilla.
+- **Aktion:**
+  - Übernehmen: `python scripts/add_candidate.py clearer-lava-water`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"clearer-lava-water"`).
+
+### [Bushy Leaves+](https://modrinth.com/resourcepack/bushy-leaves-plus) (`bushy-leaves-plus`)
+<img src="https://cdn.modrinth.com/data/AdeaSFz6/6b281cec31199900918e636a559231d7a1caa223_96.webp" alt="Bushy Leaves+" width="48" height="48" />
+
+- **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `26.3`
+- **Beliebtheit:** 170 Downloads · 2 Follower · **Quellen:** modrinth:newest
+- **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** `leaves` (Blätter)
+- **Kurzbeschreibung:** Bushier, fuller and more natural-looking vanilla leaves. Four random leaf shapes, random rotation, shader friendly. Made by BlockCraftStudio.
+- **Aktion:**
+  - Übernehmen: `python scripts/add_candidate.py bushy-leaves-plus`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"bushy-leaves-plus"`).
 
 ## Shader (4)
 
@@ -181,17 +185,6 @@ Useful with Map In Slot, Minihud, Tweakeroo and other in inventory map display m
   - Übernehmen: `python scripts/add_candidate.py lethal-shaders`
   - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"lethal-shaders"`).
 
-### [MakeUp - Ultra Fast | Shaders](https://www.curseforge.com/minecraft/shaders/makeup-ultra-fast-shader) (`makeup-ultra-fast-shader`)
-<img src="https://media.forgecdn.net/avatars/1044/516/638572074817465930.webp" alt="MakeUp - Ultra Fast | Shaders" width="48" height="48" />
-
-- **Typ & Einordnung:** Shader → `V` / _Shader_ · **Version (26.3):** `–`
-- **Beliebtheit:** 56,347,002 Downloads · 1 Follower · **Quellen:** curseforge
-- **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** High performance shaders. Gameplay oriented. Lightweight.
-- **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py makeup-ultra-fast-shader`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"makeup-ultra-fast-shader"`).
-
 ### [PixelCraft Shaders](https://modrinth.com/shader/pixelcraft-shaders) (`pixelcraft-shaders`)
 <img src="https://cdn.modrinth.com/data/3cdrsl5X/5f0b2ecf93df1b5001c9b9d0ddb95f01a57596f2_96.webp" alt="PixelCraft Shaders" width="48" height="48" />
 
@@ -203,16 +196,27 @@ Useful with Map In Slot, Minihud, Tweakeroo and other in inventory map display m
   - Übernehmen: `python scripts/add_candidate.py pixelcraft-shaders`
   - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"pixelcraft-shaders"`).
 
-### [Sildur's Basic Shaders](https://modrinth.com/shader/sildurs-basic-shaders) (`sildurs-basic-shaders`)
-<img src="https://cdn.modrinth.com/data/N1BIOvQX/14965ad86ac2b36d3dd92456790e6ff89c775f79_96.webp" alt="Sildur's Basic Shaders" width="48" height="48" />
+### [Sildur's Enhanced Default Shaders](https://modrinth.com/shader/sildurs-enhanced-default-shaders) (`sildurs-enhanced-default-shaders`)
+<img src="https://cdn.modrinth.com/data/2jvH1Rcl/cfc0e40e25b06f6632274bda27df55746bd2e9a9_96.webp" alt="Sildur's Enhanced Default Shaders" width="48" height="48" />
 
-- **Typ & Einordnung:** Shader → `V` / _Shader_ · **Version (26.3):** `–`
-- **Beliebtheit:** 3,074,360 Downloads · 49 Follower · **Quellen:** modrinth:downloads, curseforge
+- **Typ & Einordnung:** Shader → `V` / _Shader_ · **Version (26.3):** `1.20`
+- **Beliebtheit:** 303,072 Downloads · 95 Follower · **Quellen:** modrinth:follows, modrinth:downloads
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** Return of an old time favorite! Lightweight and Fast! Reworked and ported from enhanced default.
+- **Kurzbeschreibung:** Improves the look of vanilla MC with shadows, reflections and more. Runs on any Potato!
 - **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py sildurs-basic-shaders`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"sildurs-basic-shaders"`).
+  - Übernehmen: `python scripts/add_candidate.py sildurs-enhanced-default-shaders`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"sildurs-enhanced-default-shaders"`).
+
+### [TAA Project](https://modrinth.com/shader/taa) (`taa`)
+<img src="https://cdn.modrinth.com/data/aE6ouBYi/d167d098d41bb1ba453ac279afc1b11dee9fd544_96.webp" alt="TAA Project" width="48" height="48" />
+
+- **Typ & Einordnung:** Shader → `V` / _Shader_ · **Version (26.3):** `1.6`
+- **Beliebtheit:** 154,378 Downloads · 132 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
+- **Kurzbeschreibung:** Lightweight Temporal Anti-Aliasing shaderpack.
+- **Aktion:**
+  - Übernehmen: `python scripts/add_candidate.py taa`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"taa"`).
 
 ## Datapacks (3)
 
@@ -238,13 +242,13 @@ Useful with Map In Slot, Minihud, Tweakeroo and other in inventory map display m
   - Übernehmen: `python scripts/add_candidate.py true-ending`
   - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"true-ending"`).
 
-### [Lithosphere](https://modrinth.com/datapack/lithosphere) (`lithosphere`)
-<img src="https://cdn.modrinth.com/data/iv9jp2k9/cf102db0e089fb2e772093640aa469dc2ad6dc29_96.webp" alt="Lithosphere" width="48" height="48" />
+### [Stellarity](https://modrinth.com/datapack/stellarity) (`stellarity`)
+<img src="https://cdn.modrinth.com/data/bZgeDzN8/334f13776890a2b288269a3bbdbd6719719524fe_96.webp" alt="Stellarity" width="48" height="48" />
 
-- **Typ & Einordnung:** Datapack → `T` / _Terrain_ · **Version (26.3):** `1.9`
-- **Beliebtheit:** 1,321,201 Downloads · 1,719 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Typ & Einordnung:** Datapack → `T` / _Terrain_ · **Version (26.3):** `6.0.1`
+- **Beliebtheit:** 1,070,123 Downloads · 1,929 Follower · **Quellen:** modrinth:follows
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** Lithosphere aims to change the overworld worldgen to be more cinematic, polished and beautiful.
+- **Kurzbeschreibung:** Extreme rehaul of The End in a unique fantasy style, combined with biome and structure overhauls, new items, weapons and plenty of other content to discover.
 - **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py lithosphere`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"lithosphere"`).
+  - Übernehmen: `python scripts/add_candidate.py stellarity`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"stellarity"`).

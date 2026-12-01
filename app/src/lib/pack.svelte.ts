@@ -1,22 +1,21 @@
 // Zentrale Pack-Logik: Auswahl, Abhängigkeiten, Konflikte, Einstellungen, Vorlagen, Speicherung, Start-Check.
 import type { AppData, Media, Mod, Gruppe, Video } from "./data";
+import type { MrpackExtraFile, MrpackImportReport } from "./import";
 import { thumb } from "./data";
 import { COST, BOOST, SETDEF, BASE } from "./const";
 import { activeAutos, rulesForSlug, buildAutoConfigFiles, type AutoMode } from "./auto-cfg";
 import { matchesPredicate, parseSemVer } from "./fabric-semver";
 import projectConfig from "../../../config/project.json";
+import packRules from "../../../config/pack-rules.json";
 import LZString from "lz-string";
 
 const MC_VERSION = projectConfig.minecraftVersion;
 
-export const IMPLICIT: Record<string, string[]> = {"sunbathing-godrays":["polytone"],"visual-effects-plus":["polytone"],"connected-rocks":["continuity"],"rainbows-foliage":["polytone"],"fresh-animations":["entity-model-features","entitytexturefeatures"],"fresh-animations-extensions":["fresh-animations"],"fa-player-extension":["fresh-animations"],"just-expressions":["entity-model-features"],"hyper-punchy":["punchy-fpa"],"fresh-food-for-hyper-punchy":["hyper-punchy"],"punchymoves":["fluid-foolish"],"connected-paths":["continuity"],"new-glowing-ores":["continuity"],"detailed-animations":["entity-model-features","entitytexturefeatures"],"als-piglins-revamped-x-fresh-animations":["fresh-animations"],"als-zombies-revamped-x-fresh-animations":["fresh-animations"],"als-enderman-revamped-x-fresh-animations":["fresh-animations"],"als-skeletons-revamped-x-fresh-animations":["fresh-animations"],"assorted-allays-x-fresh-animations":["fresh-animations"],"bare-bones-x-fresh-animations":["fresh-animations"],"fresh-skeleton-physics":["fresh-animations"],"brays-zombie-overhaul-fresh-animations":["fresh-animations"],"whimscape-x-fresh-animations":["fresh-animations","whimscape"],"als-boss-rush-x-fresh-animations":["fresh-animations"],"fresh-animations-quivers":["fresh-animations"],"excalibur-fresh-animations":["fresh-animations","excal"],"3d-harnesses-x-fresh-animations":["fresh-animations"],"fresh-flower-pots-rotated":["fresh-flower-pots"],"drigo-3d-lanterns-x-punchy":["hyper-punchy"],"3d-flint-steel-for-punchy":["hyper-punchy"],"animated-3d-wind-charge-compatible-with-punchy":["hyper-punchy"],"touch-and-motion":["entity-model-features","emf-compat-core"]};
-/** Abhängigkeiten aus den Modrinth-Angaben, die für Fabric 26.3 keine Rolle spielen (Quilt, Forge-Brücke, Backports) */
-export const DEP_IGNORE = new Set(["qsl", "quilted-fabric-api", "connector", "modefite-item-definition-backport"]);
+export const IMPLICIT: Record<string, string[]> = packRules.implicit;
+/** Abhängigkeiten aus den Modrinth-Angaben, die für Fabric keine Rolle spielen (Quilt, Forge-Brücke, Backports) */
+export const DEP_IGNORE = new Set<string>(packRules.depIgnore);
 /** Eine dieser Alternativen reicht: kommt nur dazu, wenn keine davon gewählt ist (Euphoria Patches läuft mit Reimagined oder Unbound) */
-export const ONE_OF: Record<string, string[]> = {
-  "euphoria-patches": ["complementary-reimagined", "complementary-unbound"],
-  "touch-and-motion": ["fa-player-extension", "just-expressions", "detailed-animations"]
-};
+export const ONE_OF: Record<string, string[]> = packRules.oneOf;
 export const PT_T: Record<string, string> = { m: "Mods", s: "Shader", r: "Resource Packs", d: "Datapacks" };
 export const PT_1: Record<string, string> = { m: "Mod", s: "Shader", r: "Resource Pack", d: "Datapack" };
 export const CATS: Record<string, { t: string; n: string }> = {
@@ -49,7 +48,7 @@ export const PRESETS = [
 // Krypton bewusst nicht: nachweislich Verbindungsprobleme im Client (siehe Leistungspaket-Hinweis)
 /** Suchtext normalisieren: klein, ohne Akzente (é → e) */
 export const normQ = (s: string) => String(s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
-const PERF_SET = ["dynamic-fps","entityculling","moreculling","immediatelyfast","modernfix-mvus","badoptimizations","lithium","ferrite-core","c2me-fabric","scalablelux","sodium-extra","reeses-sodium-options"];
+const PERF_SET: string[] = packRules.perfSet;
 
 class Pack {
   data!: AppData; media: Record<string, Media> = $state.raw({});
@@ -73,7 +72,13 @@ class Pack {
   cfg: Record<string, any> = $state({});
   wiz: Record<string, any> = $state({});
   preset: { id: string; base: string[] } | null = $state(null);
+  presetSet = $derived.by(() => new Set(this.preset?.base || []));
   sug = $state(new Set<string>());
+  extraMrpackFiles = $state.raw<MrpackExtraFile[]>([]);
+  keepExtraMrpackFiles = $state(true);
+  lastImportReport = $state<MrpackImportReport | null>(null);
+  private _resolved = $derived.by(() => (!this.ready || !this.data ? { mods: new Set<string>(), libs: new Set<string>() } : this.#computeResolve(this.sel)));
+  private _problems = $derived.by(() => (!this.ready || !this.data ? [] : this.#computeProblems()));
   history: { sel: string[]; preset: Pack["preset"]; sug: string[]; base: any; wiz: Record<string, any> }[] = [];
 
   init(data: AppData, media: Record<string, Media>) {
@@ -196,10 +201,15 @@ class Pack {
   autos(r = this.resolve()) { return activeAutos(r.mods, this.cfg._auto || {}); }
   /** Automatische Feinabstimmungs-Regeln für einen einzelnen Eintrag */
   autoRules(s: string, r = this.resolve()) { return rulesForSlug(s, r.mods, this.cfg._auto || {}); }
-  resolve(sel: Set<string> = this.sel) {
+  #computeResolve(sel: Set<string>) {
     const mods = new Set<string>(), libs = new Set<string>(); const stack = [...sel];
     while (stack.length) { const s = stack.pop()!; if (mods.has(s) || libs.has(s) || DEP_IGNORE.has(s)) continue; const f = this.data.files[s]; if (!f) continue; (this.BY[s] ? mods : libs).add(s); for (const d of f[5].concat(this.implicit(s, sel))) stack.push(d); }
     return { mods, libs };
+  }
+  resolve(sel: Set<string> = this.sel) {
+    if (sel === this.sel) return this._resolved;
+    if (!this.ready || !this.data) return { mods: new Set<string>(), libs: new Set<string>() };
+    return this.#computeResolve(sel);
   }
   /** Vorab-Start-Check: Prüft das fertige Modpack auf fehlende Abhängigkeiten, Konflikte, doppelte Dateien und kaputte Configs */
   verifyPack(r = this.resolve(), fnameFn?: (s: string) => string) {
@@ -514,7 +524,8 @@ class Pack {
       for (const o of d.optionen) { if (ox.includes(o)) continue; for (const y of o.behalten) if (y !== x && S.has(y) && !ox.some((a: any) => a.behalten.includes(y)) && !res.some(c => c.y === y)) res.push({ y, text: d.frage, art: d.art, dec: d }); } }
     return res;
   }
-  problems() { const out: { a: string; b: string; art: string; text: string }[] = [], seen = new Set<string>(); for (const s of this.sel) for (const c of this.clashes(s)) { const k = [s, c.y].sort().join("|"); if (!seen.has(k)) { seen.add(k); out.push({ a: s, b: c.y, art: c.art, text: c.text }); } } return out; }
+  #computeProblems() { const out: { a: string; b: string; art: string; text: string }[] = [], seen = new Set<string>(); for (const s of this.sel) for (const c of this.clashes(s)) { const k = [s, c.y].sort().join("|"); if (!seen.has(k)) { seen.add(k); out.push({ a: s, b: c.y, art: c.art, text: c.text }); } } return out; }
+  problems() { return this._problems; }
   relInfo(x: string) {
     const out: { art: string; others: string[]; text: string }[] = [];
     const g = this.GROUPOF[x]; if (g) out.push({ art: "D", others: g.mods.filter(y => y !== x), text: "Nur eins wählbar: " + g.text });
@@ -614,8 +625,26 @@ class Pack {
     try { history.replaceState(null, "", location.pathname + location.search + "#bauen"); } catch {}
     return (this.imported = slugs.length - ok.length);
   }
+  applyImportedMrpack(report: MrpackImportReport, opts?: { keepExtraFiles?: boolean }) {
+    this.snapshot();
+    const ok = report.matchedSelectableSlugs.filter(s => this.BY[s] && !this.BLOCKED.has(s));
+    this.sel = new Set([...this.LOCKED, ...ok]);
+    this.preset = null;
+    this.sug = new Set();
+    const baseCfg = { ...(this.cfg._base || {}) };
+    if (report.options?.renderDistance) baseCfg.renderDistance = report.options.renderDistance;
+    if (report.options?.simulationDistance) baseCfg.simulationDistance = report.options.simulationDistance;
+    if (report.options?.maxFps) baseCfg.maxFps = report.options.maxFps;
+    const nextCfg: Record<string, any> = { ...this.cfg, _name: report.packName };
+    if (Object.keys(baseCfg).length) nextCfg._base = baseCfg;
+    this.cfg = nextCfg;
+    this.extraMrpackFiles = report.extraFiles;
+    this.keepExtraMrpackFiles = opts?.keepExtraFiles ?? true;
+    this.lastImportReport = report;
+    this.save();
+  }
   shareUrl() { const list = [...this.sel].filter(s => !this.LOCKED.has(s)).sort(); return location.href.split("#")[0] + "#p=" + LZString.compressToEncodedURIComponent(list.join(",")); }
   /** setzt nur das Pack zurück; Testverlauf und Hell/Dunkel bleiben */
-  resetAll() { try { ["mk-v3", "mk-sel2"].forEach(k => localStorage.removeItem(k)); } catch {} this.sel = new Set(this.LOCKED); this.cfg = {}; this.wiz = {}; this.preset = null; this.sug = new Set(); this.history = []; }
+  resetAll() { try { ["mk-v3", "mk-sel2"].forEach(k => localStorage.removeItem(k)); } catch {} this.sel = new Set(this.LOCKED); this.cfg = {}; this.wiz = {}; this.preset = null; this.sug = new Set(); this.extraMrpackFiles = []; this.keepExtraMrpackFiles = true; this.lastImportReport = null; this.history = []; }
 }
 export const pack = new Pack();

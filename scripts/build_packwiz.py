@@ -11,44 +11,10 @@ BY = {m["slug"]: m for m in M}
 CHOICES = D("choices.json") if os.path.exists(os.path.join(R, "data", "choices.json")) else {}
 with open(os.path.join(R, "config", "project.json"), encoding="utf8") as _pf:
     PROJECT = json.load(_pf)
-IMPLICIT = {
-    "sunbathing-godrays": ["polytone"],
-    "visual-effects-plus": ["polytone"],
-    "connected-rocks": ["continuity"],
-    "rainbows-foliage": ["polytone"],
-    "fresh-animations": ["entity-model-features", "entitytexturefeatures"],
-    "fresh-animations-extensions": ["fresh-animations"],
-    "fa-player-extension": ["fresh-animations"],
-    "just-expressions": ["entity-model-features"],
-    "hyper-punchy": ["punchy-fpa"],
-    "fresh-food-for-hyper-punchy": ["hyper-punchy"],
-    "punchymoves": ["fluid-foolish"],
-    "connected-paths": ["continuity"],
-    "new-glowing-ores": ["continuity"],
-    "detailed-animations": ["entity-model-features", "entitytexturefeatures"],
-    "als-piglins-revamped-x-fresh-animations": ["fresh-animations"],
-    "als-zombies-revamped-x-fresh-animations": ["fresh-animations"],
-    "als-enderman-revamped-x-fresh-animations": ["fresh-animations"],
-    "als-skeletons-revamped-x-fresh-animations": ["fresh-animations"],
-    "assorted-allays-x-fresh-animations": ["fresh-animations"],
-    "bare-bones-x-fresh-animations": ["fresh-animations"],
-    "fresh-skeleton-physics": ["fresh-animations"],
-    "brays-zombie-overhaul-fresh-animations": ["fresh-animations"],
-    "whimscape-x-fresh-animations": ["fresh-animations", "whimscape"],
-    "als-boss-rush-x-fresh-animations": ["fresh-animations"],
-    "fresh-animations-quivers": ["fresh-animations"],
-    "excalibur-fresh-animations": ["fresh-animations", "excal"],
-    "3d-harnesses-x-fresh-animations": ["fresh-animations"],
-    "fresh-flower-pots-rotated": ["fresh-flower-pots"],
-    "drigo-3d-lanterns-x-punchy": ["hyper-punchy"],
-    "3d-flint-steel-for-punchy": ["hyper-punchy"],
-    "animated-3d-wind-charge-compatible-with-punchy": ["hyper-punchy"],
-    "touch-and-motion": ["entity-model-features", "emf-compat-core"]
-}
-ONE_OF = {
-    "euphoria-patches": ["complementary-reimagined", "complementary-unbound"],
-    "touch-and-motion": ["fa-player-extension", "just-expressions", "detailed-animations"],
-}
+with open(os.path.join(R, "config", "pack-rules.json"), encoding="utf8") as _prf:
+    _PACK_RULES = json.load(_prf)
+IMPLICIT = _PACK_RULES["implicit"]
+ONE_OF = _PACK_RULES["oneOf"]
 
 PRIO = [
     ["fresh-flower-pots-rotated", "fresh-flower-pots", "fresh-skeleton-physics", "als-creepers-revamped"],

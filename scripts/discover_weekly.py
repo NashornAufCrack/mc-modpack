@@ -41,6 +41,7 @@ from scripts.fabric_semver import matches_predicate, normalize_target_version
 from scripts.inspect_jar_deps import inspect_jar_bytes
 
 PROJ_PATH = REPO_DIR / "config" / "project.json"
+RULES_PATH = REPO_DIR / "config" / "pack-rules.json"
 MODS_PATH = REPO_DIR / "data" / "mods.json"
 FILES_PATH = REPO_DIR / "data" / "files.json"
 DEC_PATH = REPO_DIR / "data" / "decisions.json"
@@ -58,27 +59,12 @@ PT_MAP = {"mod": "m", "resourcepack": "r", "shader": "s", "datapack": "d", "m": 
 PT_LABEL = {"m": "Mod", "r": "Resource Pack", "s": "Shader", "d": "Datapack"}
 DEFAULT_LIMITS = {"m": 8, "r": 6, "s": 4, "d": 3}
 
-DEP_IGNORE = {"qsl", "quilted-fabric-api", "connector", "modefite-item-definition-backport"}
+with open(RULES_PATH, "r", encoding="utf-8") as _prf:
+    _PACK_RULES = json.load(_prf)
+
+DEP_IGNORE = set(_PACK_RULES["depIgnore"])
 SYSTEM_DEP_IDS = {"minecraft", "fabricloader", "fabric-loader", "java", "fabric", "fabric-api"}
-KNOWN_MOD_ID_ALIASES = {
-    "ferritecore": "ferrite-core",
-    "modernfix": "modernfix-mvus",
-    "c2me": "c2me-fabric",
-    "dynamic_fps": "dynamic-fps",
-    "shieldfixes": "complete-shield-fixes",
-    "stfu": "shuttfup",
-    "rpc": "resourcepackcached",
-    "packed_packs": "packed-packs",
-    "languagereload": "language-reload",
-    "betterrenderdistance": "better-render-distance",
-    "fastipping": "fast-ip-ping",
-    "xxlpackets": "xxl-packets",
-    "defaultoptions": "default-options",
-    "fullscreenfix": "borderless-fullscreen",
-    "cwb": "cubes-without-borders",
-    "nochatreports": "no-chat-reports",
-    "sodiumextrainformation": "sodium-extra-information",
-}
+KNOWN_MOD_ID_ALIASES = _PACK_RULES["knownModIdAliases"]
 
 LIBRARY_SLUG_RE = re.compile(
     r"(?:^|[-_])(api|lib|library|core|config|kotlin|scala|mixin|loader|hooks|wrapper|commons|framework)(?:$|[-_])",
@@ -93,7 +79,7 @@ def norm_name(s: str) -> str:
 
 def load_discovery_state(path: Path = STATE_PATH) -> dict:
     """Load or initialize data/discovery-state.json."""
-    default_state = {"rejected": [], "postponed": {}, "notes": {}}
+    default_state = {"rejected": [], "postponed": {}, "seen_counts": {}, "notes": {}}
     if path.exists():
         try:
             with open(path, "r", encoding="utf-8") as f:
@@ -108,6 +94,47 @@ def load_discovery_state(path: Path = STATE_PATH) -> dict:
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(default_state, f, ensure_ascii=False, indent=2)
     return default_state
+
+
+def prune_expired_postponed(discovery_state: dict, today: str | None = None) -> dict:
+    """Remove postponed entries whose snooze date <= today so they re-enter the candidate pool."""
+    today_str = today or datetime.date.today().isoformat()
+    postponed_raw = discovery_state.get("postponed")
+    if isinstance(postponed_raw, dict):
+        for slug in [k for k, until in postponed_raw.items() if until and str(until) <= today_str]:
+            postponed_raw.pop(slug, None)
+    return discovery_state
+
+
+def record_weekly_appearances(
+    discovery_state: dict,
+    presented_slugs: list[str],
+    today: str | None = None,
+    max_seen: int = 3,
+    snooze_days: int = 30,
+) -> dict:
+    """
+    Increment seen_counts[slug] for presented candidates; once a candidate reaches max_seen (3)
+    weekly appearances without being added/rejected, move it to postponed[slug] = today + 30 days.
+    """
+    today_dt = datetime.date.fromisoformat(today) if today else datetime.date.today()
+    today_str = today_dt.isoformat()
+    prune_expired_postponed(discovery_state, today=today_str)
+
+    rejected = set(discovery_state.get("rejected") or []) | set(discovery_state.get("added") or [])
+    postponed = discovery_state.setdefault("postponed", {})
+    seen_counts = discovery_state.setdefault("seen_counts", {})
+
+    for slug in dict.fromkeys(presented_slugs):
+        if not slug or slug in rejected or slug in postponed:
+            continue
+        count = int(seen_counts.get(slug, 0)) + 1
+        if count >= max_seen:
+            postponed[slug] = (today_dt + datetime.timedelta(days=snooze_days)).isoformat()
+            seen_counts.pop(slug, None)
+        else:
+            seen_counts[slug] = count
+    return discovery_state
 
 
 def is_library_only(candidate: dict) -> bool:
@@ -189,11 +216,11 @@ def filter_candidates(
 
     rejected = set(discovery_state.get("rejected") or []) | set(discovery_state.get("added") or [])
     postponed_raw = discovery_state.get("postponed") or {}
-    today = datetime.date.today().isoformat()
+    today = str(discovery_state.get("_today") or datetime.date.today().isoformat())
     postponed = {
         slug
         for slug, until in (postponed_raw.items() if isinstance(postponed_raw, dict) else [(x, "9999-12-31") for x in postponed_raw])
-        if not until or str(until) >= today
+        if not until or str(until) > today
     }
     blocked_slugs = have_slugs | rejected | postponed
 
@@ -570,6 +597,7 @@ def main() -> int:
             insp = json.load(f)
 
     discovery_state = load_discovery_state(STATE_PATH)
+    prune_expired_postponed(discovery_state)
     core_slugs = compute_core_slugs(existing_mods, existing_files)
 
     print(f"=== Wöchentlicher Kandidaten-Scout (Minecraft {mc_version}) ===")
@@ -715,6 +743,11 @@ def main() -> int:
     md_text = render_proposals_markdown(mc_version, final_by_pt, excluded_incompatible)
     with open(MD_PATH, "w", encoding="utf-8", newline="\n") as f:
         f.write(md_text)
+
+    presented_slugs = [c["slug"] for items in final_by_pt.values() for c in items]
+    record_weekly_appearances(discovery_state, presented_slugs)
+    with open(STATE_PATH, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(discovery_state, f, ensure_ascii=False, indent=2)
 
     total_sel = sum(len(v) for v in final_by_pt.values())
     print(f"Fertig: {total_sel} geprüfte Vorschläge in {PROPOSALS_PATH.name} und {MD_PATH.name} gespeichert.")

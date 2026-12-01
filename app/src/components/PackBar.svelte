@@ -2,6 +2,7 @@
   import { pack, PRESETS } from "../lib/pack.svelte";
   import { ui } from "../lib/ui.svelte";
   import { exportMrpack, exportPackwiz, exportPrism, exportSet, manualList, startCheck } from "../lib/export";
+  import { importMrpackFile } from "../lib/import";
   import { AUTO_RULES, type AutoMode } from "../lib/auto-cfg";
   import { headlessTester } from "../lib/headless-test.svelte";
   import projectCfg from "../../../config/project.json";
@@ -11,6 +12,7 @@
   const load = $derived(pack.load_());
   const size = $derived([...r.mods, ...r.libs].reduce((a, s) => a + (pack.data.files[s]?.[4] || 0), 0));
   const red = $derived([...r.mods].filter(s => pack.BY[s]?.ampel === "R" && pack.BY[s]?.cat !== "S"));
+  const warned = $derived([...r.mods].filter(s => pack.BY[s]?.warnung));
   const probs = $derived(pack.problems());
   const tips = $derived(pack.tips(r));
   const autos = $derived(pack.autos(r));
@@ -28,6 +30,26 @@
   let name = $state(pack.cfg._name || "Mein Pack"); let st = $state(""); let busy = $state(false);
   let showDiff = $state(false);
   let ghPat = $state("");
+  let importInput: HTMLInputElement | null = $state(null);
+  let importing = $state(false);
+  let importErr = $state("");
+  $effect(() => { const n = pack.cfg._name; if (n) name = n; });
+  async function handleImportFile(file: File | null | undefined) {
+    if (!file) return;
+    importing = true;
+    importErr = "";
+    try {
+      const report = await importMrpackFile(file);
+      pack.applyImportedMrpack(report);
+      name = report.packName;
+      ui.say(`„${report.packName}“ importiert (${report.matchedSelectableSlugs.length} erkannt, ${report.updated.length} aktualisiert)`, true, 6000);
+    } catch (e: any) {
+      importErr = e?.message || String(e);
+    } finally {
+      importing = false;
+      if (importInput) importInput.value = "";
+    }
+  }
   // Start-Check: läuft bei jeder Änderung der Auswahl/Einstellungen und nochmal direkt vor dem Export
   const check = $derived((pack.sel, pack.cfg, startCheck()));
   let force = $state(false);
@@ -65,6 +87,14 @@
   <div class="meter"><span>Leistungsbedarf</span><div class="track"><i class={load.t} style="width:{Math.min(100, (load.c / 45) * 100)}%"></i></div><b class={load.t}>{load.l}</b></div>
   <p class="small muted">{(size / 1048576).toFixed(0)} MB · {pack.ramGB(r)} GB Arbeitsspeicher · MC {projectCfg.minecraftVersion} Fabric</p>
   <p class="state {red.length ? 'bad' : 'ok'}">{red.length ? `${red.length} Mods brauchen einen eigenen Server` : "Läuft auf jedem Vanilla-Server"}</p>
+  {#if warned.length}
+    <div class="warnbox note-warn" role="note">
+      <b>⚠️ Wichtiger Hinweis</b>
+      {#each warned as s (s)}
+        <span class="small"><b>{pack.name(s)}:</b> {pack.BY[s].warnung}</span>
+      {/each}
+    </div>
+  {/if}
   {#if probs.length}
     <div class="warnbox"><b>{probs.length} {probs.length === 1 ? 'Konflikt' : 'Konflikte'} gefunden</b>
       <span class="small">Lösungen und Konsequenzen werden direkt im Start-Check unten angeboten.</span>
@@ -261,7 +291,46 @@
   {#if open}<p class="small muted">{open} Entscheidungen noch offen (optional)</p>{/if}
   <div class="tools">
     <button class="btn sm" onclick={() => (ui.tool = "rp")}>Pack-Reihenfolge</button>
+    <button class="btn sm" disabled={importing} onclick={() => importInput?.click()}>
+      {importing ? "⏳ Importiere…" : "📥 .mrpack importieren / updaten"}
+    </button>
+    <input
+      bind:this={importInput}
+      type="file"
+      accept=".mrpack,.zip"
+      aria-label=".mrpack-Datei importieren"
+      style="display:none"
+      onchange={(e) => handleImportFile(e.currentTarget.files?.[0])}
+    />
   </div>
+  {#if importErr}
+    <div class="warnbox" role="alert"><span class="small">❌ Import fehlgeschlagen: {importErr}</span></div>
+  {/if}
+  {#if pack.lastImportReport}
+    {@const rep = pack.lastImportReport}
+    <details class="import-report" open>
+      <summary><b>Importiert: {rep.packName}</b> · {rep.matchedSelectableSlugs.length} erkannt{#if rep.updated.length} · {rep.updated.length} aktualisiert{/if}</summary>
+      <div class="imp-body">
+        <p class="small muted">{rep.unchanged.length} unverändert · {rep.updated.length} automatisch auf neueste Version aktualisiert · {rep.locked.length} Core · {rep.libraries.length} Bibliotheken{#if rep.blocked.length} · {rep.blocked.length} übersprungen (mit Leistungspaket unvereinbar){/if}</p>
+        {#if rep.updated.length}
+          <ul class="imp-list small">
+            {#each rep.updated as u (u.slug)}
+              <li><b>{u.name}:</b> <span class="mono">{u.fromVerOrFile}</span> → <span class="mono">{u.toVer}</span></li>
+            {/each}
+          </ul>
+        {/if}
+        {#if rep.blocked.length}
+          <p class="small muted">Übersprungen (Konflikt mit Core): {rep.blocked.map(s => pack.name(s)).join(", ")}</p>
+        {/if}
+        {#if rep.extraFiles.length}
+          <label class="chk small">
+            <input type="checkbox" checked={pack.keepExtraMrpackFiles} onchange={(e) => (pack.keepExtraMrpackFiles = e.currentTarget.checked)} />
+            Unbekannte eigene Dateien beim Export behalten ({rep.extraFiles.length})
+          </label>
+        {/if}
+      </div>
+    </details>
+  {/if}
   <p class="ram"><b>Arbeitsspeicher: {pack.ramGB(r)} GB</b> · Prism stellt ihn automatisch ein. In der Modrinth App musst du ihn nach dem Import selbst setzen (Instanz › Einstellungen › Java), sonst stürzt das Spiel beim Start ab. <a href="#crash" onclick={() => (ui.view = "crash")} style="display:inline-block; margin-top:.25rem; color:inherit; text-decoration:underline">Spiel stürzt ab? Zur Absturz-Hilfe →</a></p>
 
   <div class="test-panel">
@@ -399,6 +468,12 @@
   .state { margin: 0; padding: .45rem .6rem; border-radius: 8px; font-size: .84rem; font-weight: 500; }
   .state.ok { background: var(--accent-soft); color: var(--ok); } .state.bad { background: var(--bad-soft); color: var(--bad); }
   .warnbox, .checkerr { flex-shrink: 0; border: 1px solid var(--bad); background: var(--bad-soft); border-radius: 10px; padding: .55rem .65rem; display: grid; gap: .35rem; font-size: .84rem; }
+  .warnbox.note-warn { border-color: var(--warn); background: var(--warn-soft); color: var(--fg); }
+  .import-report { border: 1px solid var(--accent); background: var(--surface-2); border-radius: 10px; padding: .55rem .7rem; font-size: .84rem; color: var(--fg); }
+  .import-report summary { cursor: pointer; }
+  .imp-body { margin-top: .45rem; display: grid; gap: .4rem; }
+  .imp-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .25rem; max-height: 10rem; overflow: auto; }
+  .mono { font-family: var(--mono); word-break: break-all; }
   .prob { display: flex; justify-content: space-between; gap: .5rem; align-items: center; }
   .tools, .two { display: flex; gap: .4rem; flex-wrap: wrap; } .two > * { flex: 1; }
   .ram { margin: 0; padding: .5rem .6rem; border-radius: 8px; background: var(--warn-soft); border: 1px solid var(--warn); font-size: .8rem; }

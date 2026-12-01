@@ -10,13 +10,21 @@ on:
       - "qa/**"
       - "data/**"
       - "scripts/**"
-      - "config/project.json"
+      - "config/**"
+      - "quelle/**"
+      - "packs/**"
+      - "pruefung/**"
+      - "review/**"
+      - "media/**"
+      - "sounds/**"
+      - "downloads/**"
+      - "index.html"
       - ".github/workflows/ci.yml"
   pull_request:
     branches:
       - main
   workflow_run:
-    workflows: ["Wartung"]
+    workflows: ["Wartung", "Prüfseite", "Prüfbögen", "Video-Prüfung"]
     types: [completed]
   workflow_dispatch:
 
@@ -35,7 +43,7 @@ jobs:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
     timeout-minutes: 20
 
     steps:
@@ -85,44 +93,36 @@ jobs:
           path: qa/out/e2e-report.json
           if-no-files-found: ignore
 
-      - name: "Testseite & Vorschau veröffentlichen (nur wenn alle Tests grün sind)"
-        if: success() && github.ref == 'refs/heads/main'
+      - name: "Produktionsseite bauen & Pages-Paket schnüren"
+        if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           VITE_OUT=../neu npm --prefix app run build
-          git add test neu
-          if git diff --cached --quiet; then
-            echo "Testseite unverändert."
-            exit 0
-          fi
-          git -c user.name=website-build -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
-            commit -q -m "Testseite gebaut ($(git rev-parse --short HEAD))"
-          git checkout -- .
-          for i in 1 2 3 4 5; do
-            if git push origin HEAD:main; then
-              echo "Testseite erfolgreich veröffentlicht."
-              exit 0
-            fi
-            echo "Push abgewiesen, hole neuesten Stand..."
-            git checkout -- .
-            git fetch origin main
-            CHANGED_NON_TEST=$(git diff --name-only HEAD origin/main -- ':!test/' ':!neu/')
-            if [ -n "$CHANGED_NON_TEST" ]; then
-              echo "origin/main hat Nicht-test/-Änderungen seit dem Testlauf; breche ab, damit CI den neuen Stand prüft:"
-              echo "$CHANGED_NON_TEST"
-              exit 1
-            fi
-            git reset --hard origin/main
-            VITE_OUT=../test npm --prefix app run build
-            VITE_OUT=../neu npm --prefix app run build
-            git add test neu
-            if git diff --cached --quiet; then
-              echo "Testseite unverändert."
-              exit 0
-            fi
-            git -c user.name=website-build -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
-              commit -q -m "Testseite gebaut ($(git rev-parse --short HEAD))"
-            git checkout -- .
-            sleep $((i * 5))
+          rm -rf _site && mkdir -p _site
+          for item in index.html .nojekyll neu test data media sounds downloads packs pruefung review fonts options.txt; do
+            [ -e "$item" ] && cp -r "$item" _site/
           done
-          echo "Veröffentlichen fehlgeschlagen"
-          exit 1
+
+      - name: "Pages-Artifact hochladen"
+        if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: "GitHub Pages veröffentlichen"
+    needs: pruefen
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: "Auf GitHub Pages bereitstellen"
+        id: deployment
+        uses: actions/deploy-pages@v4

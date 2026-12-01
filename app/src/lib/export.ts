@@ -65,10 +65,11 @@ export function packFiles() {
     }
   }
   Object.assign(files, buildAutoConfigFiles(r.mods, pack.data.x.rpo || {}, fname, (s, k) => pack.cv(s, k), pack.cfg._auto || {}));
-  const manual = manualList(); const tips = pack.tips(r); const autos = pack.autos(r); const dp = [...r.mods].some(s => pack.typ(s) === "d");
+  const manual = manualList(); const tips = pack.tips(r); const autos = pack.autos(r); const warned = [...r.mods].filter(s => pack.BY[s]?.warnung); const dp = [...r.mods].some(s => pack.typ(s) === "d");
   files["LIES-MICH.txt"] = `Erstellt mit dem Mod-Katalog ${projectCfg.minecraftVersion} (${new Date().toLocaleDateString("de-DE")}).\nResource-Pack-Reihenfolge, Sichtweite und FPS-Limit sind schon gesetzt.\nArbeitsspeicher: ${pack.ramGB(r)} GB.\n`
     + (rps.length ? "\nResource Packs sind über das Mod Packed Packs übersichtlich im Ordner „Modpack“ gebündelt und können im Menü mit einem Klick gemeinsam umgeschaltet werden.\n" : "")
     + (dp ? "\nDatapacks liegen im Ordner datapacks und werden von Global Packs in jede NEU erstellte Welt geladen.\n" : "")
+    + (warned.length ? `\nWICHTIGE HINWEISE:\n${warned.map(s => "- " + pack.name(s) + ": " + pack.BY[s].warnung).join("\n")}\n` : "")
     + (autos.length ? `\nAUTOMATISCH AUFEINANDER ABGESTIMMT (bereits in den Config-Dateien gesetzt):\n${autos.map(a => "- " + [a.slug, ...a.partners].map(x => pack.name(x)).join(" + ") + ": " + a.text).join("\n")}\n` : "")
     + (tips.length ? `\nNACH DEM ERSTEN START EINSTELLEN:\n${tips.map(t => "- " + t.mods.map(x => pack.name(x)).join(" + ") + ": " + t.text).join("\n")}\n` : "")
     + (manual.length ? `\nBITTE SELBST HERUNTERLADEN und in den Ordner mods legen (der Autor erlaubt keinen automatischen Download):\n${manual.map(s => "- " + pack.name(s) + ": " + pack.BY[s].cf).join("\n")}\n` : "");
@@ -158,6 +159,24 @@ export async function exportMrpack(name: string, server: boolean, st: Status) {
   const env = (s: string) => { const m = pack.BY[s]; const a = m ? m.ampel : "Y"; return { client: m?.cat === "S" ? "optional" : "required", server: a === "G" ? "unsupported" : a === "R" || m?.cat === "S" ? "required" : "optional" }; };
   const valid = all.filter(s => !!pack.data.files[s]);
   const files = valid.map(s => { const f = pack.data.files[s]; return { path: safeRelPath(pathOf(s)), hashes: { sha1: f[2], sha512: f[3] }, env: env(s), downloads: [f[0]], fileSize: f[4] }; });
+  if (!server && pack.keepExtraMrpackFiles && pack.extraMrpackFiles.length) {
+    const seenPaths = new Set(files.map(f => f.path.toLowerCase()));
+    for (const ef of pack.extraMrpackFiles) {
+      const p = safeRelPath(ef.path);
+      if (seenPaths.has(p.toLowerCase())) continue;
+      seenPaths.add(p.toLowerCase());
+      files.push({
+        path: p,
+        hashes: { sha1: ef.hashes.sha1, sha512: ef.hashes.sha512 },
+        env: {
+          client: ef.env?.client || "required",
+          server: ef.env?.server || "optional",
+        },
+        downloads: ef.downloads,
+        fileSize: ef.fileSize,
+      });
+    }
+  }
   const zip = await createZip(); zip.file("modrinth.index.json", JSON.stringify({ formatVersion: 1, game: "minecraft", versionId: "1.0.0", name: name + (server ? " Server" : ""), summary: `Erstellt mit dem Mod-Katalog ${projectCfg.minecraftVersion}`, files, dependencies: { minecraft: projectCfg.minecraftVersion, [projectCfg.loader]: projectCfg.loaderVersion } }, null, 2));
   if (!server) for (const [p, c] of Object.entries(packFiles())) zip.file("overrides/" + safeRelPath(p), c);
   await save(await zip.generateAsync({ type: "blob", compression: "DEFLATE" }), safe(name) + (server ? "-Server" : "") + ".mrpack");

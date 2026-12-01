@@ -1460,5 +1460,19 @@
 "von": 15.0,
 "bis": 97.1,
 "grund": ""
+},
+"xray-ultimate": {
+"sha1": "62e4da5ca5da24f12902760373c91fcbe0ff036b",
+"ok": true,
+"von": "16.0",
+"bis": "999.0",
+"grund": ""
+},
+"shrimps-immersive-interfaces": {
+"sha1": "81336f9d8f08e05003010f6bbe54572ba9d7f5e0",
+"ok": true,
+"von": "15.0",
+"bis": "200",
+"grund": ""
 }
 }

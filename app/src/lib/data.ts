@@ -3,6 +3,8 @@ export type Mod = {
   slug: string; name: string; cat: "P" | "V" | "B" | "G" | "T" | "S"; sub: string; ampel: "G" | "Y" | "R" | "Q";
   rolle: "K" | "O" | "A"; downloadsK: number; notiz: string; quellen: string[]; pt?: "m" | "r" | "s" | "d";
   img?: string[]; pflicht?: boolean; neu?: boolean; seite?: string; cf?: string; vn?: string;
+  /** Warnhinweis für Multiplayer/Nutzung (z. B. Xray auf öffentlichen Servern) */
+  warnung?: string;
   /** Server-Werkzeug, das nicht automatisch ins Server-Pack kommt (Grund) */
   nichtAuto?: string;
   /** nur Shader: funktioniert er mit der Fernsicht-Mod Voxy? */

@@ -429,10 +429,7 @@ class TestCoreModpackGuardAndJijInspection(unittest.TestCase):
         with open(os.path.join(ROOT, "scripts", "check-updates.mjs"), encoding="utf-8") as fp:
             mjs_src = fp.read()
         self.assertIn("const PIN = new Set();", mjs_src)
-
-        with open(os.path.join(ROOT, "scripts", "check_updates.py"), encoding="utf-8") as fp:
-            py_src = fp.read()
-        self.assertIn("PIN = set()", py_src)
+        self.assertFalse(os.path.exists(os.path.join(ROOT, "scripts", "check_updates.py")))
 
     def test_gitattributes_eol_clean(self):
         proc = subprocess.run(
@@ -561,6 +558,153 @@ class TestCoreModpackGuardAndJijInspection(unittest.TestCase):
 
         md = render_proposals_markdown("26.3", ranked)
         self.assertIn("Cool Ambient Birds", md)
+
+
+class Wave1RulesAndQuarantineTests(unittest.TestCase):
+    def test_pack_rules_ssot_consistency(self):
+        rules = load_json("config/pack-rules.json")
+        for key in ("implicit", "oneOf", "depIgnore", "perfSet", "knownModIdAliases"):
+            self.assertIn(key, rules)
+        self.assertEqual(len(rules["implicit"]), 32)
+        self.assertIn("mr_lithosphere", rules["knownModIdAliases"])
+        bp = load_build_packwiz()
+        self.assertEqual(bp.IMPLICIT, rules["implicit"])
+        self.assertEqual(bp.ONE_OF, rules["oneOf"])
+
+    def test_quarantine_recording_helpers(self):
+        from scripts.mixin_scan import compute_core_hash, record_quarantine_entries
+        from scripts.rpcheck import record_rp_quarantine
+
+        app = {
+            "mods": [
+                {"slug": "fabric-api", "k": "i"},
+                {"slug": "bad-mod", "k": "b"},
+                {"slug": "opt-mod", "k": "o"},
+            ],
+            "files": {
+                "fabric-api": ["u1", "fabric-api.jar", "sha_fapi", "", "m", [], "1.0.0"],
+                "bad-mod": ["u2", "bad-mod.jar", "sha_bad", "", "m", [], "2.0.0"],
+                "opt-mod": ["u3", "opt-mod.jar", "sha_opt", "", "m", [], "3.0.0"],
+            },
+        }
+        core_hash = compute_core_hash(app, app["files"])
+        self.assertEqual(len(core_hash), 40)
+
+        quarantine = {}
+        record_quarantine_entries(
+            quarantine,
+            [
+                {
+                    "slug": "bad-mod",
+                    "art": "mc-version",
+                    "grund": "JAR inkompatibel",
+                    "neu": "2.0.0",
+                    "sha1": "sha_bad",
+                },
+                {
+                    "slug": "opt-mod",
+                    "art": "jar-manifest",
+                    "grund": "Core-Kollision",
+                    "neu": "3.0.0",
+                    "sha1": "sha_opt",
+                },
+            ],
+            core_hash,
+            today="2026-12-01",
+        )
+        self.assertTrue(quarantine["bad-mod"]["sha_bad"]["intrinsic"])
+        self.assertFalse(quarantine["opt-mod"]["sha_opt"]["intrinsic"])
+        self.assertEqual(quarantine["opt-mod"]["sha_opt"]["core_hash"], core_hash)
+
+        record_rp_quarantine(
+            quarantine,
+            "broken-rp",
+            "sha_rp",
+            "1.2.0",
+            "pack.mcmeta fehlt",
+            today="2026-12-01",
+        )
+        self.assertTrue(quarantine["broken-rp"]["sha_rp"]["intrinsic"])
+        self.assertEqual(quarantine["broken-rp"]["sha_rp"]["core_hash"], "")
+
+    def test_guard_updates_populates_quarantine(self):
+        from scripts.mixin_scan import compute_core_hash
+
+        old_files = {
+            "fabric-api": ["u1", "fabric-api.jar", "sha_fapi", "", "m", [], "0.100.0"],
+            "test-mod": ["u2", "test-mod-1.0.jar", "sha_old", "", "m", [], "1.0.0"],
+        }
+        new_files = {
+            "fabric-api": ["u1", "fabric-api.jar", "sha_fapi", "", "m", [], "0.100.0"],
+            "test-mod": ["u2", "test-mod-2.0.jar", "sha_new", "", "m", [], "2.0.0"],
+        }
+        old_app = {"mods": [{"slug": "fabric-api", "k": "i"}, {"slug": "test-mod", "k": "b"}], "files": dict(old_files)}
+        new_app = {"mods": [{"slug": "fabric-api", "k": "i"}, {"slug": "test-mod", "k": "b"}], "files": dict(new_files)}
+        insp = {
+            "fabric-api": {"sha1": "sha_fapi", "mod_id": "fabric-api", "depends": {"minecraft": ">=1.21"}},
+            "test-mod": {"sha1": "sha_new", "mod_id": "test-mod", "depends": {"minecraft": ">=99.0"}},
+        }
+        quarantine = {}
+        upd = {"stand": {}, "updates": [], "verfuegbar": []}
+        guard_updates(
+            new_files,
+            old_files,
+            new_app,
+            old_app,
+            {},
+            insp=insp,
+            upd=upd,
+            proj={"mc": "1.21.4", "loader_version": "0.16.10"},
+            fetch_missing=False,
+            quarantine=quarantine,
+        )
+        self.assertIn("test-mod", quarantine)
+        self.assertIn("sha_new", quarantine["test-mod"])
+        self.assertTrue(quarantine["test-mod"]["sha_new"]["intrinsic"])
+        self.assertEqual(quarantine["test-mod"]["sha_new"]["core_hash"], compute_core_hash(new_app, old_files))
+
+    def test_discover_weekly_3_strike_auto_snooze_and_expiry(self):
+        from scripts.discover_weekly import prune_expired_postponed, record_weekly_appearances
+
+        state = {"ignored": {}, "postponed": {}, "seen_counts": {}}
+        record_weekly_appearances(state, ["cand-a"], today="2026-12-01")
+        self.assertEqual(state["seen_counts"]["cand-a"], 1)
+        record_weekly_appearances(state, ["cand-a"], today="2026-12-08")
+        self.assertEqual(state["seen_counts"]["cand-a"], 2)
+        record_weekly_appearances(state, ["cand-a"], today="2026-12-15")
+        self.assertNotIn("cand-a", state["seen_counts"])
+        self.assertEqual(state["postponed"]["cand-a"], "2027-01-14")
+
+        cands = [{"slug": "cand-a", "categories": ["optimization"], "downloads": 1000}]
+        self.assertEqual(filter_candidates(cands, [], {**state, "_today": "2027-01-13"}), [])
+        self.assertEqual(len(filter_candidates(cands, [], {**state, "_today": "2027-01-14"})), 1)
+        prune_expired_postponed(state, today="2027-01-14")
+        self.assertNotIn("cand-a", state["postponed"])
+
+    def test_sync_weekly_issue_body_builder(self):
+        from scripts.sync_weekly_issue import ISSUE_MARKER, ISSUE_TITLE, build_issue_body
+
+        self.assertIn("Mod-Katalog Scout", ISSUE_TITLE)
+        body = build_issue_body(
+            "# Vorschläge\n\n- Mod A",
+            {
+                "mc": "26.3",
+                "proposals": {
+                    "m": [
+                        {
+                            "slug": "mod-a",
+                            "name": "Mod A",
+                            "cat": "K",
+                            "sub": "Komfort",
+                            "version": "1.0.0",
+                            "url": "https://modrinth.com/mod/mod-a",
+                        }
+                    ]
+                },
+            },
+        )
+        self.assertIn(ISSUE_MARKER, body)
+        self.assertIn("- [ ] **[Mod A](https://modrinth.com/mod/mod-a)** (`mod-a`)", body)
 
 
 if __name__ == "__main__":

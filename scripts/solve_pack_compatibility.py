@@ -9,13 +9,18 @@ REPO_DIR = Path(__file__).resolve().parent.parent
 if str(REPO_DIR) not in sys.path:
     sys.path.insert(0, str(REPO_DIR))
 from scripts.fabric_semver import matches_predicate, normalize_target_version
-from scripts.mixin_scan import COOPERATING_PAIRS, _KNOWN_MOD_ID_ALIASES
+from scripts.mixin_scan import COOPERATING_PAIRS
 
 APP_PATH = REPO_DIR / "data" / "app-data.json"
 FILES_PATH = REPO_DIR / "data" / "files.json"
 INSP_PATH = REPO_DIR / "data" / "jar-inspection.json"
 MIXIN_CONFLICTS_PATH = REPO_DIR / "data" / "mixin-conflicts.json"
 PROJ_PATH = REPO_DIR / "config" / "project.json"
+RULES_PATH = REPO_DIR / "config" / "pack-rules.json"
+
+with open(RULES_PATH, "r", encoding="utf-8") as f:
+    _PACK_RULES = json.load(f)
+_KNOWN_MOD_ID_ALIASES = _PACK_RULES["knownModIdAliases"]
 
 with open(APP_PATH, "r", encoding="utf-8") as f:
     app_data = json.load(f)
@@ -160,21 +165,7 @@ if __name__ == "__main__":
     print("=" * 65)
 
     LOCKED = {m["slug"] for m in app_data["mods"] if (m["cat"] == "P" and m.get("rolle") == "K") or m.get("pflicht")}
-    PERF_SET = [
-        "dynamic-fps",
-        "entityculling",
-        "moreculling",
-        "immediatelyfast",
-        "modernfix-mvus",
-        "badoptimizations",
-        "lithium",
-        "ferrite-core",
-        "c2me-fabric",
-        "scalablelux",
-        "sodium-extra",
-        "reeses-sodium-options",
-        "sodium",
-    ]
+    PERF_SET = list(_PACK_RULES["perfSet"]) + ["sodium"]
 
     all_ok = True
 

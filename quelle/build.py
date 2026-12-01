@@ -10,7 +10,8 @@ os.chdir(str(QUELLE))
 _R = str(REPO / 'data') + os.sep
 # Abhängigkeiten aufräumen: Projekt-IDs → Slugs (data/deps-fix.json vom Workflow „Abhängigkeiten“),
 # nachgeladene Bibliotheken übernehmen, Abhängigkeiten ohne Bedeutung für Fabric 26.3 streichen
-DEP_IGNORE = {'qsl', 'quilted-fabric-api', 'connector', 'modefite-item-definition-backport'}
+with open(REPO / 'config' / 'pack-rules.json', encoding='utf-8') as _prf:
+    DEP_IGNORE = set(json.load(_prf)['depIgnore'])
 _fx = json.load(open(_R + 'deps-fix.json', encoding='utf-8')) if os.path.exists(_R + 'deps-fix.json') else {}
 _F = json.load(open('files.json', encoding='utf-8'))
 _ids = _fx.get('ids', {})

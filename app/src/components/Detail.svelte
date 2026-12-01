@@ -62,6 +62,7 @@
       </div>
       <div class="facts">
         <p class="lead">{m.notiz}</p>
+        {#if m.warnung}<div class="warnbox-detail" role="note"><b>⚠️ Hinweis:</b> {m.warnung}</div>{/if}
         <div class="tags"><span class="badge plain">{PT_1[m.pt || "m"]}</span><span class="badge plain">{CATS[m.cat]?.t || m.cat}</span><span class="badge plain">{m.sub}</span>
           <span class="badge {m.ampel === 'R' ? 'bad' : m.ampel === 'Y' ? 'warn' : 'ok'}">{m.ampel === "R" ? "Server nötig" : m.ampel === "Y" ? "Server optional" : "Nur Client"}</span>
           {#if m.tags?.length}{#each m.tags as tag (tag)}<span class="badge plain">{tag}</span>{/each}{/if}</div>
@@ -143,6 +144,7 @@
   .strip button.selA { border-color: var(--accent); } .strip button.selB { border-color: var(--info); }
   .noimg { aspect-ratio: 16/9; display: grid; place-items: center; border: 1px dashed var(--line-2); border-radius: 12px; font-size: .85rem; padding: 1rem; text-align: center; }
   .lead { margin: 0 0 .6rem; font-size: 1.02rem; }
+  .warnbox-detail { margin: .5rem 0; padding: .55rem .75rem; border-radius: 8px; border: 1px solid var(--warn); background: var(--warn-soft); color: var(--fg); font-size: .84rem; line-height: 1.4; }
   .tags { display: flex; flex-wrap: wrap; gap: .3rem; margin-bottom: .5rem; }
   .small { font-size: .82rem; margin: .2rem 0; } .warn { color: var(--warn); }
   .act { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .8rem; }
