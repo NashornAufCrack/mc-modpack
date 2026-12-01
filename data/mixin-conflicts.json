@@ -11,6 +11,15 @@
     },
     {
       "mods": [
+        "carpet",
+        "cupboard"
+      ],
+      "art": "redirect",
+      "stufe": "warnung",
+      "wo": "Commands.performCommand → isDebugEnabled()Z"
+    },
+    {
+      "mods": [
         "e4mc",
         "krypton"
       ],

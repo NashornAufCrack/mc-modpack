@@ -3164,22 +3164,6 @@
     ]
   },
   {
-    "slug": "better-stats",
-    "repo": "TheCSDev/betterstats",
-    "cur_ver": "5.9.0+fn-26.3",
-    "gh_tag": "5.9.0",
-    "gh_name": "5.9.0",
-    "published": "2026-11-20",
-    "prerelease": false,
-    "url": "https://github.com/TheCSDev/betterstats/releases/tag/5.9.0",
-    "assets": [
-      {
-        "name": "betterstats-5.9.0+fn-26.3.jar",
-        "url": "https://github.com/TheCSDev/betterstats/releases/download/5.9.0/betterstats-5.9.0%2Bfn-26.3.jar"
-      }
-    ]
-  },
-  {
     "slug": "litematica",
     "repo": "sakura-ryoko/litematica",
     "cur_ver": "0.29.2",

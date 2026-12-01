@@ -1,21 +1,5 @@
 [
   {
-    "slug": "forge-config-api-port",
-    "name": "Forge Config API Port",
-    "pt": "mod",
-    "desc": "NeoForge's & Forge's config systems provided to other modding ecosystems. Designed for a multiloader architecture.",
-    "dl": 73179585,
-    "follows": 5190,
-    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
-    "gallery": [],
-    "source_video": {
-      "id": "-s0UlXCmuI0",
-      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
-      "title": "Top 10 Minecraft Mods for 26.3!"
-    },
-    "query": "minecraft mods 26.3 showcase"
-  },
-  {
     "slug": "remove-terralith-intro-message",
     "name": "Remove Stardust Labs Intro Message",
     "pt": "mod",
@@ -25,66 +9,80 @@
     "icon": "https://cdn.modrinth.com/data/sk4iFZGy/0844e9e08271943a1c3f4d0e2b57533212ffc2e4_96.webp",
     "gallery": [],
     "source_video": {
-      "id": "-s0UlXCmuI0",
-      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
-      "title": "INTRO"
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+      "title": "Intro"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "mielons-the-sift",
-    "name": "Mielon's The Sift 2.0",
+    "slug": "weatherrefind",
+    "name": "WeatherRefind",
     "pt": "mod",
-    "desc": "Explore The Sift: a strange dimension of Ichor, sculk, ancient life and resonant souls.",
-    "dl": 599814,
-    "follows": 402,
-    "icon": "https://cdn.modrinth.com/data/j0IfTxBq/1c915be0e740f0f3bb6c104dc15cee209b038587_96.webp",
+    "desc": "Replaces vanilla rain & snow with improved, more polished particles. Less visual clutter, more atmosphere.",
+    "dl": 58303,
+    "follows": 51,
+    "icon": "https://cdn.modrinth.com/data/Qyzsewil/708c58dfc8848bad7dc7022b53615c632f9b4e8f_96.webp",
     "gallery": [
-      "https://cdn.modrinth.com/data/j0IfTxBq/images/27ee7aebe86ffe0bdb1e0b29ff37f3f708604dc2_350.webp",
-      "https://cdn.modrinth.com/data/j0IfTxBq/images/6c291bb44de69f71b1a4d9431723c3d958c4028a_350.webp",
-      "https://cdn.modrinth.com/data/j0IfTxBq/images/4184d95d1727f1e3567d169f532a180edc8e7327_350.webp",
-      "https://cdn.modrinth.com/data/j0IfTxBq/images/807058c7d164d45f7c05dc2dd7dabcd14b421452_350.webp"
+      "https://cdn.modrinth.com/data/Qyzsewil/images/e78defc53bb3b0c151c2075c3e174343fa8a368b_350.webp",
+      "https://cdn.modrinth.com/data/Qyzsewil/images/2e9b7a2db8fe5c01f0e30d129163ff855bc97607_350.webp",
+      "https://cdn.modrinth.com/data/Qyzsewil/images/2b03b4c86b47ff97fdbd7667617de43b37870b2d_350.webp",
+      "https://cdn.modrinth.com/data/Qyzsewil/images/051ffbdee4444a23e190930be1d178fef725f070_350.webp"
     ],
     "source_video": {
-      "id": "-s0UlXCmuI0",
-      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
-      "title": "Mielon's The Sift"
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+      "title": "Clutter No More (NeoForge, Fabric)"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "client-maps",
-    "name": "Client Maps",
+    "slug": "enderscape-polymer",
+    "name": "Polymer Patch for Enderscape",
     "pt": "mod",
-    "desc": "Save map data locally, leave servers without losing map data.\nUseful with Map In Slot, Minihud, Tweakeroo and other in inventory map display mods.",
-    "dl": 146679,
-    "follows": 113,
-    "icon": "https://cdn.modrinth.com/data/K7BL4mb2/9761dc774ba2b5c0fc74e9327497779bf1931f24.png",
+    "desc": "A Polymer Patch mod for Enderscape, allowing it to work fully server side!",
+    "dl": 12391,
+    "follows": 20,
+    "icon": "https://cdn.modrinth.com/data/pR93ykIA/924a2732218a2912877cc2b36636825a2d62e7ef.png",
     "gallery": [
-      "https://cdn.modrinth.com/data/K7BL4mb2/images/9f15001da59a99de18c4da9191ca10fe529a3f09.png",
-      "https://cdn.modrinth.com/data/K7BL4mb2/images/7592b32849ff61dfb76abbdc15c983c9f7ff62fd.png",
-      "https://cdn.modrinth.com/data/K7BL4mb2/images/94a246449af0846ae225d24387f2c8f263db4438.png"
+      "https://cdn.modrinth.com/data/pR93ykIA/images/31b9bc1a29c874f0ee11705377eb68a303bc037d_350.webp"
     ],
     "source_video": {
-      "id": "-s0UlXCmuI0",
-      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
-      "title": "3D Maps"
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+      "title": "Enderscape (NeoForge, Fabric)"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "moogs-glow-up",
-    "name": "Moog's Glow Up",
+    "slug": "return-my-gold-farm",
+    "name": "Return my XP farm",
     "pt": "mod",
-    "desc": "I thought glow ink was pretty cool but didn't have enough uses, so I added a bunch of vanilla-feeling features that make it more fun to play around with.",
-    "dl": 318797,
-    "follows": 76,
-    "icon": "https://cdn.modrinth.com/data/iLlwyhcZ/941d94d2690d68769fa206e63190f84ccbd2fa65.gif",
+    "desc": "Always drop experience from zombified piglins if they were angry at player",
+    "dl": 8040,
+    "follows": 34,
+    "icon": "https://cdn.modrinth.com/data/kuRpWzg6/1b8786a186a512597a8c061cfb52d76c09b825b0.png",
     "gallery": [],
     "source_video": {
-      "id": "-s0UlXCmuI0",
-      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
-      "title": "Moog's Glow Up"
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+      "title": "Zombified Player (NeoForge, Fabric)"
+    },
+    "query": "minecraft mods 26.3 showcase"
+  },
+  {
+    "slug": "landmines",
+    "name": "Landmines",
+    "pt": "mod",
+    "desc": "Landmines adds landmines that can explode, teleport, throw potions, and much more!",
+    "dl": 134812,
+    "follows": 50,
+    "icon": "https://cdn.modrinth.com/data/umx3sWHn/6c789b76e035d5585b09e8a351db00d2e7bec57c_96.webp",
+    "gallery": [],
+    "source_video": {
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+      "title": "Landmines (NeoForge, Fabric)"
     },
     "query": "minecraft mods 26.3 showcase"
   },
@@ -103,9 +101,62 @@
       "https://cdn.modrinth.com/data/Q7VEfkvq/images/6feaf7642771990c44db26adfed78d9479964e88_350.webp"
     ],
     "source_video": {
+      "id": "fuFW68fF7js",
+      "url": "https://www.youtube.com/watch?v=fuFW68fF7js",
+      "title": "Search filters"
+    },
+    "query": "minecraft viral mods tiktok 26.3"
+  },
+  {
+    "slug": "fast-items-26.2",
+    "name": "Fast Items Fork",
+    "pt": "mod",
+    "desc": "Makes dropped items render flat and always face the camera, cutting item entity rendering cost. Fabric port of Noryea's Fast Items to current Minecraft versions.",
+    "dl": 168,
+    "follows": 1,
+    "icon": "https://cdn.modrinth.com/data/jdULviqh/b8a73d499321a474cf13fd3c3311997502073b43_96.webp",
+    "gallery": [],
+    "source_video": {
+      "id": "6rJchjEiTLc",
+      "url": "https://www.youtube.com/watch?v=6rJchjEiTLc",
+      "title": "Top 20 Minecraft 26.2/26.3 Mods (Fabric/NeoForge)"
+    },
+    "query": "minecraft aesthetic mods 26.3 fabric"
+  },
+  {
+    "slug": "reimagined-intro",
+    "name": "Reimagined Intro v4",
+    "pt": "mod",
+    "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
+    "dl": 583272,
+    "follows": 687,
+    "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
+    "gallery": [],
+    "source_video": {
       "id": "NPFx3DG10A0",
       "url": "https://www.youtube.com/watch?v=NPFx3DG10A0",
-      "title": "Search filters"
+      "title": "Intro"
+    },
+    "query": "minecraft aesthetic mods 26.3 fabric"
+  },
+  {
+    "slug": "seasonal-the-wicked-harvest",
+    "name": "Seasonal: The Wicked Harvest",
+    "pt": "mod",
+    "desc": "This mod adds halloween themed content with new mobs, structures and a final boss. After killing the boss you are able to get a scarecrow to work for your farm :)",
+    "dl": 1026,
+    "follows": 3,
+    "icon": "https://cdn.modrinth.com/data/9Ccufds1/664f39ec84cea3e54dbf51ba1f602972db012987.png",
+    "gallery": [
+      "https://cdn.modrinth.com/data/9Ccufds1/images/ad67e39dfff006883887ae1e3a35c9d9088d4320.gif",
+      "https://cdn.modrinth.com/data/9Ccufds1/images/4ab24796000369114a2bd08aefc81574bbd08309_350.webp",
+      "https://cdn.modrinth.com/data/9Ccufds1/images/9a7feb671ea392bc745acb146d0eff26b6cc1281.gif",
+      "https://cdn.modrinth.com/data/9Ccufds1/images/f9610e05d5e67d88b5e95fc70a01935dce756607_350.webp"
+    ],
+    "source_video": {
+      "id": "NPFx3DG10A0",
+      "url": "https://www.youtube.com/watch?v=NPFx3DG10A0",
+      "title": "Seasonal: The Wicked Harvest (Fabric/NeoForge 26.1.2 – 26.3)"
     },
     "query": "minecraft aesthetic mods 26.3 fabric"
   },

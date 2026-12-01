@@ -139,7 +139,7 @@ Zuletzt geprüft: 2026-12-01
 - 2026-12-01: **timber-strike** (Datapack) 6.1 → 6.2
 - 2026-12-01: **ketkets-furnicraft** (Datapack) 7.5 → 7.6
 
-## Verfügbar, aber nicht automatisch übernommen (18)
+## Verfügbar, aber nicht automatisch übernommen (20)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-beta.2-fabric (nur als beta)
 - Fabric API: 0.166.2+26.3 → 0.167.0+26.3 (nur als beta)
@@ -149,6 +149,8 @@ Zuletzt geprüft: 2026-12-01
 - Detail Armor Bar: 5.3.2-26.3-fabric → 5.3.3-beta.1-26.3-fabric (nur als beta)
 - Tectonic: 3.0.32-fabric-26.3 → 3.1.0+beta2-fabric-26.3 (nur als beta)
 - Biomes O' Plenty: 26.3.0.0.7 → 26.3.0.0.18 (nur als beta)
+- libjf: 26.3.1 → 26.3.2 (Quarantäne: libjf-unsafe-v0 loads Object2LongOpenHashMap before async FastUtilSynchronizeMixin (Runtime-Start-Test 46575565209))
+- Async: 0.2.5+alpha-26.3 → 0.2.6-hotfix+alpha-26.3 (Quarantäne: MixinTargetAlreadyLoadedException: utils.FastUtilSynchronizeMixin (Runtime-Start-Test 46575017319))
 - Multi Key Bindings: 1.3.5+26.3 → 1.4.1+26.3 (nur als beta)
 - jei: 31.14.0.72 → 31.24.0.132 (nur als beta)
 - Controlify (Controller support): 3.5.3+mc26.3 → 4.0.0-beta.1+mc26.3 (nur als beta)
@@ -160,7 +162,7 @@ Zuletzt geprüft: 2026-12-01
 - Zoomify: 2.17.0+mc26.3 → 2.17.1+mc26.3 (Abhängigkeit fehlt für 26.3: KotlinLangForge)
 - More Culling: 1.9.1 → 1.9.2 (zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
 
-## Ohne neue Version seit über einer Woche (662)
+## Ohne neue Version seit über einer Woche (664)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -489,6 +491,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Hopo Better Ruined Portals: 1.5.2 (seit 2026-09-29)
 - Durability Tooltip: 1.2.0a-fabric-mc26.3 (seit 2026-09-29)
 - Spawn Animations: 1.11.6+mod (seit 2026-09-29)
+- Bookshelf: 26.3.0.4 (seit 2026-09-29)
 - Puddles & Floods: v1.1.6+26.2-fabric (seit 2026-09-29)
 - Macaw's Fences and Walls: 1.2.1 (seit 2026-09-29)
 - Macaw's Bridges: 3.1.2 (seit 2026-09-29)
@@ -539,6 +542,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Sounds: 2.6.0+26.3-fabric (seit 2026-10-04)
 - BetterF3: 20.0.0 (seit 2026-10-04)
 - Climate Rivers: 26.3.1 (seit 2026-10-04)
+- Async: 0.2.5+alpha-26.3 (seit 2026-10-04)
 - Language Reload: 1.7.8+26.3 (seit 2026-10-04)
 - Chiseled Bookshelf Visualizer: 5.2.0 (seit 2026-10-04)
 - Enchanting Commands: 26.3.0-3.8-fabric+forge+neo (seit 2026-10-04)
@@ -751,6 +755,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Shoulder Surfing Reloaded: 26.3-5.3.1+fabric (seit 2026-11-10)
 - Peek: fabric-1.6.1+26.3 (seit 2026-11-10)
 - Olafs Relatively Placed Blocks: 2.0.2 (seit 2026-11-10)
+- Lithosphere: 1.9+mod (seit 2026-11-10)
 - Fabric API: 0.166.2+26.3 (seit 2026-11-11)
 - Not Enough Recipe Book [NERB]: 0.6.2+26.3 (seit 2026-11-11)
 - Animated Totem of Undying: 1.1.5 (seit 2026-11-11)
@@ -821,7 +826,6 @@ Sortiert nach Alter der aktuellen Datei.
 - JourneyMap: 26.3-6.0.11+fabric (seit 2026-11-22)
 - Chat Heads: 1.3.3 (seit 2026-11-22)
 - RightClickHarvest: 4.7.2+26.3.x (seit 2026-11-22)
-- Async: 0.2.6-hotfix+alpha-26.3 (seit 2026-11-22)
 - Horseman: 1.7.7 (seit 2026-11-22)
 - RAY's 3D Ladders: 2.5 (seit 2026-11-22)
 - Smart Block Placement: 2.1 (seit 2026-11-23)
