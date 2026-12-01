@@ -145,7 +145,7 @@ thumb_imgs = [g.get("url") for g in gallery if g.get("url")]
 mod_entry = {
     "slug": slug,
     "name": title,
-    "cat": chosen_cat if pt_char == "m" else ("S" if pt_char == "s" else "R" if pt_char == "r" else "D"),
+    "cat": chosen_cat if pt_char == "m" else ("V" if pt_char in ("s", "r") else "G"),
     "sub": "Erweiterungen" if pt_char == "m" else ("Shader" if pt_char == "s" else "Resource Pack" if pt_char == "r" else "Datapack"),
     "ampel": "Y" if pt_char == "m" else "G",
     "rolle": "O",

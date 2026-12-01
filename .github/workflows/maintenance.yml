@@ -62,9 +62,13 @@ jobs:
         env:
           CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
 
-      - name: "2. Wöchentliche Vorschläge & Core-Kompatibilität prüfen"
+      - name: "2. Wöchentliche Vorschläge & Core-Kompatibilität prüfen (sonntags oder manuell)"
         run: |
-          python3 scripts/discover_weekly.py || true
+          if [ "$(date -u +%u)" = "7" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 scripts/discover_weekly.py || true
+          else
+            echo "Nicht Sonntag und kein manueller Start – überspringe wöchentliche Vorschläge."
+          fi
         env:
           CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -133,6 +137,8 @@ jobs:
             git checkout -- .
             if ! (git fetch origin main && git rebase origin/main); then
               git rebase --abort || true
+              echo "Rebase-Konflikt erkannt – breche sauber ab."
+              exit 1
             fi
           done
           echo "Push nach 5 Versuchen fehlgeschlagen."

@@ -1,6 +1,6 @@
 # Neue Katalog-Vorschläge (Minecraft 26.3)
 
-Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
+Stand: **2026-12-01** · Geprüfte kompatible Vorschläge: **21**
 
 > Diese Übersicht wird automatisch von `scripts/discover_weekly.py` erzeugt.
 > Es werden **keine** Dateien ungeprüft in `cf/` oder den Katalog übernommen.
@@ -11,7 +11,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/qyVF9oeo/798fbfae58ec95ad51f3e1d522b43227306c326c.png" alt="Sound Physics Remastered" width="48" height="48" />
 
 - **Typ & Einordnung:** Mod → `V` / _Sound_ · **Version (26.3):** `fabric-1.5.4+26.3`
-- **Beliebtheit:** 58,148,878 Downloads · 9,888 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Beliebtheit:** 58,203,032 Downloads · 9,894 Follower · **Quellen:** modrinth:follows, modrinth:downloads
 - **Core-Modpack-Check:** ✅ Core-kompatibel (JAR geprüft) · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.
 - **Aktion:**
@@ -22,7 +22,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/O7RBXm3n/04cdecd37b4c7409f70d36fcdc85722ebf14aab8_96.webp" alt="Inventory Profiles Next" width="48" height="48" />
 
 - **Typ & Einordnung:** Mod → `B` / _Anzeigen & Menüs_ · **Version (26.3):** `fabric-26.3-2.3.8`
-- **Beliebtheit:** 43,017,052 Downloads · 8,403 Follower · **Quellen:** modrinth:follows
+- **Beliebtheit:** 43,047,187 Downloads · 8,408 Follower · **Quellen:** modrinth:follows
 - **Core-Modpack-Check:** ✅ Core-kompatibel (JAR geprüft) · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** Take control over your inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more.
 - **Aktion:**
@@ -34,7 +34,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 
 - **Typ & Einordnung:** Mod → `G` / _Neue Inhalte_ · **Version (26.3):** `4.0.0-fabric-26.3`
 - **Beliebtheit:** 557,573 Downloads · 659 Follower · **Quellen:** social
-- **Core-Modpack-Check:** ✅ Core-kompatibel (Metadaten) · **Gruppen-Überschneidung:** keine
+- **Core-Modpack-Check:** ⚠️ Ungeprüft (ohne JAR-Scan) · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** Reimagine your Minecraft startup with a sleek new cinematic sequence!
 - **Social/Video-Showcase:** [Intro](https://www.youtube.com/watch?v=fn3vIQmTg6E)
 - **Aktion:**
@@ -107,7 +107,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/3sV1gvyJ/94e543bad6d9a3745deb5354703d2babe066badd.png" alt="Immersive Interfaces" width="48" height="48" />
 
 - **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `0.8.3`
-- **Beliebtheit:** 1,704,120 Downloads · 2,974 Follower · **Quellen:** modrinth:follows
+- **Beliebtheit:** 1,707,418 Downloads · 2,976 Follower · **Quellen:** modrinth:follows
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** Shrimp's Immersive Interfaces is a complete graphical revamp of Minecraft's GUI,  brings variety and charm to the previously grey boxes.
 - **Aktion:**
@@ -118,7 +118,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/uXeEiQk1/e0fd40280e8769c83dce9847ed8523e382a2e4e9_96.webp" alt="Tool Trims" width="48" height="48" />
 
 - **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `3.0.8`
-- **Beliebtheit:** 1,990,001 Downloads · 2,306 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Beliebtheit:** 1,992,632 Downloads · 2,310 Follower · **Quellen:** modrinth:follows, modrinth:downloads
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** Allows you to trim your weapons and tools on a Smithing Table. There are almost 2000 trim combinations!
 - **Aktion:**
@@ -153,7 +153,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/TvcJANtv/05e0a7e66cbbada90b4fe0837c5d298c4d476cfe.png" alt="Clear Water and Lava" width="48" height="48" />
 
 - **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `1.0.0`
-- **Beliebtheit:** 196 Downloads · 0 Follower · **Quellen:** modrinth:newest
+- **Beliebtheit:** 262 Downloads · 0 Follower · **Quellen:** modrinth:newest
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** Removes water and lava fog: see clearly underwater and in lava. Land fog stays vanilla.
 - **Aktion:**
@@ -164,7 +164,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/AdeaSFz6/6b281cec31199900918e636a559231d7a1caa223_96.webp" alt="Bushy Leaves+" width="48" height="48" />
 
 - **Typ & Einordnung:** Resource Pack → `V` / _Resource Packs_ · **Version (26.3):** `26.3`
-- **Beliebtheit:** 126 Downloads · 2 Follower · **Quellen:** modrinth:newest
+- **Beliebtheit:** 170 Downloads · 2 Follower · **Quellen:** modrinth:newest
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** `leaves` (Blätter)
 - **Kurzbeschreibung:** Bushier, fuller and more natural-looking vanilla leaves. Four random leaf shapes, random rotation, shader friendly. Made by BlockCraftStudio.
 - **Aktion:**
@@ -177,7 +177,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/kih5VmNo/d2d6216e798be2858f4eda25b62bc707f5e7be78.png" alt="Lethal Shaders" width="48" height="48" />
 
 - **Typ & Einordnung:** Shader → `V` / _Shader_ · **Version (26.3):** `1.0.0`
-- **Beliebtheit:** 228,352 Downloads · 240 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Beliebtheit:** 228,574 Downloads · 240 Follower · **Quellen:** modrinth:follows, modrinth:downloads
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** A simple shaderpack which aims to recreate the visual style of Lethal Company.
 - **Aktion:**
@@ -188,7 +188,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/3cdrsl5X/5f0b2ecf93df1b5001c9b9d0ddb95f01a57596f2_96.webp" alt="PixelCraft Shaders" width="48" height="48" />
 
 - **Typ & Einordnung:** Shader → `V` / _Shader_ · **Version (26.3):** `r1.2`
-- **Beliebtheit:** 173,874 Downloads · 160 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Beliebtheit:** 174,026 Downloads · 160 Follower · **Quellen:** modrinth:follows, modrinth:downloads
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** PixelCraft Shaders is a Complementary Shaders edit aiming to replicate pixel art. Every screenshot is a new piece of art brought to life!
 - **Aktion:**
@@ -199,23 +199,23 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/2jvH1Rcl/cfc0e40e25b06f6632274bda27df55746bd2e9a9_96.webp" alt="Sildur's Enhanced Default Shaders" width="48" height="48" />
 
 - **Typ & Einordnung:** Shader → `V` / _Shader_ · **Version (26.3):** `1.20`
-- **Beliebtheit:** 301,324 Downloads · 95 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Beliebtheit:** 303,072 Downloads · 95 Follower · **Quellen:** modrinth:follows, modrinth:downloads
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** Improves the look of vanilla MC with shadows, reflections and more. Runs on any Potato!
 - **Aktion:**
   - Übernehmen: `python scripts/add_candidate.py sildurs-enhanced-default-shaders`
   - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"sildurs-enhanced-default-shaders"`).
 
-### [Night Vision Shaders](https://modrinth.com/shader/night-vision-shaders) (`night-vision-shaders`)
-<img src="https://cdn.modrinth.com/data/XuGx9Ezb/c22fc1ee66fb16a281cdbd2a883e3b584fa9796a.png" alt="Night Vision Shaders" width="48" height="48" />
+### [TAA Project](https://modrinth.com/shader/taa) (`taa`)
+<img src="https://cdn.modrinth.com/data/aE6ouBYi/d167d098d41bb1ba453ac279afc1b11dee9fd544_96.webp" alt="TAA Project" width="48" height="48" />
 
-- **Typ & Einordnung:** Shader → `V` / _Shader_ · **Version (26.3):** `1.0.37`
-- **Beliebtheit:** 237,268 Downloads · 74 Follower · **Quellen:** modrinth:downloads
+- **Typ & Einordnung:** Shader → `V` / _Shader_ · **Version (26.3):** `1.6`
+- **Beliebtheit:** 154,378 Downloads · 132 Follower · **Quellen:** modrinth:follows, modrinth:downloads
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
-- **Kurzbeschreibung:** A shaderpack that aims on giving brightness everywhere while keeping the game aesthetic.
+- **Kurzbeschreibung:** Lightweight Temporal Anti-Aliasing shaderpack.
 - **Aktion:**
-  - Übernehmen: `python scripts/add_candidate.py night-vision-shaders`
-  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"night-vision-shaders"`).
+  - Übernehmen: `python scripts/add_candidate.py taa`
+  - Ablehnen: In `data/discovery-state.json` unter `"rejected"` eintragen (`"taa"`).
 
 ## Datapacks (3)
 
@@ -223,7 +223,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/HSfsxuTo/e036a417f857abd937326db5c131296ad88bad5b_96.webp" alt="Explorify" width="48" height="48" />
 
 - **Typ & Einordnung:** Datapack → `T` / _Terrain_ · **Version (26.3):** `v1.6.6`
-- **Beliebtheit:** 10,235,841 Downloads · 3,295 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Beliebtheit:** 10,245,871 Downloads · 3,295 Follower · **Quellen:** modrinth:follows, modrinth:downloads
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** A simplistic, vanilla-friendly collection of new structures.
 - **Aktion:**
@@ -234,7 +234,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/MCnBYP0b/7c5a3e36e2509d4de48eabd29824d53ef4fb3158_96.webp" alt="True Ending - Ender Dragon Overhaul" width="48" height="48" />
 
 - **Typ & Einordnung:** Datapack → `G` / _Neue Inhalte_ · **Version (26.3):** `1.1.4d`
-- **Beliebtheit:** 6,677,830 Downloads · 1,952 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Beliebtheit:** 6,682,149 Downloads · 1,954 Follower · **Quellen:** modrinth:follows, modrinth:downloads
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** An Ender Dragon overhaul with progressing difficulty, new attacks, and elegant particle animation.
 - **Aktion:**
@@ -245,7 +245,7 @@ Stand: **2026-11-30** · Geprüfte kompatible Vorschläge: **21**
 <img src="https://cdn.modrinth.com/data/iv9jp2k9/cf102db0e089fb2e772093640aa469dc2ad6dc29_96.webp" alt="Lithosphere" width="48" height="48" />
 
 - **Typ & Einordnung:** Datapack → `T` / _Terrain_ · **Version (26.3):** `1.9`
-- **Beliebtheit:** 1,318,949 Downloads · 1,717 Follower · **Quellen:** modrinth:follows, modrinth:downloads
+- **Beliebtheit:** 1,321,201 Downloads · 1,719 Follower · **Quellen:** modrinth:follows, modrinth:downloads
 - **Core-Modpack-Check:** ✅ Core-kompatibel · **Gruppen-Überschneidung:** keine
 - **Kurzbeschreibung:** Lithosphere aims to change the overworld worldgen to be more cinematic, polished and beautiful.
 - **Aktion:**

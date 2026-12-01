@@ -81,7 +81,7 @@ KNOWN_MOD_ID_ALIASES = {
 }
 
 LIBRARY_SLUG_RE = re.compile(
-    r"(?:^|[-_])(api|lib|library|core|config|kotlin|scala|mixin|loader| hooks|wrapper|commons|framework)(?:$|[-_])",
+    r"(?:^|[-_])(api|lib|library|core|config|kotlin|scala|mixin|loader|hooks|wrapper|commons|framework)(?:$|[-_])",
     re.IGNORECASE,
 )
 
@@ -262,11 +262,11 @@ def score_candidate(candidate: dict) -> float:
     dl_score = math.log10(dl + 10) * 18.0
     follow_score = math.log10(follows + 5) * 22.0
     trend_bonus = 0.0
-    if "newest" in sources:
+    if any(s == "newest" or s.endswith(":newest") for s in sources):
         trend_bonus += 12.0
-    if "follows" in sources:
+    if any(s == "follows" or s.endswith(":follows") for s in sources):
         trend_bonus += 10.0
-    if "social" in sources or candidate.get("source_video"):
+    if any(s == "social" or s.startswith("social") for s in sources) or candidate.get("source_video"):
         trend_bonus += 18.0
     if candidate.get("icon"):
         trend_bonus += 3.0
@@ -411,7 +411,11 @@ def check_core_compatibility(
 
     if reasons:
         return {"ok": False, "status": "inkompatibel", "badge": "❌ Inkompatibel", "reasons": reasons}
-    return {"ok": True, "status": "ungeprüft", "badge": "✅ Core-kompatibel (Metadaten)", "reasons": []}
+    if PT_MAP.get(candidate.get("pt", "m"), "m") == "m":
+        is_cf = any(str(s).startswith("curseforge") for s in (candidate.get("sources") or []))
+        badge = "⚠️ Ungeprüft (CurseForge)" if is_cf else "⚠️ Ungeprüft (ohne JAR-Scan)"
+        return {"ok": True, "status": "ungeprüft", "badge": badge, "reasons": []}
+    return {"ok": True, "status": "kompatibel", "badge": "✅ Kompatibel (Metadaten)", "reasons": []}
 
 
 def detect_group_overlaps(candidate: dict, decisions: dict, existing_mods: list[dict] | None = None) -> list[dict]:
