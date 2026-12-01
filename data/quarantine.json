@@ -7,5 +7,14 @@
       "intrinsic": true,
       "core_hash": ""
     }
+  },
+  "libjf": {
+    "095f5941fd526530f5ad27293198c09f3b17e9ed": {
+      "version": "26.3.2",
+      "reason": "libjf-unsafe-v0 loads Object2LongOpenHashMap before async FastUtilSynchronizeMixin (Runtime-Start-Test 46575565209)",
+      "date": "2026-12-01",
+      "intrinsic": false,
+      "core_hash": "9f33b19f65d346776a31cb31c799b35301a0c329"
+    }
   }
 }
