@@ -150,7 +150,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "fb72a70cb53c63f1da4520c25c8a7d806cc1c733e827016615623b65d751852d"
+hash = "f2e351c2b4718afe539ee57231dfedd0570099b9f2705a676c38b26ab7bd9037"
 metafile = true
 
 [[files]]
@@ -280,7 +280,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "58f3210e45a4d4f3332bb89c7095211ec4d1ca1c830e3b47c3f1807235f1bd38"
+hash = "f1571cd239395196f549ea503dda7b563cb48e8e0e63670c64f66773064b460f"
 metafile = true
 
 [[files]]

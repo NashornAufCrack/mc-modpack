@@ -87,76 +87,74 @@
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "enhanced-skyrecipes",
-    "name": "Enhanced SkyRecipes",
-    "pt": "mod",
-    "desc": "Browse 8,000+ Hypixel SkyBlock items with crafting recipes, forge recipes, mob drops, NPC shops, essence upgrades, reforges, garden mutations and more. Smart search, autocomplete, and stat filters included.",
-    "dl": 682506,
-    "follows": 6,
-    "icon": "https://cdn.modrinth.com/data/Q7VEfkvq/11a086b3b455db9804636f3cba26e08174b16d44.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/Q7VEfkvq/images/9e72ff46bab6f3cf729148624eb1e7412e81d1e6_350.webp",
-      "https://cdn.modrinth.com/data/Q7VEfkvq/images/09a6a8b81a5ebb8ea5c8fe04d3d21819521c5b54_350.webp",
-      "https://cdn.modrinth.com/data/Q7VEfkvq/images/075bd5bf4ee0a1dc27ff32244b57a3e8bce39133_350.webp",
-      "https://cdn.modrinth.com/data/Q7VEfkvq/images/6feaf7642771990c44db26adfed78d9479964e88_350.webp"
-    ],
-    "source_video": {
-      "id": "fuFW68fF7js",
-      "url": "https://www.youtube.com/watch?v=fuFW68fF7js",
-      "title": "Search filters"
-    },
-    "query": "minecraft viral mods tiktok 26.3"
-  },
-  {
-    "slug": "fast-items-26.2",
-    "name": "Fast Items Fork",
-    "pt": "mod",
-    "desc": "Makes dropped items render flat and always face the camera, cutting item entity rendering cost. Fabric port of Noryea's Fast Items to current Minecraft versions.",
-    "dl": 168,
-    "follows": 1,
-    "icon": "https://cdn.modrinth.com/data/jdULviqh/b8a73d499321a474cf13fd3c3311997502073b43_96.webp",
-    "gallery": [],
-    "source_video": {
-      "id": "6rJchjEiTLc",
-      "url": "https://www.youtube.com/watch?v=6rJchjEiTLc",
-      "title": "Top 20 Minecraft 26.2/26.3 Mods (Fabric/NeoForge)"
-    },
-    "query": "minecraft aesthetic mods 26.3 fabric"
-  },
-  {
     "slug": "reimagined-intro",
     "name": "Reimagined Intro v4",
     "pt": "mod",
     "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
-    "dl": 583272,
+    "dl": 583611,
     "follows": 687,
     "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
     "gallery": [],
     "source_video": {
-      "id": "NPFx3DG10A0",
-      "url": "https://www.youtube.com/watch?v=NPFx3DG10A0",
+      "id": "ozYYRiSdDdI",
+      "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
       "title": "Intro"
     },
     "query": "minecraft aesthetic mods 26.3 fabric"
   },
   {
-    "slug": "seasonal-the-wicked-harvest",
-    "name": "Seasonal: The Wicked Harvest",
+    "slug": "rains-random-items",
+    "name": "Minecraft, But It Rains Random Items..",
     "pt": "mod",
-    "desc": "This mod adds halloween themed content with new mobs, structures and a final boss. After killing the boss you are able to get a scarecrow to work for your farm :)",
-    "dl": 1026,
-    "follows": 3,
-    "icon": "https://cdn.modrinth.com/data/9Ccufds1/664f39ec84cea3e54dbf51ba1f602972db012987.png",
+    "desc": "Every item in Minecraft can randomly rain from the sky. Survive the chaos, collect rare loot, and customize the rain speed to create your own challenge.",
+    "dl": 3502,
+    "follows": 8,
+    "icon": "https://cdn.modrinth.com/data/Tk3XTC6b/d1a142462caadd6083d0894a6aaadb5d98524c22_96.webp",
     "gallery": [
-      "https://cdn.modrinth.com/data/9Ccufds1/images/ad67e39dfff006883887ae1e3a35c9d9088d4320.gif",
-      "https://cdn.modrinth.com/data/9Ccufds1/images/4ab24796000369114a2bd08aefc81574bbd08309_350.webp",
-      "https://cdn.modrinth.com/data/9Ccufds1/images/9a7feb671ea392bc745acb146d0eff26b6cc1281.gif",
-      "https://cdn.modrinth.com/data/9Ccufds1/images/f9610e05d5e67d88b5e95fc70a01935dce756607_350.webp"
+      "https://cdn.modrinth.com/data/Tk3XTC6b/images/91979017f67cd9ba29e30f206e810b90f4a063c2_350.webp",
+      "https://cdn.modrinth.com/data/Tk3XTC6b/images/5af3bb1333e6da1bc99d5af8bebe2fe415e92969_350.webp"
     ],
     "source_video": {
-      "id": "NPFx3DG10A0",
-      "url": "https://www.youtube.com/watch?v=NPFx3DG10A0",
-      "title": "Seasonal: The Wicked Harvest (Fabric/NeoForge 26.1.2 – 26.3)"
+      "id": "ozYYRiSdDdI",
+      "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
+      "title": "Create: Sky (NeoForge)"
+    },
+    "query": "minecraft aesthetic mods 26.3 fabric"
+  },
+  {
+    "slug": "cirrus",
+    "name": "Cirrus",
+    "pt": "mod",
+    "desc": "Cloud & skybox overhaul mod.",
+    "dl": 131360,
+    "follows": 491,
+    "icon": "https://cdn.modrinth.com/data/SJDzFJH7/d71c242ef0053e5979117d1b0755e35671ee88fb_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/SJDzFJH7/images/d71c242ef0053e5979117d1b0755e35671ee88fb_350.webp",
+      "https://cdn.modrinth.com/data/SJDzFJH7/images/b0c6ed3c7841461b7c4234a9fe372889ad58c6a2_350.webp",
+      "https://cdn.modrinth.com/data/SJDzFJH7/images/24f0fbb78731ae7905535bcfbf606086989df85c_350.webp",
+      "https://cdn.modrinth.com/data/SJDzFJH7/images/da07eab86e92eb28d72758a095c05a95b74fd82f_350.webp"
+    ],
+    "source_video": {
+      "id": "ozYYRiSdDdI",
+      "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
+      "title": "Cirrus (Fabric / NeoForge)"
+    },
+    "query": "minecraft aesthetic mods 26.3 fabric"
+  },
+  {
+    "slug": "rustling-leaves",
+    "name": "Rustling Leaves",
+    "pt": "mod",
+    "desc": "Physically simulated leaves: falling leaves, leaf piles you can wade through and rake, gusts and whirlwinds. Client-side, works on any server.",
+    "dl": 9975,
+    "follows": 53,
+    "icon": "https://cdn.modrinth.com/data/Iawrz1d2/8b632bb198d2a554c24f39ff2b2ccec62547dda0.gif",
+    "gallery": [],
+    "source_video": {
+      "id": "ozYYRiSdDdI",
+      "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
+      "title": "Rustling Leaves (Forge / NeoForge)"
     },
     "query": "minecraft aesthetic mods 26.3 fabric"
   },

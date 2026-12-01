@@ -43,7 +43,6 @@ Zuletzt geprüft: 2026-12-01
 - 2026-12-01: **Architectury API** (Mod) 22.0.6+fabric → 22.1.7+fabric
 - 2026-12-01: **Cloth Config API** (Mod) 26.3.159+fabric → 26.3.161+fabric
 - 2026-12-01: **MossyLib** (Mod) 1.6.0+26.3+fabric → 2.0.0+26.3+fabric
-- 2026-12-01: **Modonomicon** (Mod) 26.3-2.20.2 → 26.3-2.23.1
 - 2026-12-01: **Polytone** (Mod) 26.3-6.8.6-alpha → 26.3-6.9.0 (beta)
 - 2026-12-01: **LibJF** (Mod) 26.3.1 → 26.3.2
 - 2026-12-01: **Async** (Mod) 0.2.5+alpha-26.3 → 0.2.6-hotfix+alpha-26.3 (alpha)
@@ -58,12 +57,8 @@ Zuletzt geprüft: 2026-12-01
 - 2026-12-01: **Config Manager** (Mod) 1.1.4 → 1.1.6
 - 2026-12-01: **Elytra Trims** (Mod) 4.9.4 → 4.9.6
 - 2026-12-01: **quick pack** (Mod) fabric-1.5.1+26.3 → fabric-1.5.2+26.3
-- 2026-12-01: **Optimized Block Entities [OBE]** (Mod) 1.2.12 → 1.2.16
 - 2026-12-01: **Horseman** (Mod) 1.7.5 → 1.7.7
 - 2026-12-01: **Carpet TIS Addition** (Mod) v1.83.3-mc26.3 → v1.84.0-mc26.3
-- 2026-12-01: **crashpatch** (Mod) v2.2.5 → v2.3.0
-- 2026-12-01: **oneconfig** (Mod) v1.8.0 → v1.9.5
-- 2026-12-01: **Compose Multiplatform** (Mod) v2.1.0+compose.1.13.0-alpha02 → v3.0.10
 - 2026-12-01: **Armor Hud** (Mod) 3.5.0+26.3-fabric → 3.5.1+26.3-fabric
 - 2026-12-01: **Iris/Oculus Shader Folder** (Mod) 1.4.3-fabric → 1.4.4-fabric
 - 2026-12-01: **Reconnectible Chains** (Mod) 2.6.0+26.3-fabric → 2.6.1+26.3-fabric
@@ -100,7 +95,6 @@ Zuletzt geprüft: 2026-12-01
 - 2026-12-01: **scholar** (Mod) 1.2.12 → 1.2.13
 - 2026-12-01: **Terrestria** (Mod) 8.2.0-alpha.1 → 8.2.0-alpha.2 (alpha)
 - 2026-12-01: **viabackwards** (Mod) 5.12.2 → 5.12.3
-- 2026-12-01: **viafabric** (Mod) 0.4.22+188-26.x → 0.4.22+192-26.x (alpha)
 - 2026-12-01: **tough-as-nails** (Mod) 21.11.0.11 → 21.11.0.17 (beta)
 - 2026-12-01: **misctweaks** (Mod) 1.4.4+26.3 → 1.5.1+26.3
 - 2026-12-01: **worldweaver** (Mod) 26.302.1 → 26.302.2
@@ -112,7 +106,6 @@ Zuletzt geprüft: 2026-12-01
 - 2026-12-01: **Slabbed** (Mod) 0.7.1-alpha+26.2-26.3 → 0.7.2-alpha+26.2-26.3 (alpha)
 - 2026-12-01: **Wandering Traveler** (Mod) 1.1.0+mc26.x-fabric → 1.6.0+fabric
 - 2026-12-01: **AR1 Animated Typing** (Mod) 1.0.1 → 2.0.1
-- 2026-12-01: **Hotwire** (Mod) 0.9.5-beta+mc26.1-26.3 → 0.9.6.3-beta+mc26.1-26.3 (beta)
 - 2026-12-01: **Jacaranda - Enchantment Outlines** (Mod) 1.0.2 → 1.0.7 (beta)
 - 2026-12-01: **RAY's 3D Rails** (Resource Pack) 3.7 → 3.8
 - 2026-12-01: **RAY's 3D Ladders** (Resource Pack) 2.4 → 2.5
@@ -124,7 +117,6 @@ Zuletzt geprüft: 2026-12-01
 - 2026-12-01: **modernarch** (Resource Pack) 4.7.2 → 4.11.1
 - 2026-12-01: **better-animations** (Resource Pack) 51.1 → 52.1
 - 2026-12-01: **golden-days-alpha** (Resource Pack) 16.5 → 16.8
-- 2026-12-01: **realiscraft-je-realistic-default-textures-1.1.0** (Resource Pack) 1.42.2 → 1.42.3
 - 2026-12-01: **Gen Assets** (Resource Pack) 0.6.1 → 0.7.0
 - 2026-12-01: **MakeUp - Ultra Fast** (Shader) 9.6 → 9.6b
 - 2026-12-01: **lite-shaders** (Shader) ELT513 → ELT515
@@ -138,15 +130,29 @@ Zuletzt geprüft: 2026-12-01
 - 2026-12-01: **Grim kingdoms: Lost structures & ruins Vanilla Edition** (Datapack) 2.0.0 → 2.0.1
 - 2026-12-01: **timber-strike** (Datapack) 6.1 → 6.2
 - 2026-12-01: **ketkets-furnicraft** (Datapack) 7.5 → 7.6
+- 2026-12-01: **Fabric API** (Mod) 0.166.2+26.3 → 0.168.0+26.3
+- 2026-12-01: **Spyglass Astronomy** (Mod) 1.0.27-mc26.3 → 1.0.28-mc26.3
+- 2026-12-01: **Modonomicon** (Mod) 26.3-2.23.1 → 26.3-2.23.2
+- 2026-12-01: **Optimized Block Entities [OBE]** (Mod) 1.2.16 → 1.2.17
+- 2026-12-01: **crashpatch** (Mod) v2.3.0 → v2.3.1
+- 2026-12-01: **oneconfig** (Mod) v1.9.5 → v1.10.1
+- 2026-12-01: **Compose Multiplatform** (Mod) v3.0.10 → v3.1.1
+- 2026-12-01: **viafabric** (Mod) 0.4.22+192-26.x → 0.4.22+194-26.x (alpha)
+- 2026-12-01: **Peek** (Mod) fabric-1.6.1+26.3 → fabric-1.6.2+26.3 (beta)
+- 2026-12-01: **Hotwire** (Mod) 0.9.6.3-beta+mc26.1-26.3 → 0.9.7-beta+mc26.1-26.3 (beta)
+- 2026-12-01: **PolyCompose** (Mod) v3.0.10 → v3.1.1
+- 2026-12-01: **realiscraft-je-realistic-default-textures-1.1.0** (Resource Pack) 1.42.3 → 1.43.0
+
 
 ## Verfügbar, aber nicht automatisch übernommen (20)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-beta.2-fabric (nur als beta)
-- Fabric API: 0.166.2+26.3 → 0.167.0+26.3 (nur als beta)
+- More Culling: 1.9.1 → 1.9.2 (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
 - Reese's Sodium Options: mc26.3-2.2.5+fabric → mc26.3-2.2.7-beta.2+fabric (nur als beta)
 - Sodium Extra: mc26.3-0.9.5+fabric → mc26.3-0.9.7-beta.2+fabric (nur als beta)
 - Animatica: 0.6.3+26.3 → 0.7.0+beta.4+26.3-fabric (nur als beta)
 - Detail Armor Bar: 5.3.2-26.3-fabric → 5.3.3-beta.1-26.3-fabric (nur als beta)
+- Immersive Hotbar: 1.3.0-26.3 → 1.4.0.alpha.1-26.3 (nur als alpha)
 - Tectonic: 3.0.32-fabric-26.3 → 3.1.0+beta2-fabric-26.3 (nur als beta)
 - Biomes O' Plenty: 26.3.0.0.7 → 26.3.0.0.18 (nur als beta)
 - libjf: 26.3.1 → 26.3.2 (Quarantäne: libjf-unsafe-v0 loads Object2LongOpenHashMap before async FastUtilSynchronizeMixin (Runtime-Start-Test 46575565209))
@@ -155,14 +161,14 @@ Zuletzt geprüft: 2026-12-01
 - jei: 31.14.0.72 → 31.24.0.132 (nur als beta)
 - Controlify (Controller support): 3.5.3+mc26.3 → 4.0.0-beta.1+mc26.3 (nur als beta)
 - plasmo-voice: fabric-26.3-2.1.17 → fabric-26.3-2.2.0-beta.4 (nur als beta)
-- viaversion: 5.12.2 → 5.12.4-SNAPSHOT+1139 (nur als beta)
+- viaversion: 5.12.2 → 5.12.4-SNAPSHOT+1140 (nur als beta)
 - x-plus-autofish: 1.5.1-fabric-mc26.3 → 2.0.0-fabric-mc26.3 (nur als beta)
 - 3D Harnesses x Fresh Animations: 3.0.1 → 3.0.2 (nur als beta)
 - just-colored-lighting: 1.0.2 → 1.0.3 (nur als beta)
 - Zoomify: 2.17.0+mc26.3 → 2.17.1+mc26.3 (Abhängigkeit fehlt für 26.3: KotlinLangForge)
-- More Culling: 1.9.1 → 1.9.2 (zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
 
-## Ohne neue Version seit über einer Woche (664)
+
+## Ohne neue Version seit über einer Woche (661)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -409,7 +415,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Armor Statues: 26.3.0 (seit 2026-09-22)
 - Luna Slimes: 1.10-mc26.3-fabric (seit 2026-09-22)
 - mclo.gs: 3.3.4 (seit 2026-09-22)
-- Spyglass Astronomy: 1.0.27-mc26.3 (seit 2026-09-23)
 - Elytra Physics: 2.6.3_mc26.3 (seit 2026-09-23)
 - Visual Workbench: 26.3.0 (seit 2026-09-23)
 - OrthoCamera: 0.1.11+26.3 (seit 2026-09-23)
@@ -741,7 +746,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Punchy! x Tiny Takeover: 2.0.5 (seit 2026-11-07)
 - Carpet AMS Addition: mc26.3-v26.4-beta.4 (seit 2026-11-07)
 - [RELEASE] Simple Overlays: 1.1 (seit 2026-11-07)
-- More Culling: 1.9.2 (seit 2026-11-08)
+- More Culling: 1.9.1 (seit 2026-11-08)
 - Villager Names: 26.3.0-9.0-fabric+forge+neo (seit 2026-11-08)
 - ChoiceTheorem's Overhauled Village: 4.2.2a (seit 2026-11-08)
 - Fusion (Connected Textures): 1.3.16a-fabric-mc26.3 (seit 2026-11-08)
@@ -753,10 +758,8 @@ Sortiert nach Alter der aktuellen Datei.
 - Shiroi Visuals: 26.3.11 (seit 2026-11-09)
 - Jump Over Fences: 1.14.1 (seit 2026-11-09)
 - Shoulder Surfing Reloaded: 26.3-5.3.1+fabric (seit 2026-11-10)
-- Peek: fabric-1.6.1+26.3 (seit 2026-11-10)
 - Olafs Relatively Placed Blocks: 2.0.2 (seit 2026-11-10)
 - Lithosphere: 1.9+mod (seit 2026-11-10)
-- Fabric API: 0.166.2+26.3 (seit 2026-11-11)
 - Not Enough Recipe Book [NERB]: 0.6.2+26.3 (seit 2026-11-11)
 - Animated Totem of Undying: 1.1.5 (seit 2026-11-11)
 - Elytra Contrails: 1.6.10-26.3 (seit 2026-11-12)

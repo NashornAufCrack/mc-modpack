@@ -273,9 +273,9 @@
     "conflicts": {}
   },
   "fabric-api": {
-    "sha1": "65636253571429971f25f5619692e6c1a6362028",
-    "version": "0.166.2+26.3",
-    "jar_version": "0.166.2+26.3",
+    "sha1": "fcbba93cdddf717dcd35238370f1798ebb7dae46",
+    "version": "0.168.0+26.3",
+    "jar_version": "0.168.0+26.3",
     "mod_id": "fabric-api",
     "depends": {
       "fabricloader": ">=0.19.3",
@@ -1146,9 +1146,9 @@
     "conflicts": {}
   },
   "spyglass-astronomy": {
-    "sha1": "6b465517c82404fc5ec6f61510d02bbb233f9d20",
-    "version": "1.0.27-mc26.3",
-    "jar_version": "1.0.27-mc26.3",
+    "sha1": "b7af449ad9b6846bc88eeba9d8b97d1742e475d0",
+    "version": "1.0.28-mc26.3",
+    "jar_version": "1.0.28-mc26.3",
     "mod_id": "spyglass_astronomy",
     "depends": {
       "fabricloader": ">=0.18.5",
@@ -3390,9 +3390,9 @@
     "conflicts": {}
   },
   "modonomicon": {
-    "sha1": "065c7cb4b5612f3179b0069e46210193f313ea73",
-    "version": "26.3-2.23.1",
-    "jar_version": "2.23.1",
+    "sha1": "17c61bf603bcea944ca5642351f43b9c999696bd",
+    "version": "26.3-2.23.2",
+    "jar_version": "2.23.2",
     "mod_id": "modonomicon",
     "depends": {
       "fabricloader": ">=0.14",
@@ -5675,9 +5675,9 @@
     "conflicts": {}
   },
   "obe": {
-    "sha1": "71b5ca53ed366bbc4122fb972a35faafc973c710",
-    "version": "1.2.16",
-    "jar_version": "1.2.16",
+    "sha1": "781532dd03cd1f7b94ad9ce8621014acf9d2e034",
+    "version": "1.2.17",
+    "jar_version": "1.2.17",
     "mod_id": "obe",
     "depends": {
       "fabricloader": ">=0.18.4",
@@ -5929,9 +5929,9 @@
     "conflicts": {}
   },
   "crashpatch": {
-    "sha1": "e31fabe100976ab5601f786cc693fbe2b65557da",
-    "version": "v2.3.0",
-    "jar_version": "2.3.0",
+    "sha1": "190b7aff342ef4ed18efb4df1ee60dc80ae9a3f3",
+    "version": "v2.3.1",
+    "jar_version": "2.3.1",
     "mod_id": "crashpatch",
     "depends": {
       "minecraft": "~26.3",
@@ -5947,22 +5947,23 @@
     "conflicts": {}
   },
   "oneconfig": {
-    "sha1": "bfb217274b33aaa739134e967d1a53068e74aaf2",
-    "version": "v1.9.5",
-    "jar_version": "1.9.5",
+    "sha1": "0f9552cca963419a50bc4e0672b35f35da32e727",
+    "version": "v1.10.1",
+    "jar_version": "1.10.1",
     "mod_id": "oneconfig",
     "depends": {
-      "fabricloader": ">=0.19.5",
       "minecraft": "26.3.x",
-      "fabric-api": "*",
+      "fabricloader": ">=0.19.5",
       "fabric-language-kotlin": ">=1.14.1+kotlin.2.4.20",
-      "polycompose": ">=3.0.7"
+      "polycompose": ">=3.1.1",
+      "fabric-api": "*"
     },
     "breaks": {
       "autotext": "<0.1.1",
       "chattweaks": "<1.2.3",
       "crashpatch": "<2.3.0",
       "evergreenhud": "<3.10.0",
+      "hotwire": "<0.9.6.3-beta",
       "hybedwars": "<1.2.1",
       "legacyskyblock": "<2.10.1",
       "noteable": "<3.1.0",
@@ -5972,13 +5973,15 @@
       "vanillahud": "<3.5.11"
     },
     "recommends": {},
-    "suggests": {},
+    "suggests": {
+      "controlify": "*"
+    },
     "conflicts": {}
   },
   "compose-multiplatform": {
-    "sha1": "a74ce0b6c6fd45dd2ed2c42c382c8407af8c0b8b",
-    "version": "v3.0.10",
-    "jar_version": "3.0.10",
+    "sha1": "5c655d723869c34fb71b848d99128e2313deb964",
+    "version": "v3.1.1",
+    "jar_version": "3.1.1",
     "mod_id": "polycompose",
     "depends": {
       "fabricloader": ">=0.19.5",
@@ -12519,9 +12522,9 @@
     "conflicts": {}
   },
   "peek": {
-    "sha1": "c376c5f543e9aaa674d6fcd367f7beaa25151c78",
-    "version": "fabric-1.6.1+26.3",
-    "jar_version": "1.6.1+26.3",
+    "sha1": "0bc7455e63daddf6e2ac92f9b58f3470ac3b0001",
+    "version": "fabric-1.6.2+26.3",
+    "jar_version": "1.6.2+26.3",
     "mod_id": "peek",
     "depends": {
       "fabricloader": ">=0.19.3",
@@ -13945,9 +13948,9 @@
     "conflicts": {}
   },
   "irenehotwire": {
-    "sha1": "358f13f23ff32516f271b5b5e94eea8b4d18e2ea",
-    "version": "0.9.6.3-beta+mc26.1-26.3",
-    "jar_version": "0.9.6.3-beta+mc26.1-26.3",
+    "sha1": "ab367935b7be0f8fa289341eb3af15995b76d72e",
+    "version": "0.9.7-beta+mc26.1-26.3",
+    "jar_version": "0.9.7-beta+mc26.1-26.3",
     "mod_id": "hotwire",
     "depends": {
       "fabricloader": ">=0.19.3",
@@ -14033,9 +14036,9 @@
     "conflicts": {}
   },
   "viafabric": {
-    "sha1": "6edac5deaa13ee1f1017b2d997b1553a77621bc8",
-    "version": "0.4.22+192-26.x",
-    "jar_version": "0.4.22+192-26.x",
+    "sha1": "36bc56cc0b55527101e743b3035caa017f8e3ba8",
+    "version": "0.4.22+194-26.x",
+    "jar_version": "0.4.22+194-26.x",
     "mod_id": "viafabric",
     "depends": {
       "minecraft": [
@@ -14068,9 +14071,9 @@
     "conflicts": {}
   },
   "polycompose": {
-    "sha1": "a74ce0b6c6fd45dd2ed2c42c382c8407af8c0b8b",
-    "version": "v3.0.10",
-    "jar_version": "3.0.10",
+    "sha1": "5c655d723869c34fb71b848d99128e2313deb964",
+    "version": "v3.1.1",
+    "jar_version": "3.1.1",
     "mod_id": "polycompose",
     "depends": {
       "fabricloader": ">=0.19.5",

@@ -1,18 +1,17 @@
 {
- "stand": "2026-12-01T04:36:04.443Z",
+ "stand": "2026-12-01T22:06:32.705Z",
  "eintraege": 721,
  "mitBildern": 641,
- "hdOderVideo": 610,
- "mitVideoSicher": 415,
- "mitVideoReview": 262,
+ "hdOderVideo": 617,
+ "mitVideoSicher": 436,
+ "mitVideoReview": 296,
  "log": [
   "CurseForge-Key: funktioniert",
-  "CurseForge-Bildersuche für Modrinth-Einträge: 72, mit Bildern: 1",
+  "CurseForge-Bildersuche für Modrinth-Einträge: 73, mit Bildern: 2",
   "YouTube-Key: funktioniert",
-  "Suche gestoppt bei cupboard: 429",
-  "YouTube-Suchen in diesem Lauf: 1, noch offen: 116",
-  "yt-dlp-Suchen: 1, mit Treffer: 0, noch offen: 0",
-  "GitHub-README: 3 Repos geprüft, 0 mit Bildern",
-  "Auflösung gemessen: 28 Bilder"
+  "YouTube-Suchen in diesem Lauf: 90, noch offen: 27",
+  "yt-dlp-Suchen: 2, mit Treffer: 2, noch offen: 0",
+  "GitHub-README: 1 Repos geprüft, 0 mit Bildern",
+  "Auflösung gemessen: 17 Bilder"
  ]
 }

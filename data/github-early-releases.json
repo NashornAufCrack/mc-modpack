@@ -567,22 +567,6 @@
     "assets": []
   },
   {
-    "slug": "fabric-api",
-    "repo": "FabricMC/fabric-api",
-    "cur_ver": "0.166.2+26.3",
-    "gh_tag": "0.167.0+26.3",
-    "gh_name": "[26.3] Fabric API 0.167.0+26.3",
-    "published": "2026-11-23",
-    "prerelease": false,
-    "url": "https://github.com/FabricMC/fabric-api/releases/tag/0.167.0%2B26.3",
-    "assets": [
-      {
-        "name": "fabric-api-0.167.0+26.3.jar",
-        "url": "https://github.com/FabricMC/fabric-api/releases/download/0.167.0%2B26.3/fabric-api-0.167.0%2B26.3.jar"
-      }
-    ]
-  },
-  {
     "slug": "sodium-shadowy-path-blocks",
     "repo": "Rynnavinx/sodium-shadowy-path-blocks",
     "cur_ver": "8.0.0-fabric",
