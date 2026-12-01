@@ -1,23 +1,16 @@
 {
-  "datum": "2026-11-19",
+  "datum": "2026-12-01",
   "zurueckgehalten": [
     {
-      "slug": "viafabric",
-      "partner": [],
-      "wo": "Minecraft >=26.1 <=26.1.2",
-      "art": "mc-version",
-      "grund": "zurückgehalten: JAR inkompatibel mit Minecraft 26.3 (erfordert >=26.1 <=26.1.2) – wird täglich neu geprüft",
-      "neu": "0.4.22+189-26.x",
-      "aktuell": "0.4.22+188-26.x"
-    },
-    {
-      "slug": "wandering-traveler",
-      "partner": [],
-      "wo": "Minecraft >=1.20 <1.20.2",
-      "art": "mc-version",
-      "grund": "zurückgehalten: JAR inkompatibel mit Minecraft 26.3 (erfordert >=1.20 <1.20.2) – wird täglich neu geprüft",
-      "neu": "1.6.0+fabric",
-      "aktuell": "1.1.0+mc26.x-fabric"
+      "slug": "moreculling",
+      "partner": [
+        "sodium"
+      ],
+      "wo": "moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus",
+      "art": "jar-manifest",
+      "grund": "zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft",
+      "neu": "1.9.2",
+      "aktuell": "1.9.1"
     }
   ]
 }

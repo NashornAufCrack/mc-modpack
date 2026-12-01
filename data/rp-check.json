@@ -112,17 +112,17 @@
 "grund": ""
 },
 "rays-3d-rails": {
-"sha1": "ac30cf249fdecfff3000481f1d701bac5913fe63",
+"sha1": "d49975ac99f20b4dd933fd6e42a496a4f50a6abc",
 "ok": true,
-"von": 1.0,
-"bis": 999.0,
+"von": "1.0",
+"bis": "999",
 "grund": ""
 },
 "rays-3d-ladders": {
-"sha1": "12e023197352e919d776129330458d9f3b759706",
+"sha1": "2c9bc5c3dcc2955e8452c8abd7eac55a7ef56995",
 "ok": true,
-"von": 1.0,
-"bis": 999.0,
+"von": "1.0",
+"bis": "999",
 "grund": ""
 },
 "fancy-crops": {
@@ -462,11 +462,11 @@
 "grund": ""
 },
 "nautilus3d": {
-"sha1": "032468b4e66cf2d41df70bc9c6ae26ef443588ea",
-"ok": false,
-"von": 84.0,
-"bis": 88.0,
-"grund": "Pack-Format 84.0–88.0, 26.3 braucht 97.1"
+"sha1": "762af56acb74c93bb7df4d023354796c1b9f811c",
+"ok": true,
+"von": "92.0",
+"bis": "106",
+"grund": ""
 },
 "als-enderman-revamped-x-fresh-animations": {
 "sha1": "7e7285a9af3ecf07969972c9d594990aabc54a9f",
@@ -595,17 +595,17 @@
 "grund": ""
 },
 "translations-for-sodium": {
-"sha1": "a526b35a67647fd144d03001562544d55cd1f161",
+"sha1": "3d9cdcf5f5ae1350ee5db29783ff36d6ff5f796b",
 "ok": true,
 "von": "15.0",
 "bis": "97",
 "grund": ""
 },
 "chat-reporting-helper": {
-"sha1": "fe52ddaf19663c0cf6bf8bab12ff17abdf25622f",
+"sha1": "d7b50a2e1652117a95893bb3dddb52a806e2e2c1",
 "ok": true,
-"von": 18.0,
-"bis": 97.0,
+"von": "18.0",
+"bis": "97",
 "grund": ""
 },
 "fullbright-ub": {
@@ -811,7 +811,7 @@
 "grund": ""
 },
 "golden-days": {
-"sha1": "17fb330d61aa8ddbf3ca7ad63acdafa9801d820e",
+"sha1": "c00349c0115bf8192d12b1ef4945679a735989ae",
 "ok": true,
 "von": "15.0",
 "bis": "420",
@@ -839,10 +839,10 @@
 "grund": ""
 },
 "sophies-enchants": {
-"sha1": "bb2e51eddc3ab1c0dc65001f33bdfc7c3ac60a7d",
+"sha1": "e113c0a26c3b3bd2a00681baef78559a4f9bdbe2",
 "ok": true,
-"von": 88.0,
-"bis": 900.0,
+"von": "88.0",
+"bis": "900",
 "grund": ""
 },
 "subtly-glowing-ores": {
@@ -1056,17 +1056,17 @@
 "grund": ""
 },
 "modernarch": {
-"sha1": "31e41f10829296076cda7c5e30983068076aafe6",
+"sha1": "2b0522d51d54be9e529b128621678096166db588",
 "ok": true,
-"von": 65.0,
-"bis": 99.0,
+"von": "65.0",
+"bis": "99",
 "grund": ""
 },
 "better-animations": {
-"sha1": "be8ad12d8d477e0c068fee6af70eb1dc5723e664",
+"sha1": "b8d5a77ed7a41b61f9cfbfc02f429072091b4702",
 "ok": true,
-"von": 42.0,
-"bis": 97.1,
+"von": "42.0",
+"bis": "97.1",
 "grund": ""
 },
 "dimanic-beds": {
@@ -1280,14 +1280,14 @@
 "grund": ""
 },
 "golden-days-alpha": {
-"sha1": "9cfb945a734b0e93673c9059290604ff8848a2dd",
+"sha1": "d8d13fb6641b3c2ef4d031b56c31c02a712b079c",
 "ok": true,
-"von": 15.0,
-"bis": 420.0,
+"von": "15.0",
+"bis": "420",
 "grund": ""
 },
 "realiscraft-je-realistic-default-textures-1.1.0": {
-"sha1": "f8406b8b5b33d341c2464cebf03ca7d889633478",
+"sha1": "d8fcffb935a1318ee6af0eadcade648313db7054",
 "ok": true,
 "von": "65.0",
 "bis": "99",
@@ -1427,11 +1427,11 @@
 "grund": ""
 },
 "gen-assets": {
-"sha1": "50c8c55bd3caa6594519558358bd89a8608227fa",
+"sha1": "b9af2b276b5959f534db4bf4fab21c5f93c05632",
 "ok": false,
-"von": 42.0,
-"bis": 84.0,
-"grund": "Pack-Format 42.0–84.0, 26.3 braucht 97.1"
+"von": "42.0",
+"bis": "92",
+"grund": "Pack-Format 42.0–92, 26.3 braucht 97.1"
 },
 "whimscape-x-fresh-animations": {
 "sha1": "c9d90e197f031d6dd40de381335707142ffc4a60",

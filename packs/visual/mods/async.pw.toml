@@ -1,13 +1,13 @@
 name = "Async"
-filename = "async-fabric-0.2.5+alpha-26.3.jar"
+filename = "async-fabric-0.2.6-hotfix.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vEC2jm6I/versions/gcduhoHv/async-fabric-0.2.5%2Balpha-26.3.jar"
+url = "https://cdn.modrinth.com/data/vEC2jm6I/versions/5tXWKEUf/async-fabric-0.2.6-hotfix.jar"
 hash-format = "sha512"
-hash = "dc7662973c1493ccd29ccf390583192bc49d33782dfd5245002427d160a2752fb6b4b09e9e1c7a3dd0f3f373454ed0ea4f9ae9a23752994dcb389662506489dc"
+hash = "2727b9b53da57e76a7013ff50e4e7f48901f38937d9c147328a7adffd3c1d04bb265648e84f9a33013bda4892f49180e552c694becb0dcaf515029b1d3f5b56e"
 
 [update]
 [update.modrinth]
 mod-id = "vEC2jm6I"
-version = "gcduhoHv"
+version = "5tXWKEUf"

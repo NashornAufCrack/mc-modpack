@@ -1,13 +1,13 @@
 name = "Punchy! Moves"
-filename = "punchy-moves-1.0.9-fabric-26.3.jar"
+filename = "punchy-moves-1.0.9b-fabric-26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/mzgtK8pY/versions/lRMHnY4W/punchy-moves-1.0.9-fabric-26.3.jar"
+url = "https://cdn.modrinth.com/data/mzgtK8pY/versions/ExE9YM41/punchy-moves-1.0.9b-fabric-26.3.jar"
 hash-format = "sha512"
-hash = "1639877e68b361738efd21083d3009ae043f92f68b908181e377fae99eb00642215f38f6b99fb0cd49a0f4de142ae59dab980f513934a78a3639ccd2188edfba"
+hash = "aa2b5e2fd37b2a6e71679e37cbc4c3c88eba084ccd683cd833d4c32b9ffa4270559a4393d99d7a1499f868974f52eab91d9baa048b5f6e76b5a31d7dbdf496ed"
 
 [update]
 [update.modrinth]
 mod-id = "mzgtK8pY"
-version = "lRMHnY4W"
+version = "ExE9YM41"
