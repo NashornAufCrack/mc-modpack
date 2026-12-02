@@ -81,6 +81,11 @@
     "hold_that_chunk_2": "hold-that-chunk-v2",
     "smart_particles": "smart-particles",
     "structure_layout_optimizer": "structure-layout-optimizer",
-    "mr_lithosphere": "lithosphere"
+    "mr_lithosphere": "lithosphere",
+    "rustling_leaves": "rustling-leaves",
+    "dsurround": "dynamicsurroundingsfabric",
+    "livingwind": "living-wind",
+    "forgeconfigapiport": "forge-config-api-port",
+    "architectury": "architectury-api"
   }
 }

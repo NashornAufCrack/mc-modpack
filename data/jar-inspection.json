@@ -14136,5 +14136,82 @@
       "another-mod": "*"
     },
     "conflicts": {}
+  },
+  "rustling-leaves": {
+    "sha1": "79a10d146d11b23532222c18ace38538607ea54c",
+    "version": "2.9.0+26.3-fabric",
+    "jar_version": "2.9.0",
+    "mod_id": "rustling_leaves",
+    "depends": {
+      "fabricloader": ">=0.19.4",
+      "fabric-api": ">=0.160.6",
+      "forgeconfigapiport": ">=26.3.0",
+      "minecraft": "26.3",
+      "java": ">=25"
+    },
+    "breaks": {},
+    "recommends": {},
+    "suggests": {
+      "sereneseasons": "*",
+      "fallingleaves": "*",
+      "whitecap": "*",
+      "livingwind": "*"
+    },
+    "conflicts": {}
+  },
+  "chimes": {
+    "sha1": "a085d67daf0f71f02555a3ac205276ddc8df41ea",
+    "version": "2.2.0",
+    "jar_version": "2.2.0",
+    "mod_id": "chimes",
+    "depends": {
+      "fabricloader": ">=0.14.0",
+      "minecraft": ">=1.21.1",
+      "java": ">=25",
+      "fabric-api": "*"
+    },
+    "breaks": {},
+    "recommends": {},
+    "suggests": {
+      "another-mod": "*"
+    },
+    "conflicts": {}
+  },
+  "immersivevfx": {
+    "sha1": "0420d293271286d422dcb700429c266bc6ff6839",
+    "version": "2.3.3",
+    "jar_version": "2.3.3",
+    "mod_id": "immersivevfx",
+    "depends": {
+      "fabricloader": ">=0.19.5",
+      "minecraft": "26.3",
+      "java": ">=25",
+      "fabric-api": "*",
+      "forgeconfigapiport": "*"
+    },
+    "breaks": {},
+    "recommends": {},
+    "suggests": {
+      "modmenu": "*"
+    },
+    "conflicts": {}
+  },
+  "living-wind": {
+    "sha1": "a6cd7ee21637fb45a7d2413e576f78df6bf9c35b",
+    "version": "1.4.1",
+    "jar_version": "1.4.1",
+    "mod_id": "livingwind",
+    "depends": {
+      "fabricloader": ">=0.19.5",
+      "minecraft": ">=26.3 <26.4",
+      "java": ">=25",
+      "fabric-api": "*"
+    },
+    "breaks": {},
+    "recommends": {},
+    "suggests": {
+      "modmenu": "*"
+    },
+    "conflicts": {}
   }
 }

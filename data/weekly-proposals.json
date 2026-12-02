@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T04:33:19.100600+00:00",
+  "generated": "2026-12-02T00:16:05.418711+00:00",
   "mc": "26.3",
   "counts": {
     "m": 8,
@@ -14,8 +14,8 @@
         "name": "Sound Physics Remastered",
         "pt": "m",
         "desc": "A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.",
-        "dl": 159106610,
-        "follows": 9894,
+        "dl": 58249358,
+        "follows": 9896,
         "cats": [
           "adventure",
           "fabric",
@@ -31,17 +31,20 @@
         "updated": "2026-11-18T07:11:35.788091+00:00",
         "sources": [
           "modrinth:follows",
-          "modrinth:downloads",
-          "curseforge"
+          "modrinth:downloads"
         ],
         "url": "https://modrinth.com/mod/sound-physics-remastered",
         "cat": "V",
         "sub": "Sound",
-        "score": 248.533,
+        "score": 240.68,
+        "version": "fabric-1.5.4+26.3",
+        "download_url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/29UOgzLw/sound-physics-remastered-fabric-1.5.4%2B26.3.jar",
+        "filename": "sound-physics-remastered-fabric-1.5.4+26.3.jar",
+        "sha1": "7b5241deca8a6e7a9535cb381ae8fc2da45569a8",
         "compat": {
           "ok": true,
-          "status": "ungeprüft",
-          "badge": "⚠️ Ungeprüft (CurseForge)",
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel (JAR geprüft)",
           "reasons": []
         },
         "overlaps": []
@@ -51,8 +54,8 @@
         "name": "Inventory Profiles Next",
         "pt": "m",
         "desc": "Take control over your inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more.",
-        "dl": 43047187,
-        "follows": 8408,
+        "dl": 43073085,
+        "follows": 8412,
         "cats": [
           "fabric",
           "forge",
@@ -72,7 +75,7 @@
         "url": "https://modrinth.com/mod/inventory-profiles-next",
         "cat": "B",
         "sub": "Anzeigen & Menüs",
-        "score": 236.76,
+        "score": 236.769,
         "version": "fabric-26.3-2.3.8",
         "download_url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/y8vT21Sb/InventoryProfilesNext-fabric-26.3-2.3.8.jar",
         "filename": "InventoryProfilesNext-fabric-26.3-2.3.8.jar",
@@ -90,13 +93,13 @@
         "name": "Reimagined Intro v4",
         "pt": "m",
         "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
-        "dl": 583272,
+        "dl": 583611,
         "follows": 687,
         "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
         "gallery": [],
         "source_video": {
-          "id": "NPFx3DG10A0",
-          "url": "https://www.youtube.com/watch?v=NPFx3DG10A0",
+          "id": "ozYYRiSdDdI",
+          "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
           "title": "Intro"
         },
         "query": "minecraft aesthetic mods 26.3 fabric",
@@ -105,7 +108,7 @@
         ],
         "cat": "G",
         "sub": "Neue Inhalte",
-        "score": 187.268,
+        "score": 187.273,
         "version": "4.0.0-fabric-26.3",
         "download_url": "https://cdn.modrinth.com/data/BsnF5g7E/versions/aEvKcB2K/reimagined-intro-fabric-26.3-4.0.0.jar",
         "filename": "reimagined-intro-fabric-26.3-4.0.0.jar",
@@ -119,72 +122,35 @@
         "overlaps": []
       },
       {
-        "slug": "entity-texture-features-fabric",
-        "name": "[ETF] Entity Texture Features - [Fabric & Forge]",
+        "slug": "cirrus",
+        "name": "Cirrus",
         "pt": "m",
-        "desc": "Custom, Emissive and Varied mobs like Optifine and so much more.. +Player skin features!)",
-        "dl": 168096795,
-        "follows": 0,
-        "cats": [
-          "cosmetic",
-          "utility-qol"
-        ],
-        "client": "required",
-        "server": "optional",
-        "icon": "https://media.forgecdn.net/avatars/983/279/638491557830728907.png",
+        "desc": "Cloud & skybox overhaul mod.",
+        "dl": 131360,
+        "follows": 491,
+        "icon": "https://cdn.modrinth.com/data/SJDzFJH7/d71c242ef0053e5979117d1b0755e35671ee88fb_96.webp",
         "gallery": [
-          "https://media.forgecdn.net/attachments/763/995/traben.png",
-          "https://media.forgecdn.net/attachments/464/843/main.png",
-          "https://media.forgecdn.net/attachments/447/541/blinkproperties.png",
-          "https://media.forgecdn.net/attachments/447/539/customcape.png"
-        ],
-        "sources": [
-          "curseforge"
-        ],
-        "source": "curseforge",
-        "verteilen": true,
-        "url": "https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric",
-        "cat": "V",
-        "sub": "Animation & Modelle",
-        "score": 174.437,
-        "compat": {
-          "ok": true,
-          "status": "ungeprüft",
-          "badge": "⚠️ Ungeprüft (CurseForge)",
-          "reasons": []
-        },
-        "overlaps": []
-      },
-      {
-        "slug": "enhanced-skyrecipes",
-        "name": "Enhanced SkyRecipes",
-        "pt": "m",
-        "desc": "Browse 8,000+ Hypixel SkyBlock items with crafting recipes, forge recipes, mob drops, NPC shops, essence upgrades, reforges, garden mutations and more. Smart search, autocomplete, and stat filters included.",
-        "dl": 682506,
-        "follows": 6,
-        "icon": "https://cdn.modrinth.com/data/Q7VEfkvq/11a086b3b455db9804636f3cba26e08174b16d44.webp",
-        "gallery": [
-          "https://cdn.modrinth.com/data/Q7VEfkvq/images/9e72ff46bab6f3cf729148624eb1e7412e81d1e6_350.webp",
-          "https://cdn.modrinth.com/data/Q7VEfkvq/images/09a6a8b81a5ebb8ea5c8fe04d3d21819521c5b54_350.webp",
-          "https://cdn.modrinth.com/data/Q7VEfkvq/images/075bd5bf4ee0a1dc27ff32244b57a3e8bce39133_350.webp",
-          "https://cdn.modrinth.com/data/Q7VEfkvq/images/6feaf7642771990c44db26adfed78d9479964e88_350.webp"
+          "https://cdn.modrinth.com/data/SJDzFJH7/images/d71c242ef0053e5979117d1b0755e35671ee88fb_350.webp",
+          "https://cdn.modrinth.com/data/SJDzFJH7/images/b0c6ed3c7841461b7c4234a9fe372889ad58c6a2_350.webp",
+          "https://cdn.modrinth.com/data/SJDzFJH7/images/24f0fbb78731ae7905535bcfbf606086989df85c_350.webp",
+          "https://cdn.modrinth.com/data/SJDzFJH7/images/da07eab86e92eb28d72758a095c05a95b74fd82f_350.webp"
         ],
         "source_video": {
-          "id": "fuFW68fF7js",
-          "url": "https://www.youtube.com/watch?v=fuFW68fF7js",
-          "title": "Search filters"
+          "id": "ozYYRiSdDdI",
+          "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
+          "title": "Cirrus (Fabric / NeoForge)"
         },
-        "query": "minecraft viral mods tiktok 26.3",
+        "query": "minecraft aesthetic mods 26.3 fabric",
         "sources": [
           "social"
         ],
         "cat": "G",
         "sub": "Neue Inhalte",
-        "score": 156.925,
-        "version": "v0.6.0-mc26.3",
-        "download_url": "https://cdn.modrinth.com/data/Q7VEfkvq/versions/uuM2ttxr/skyrecipes-0.6.0%2B26.3.jar",
-        "filename": "skyrecipes-0.6.0+26.3.jar",
-        "sha1": "6a4b9563ec029421676c695cd60260af47317c4e",
+        "score": 180.434,
+        "version": "1.4.2",
+        "download_url": "https://cdn.modrinth.com/data/SJDzFJH7/versions/eYWl8ES1/cirrus-fabric-26.3-1.4.2.jar",
+        "filename": "cirrus-fabric-26.3-1.4.2.jar",
+        "sha1": "9186df0205cb95a873277b1ed674b53d2b5beae7",
         "compat": {
           "ok": true,
           "status": "kompatibel",
@@ -298,6 +264,39 @@
           "reasons": []
         },
         "overlaps": []
+      },
+      {
+        "slug": "return-my-gold-farm",
+        "name": "Return my XP farm",
+        "pt": "m",
+        "desc": "Always drop experience from zombified piglins if they were angry at player",
+        "dl": 8040,
+        "follows": 34,
+        "icon": "https://cdn.modrinth.com/data/kuRpWzg6/1b8786a186a512597a8c061cfb52d76c09b825b0.png",
+        "gallery": [],
+        "source_video": {
+          "id": "Wk7b_VCPuBU",
+          "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+          "title": "Zombified Player (NeoForge, Fabric)"
+        },
+        "query": "minecraft mods 26.3 showcase",
+        "sources": [
+          "social"
+        ],
+        "cat": "G",
+        "sub": "Neue Inhalte",
+        "score": 126.308,
+        "version": "2.1.1",
+        "download_url": "https://cdn.modrinth.com/data/kuRpWzg6/versions/AGwgY1Vh/return-my-gold-farm-fabric-mc26.1-2.1.1.jar",
+        "filename": "return-my-gold-farm-fabric-mc26.1-2.1.1.jar",
+        "sha1": "f612539526e802cd0ed7988ddd7697605bca2457",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel (JAR geprüft)",
+          "reasons": []
+        },
+        "overlaps": []
       }
     ],
     "r": [
@@ -306,7 +305,7 @@
         "name": "Tool Trims",
         "pt": "r",
         "desc": "Allows you to trim your weapons and tools on a Smithing Table. There are almost 2000 trim combinations!",
-        "dl": 1992632,
+        "dl": 1994737,
         "follows": 2310,
         "cats": [
           "adventure",
@@ -337,49 +336,11 @@
         "url": "https://modrinth.com/resourcepack/tool-trims",
         "cat": "V",
         "sub": "Resource Packs",
-        "score": 208.41,
+        "score": 208.418,
         "version": "3.0.8",
         "download_url": "https://cdn.modrinth.com/data/uXeEiQk1/versions/WBWY4Jug/tool-trims-v3.0.8-for-1.21.11%2B.zip",
         "filename": "tool-trims-v3.0.8-for-1.21.11+.zip",
         "sha1": "17cb6585709e6a9fb0680a2c881ae27c46659fa4",
-        "compat": {
-          "ok": true,
-          "status": "kompatibel",
-          "badge": "✅ Core-kompatibel",
-          "reasons": []
-        },
-        "overlaps": []
-      },
-      {
-        "slug": "fresh-waystones-texture",
-        "name": "Fresh Waystones Texture",
-        "pt": "r",
-        "desc": "Resource pack that improve textures from the waystones mod.",
-        "dl": 30312376,
-        "follows": 0,
-        "cats": [
-          "sixteen-x",
-          "miscellaneous",
-          "mod-support"
-        ],
-        "client": "required",
-        "server": "optional",
-        "icon": "https://media.forgecdn.net/avatars/816/952/638194382358087643.png",
-        "gallery": [
-          "https://media.forgecdn.net/attachments/893/637/2024-06-19_22.png",
-          "https://media.forgecdn.net/attachments/1428/679/photo_1_2025-12-17_18-38-42-jpg.jpg",
-          "https://media.forgecdn.net/attachments/1428/680/photo_2_2025-12-17_18-38-42-jpg.jpg",
-          "https://media.forgecdn.net/attachments/1428/681/photo_3_2025-12-17_18-38-42-jpg.jpg"
-        ],
-        "sources": [
-          "curseforge"
-        ],
-        "source": "curseforge",
-        "verteilen": true,
-        "url": "https://www.curseforge.com/minecraft/texture-packs/fresh-waystones-texture",
-        "cat": "V",
-        "sub": "Resource Packs",
-        "score": 161.047,
         "compat": {
           "ok": true,
           "status": "kompatibel",
@@ -427,36 +388,125 @@
         "overlaps": []
       },
       {
-        "slug": "excalibur",
-        "name": "Excalibur",
+        "slug": "bare-bones-pbr-x-fresh-animations",
+        "name": "Bare Bones PBR x Fresh Animations",
         "pt": "r",
-        "desc": "16x Medieval Adventure",
-        "dl": 17863893,
-        "follows": 0,
-        "cats": [
-          "sixteen-x",
-          "medieval",
-          "traditional",
-          "animated"
-        ],
-        "client": "required",
-        "server": "optional",
-        "icon": "https://media.forgecdn.net/avatars/473/850/637766076580792794.png",
+        "desc": "This pack adds specular texture to Fresh Animations | Reflective and emissive like the trailers !",
+        "dl": 24206,
+        "follows": 22,
+        "icon": "https://cdn.modrinth.com/data/8K3B1T4J/befc1dd4c62b08c347aeee40b60d183a231a2432_96.webp",
         "gallery": [
-          "https://media.forgecdn.net/attachments/1097/476/excalibur-v1-jpg.jpg",
-          "https://media.forgecdn.net/attachments/1097/477/01_sword-jpg.jpg",
-          "https://media.forgecdn.net/attachments/256/192/2019-06-01_00.png",
-          "https://media.forgecdn.net/attachments/256/193/2019-06-01_00.png"
+          "https://cdn.modrinth.com/data/8K3B1T4J/images/71fccf576e299fdf9268c8a459ae81dcf7e336af_350.webp",
+          "https://cdn.modrinth.com/data/8K3B1T4J/images/1a6ee29f1c29d414caef95179e5e44eb4a81166c_350.webp",
+          "https://cdn.modrinth.com/data/8K3B1T4J/images/dc436e36fb1e1ece7a9dfc79afa41f7dfd7be1ef_350.webp",
+          "https://cdn.modrinth.com/data/8K3B1T4J/images/b3f9ff36e61b08f9f24b295ad0332fe4fd7184d0_350.webp"
         ],
+        "source_video": {
+          "id": "32YTDalzJvY",
+          "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
+          "title": "Fresh Animations Texture Pack"
+        },
+        "query": "minecraft 26.3 resource packs showcase",
         "sources": [
-          "curseforge"
+          "social"
         ],
-        "source": "curseforge",
-        "verteilen": true,
-        "url": "https://www.curseforge.com/minecraft/texture-packs/excalibur",
         "cat": "V",
         "sub": "Resource Packs",
-        "score": 156.913,
+        "score": 139.404,
+        "version": "1.2.1",
+        "download_url": "https://cdn.modrinth.com/data/8K3B1T4J/versions/ekpbh2D0/Bare%20Bones%20PBR%20x%20Fresh%20Animations.zip",
+        "filename": "Bare Bones PBR x Fresh Animations.zip",
+        "sha1": "3fef9af3e748ac80229ef5ccb4541dc932d55c89",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": [
+          {
+            "id": "creeper",
+            "titel": "Creeper-Aussehen"
+          }
+        ]
+      },
+      {
+        "slug": "faithful-64x-fusion-glowing-ores-addon",
+        "name": "Faithful Fusion Glowing Ores 64x Addon",
+        "pt": "r",
+        "desc": "Addon for Faithful 64x texture pack. Make Ores Glow for non-Optifine users.",
+        "dl": 7023,
+        "follows": 5,
+        "icon": "https://cdn.modrinth.com/data/ph2BmwYS/58244d682337aef22242af72ff8d5c4cf87a8f2d_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/ph2BmwYS/images/d566153125f3d6c9fad3dc72c184bec9706897fa_350.webp",
+          "https://cdn.modrinth.com/data/ph2BmwYS/images/5d114b241580ca16a79a5823ebd6c6bf0c4ad3af_350.webp"
+        ],
+        "source_video": {
+          "id": "32YTDalzJvY",
+          "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
+          "title": "Faithful 64x Texture Pack"
+        },
+        "query": "minecraft 26.3 resource packs showcase",
+        "sources": [
+          "social"
+        ],
+        "cat": "V",
+        "sub": "Resource Packs",
+        "score": 116.249,
+        "version": "1.0.0-mc1.21.9-1.26.3",
+        "download_url": "https://cdn.modrinth.com/data/ph2BmwYS/versions/8cSu2Szo/Faithful%20Fusion%20Glowing%20Ore%2064x%20v1.0.0.zip",
+        "filename": "Faithful Fusion Glowing Ore 64x v1.0.0.zip",
+        "sha1": "07453a5ee461e9f724773fa3fb018c5a09ee6de9",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": [
+          {
+            "id": "faithful",
+            "titel": "Komplett-Texturen"
+          }
+        ]
+      },
+      {
+        "slug": "bogs-flowers",
+        "name": "Bog's Flowers",
+        "pt": "r",
+        "desc": "Retexturing the vanilla flowers of minecraft with many variants!",
+        "dl": 140,
+        "follows": 10,
+        "cats": [
+          "16x",
+          "decoration",
+          "environment",
+          "minecraft",
+          "models",
+          "themed"
+        ],
+        "client": "required",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/vOlXRLQs/a4602ecc7b827d7e70d7e49b2da55a9116aa95e1.gif",
+        "gallery": [
+          "https://cdn.modrinth.com/data/vOlXRLQs/images/a061933fd6d374de16274ad3b823b03a5c090592_350.webp",
+          "https://cdn.modrinth.com/data/vOlXRLQs/images/f594af2bbc12aa9b3e66641e17d6c3ebfc9116c4_350.webp",
+          "https://cdn.modrinth.com/data/vOlXRLQs/images/200cd1dedf292807eab8748b051588c5dc21de1b_350.webp",
+          "https://cdn.modrinth.com/data/vOlXRLQs/images/361faf895f29a34ff1b72dfee52ed17f5df0baeb_350.webp"
+        ],
+        "updated": "2026-11-24T15:51:53.209151+00:00",
+        "sources": [
+          "modrinth:newest"
+        ],
+        "url": "https://modrinth.com/resourcepack/bogs-flowers",
+        "cat": "V",
+        "sub": "Resource Packs",
+        "score": 88.044,
+        "version": "1.0",
+        "download_url": "https://cdn.modrinth.com/data/vOlXRLQs/versions/zEkj6BgP/Bog%27s%20Flowers.zip",
+        "filename": "Bog's Flowers.zip",
+        "sha1": "b6d6015b565b161eec12d316d520f5ba7c28548d",
         "compat": {
           "ok": true,
           "status": "kompatibel",
@@ -466,71 +516,42 @@
         "overlaps": []
       },
       {
-        "slug": "ashen-16x",
-        "name": "Ashen 16x",
+        "slug": "clearer-lava-water",
+        "name": "Clear Water and Lava",
         "pt": "r",
-        "desc": "A 16x, medieval-fantasy take on Minecraft.",
-        "dl": 10653810,
+        "desc": "Removes water and lava fog: see clearly underwater and in lava. Land fog stays vanilla.",
+        "dl": 318,
         "follows": 0,
         "cats": [
-          "sixteen-x",
-          "medieval",
-          "mod-support",
-          "traditional",
-          "font-packs"
+          "core-shaders",
+          "environment",
+          "minecraft",
+          "tweaks",
+          "utility",
+          "vanilla",
+          "vanilla-like"
         ],
         "client": "required",
-        "server": "optional",
-        "icon": "https://media.forgecdn.net/avatars/1006/3/638527677378167174.png",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/TvcJANtv/05e0a7e66cbbada90b4fe0837c5d298c4d476cfe.png",
         "gallery": [
-          "https://media.forgecdn.net/attachments/879/584/00cover.png",
-          "https://media.forgecdn.net/attachments/879/562/01meadow.png",
-          "https://media.forgecdn.net/attachments/879/563/02house2.png",
-          "https://media.forgecdn.net/attachments/879/581/03cherry.png"
+          "https://cdn.modrinth.com/data/TvcJANtv/images/0b89deadb6465709de9b4d58669789c657b1db41_350.webp",
+          "https://cdn.modrinth.com/data/TvcJANtv/images/d5be523282bfcfd1137b4104110b3a0973603d22_350.webp",
+          "https://cdn.modrinth.com/data/TvcJANtv/images/c22a485bd062d4e5717bf3a145737bbd153b1c4b_350.webp",
+          "https://cdn.modrinth.com/data/TvcJANtv/images/a60c4d759783dccddeb446994f322eb4ed712686.png"
         ],
+        "updated": "2026-11-18T10:45:59.812754+00:00",
         "sources": [
-          "curseforge"
+          "modrinth:newest"
         ],
-        "source": "curseforge",
-        "verteilen": true,
-        "url": "https://www.curseforge.com/minecraft/texture-packs/ashen-16x",
+        "url": "https://modrinth.com/resourcepack/clearer-lava-water",
         "cat": "V",
         "sub": "Resource Packs",
-        "score": 152.872,
-        "compat": {
-          "ok": true,
-          "status": "kompatibel",
-          "badge": "✅ Core-kompatibel",
-          "reasons": []
-        },
-        "overlaps": []
-      },
-      {
-        "slug": "slightly-improved-font",
-        "name": "Slightly Improved Font (32x)",
-        "pt": "r",
-        "desc": "This resource pack adds a slightly improved version of vanilla Minecraft font (32x version)",
-        "dl": 20521203,
-        "follows": 0,
-        "cats": [
-          "thirty-two-x",
-          "miscellaneous",
-          "font-packs",
-          "modern"
-        ],
-        "client": "required",
-        "server": "optional",
-        "icon": "https://media.forgecdn.net/avatars/493/950/637804470775825461.png",
-        "gallery": [],
-        "sources": [
-          "curseforge"
-        ],
-        "source": "curseforge",
-        "verteilen": true,
-        "url": "https://www.curseforge.com/minecraft/texture-packs/slightly-improved-font",
-        "cat": "V",
-        "sub": "Resource Packs",
-        "score": 149.997,
+        "score": 83.663,
+        "version": "1.0.0",
+        "download_url": "https://cdn.modrinth.com/data/TvcJANtv/versions/dSDTwdHK/Clear-Water-and-Lava-1.0.0.zip",
+        "filename": "Clear-Water-and-Lava-1.0.0.zip",
+        "sha1": "b60300026da0258f71d52fc77cc12b75ac6989c3",
         "compat": {
           "ok": true,
           "status": "kompatibel",
@@ -542,11 +563,59 @@
     ],
     "s": [
       {
+        "slug": "super-duper-vanilla",
+        "name": "Super Duper Vanilla",
+        "pt": "s",
+        "desc": "A shader pack created to convey the style of the cancelled Super Duper Graphics Pack and other popular Minecraft titles.",
+        "dl": 8481005,
+        "follows": 2692,
+        "cats": [
+          "bloom",
+          "foliage",
+          "iris",
+          "low",
+          "optifine",
+          "pbr",
+          "reflections",
+          "shadows",
+          "vanilla-like"
+        ],
+        "client": "required",
+        "server": "unsupported",
+        "icon": "https://cdn.modrinth.com/data/LMIZZNxZ/5d09a380b6da014dcbca683879cdfb4a94603cf8_96.webp",
+        "gallery": [
+          "https://cdn.modrinth.com/data/LMIZZNxZ/images/ad3b243c4ca2e8d5190fd76ddd6ec4c49a351bf3_350.webp",
+          "https://cdn.modrinth.com/data/LMIZZNxZ/images/65f733c0fef9984858b9b25b59ecdd617cd39784_350.webp",
+          "https://cdn.modrinth.com/data/LMIZZNxZ/images/c0c2eaaa72f0759f0c1c948ffccf8619167f3848_350.webp",
+          "https://cdn.modrinth.com/data/LMIZZNxZ/images/90bc1bc239e6376ab37551fd603eabaeb87eb6a4_350.webp"
+        ],
+        "updated": "2026-12-01T23:35:25.080088+00:00",
+        "sources": [
+          "modrinth:follows",
+          "modrinth:downloads"
+        ],
+        "url": "https://modrinth.com/shader/super-duper-vanilla",
+        "cat": "V",
+        "sub": "Shader",
+        "score": 221.191,
+        "version": "1.3.9",
+        "download_url": "https://cdn.modrinth.com/data/LMIZZNxZ/versions/Xi4wesfD/superDuperVanilla.zip",
+        "filename": "superDuperVanilla.zip",
+        "sha1": "b9b77985f1f2eac4d7ab0fb727584958317425a2",
+        "compat": {
+          "ok": true,
+          "status": "kompatibel",
+          "badge": "✅ Core-kompatibel",
+          "reasons": []
+        },
+        "overlaps": []
+      },
+      {
         "slug": "lethal-shaders",
         "name": "Lethal Shaders",
         "pt": "s",
         "desc": "A simple shaderpack which aims to recreate the visual style of Lethal Company.",
-        "dl": 228574,
+        "dl": 228737,
         "follows": 240,
         "cats": [
           "cartoon",
@@ -572,7 +641,7 @@
         "url": "https://modrinth.com/shader/lethal-shaders",
         "cat": "V",
         "sub": "Shader",
-        "score": 170.024,
+        "score": 170.03,
         "version": "1.0.0",
         "download_url": "https://cdn.modrinth.com/data/kih5VmNo/versions/IkDUL8uy/LethalShaders.zip",
         "filename": "LethalShaders.zip",
@@ -586,48 +655,11 @@
         "overlaps": []
       },
       {
-        "slug": "makeup-ultra-fast-shader",
-        "name": "MakeUp - Ultra Fast | Shaders",
-        "pt": "s",
-        "desc": "High performance shaders. Gameplay oriented. Lightweight.",
-        "dl": 56348774,
-        "follows": 1,
-        "cats": [
-          "realistic",
-          "fantasy"
-        ],
-        "client": "required",
-        "server": "optional",
-        "icon": "https://media.forgecdn.net/avatars/1044/516/638572074817465930.webp",
-        "gallery": [
-          "https://media.forgecdn.net/attachments/434/200/alternative7.jpg",
-          "https://media.forgecdn.net/attachments/434/199/color-shadows7.jpg",
-          "https://media.forgecdn.net/attachments/471/680/covernew8.jpg",
-          "https://media.forgecdn.net/attachments/921/999/covernew9.webp"
-        ],
-        "sources": [
-          "curseforge"
-        ],
-        "source": "curseforge",
-        "verteilen": true,
-        "url": "https://www.curseforge.com/minecraft/shaders/makeup-ultra-fast-shader",
-        "cat": "V",
-        "sub": "Shader",
-        "score": 167.635,
-        "compat": {
-          "ok": true,
-          "status": "kompatibel",
-          "badge": "✅ Core-kompatibel",
-          "reasons": []
-        },
-        "overlaps": []
-      },
-      {
         "slug": "pixelcraft-shaders",
         "name": "PixelCraft Shaders",
         "pt": "s",
         "desc": "PixelCraft Shaders is a Complementary Shaders edit aiming to replicate pixel art. Every screenshot is a new piece of art brought to life!",
-        "dl": 174026,
+        "dl": 174132,
         "follows": 160,
         "cats": [
           "atmosphere",
@@ -660,7 +692,7 @@
         "url": "https://modrinth.com/shader/pixelcraft-shaders",
         "cat": "V",
         "sub": "Shader",
-        "score": 164.116,
+        "score": 164.121,
         "version": "r1.2",
         "download_url": "https://cdn.modrinth.com/data/3cdrsl5X/versions/M8PnRxP6/PixelCraftShaders_r1.2.zip",
         "filename": "PixelCraftShaders_r1.2.zip",
@@ -674,39 +706,48 @@
         "overlaps": []
       },
       {
-        "slug": "sildurs-basic-shaders",
-        "name": "Sildur's Basic Shaders",
+        "slug": "sildurs-enhanced-default-shaders",
+        "name": "Sildur's Enhanced Default Shaders",
         "pt": "s",
-        "desc": "Return of an old time favorite! Lightweight and Fast! Reworked and ported from enhanced default.",
-        "dl": 3074403,
-        "follows": 49,
+        "desc": "Improves the look of vanilla MC with shadows, reflections and more. Runs on any Potato!",
+        "dl": 304546,
+        "follows": 95,
         "cats": [
           "atmosphere",
-          "fantasy",
           "foliage",
           "iris",
           "low",
+          "medium",
           "optifine",
+          "pbr",
           "potato",
+          "reflections",
+          "semi-realistic",
+          "shadows",
           "vanilla-like"
         ],
         "client": "required",
         "server": "unsupported",
-        "icon": "https://cdn.modrinth.com/data/N1BIOvQX/14965ad86ac2b36d3dd92456790e6ff89c775f79_96.webp",
+        "icon": "https://cdn.modrinth.com/data/2jvH1Rcl/cfc0e40e25b06f6632274bda27df55746bd2e9a9_96.webp",
         "gallery": [
-          "https://cdn.modrinth.com/data/N1BIOvQX/images/80fee82737a8579e6e4ff7b852371f1894d0d8da_350.webp",
-          "https://cdn.modrinth.com/data/N1BIOvQX/images/dd7bf9f21ce5ec7f25ed2869ef1de66d71a93a21_350.webp",
-          "https://cdn.modrinth.com/data/N1BIOvQX/images/400b0f573ca5f2cf1e11d5d545047c2dee8edf4f_350.webp"
+          "https://cdn.modrinth.com/data/2jvH1Rcl/images/e235be0ce8176124f8b4fc2a74d495aba0f2a8f0_350.webp",
+          "https://cdn.modrinth.com/data/2jvH1Rcl/images/fee7ea9e241b05440df982e4dbca6fdf0b5590b1_350.webp",
+          "https://cdn.modrinth.com/data/2jvH1Rcl/images/4009d44c3ca3643d6a21242a1f5b9960d8463153_350.webp",
+          "https://cdn.modrinth.com/data/2jvH1Rcl/images/eb950b1d4f34d3a3e588c25097f63bd8c47b27c1_350.webp"
         ],
-        "updated": "2026-09-15T19:23:55.520162+00:00",
+        "updated": "2026-09-15T19:21:21.819409+00:00",
         "sources": [
-          "modrinth:downloads",
-          "curseforge"
+          "modrinth:follows",
+          "modrinth:downloads"
         ],
-        "url": "https://modrinth.com/shader/sildurs-basic-shaders",
+        "url": "https://modrinth.com/shader/sildurs-enhanced-default-shaders",
         "cat": "V",
         "sub": "Shader",
-        "score": 163.892,
+        "score": 163.706,
+        "version": "1.20",
+        "download_url": "https://cdn.modrinth.com/data/2jvH1Rcl/versions/va1R00mK/Sildur%27s%20Enhanced%20Default%20v1.20%20Fancy.zip",
+        "filename": "Sildur's Enhanced Default v1.20 Fancy.zip",
+        "sha1": "cd57d34cb3dd49fc225a19bc001458c298d17049",
         "compat": {
           "ok": true,
           "status": "kompatibel",
@@ -722,8 +763,8 @@
         "name": "Explorify",
         "pt": "d",
         "desc": "A simplistic, vanilla-friendly collection of new structures.",
-        "dl": 10245871,
-        "follows": 3295,
+        "dl": 10254366,
+        "follows": 3298,
         "cats": [
           "adventure",
           "datapack",
@@ -750,7 +791,7 @@
         "url": "https://modrinth.com/datapack/explorify",
         "cat": "T",
         "sub": "Terrain",
-        "score": 224.597,
+        "score": 224.612,
         "version": "v1.6.6",
         "download_url": "https://cdn.modrinth.com/data/HSfsxuTo/versions/aQ2oh7MS/Explorify%20v1.6.6.dp.zip",
         "filename": "Explorify v1.6.6.dp.zip",
@@ -768,8 +809,8 @@
         "name": "True Ending - Ender Dragon Overhaul",
         "pt": "d",
         "desc": "An Ender Dragon overhaul with progressing difficulty, new attacks, and elegant particle animation.",
-        "dl": 6682149,
-        "follows": 1954,
+        "dl": 6685678,
+        "follows": 1957,
         "cats": [
           "datapack",
           "fabric",
@@ -796,7 +837,7 @@
         "url": "https://modrinth.com/datapack/true-ending",
         "cat": "G",
         "sub": "Neue Inhalte",
-        "score": 216.273,
+        "score": 216.292,
         "version": "1.1.4d",
         "download_url": "https://cdn.modrinth.com/data/MCnBYP0b/versions/MXuwvh7a/tru.e-ending-1.1.4d.zip",
         "filename": "tru.e-ending-1.1.4d.zip",
@@ -814,8 +855,8 @@
         "name": "Stellarity",
         "pt": "d",
         "desc": "Extreme rehaul of The End in a unique fantasy style, combined with biome and structure overhauls, new items, weapons and plenty of other content to discover.",
-        "dl": 1070123,
-        "follows": 1929,
+        "dl": 1070890,
+        "follows": 1931,
         "cats": [
           "adventure",
           "datapack",
@@ -846,7 +887,7 @@
         "url": "https://modrinth.com/datapack/stellarity",
         "cat": "T",
         "sub": "Terrain",
-        "score": 201.832,
+        "score": 201.847,
         "version": "6.0.1",
         "download_url": "https://cdn.modrinth.com/data/bZgeDzN8/versions/oNpN3EJL/Stellarity-6.0.1.zip",
         "filename": "Stellarity-6.0.1.zip",
