@@ -1,6 +1,6 @@
 # Update-Stand (26.3)
 
-Zuletzt geprüft: 2026-12-01
+Zuletzt geprüft: 2026-12-02
 
 ## Neue Versionen in den letzten 7 Tagen (automatisch übernommen)
 
@@ -142,12 +142,13 @@ Zuletzt geprüft: 2026-12-01
 - 2026-12-01: **Hotwire** (Mod) 0.9.6.3-beta+mc26.1-26.3 → 0.9.7-beta+mc26.1-26.3 (beta)
 - 2026-12-01: **PolyCompose** (Mod) v3.0.10 → v3.1.1
 - 2026-12-01: **realiscraft-je-realistic-default-textures-1.1.0** (Resource Pack) 1.42.3 → 1.43.0
+- 2026-12-02: **LibJF** (Mod) 26.3.1 → 26.3.2
+- 2026-12-02: **Hotwire** (Mod) 0.9.7-beta+mc26.1-26.3 → 0.9.7.1-beta+mc26.1-26.3 (beta)
+- 2026-12-02: **primes-hd-textures** (Resource Pack) 58 → 59
 
-
-## Verfügbar, aber nicht automatisch übernommen (20)
+## Verfügbar, aber nicht automatisch übernommen (19)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-beta.2-fabric (nur als beta)
-- More Culling: 1.9.1 → 1.9.2 (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
 - Reese's Sodium Options: mc26.3-2.2.5+fabric → mc26.3-2.2.7-beta.2+fabric (nur als beta)
 - Sodium Extra: mc26.3-0.9.5+fabric → mc26.3-0.9.7-beta.2+fabric (nur als beta)
 - Animatica: 0.6.3+26.3 → 0.7.0+beta.4+26.3-fabric (nur als beta)
@@ -155,7 +156,6 @@ Zuletzt geprüft: 2026-12-01
 - Immersive Hotbar: 1.3.0-26.3 → 1.4.0.alpha.1-26.3 (nur als alpha)
 - Tectonic: 3.0.32-fabric-26.3 → 3.1.0+beta2-fabric-26.3 (nur als beta)
 - Biomes O' Plenty: 26.3.0.0.7 → 26.3.0.0.18 (nur als beta)
-- libjf: 26.3.1 → 26.3.2 (Quarantäne: libjf-unsafe-v0 loads Object2LongOpenHashMap before async FastUtilSynchronizeMixin (Runtime-Start-Test 46575565209))
 - Async: 0.2.5+alpha-26.3 → 0.2.6-hotfix+alpha-26.3 (Quarantäne: MixinTargetAlreadyLoadedException: utils.FastUtilSynchronizeMixin (Runtime-Start-Test 46575017319))
 - Multi Key Bindings: 1.3.5+26.3 → 1.4.1+26.3 (nur als beta)
 - jei: 31.14.0.72 → 31.24.0.132 (nur als beta)
@@ -166,9 +166,9 @@ Zuletzt geprüft: 2026-12-01
 - 3D Harnesses x Fresh Animations: 3.0.1 → 3.0.2 (nur als beta)
 - just-colored-lighting: 1.0.2 → 1.0.3 (nur als beta)
 - Zoomify: 2.17.0+mc26.3 → 2.17.1+mc26.3 (Abhängigkeit fehlt für 26.3: KotlinLangForge)
+- More Culling: 1.9.1 → 1.9.2 (zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
 
-
-## Ohne neue Version seit über einer Woche (661)
+## Ohne neue Version seit über einer Woche (668)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -746,7 +746,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Punchy! x Tiny Takeover: 2.0.5 (seit 2026-11-07)
 - Carpet AMS Addition: mc26.3-v26.4-beta.4 (seit 2026-11-07)
 - [RELEASE] Simple Overlays: 1.1 (seit 2026-11-07)
-- More Culling: 1.9.1 (seit 2026-11-08)
+- More Culling: 1.9.2 (seit 2026-11-08)
 - Villager Names: 26.3.0-9.0-fabric+forge+neo (seit 2026-11-08)
 - ChoiceTheorem's Overhauled Village: 4.2.2a (seit 2026-11-08)
 - Fusion (Connected Textures): 1.3.16a-fabric-mc26.3 (seit 2026-11-08)
@@ -793,6 +793,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Subtle Effects: 1.15.3 (seit 2026-11-17)
 - Better Clouds: 1.15.1 (seit 2026-11-17)
 - Tooltip Scroll: 1.5.3+26.3 (seit 2026-11-17)
+- Dynamic Surroundings: 5.2.0 (seit 2026-11-17)
 - Cinematic Respawn: 26.3-fabric-1.5.0 (seit 2026-11-18)
 - Dungeons and Taverns: 6.2.0+mod (seit 2026-11-18)
 - Swinging Lanterns: 26.3-2.1.1 (seit 2026-11-18)
@@ -831,6 +832,12 @@ Sortiert nach Alter der aktuellen Datei.
 - RightClickHarvest: 4.7.2+26.3.x (seit 2026-11-22)
 - Horseman: 1.7.7 (seit 2026-11-22)
 - RAY's 3D Ladders: 2.5 (seit 2026-11-22)
+- Chimes: 2.2.0 (seit 2026-11-22)
 - Smart Block Placement: 2.1 (seit 2026-11-23)
 - Jacaranda - Enchantment Outlines: 1.0.7 (seit 2026-11-23)
+- Physics Mod: 3.2.6 (seit 2026-11-24)
+- CliffTree: 4.0.3-fabric-26.3 (seit 2026-11-24)
+- Zombified Player: 2.0.0-Fabric-mc26.3 (seit 2026-11-24)
+- Carpet TIS Addition: v1.84.0-mc26.3 (seit 2026-11-24)
+- Atmosfera: 2.7.5+mc26.3 (seit 2026-11-24)
 

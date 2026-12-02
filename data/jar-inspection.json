@@ -3630,9 +3630,9 @@
     "conflicts": {}
   },
   "libjf": {
-    "sha1": "8da055eec23359d5654445d81fec3189888d9d90",
-    "version": "26.3.1",
-    "jar_version": "26.3.1",
+    "sha1": "095f5941fd526530f5ad27293198c09f3b17e9ed",
+    "version": "26.3.2",
+    "jar_version": "26.3.2",
     "mod_id": "libjf",
     "depends": {
       "fabricloader": ">=0.12.0",
@@ -13948,9 +13948,9 @@
     "conflicts": {}
   },
   "irenehotwire": {
-    "sha1": "ab367935b7be0f8fa289341eb3af15995b76d72e",
-    "version": "0.9.7-beta+mc26.1-26.3",
-    "jar_version": "0.9.7-beta+mc26.1-26.3",
+    "sha1": "574fa910ab6d7b6d5c1b2d913c8f854a4cd64d91",
+    "version": "0.9.7.1-beta+mc26.1-26.3",
+    "jar_version": "0.9.7.1-beta+mc26.1-26.3",
     "mod_id": "hotwire",
     "depends": {
       "fabricloader": ">=0.19.3",

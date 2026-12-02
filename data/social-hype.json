@@ -4,7 +4,7 @@
     "name": "Remove Stardust Labs Intro Message",
     "pt": "mod",
     "desc": "A datapack/mod to remove the intro message that appears with Stardust Labs projects.",
-    "dl": 4104522,
+    "dl": 4106403,
     "follows": 279,
     "icon": "https://cdn.modrinth.com/data/sk4iFZGy/0844e9e08271943a1c3f4d0e2b57533212ffc2e4_96.webp",
     "gallery": [],
@@ -20,7 +20,7 @@
     "name": "WeatherRefind",
     "pt": "mod",
     "desc": "Replaces vanilla rain & snow with improved, more polished particles. Less visual clutter, more atmosphere.",
-    "dl": 58303,
+    "dl": 58624,
     "follows": 51,
     "icon": "https://cdn.modrinth.com/data/Qyzsewil/708c58dfc8848bad7dc7022b53615c632f9b4e8f_96.webp",
     "gallery": [
@@ -41,7 +41,7 @@
     "name": "Polymer Patch for Enderscape",
     "pt": "mod",
     "desc": "A Polymer Patch mod for Enderscape, allowing it to work fully server side!",
-    "dl": 12391,
+    "dl": 12397,
     "follows": 20,
     "icon": "https://cdn.modrinth.com/data/pR93ykIA/924a2732218a2912877cc2b36636825a2d62e7ef.png",
     "gallery": [
@@ -59,7 +59,7 @@
     "name": "Return my XP farm",
     "pt": "mod",
     "desc": "Always drop experience from zombified piglins if they were angry at player",
-    "dl": 8040,
+    "dl": 8048,
     "follows": 34,
     "icon": "https://cdn.modrinth.com/data/kuRpWzg6/1b8786a186a512597a8c061cfb52d76c09b825b0.png",
     "gallery": [],
@@ -75,7 +75,7 @@
     "name": "Landmines",
     "pt": "mod",
     "desc": "Landmines adds landmines that can explode, teleport, throw potions, and much more!",
-    "dl": 134812,
+    "dl": 134867,
     "follows": 50,
     "icon": "https://cdn.modrinth.com/data/umx3sWHn/6c789b76e035d5585b09e8a351db00d2e7bec57c_96.webp",
     "gallery": [],
@@ -91,7 +91,7 @@
     "name": "Reimagined Intro v4",
     "pt": "mod",
     "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
-    "dl": 583611,
+    "dl": 583937,
     "follows": 687,
     "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
     "gallery": [],
@@ -107,7 +107,7 @@
     "name": "Minecraft, But It Rains Random Items..",
     "pt": "mod",
     "desc": "Every item in Minecraft can randomly rain from the sky. Survive the chaos, collect rare loot, and customize the rain speed to create your own challenge.",
-    "dl": 3502,
+    "dl": 3510,
     "follows": 8,
     "icon": "https://cdn.modrinth.com/data/Tk3XTC6b/d1a142462caadd6083d0894a6aaadb5d98524c22_96.webp",
     "gallery": [
@@ -126,8 +126,8 @@
     "name": "Cirrus",
     "pt": "mod",
     "desc": "Cloud & skybox overhaul mod.",
-    "dl": 131360,
-    "follows": 491,
+    "dl": 132244,
+    "follows": 492,
     "icon": "https://cdn.modrinth.com/data/SJDzFJH7/d71c242ef0053e5979117d1b0755e35671ee88fb_96.webp",
     "gallery": [
       "https://cdn.modrinth.com/data/SJDzFJH7/images/d71c242ef0053e5979117d1b0755e35671ee88fb_350.webp",
@@ -143,67 +143,11 @@
     "query": "minecraft aesthetic mods 26.3 fabric"
   },
   {
-    "slug": "rustling-leaves",
-    "name": "Rustling Leaves",
-    "pt": "mod",
-    "desc": "Physically simulated leaves: falling leaves, leaf piles you can wade through and rake, gusts and whirlwinds. Client-side, works on any server.",
-    "dl": 9975,
-    "follows": 53,
-    "icon": "https://cdn.modrinth.com/data/Iawrz1d2/8b632bb198d2a554c24f39ff2b2ccec62547dda0.gif",
-    "gallery": [],
-    "source_video": {
-      "id": "ozYYRiSdDdI",
-      "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
-      "title": "Rustling Leaves (Forge / NeoForge)"
-    },
-    "query": "minecraft aesthetic mods 26.3 fabric"
-  },
-  {
-    "slug": "lite-shaders",
-    "name": "E-LITE shaders (MakeUp edit)",
-    "pt": "shader",
-    "desc": "A MakeUp - Ultra Fast shaders edit that is highly customizable, beautiful, and fast!",
-    "dl": 1788841,
-    "follows": 396,
-    "icon": "https://cdn.modrinth.com/data/LTvf5Tji/072376c650c8cec851cae74e2686599454d446f8_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/LTvf5Tji/images/20136478b4568176829c5af5b16b2f7a32dc8540_350.webp",
-      "https://cdn.modrinth.com/data/LTvf5Tji/images/e1566b9f6ff88a89289062f72367f69879672aab_350.webp",
-      "https://cdn.modrinth.com/data/LTvf5Tji/images/b174f344585f2078c2e693e53b863a153bf043d2_350.webp",
-      "https://cdn.modrinth.com/data/LTvf5Tji/images/397fb3c532c815e46747cea69ede141e0c13e1e7_350.webp"
-    ],
-    "source_video": {
-      "id": "pOzIYahmT2g",
-      "url": "https://www.youtube.com/watch?v=pOzIYahmT2g",
-      "title": "MakeUp Ultra Fast Shaders"
-    },
-    "query": "best minecraft shaders 26.3 iris"
-  },
-  {
-    "slug": "spudlight-shaders",
-    "name": "Spudlight Shaders",
-    "pt": "shader",
-    "desc": "A lightweight shader pack with basic shadows, god rays, and waving leaves/water built and tuned for low-end GPUs. It is a fork of Mellow Shaders by TheCMK",
-    "dl": 2173,
-    "follows": 2,
-    "icon": "https://cdn.modrinth.com/data/dSmVRdkN/3c5e694d863d0962576e2b40a414d87c879aedaf_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/dSmVRdkN/images/95cae28d688e04b64b0166fd8e9ee789f070a836_350.webp",
-      "https://cdn.modrinth.com/data/dSmVRdkN/images/90b7e7c325c1128c48fd4d426b4bed687dbd19f7_350.webp"
-    ],
-    "source_video": {
-      "id": "pOzIYahmT2g",
-      "url": "https://www.youtube.com/watch?v=pOzIYahmT2g",
-      "title": "Mellow Shaders"
-    },
-    "query": "best minecraft shaders 26.3 iris"
-  },
-  {
     "slug": "faithful-64x-fusion-glowing-ores-addon",
     "name": "Faithful Fusion Glowing Ores 64x Addon",
     "pt": "resourcepack",
     "desc": "Addon for Faithful 64x texture pack. Make Ores Glow for non-Optifine users.",
-    "dl": 7023,
+    "dl": 7034,
     "follows": 5,
     "icon": "https://cdn.modrinth.com/data/ph2BmwYS/58244d682337aef22242af72ff8d5c4cf87a8f2d_96.webp",
     "gallery": [
@@ -222,7 +166,7 @@
     "name": "Anti Xray",
     "pt": "resourcepack",
     "desc": "This is a simple resource pack which tries to prevent xray texture packs in 1.15+ when used as a server resource pack.",
-    "dl": 710649,
+    "dl": 711143,
     "follows": 144,
     "icon": "https://cdn.modrinth.com/data/L6A5jvYc/56997b4c7d05f70664e024b0c0544d5cdeb6aa93_96.webp",
     "gallery": [
@@ -243,7 +187,7 @@
     "name": "Bare Bones PBR x Fresh Animations",
     "pt": "resourcepack",
     "desc": "This pack adds specular texture to Fresh Animations | Reflective and emissive like the trailers !",
-    "dl": 24206,
+    "dl": 24252,
     "follows": 22,
     "icon": "https://cdn.modrinth.com/data/8K3B1T4J/befc1dd4c62b08c347aeee40b60d183a231a2432_96.webp",
     "gallery": [
@@ -264,7 +208,7 @@
     "name": "Fullbright SP",
     "pt": "resourcepack",
     "desc": "Fullbright SP texture pack (Sodium with PolyTone)",
-    "dl": 169461,
+    "dl": 169582,
     "follows": 36,
     "icon": "https://cdn.modrinth.com/data/RgVos2bo/625bf2722e27eb6b50a8eff3eb03c3842437241d_96.webp",
     "gallery": [
@@ -304,7 +248,7 @@
     "name": "Canyons_and_Cliffs_and_Biomes",
     "pt": "mod",
     "desc": "The generation probability of canyons has been adjusted, and their size has been increased, while height limits have been optimized. The maximum height limit is now 1664, and the minimum height limit is -256. The resulting terrain generation will be improv",
-    "dl": 4044,
+    "dl": 4047,
     "follows": 7,
     "icon": "https://cdn.modrinth.com/data/yMddyJ3X/a7d296b383f4a96dd7ceacb87fd6455c68a72f82_96.webp",
     "gallery": [

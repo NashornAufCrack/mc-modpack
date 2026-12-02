@@ -860,10 +860,10 @@
 "grund": ""
 },
 "primes-hd-textures": {
-"sha1": "f71e14fd4b803fc3a1ea00806ee91377a059b27e",
+"sha1": "47875674c37097daa14edd92e09ee1c753c140af",
 "ok": true,
-"von": 64.0,
-"bis": 200.0,
+"von": "64.0",
+"bis": "200",
 "grund": ""
 },
 "reimagined": {

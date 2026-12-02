@@ -1,4 +1,17 @@
 {
-  "datum": "2026-12-01",
-  "zurueckgehalten": []
+  "datum": "2026-12-02",
+  "zurueckgehalten": [
+    {
+      "slug": "moreculling",
+      "partner": [
+        "sodium"
+      ],
+      "wo": "moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus",
+      "art": "jar-manifest",
+      "grund": "zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft",
+      "neu": "1.9.2",
+      "aktuell": "1.9.1",
+      "sha1": "4acecf7b1414950c6eb853a8ff2820a7eb2b0069"
+    }
+  ]
 }
