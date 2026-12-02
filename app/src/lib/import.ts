@@ -16,6 +16,8 @@ export interface MrpackUpdatedEntry {
   name: string;
   fromVerOrFile: string;
   toVer: string;
+  isLibraryOrCore?: boolean;
+  quarantineReason?: string;
 }
 
 export interface MrpackImportReport {
@@ -157,6 +159,8 @@ export async function importMrpackFile(file: File): Promise<MrpackImportReport> 
   const blockedSet = new Set<string>();
   const extraFiles: MrpackExtraFile[] = [];
 
+  const qSha1s = pack.data.quarantine_sha1s || {};
+
   for (const entry of idx.files) {
     if (!entry || typeof entry.path !== "string") continue;
     const sha1 = String(entry.hashes?.sha1 || "").toLowerCase();
@@ -166,6 +170,8 @@ export async function importMrpackFile(file: File): Promise<MrpackImportReport> 
     if (sha1 && bySha1.has(sha1)) {
       matchedSlug = bySha1.get(sha1)!;
       exactSha = true;
+    } else if (sha1 && qSha1s[sha1] && pack.data.files[qSha1s[sha1].slug]) {
+      matchedSlug = qSha1s[sha1].slug;
     }
 
     if (!matchedSlug && Array.isArray(entry.downloads)) {
@@ -197,25 +203,31 @@ export async function importMrpackFile(file: File): Promise<MrpackImportReport> 
     }
 
     if (matchedSlug) {
+      if (pack.BLOCKED.has(matchedSlug)) {
+        blockedSet.add(matchedSlug);
+        continue;
+      }
+      const isLibraryOrCore = pack.LOCKED.has(matchedSlug) || !pack.BY[matchedSlug];
       if (pack.LOCKED.has(matchedSlug)) {
         lockedSet.add(matchedSlug);
-      } else if (pack.BLOCKED.has(matchedSlug)) {
-        blockedSet.add(matchedSlug);
       } else if (!pack.BY[matchedSlug]) {
         librarySet.add(matchedSlug);
       } else {
         selectableSet.add(matchedSlug);
-        const curSha = String(pack.data.files[matchedSlug]?.[2] || "").toLowerCase();
-        if (exactSha || (sha1 && curSha && sha1 === curSha)) {
-          unchangedSet.add(matchedSlug);
-        } else if (!updatedMap.has(matchedSlug)) {
-          updatedMap.set(matchedSlug, {
-            slug: matchedSlug,
-            name: pack.name(matchedSlug),
-            fromVerOrFile: baseDec,
-            toVer: String(pack.data.files[matchedSlug]?.[6] || fname(matchedSlug)),
-          });
-        }
+      }
+      const curSha = String(pack.data.files[matchedSlug]?.[2] || "").toLowerCase();
+      const sameSha = exactSha || (!!sha1 && !!curSha && sha1 === curSha);
+      if (sameSha) {
+        if (!isLibraryOrCore) unchangedSet.add(matchedSlug);
+      } else if ((!isLibraryOrCore || (sha1 && curSha && sha1 !== curSha)) && !updatedMap.has(matchedSlug)) {
+        updatedMap.set(matchedSlug, {
+          slug: matchedSlug,
+          name: pack.name(matchedSlug),
+          fromVerOrFile: baseDec,
+          toVer: String(pack.data.files[matchedSlug]?.[6] || fname(matchedSlug)),
+          ...(isLibraryOrCore ? { isLibraryOrCore: true } : {}),
+          ...(sha1 && qSha1s[sha1]?.reason ? { quarantineReason: qSha1s[sha1].reason } : {}),
+        });
       }
       continue;
     }

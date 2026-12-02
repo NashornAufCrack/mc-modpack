@@ -18,7 +18,15 @@ if ROOT not in sys.path:
 from scripts.fabric_semver import compare_sem_ver, matches_predicate, normalize_target_version, parse_sem_ver
 from scripts.embed_jar_rules import build_jar_rules, build_mixin_crashes
 from scripts.inspect_jar_deps import inspect_jar_bytes, run_inspection
-from scripts.mixin_scan import INDEX_VERSION, check_core_jar_compatibility, core_pack, guard_updates
+from scripts.mixin_scan import (
+    INDEX_VERSION,
+    check_core_jar_compatibility,
+    collisions,
+    core_pack,
+    guard_updates,
+    is_quarantine_entry_active,
+    scan_jar,
+)
 from scripts.discover_weekly import (
     check_core_compatibility,
     detect_group_overlaps,
@@ -705,6 +713,173 @@ class Wave1RulesAndQuarantineTests(unittest.TestCase):
         )
         self.assertIn(ISSUE_MARKER, body)
         self.assertIn("- [ ] **[Mod A](https://modrinth.com/mod/mod-a)** (`mod-a`)", body)
+
+
+class TestEarlyLoadAndPartnerQuarantine(unittest.TestCase):
+    @staticmethod
+    def _build_class(this_cls: str, extra_classes=(), mixin_targets=()) -> bytes:
+        import struct
+
+        cp = [None]
+
+        def add_utf8(s: str) -> int:
+            b = s.encode("utf-8")
+            cp.append(b"\x01" + struct.pack(">H", len(b)) + b)
+            return len(cp) - 1
+
+        def add_class(name: str) -> int:
+            uidx = add_utf8(name)
+            cp.append(b"\x07" + struct.pack(">H", uidx))
+            return len(cp) - 1
+
+        this_idx = add_class(this_cls)
+        super_idx = add_class("java/lang/Object")
+        for ec in extra_classes:
+            add_class(ec)
+
+        class_attrs = b""
+        if mixin_targets:
+            rva_name_idx = add_utf8("RuntimeVisibleAnnotations")
+            mixin_desc_idx = add_utf8("Lorg/spongepowered/asm/mixin/Mixin;")
+            targets_key_idx = add_utf8("targets")
+            vals = b"".join(b"s" + struct.pack(">H", add_utf8(t)) for t in mixin_targets)
+            anno_body = (
+                struct.pack(">HH", mixin_desc_idx, 1)
+                + struct.pack(">H", targets_key_idx)
+                + b"["
+                + struct.pack(">H", len(mixin_targets))
+                + vals
+            )
+            rva_payload = struct.pack(">H", 1) + anno_body
+            class_attrs = struct.pack(">HI", rva_name_idx, len(rva_payload)) + rva_payload
+
+        buf = bytearray(b"\xca\xfe\xba\xbe\x00\x00\x00\x41")  # Java 21 class
+        buf += struct.pack(">H", len(cp))
+        for entry in cp[1:]:
+            buf += entry
+        buf += struct.pack(">HHHH", 0x0021, this_idx, super_idx, 0)  # access, this, super, 0 ifaces
+        buf += struct.pack(">HH", 0, 0)  # 0 fields, 0 methods
+        buf += struct.pack(">H", 1 if mixin_targets else 0) + class_attrs
+        return bytes(buf)
+
+    def test_early_load_detection_jij_and_partner_quarantine(self):
+        early_cls = self._build_class(
+            "pkg/EarlyPatch",
+            extra_classes=["it/unimi/dsi/fastutil/objects/Object2LongOpenHashMap"],
+        )
+        sub_buf = io.BytesIO()
+        with zipfile.ZipFile(sub_buf, "w", zipfile.ZIP_DEFLATED) as sz:
+            sz.writestr(
+                "fabric.mod.json",
+                json.dumps({"schemaVersion": 1, "id": "sub", "entrypoints": {"libjf:asm": ["pkg.EarlyPatch"]}}),
+            )
+            sz.writestr("pkg/EarlyPatch.class", early_cls)
+
+        libjf_buf = io.BytesIO()
+        with zipfile.ZipFile(libjf_buf, "w", zipfile.ZIP_DEFLATED) as zf:
+            zf.writestr("fabric.mod.json", json.dumps({"schemaVersion": 1, "id": "libjf"}))
+            zf.writestr("META-INF/jars/sub.jar", sub_buf.getvalue())
+
+        async_mixin_cls = self._build_class(
+            "pkg/FastUtilMixin",
+            mixin_targets=["it.unimi.dsi.fastutil.objects.Object2LongOpenHashMap"],
+        )
+        async_buf = io.BytesIO()
+        with zipfile.ZipFile(async_buf, "w", zipfile.ZIP_DEFLATED) as zf:
+            zf.writestr(
+                "fabric.mod.json",
+                json.dumps({"schemaVersion": 1, "id": "async", "mixins": ["async.mixins.json"]}),
+            )
+            zf.writestr(
+                "async.mixins.json",
+                json.dumps({"package": "pkg", "mixins": ["FastUtilMixin"]}),
+            )
+            zf.writestr("pkg/FastUtilMixin.class", async_mixin_cls)
+
+        scan_libjf = scan_jar(libjf_buf.getvalue())
+        scan_async = scan_jar(async_buf.getvalue())
+        self.assertIn("it/unimi/dsi/fastutil/objects/Object2LongOpenHashMap", scan_libjf["early_loads"])
+        self.assertIn("it/unimi/dsi/fastutil/objects/Object2LongOpenHashMap", scan_async["mixin_targets"])
+
+        cols = collisions({"libjf": scan_libjf, "async": scan_async})
+        self.assertTrue(any(c["art"] == "early-load" and c["stufe"] == "absturz" for c in cols))
+
+        old_files = {
+            "libjf": ["u1", "libjf-1.jar", "1" * 40, "1" * 128, 100, [], "26.3.1", "LibJF", "m"],
+            "async": ["u2", "async.jar", "2" * 40, "2" * 128, 100, [], "0.2.5", "Async", "m"],
+        }
+        new_files = {
+            **old_files,
+            "libjf": ["u1", "libjf-2.jar", "9" * 40, "9" * 128, 100, [], "26.3.2", "LibJF", "m"],
+        }
+        app = {
+            "mods": [
+                {"slug": "libjf", "name": "LibJF", "cat": "P", "rolle": "K"},
+                {"slug": "async", "name": "Async", "cat": "P", "rolle": "K"},
+            ],
+            "files": dict(new_files),
+            "dec": {"beziehungen": [], "gruppen": []},
+        }
+        index = {
+            "_v": INDEX_VERSION,
+            "libjf": {**scan_libjf, "sha1": "9" * 40},
+            "async": {**scan_async, "sha1": "2" * 40},
+        }
+        insp = {
+            "libjf": {"sha1": "9" * 40, "mod_id": "libjf", "jar_version": "26.3.2", "depends": {"minecraft": "26.3"}},
+            "async": {"sha1": "2" * 40, "mod_id": "async", "jar_version": "0.2.5", "depends": {"minecraft": "26.3"}},
+        }
+        quarantine = {}
+        upd = {"updates": [{"slug": "libjf", "name": "LibJF", "von": "26.3.1", "auf": "26.3.2", "art": "release"}], "verlauf": []}
+        held, _, _, _ = guard_updates(
+            new_files,
+            old_files,
+            app,
+            app,
+            index,
+            insp=insp,
+            upd=upd,
+            proj={"minecraftVersion": "26.3"},
+            fetch_missing=False,
+            quarantine=quarantine,
+        )
+        self.assertEqual(len(held), 1)
+        self.assertEqual(held[0]["slug"], "libjf")
+        self.assertEqual(new_files["libjf"][6], "26.3.1")
+        q_entry = quarantine["libjf"]["9" * 40]
+        self.assertEqual(q_entry["partners"], {"async": "2" * 40})
+
+        # Unrelated core_hash change does NOT invalidate partner-based quarantine
+        self.assertTrue(is_quarantine_entry_active(q_entry, new_files, "other_core_hash"))
+        # Partner update DOES allow re-checking
+        changed_partner_files = {**new_files, "async": ["u2", "async-2.jar", "8" * 40, "8" * 128, 100, [], "0.2.6", "Async", "m"]}
+        self.assertFalse(is_quarantine_entry_active(q_entry, changed_partner_files, q_entry["core_hash"]))
+
+    def test_embed_jar_rules_embeds_crash_reasons_and_quarantine_sha1s(self):
+        synth_app = {}
+        synth_files = {
+            "libjf": ["https://cdn.modrinth.com/l.jar", "l.jar", "a" * 40, "a" * 128, 100, [], "26.3.1", "LibJF", "m"],
+            "async": ["https://cdn.modrinth.com/a.jar", "a.jar", "b" * 40, "b" * 128, 100, [], "0.2.5", "Async", "m"],
+        }
+        synth_mc = {
+            "kollisionen": [
+                {"mods": ["libjf", "async"], "art": "early-load", "stufe": "absturz", "wo": "Object2LongOpenHashMap wird vor Mixin-Init geladen"},
+            ]
+        }
+        synth_q = {
+            "libjf": {
+                "ABCDEF0123456789ABCDEF0123456789ABCDEF01": {
+                    "version": "26.3.2",
+                    "reason": "Early FastUtil load",
+                }
+            }
+        }
+        build_jar_rules(synth_app, {}, synth_files, mc_data=synth_mc, quarantine_data=synth_q)
+        self.assertEqual(
+            synth_app["mixin_crash_reasons"]["async|libjf"]["art"],
+            "early-load",
+        )
+        self.assertIn("abcdef0123456789abcdef0123456789abcdef01", synth_app["quarantine_sha1s"])
 
 
 if __name__ == "__main__":

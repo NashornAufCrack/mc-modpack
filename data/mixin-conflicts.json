@@ -2,21 +2,12 @@
   "kollisionen": [
     {
       "mods": [
-        "euphoria-patches",
-        "irissearch"
+        "lithium",
+        "slabbed"
       ],
       "art": "redirect",
-      "stufe": "warnung",
-      "wo": "ShaderPackOptionList$HeaderEntry.method_25343 → III)V"
-    },
-    {
-      "mods": [
-        "carpet",
-        "cupboard"
-      ],
-      "art": "redirect",
-      "stufe": "warnung",
-      "wo": "Commands.performCommand → isDebugEnabled()Z"
+      "stufe": "absturz",
+      "wo": "ServerExplosion.getSeenPercent → "
     },
     {
       "mods": [
@@ -29,12 +20,12 @@
     },
     {
       "mods": [
-        "lithium",
-        "slabbed"
+        "euphoria-patches",
+        "irissearch"
       ],
       "art": "redirect",
-      "stufe": "absturz",
-      "wo": "ServerExplosion.getSeenPercent → "
+      "stufe": "warnung",
+      "wo": "ShaderPackOptionList$HeaderEntry.method_25343 → III)V"
     },
     {
       "mods": [
@@ -47,6 +38,15 @@
     },
     {
       "mods": [
+        "ggtu",
+        "superresolution"
+      ],
+      "art": "redirect",
+      "stufe": "absturz",
+      "wo": "Minecraft.renderFrame → )V"
+    },
+    {
+      "mods": [
         "vmp-fabric",
         "voxy-worldgen"
       ],
@@ -56,12 +56,12 @@
     },
     {
       "mods": [
-        "ggtu",
-        "superresolution"
+        "carpet",
+        "cupboard"
       ],
       "art": "redirect",
-      "stufe": "absturz",
-      "wo": "Minecraft.renderFrame → )V"
+      "stufe": "warnung",
+      "wo": "Commands.performCommand → isDebugEnabled()Z"
     },
     {
       "mods": [
@@ -83,6 +83,24 @@
     },
     {
       "mods": [
+        "lithium",
+        "vmp-fabric"
+      ],
+      "art": "overwrite",
+      "stufe": "absturz",
+      "wo": "ClassInstanceMultiMap.find (beide definieren @Overwrite)"
+    },
+    {
+      "mods": [
+        "lithium",
+        "modernfix-mvus"
+      ],
+      "art": "overwrite",
+      "stufe": "absturz",
+      "wo": "Biome.getTemperature (beide definieren @Overwrite)"
+    },
+    {
+      "mods": [
         "ferrite-core",
         "lithium"
       ],
@@ -98,24 +116,6 @@
       "art": "overwrite",
       "stufe": "absturz",
       "wo": "PalettedContainer.acquire (beide definieren @Overwrite)"
-    },
-    {
-      "mods": [
-        "lithium",
-        "vmp-fabric"
-      ],
-      "art": "overwrite",
-      "stufe": "absturz",
-      "wo": "PalettedContainer.acquire (beide definieren @Overwrite)"
-    },
-    {
-      "mods": [
-        "lithium",
-        "modernfix-mvus"
-      ],
-      "art": "overwrite",
-      "stufe": "absturz",
-      "wo": "Biome.getTemperature (beide definieren @Overwrite)"
     }
   ]
 }

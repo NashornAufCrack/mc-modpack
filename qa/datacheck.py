@@ -7,6 +7,7 @@ os.chdir(base_dir)
 if base_dir not in sys.path:
     sys.path.insert(0, base_dir)
 from scripts.fabric_semver import matches_predicate, normalize_target_version
+from scripts.mixin_scan import COOPERATING_PAIRS, compute_core_hash, is_quarantine_entry_active
 with open('config/project.json', encoding='utf-8') as f_proj:
     MC_VERSION = json.load(f_proj)['minecraftVersion']
 A = json.load(open('data/app-data.json', encoding='utf-8')); F = A['files']; M = A['mods']; D = A['dec']; BY = {m['slug']: m for m in M}
@@ -53,6 +54,16 @@ for s, f in F.items():
     if s in BY and (BY[s].get('pt') or 'm') != t: err['Typ Katalog ≠ Datei'].append(f"{s}: {BY[s].get('pt')} vs {t}")
     for d in deps:
         if re.fullmatch(r'[A-Za-z0-9]{8}', d) and d not in F and any(c.isupper() for c in d): note['Abhängigkeit als Projekt-ID statt Slug'].append(f'{s} → {d}')
+# 1b Quarantäne-Prüfung
+if os.path.exists('data/quarantine.json'):
+    with open('data/quarantine.json', encoding='utf-8') as f_q:
+        QUAR = json.load(f_q)
+    _core_hash = compute_core_hash(A, F)
+    for s, f in F.items():
+        if len(f) < 3 or not f[2]: continue
+        q_entry = (QUAR.get(s) or {}).get(f[2])
+        if q_entry and is_quarantine_entry_active(q_entry, F, _core_hash):
+            err['Aktive Datei steht in Quarantäne (data/quarantine.json)'].append(f"{s} ({f[6]}): {q_entry.get('reason', '')}")
 # 2 Abhängigkeiten
 for m in M:
     if m['slug'] in F:
@@ -108,6 +119,15 @@ if os.path.exists('data/jar-inspection.json'):
                     if constraint == '*' or matches_predicate(normalize_target_version(t_ver), constraint):
                         bag = err if s in CORE else note
                         bag[err_title].append(f"{s} schließt {target_slug} ({constraint}) aus")
+# 2d Core-Mixin-/Early-Load-Kollisionen
+if os.path.exists('data/mixin-conflicts.json'):
+    with open('data/mixin-conflicts.json', encoding='utf-8') as f_mc:
+        MC_DATA = json.load(f_mc)
+    for c in MC_DATA.get('kollisionen', []):
+        if c.get('stufe') != 'absturz': continue
+        mods_pair = c.get('mods', [])
+        if len(mods_pair) == 2 and all(m in CORE for m in mods_pair) and tuple(sorted(mods_pair)) not in COOPERATING_PAIRS:
+            err['Mixin-/Early-Load-Absturz im Core-Modpack'].append(f"{mods_pair[0]} + {mods_pair[1]} ({c.get('art')}: {c.get('wo')})")
 # 3 Gruppen und Beziehungen
 for g in D['gruppen']:
     for s in g['mods']:

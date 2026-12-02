@@ -41,11 +41,29 @@ from scripts.fabric_semver import matches_predicate, normalize_target_version
 
 INDEX_PATH = REPO / "data" / "mixin-index.json"
 UA = {"User-Agent": "NashornAufCrack/mc-modpack mixin-scan (github.com/NashornAufCrack/mc-modpack)"}
-INDEX_VERSION = 3
+INDEX_VERSION = 4
 
 MIXIN = "Lorg/spongepowered/asm/mixin/Mixin;"
 OVERWRITE = "Lorg/spongepowered/asm/mixin/Overwrite;"
 REDIRECT = "Lorg/spongepowered/asm/mixin/injection/Redirect;"
+
+_EARLY_SAFE_PREFIXES = (
+    "java/",
+    "javax/",
+    "jdk/",
+    "sun/",
+    "org/slf4j/",
+    "org/apache/logging/",
+    "net/fabricmc/loader/",
+    "org/spongepowered/asm/",
+    "org/objectweb/asm/",
+    "kotlin/",
+)
+_STANDARD_MIXIN_TARGET_PREFIXES = (
+    "net/minecraft/",
+    "com/mojang/",
+    "net/fabricmc/fabric/",
+)
 
 COOPERATING_PAIRS = {
     tuple(sorted(("ferrite-core", "lithium"))),
@@ -167,10 +185,129 @@ def norm_method(m):
     return m, ""
 
 
+def cp_classes(data: bytes) -> set[str]:
+    """Liest alle CONSTANT_Class-Einträge (Tag 7) aus dem Constant-Pool einer .class-Datei."""
+    if len(data) < 10 or struct.unpack_from(">I", data, 0)[0] != 0xCAFEBABE:
+        return set()
+    p = 8
+    n = struct.unpack_from(">H", data, p)[0]
+    p += 2
+    cp = [None]
+    i = 1
+    while i < n:
+        if p >= len(data):
+            return set()
+        t = data[p]
+        p += 1
+        if t == 1:
+            ln = struct.unpack_from(">H", data, p)[0]
+            p += 2
+            cp.append(("u", data[p:p + ln].decode("utf-8", "replace")))
+            p += ln
+        elif t in (3, 4):
+            cp.append(None)
+            p += 4
+        elif t in (5, 6):
+            cp.append(None)
+            cp.append(None)
+            p += 8
+            i += 1
+        elif t == 7:
+            cp.append(("c", struct.unpack_from(">H", data, p)[0]))
+            p += 2
+        elif t in (8, 16, 19, 20):
+            cp.append(None)
+            p += 2
+        elif t in (9, 10, 11, 12, 17, 18):
+            cp.append(None)
+            p += 4
+        elif t == 15:
+            cp.append(None)
+            p += 3
+        else:
+            return set()
+        i += 1
+    out = set()
+    for e in cp:
+        if e and e[0] == "c":
+            idx = e[1]
+            u = cp[idx] if 0 < idx < len(cp) else None
+            if u and u[0] == "u" and u[1] and not u[1].startswith("["):
+                out.add(u[1])
+    return out
+
+
+def _collect_early_and_targets(zf, class_map, trans_roots, direct_roots, mixin_targets):
+    """Sammelt rekursiv Klassen, frühe Einstiegspunkte und Nicht-MC-Mixin-Ziele (inkl. JiJ)."""
+    names = set(zf.namelist())
+    for n in names:
+        if n.endswith(".class"):
+            class_map[n[:-6]] = zf.read(n)
+    fmj = {}
+    if "fabric.mod.json" in names:
+        try:
+            fmj = json.loads(zf.read("fabric.mod.json").decode("utf-8", "replace"), strict=False)
+        except Exception:
+            fmj = {}
+        for la_cls in (fmj.get("languageAdapters") or {}).values():
+            if la_cls:
+                trans_roots.append(str(la_cls).replace(".", "/"))
+        for ep_key, ep_vals in (fmj.get("entrypoints") or {}).items():
+            if ep_key in ("libjf:asm", "libjf:earlyInit"):
+                for ep in as_list(ep_vals):
+                    v = ep if isinstance(ep, str) else (ep.get("value", "") if isinstance(ep, dict) else "")
+                    if v and "::" in v:
+                        v = v.split("::", 1)[0]
+                    if v:
+                        trans_roots.append(str(v).replace(".", "/"))
+        configs = [c if isinstance(c, str) else c.get("config") for c in as_list(fmj.get("mixins"))]
+        for cfg_name in filter(None, configs):
+            if cfg_name not in names:
+                continue
+            try:
+                cfg = json.loads(zf.read(cfg_name).decode("utf-8", "replace"), strict=False)
+            except Exception:
+                continue
+            if cfg.get("plugin"):
+                direct_roots.append(str(cfg["plugin"]).replace(".", "/"))
+            pkg = (cfg.get("package") or "").replace(".", "/")
+            for cls in as_list(cfg.get("mixins")) + as_list(cfg.get("client")) + as_list(cfg.get("server")):
+                c_clean = str(cls).replace(".", "/")
+                path = f"{pkg}/{c_clean}.class" if pkg else f"{c_clean}.class"
+                if path not in names:
+                    continue
+                try:
+                    cannos, _ = ClassFile(zf.read(path)).parse()
+                    for a in cannos:
+                        if a["type"] == MIXIN:
+                            for x in as_list(a["v"].get("value")) + as_list(a["v"].get("targets")):
+                                if x:
+                                    tc = norm_cls(x)
+                                    if not tc.startswith(_STANDARD_MIXIN_TARGET_PREFIXES):
+                                        mixin_targets.add(tc)
+                except Exception:
+                    pass
+    for n in names:
+        if n.endswith(".jar") and n.startswith("META-INF/"):
+            try:
+                with zipfile.ZipFile(io.BytesIO(zf.read(n))) as nz:
+                    _collect_early_and_targets(nz, class_map, trans_roots, direct_roots, mixin_targets)
+            except Exception:
+                pass
+
+
 # ---------------------------------------------------------------- JAR auswerten
 def scan_jar(data: bytes):
-    """-> {'id', 'disabled_mixins': [...], 'redirects': [[cls, meth, desc, target, req, cpath]], 'overwrites': [[cls, name, desc, cpath]]}"""
-    res = {"id": None, "disabled_mixins": [], "redirects": [], "overwrites": []}
+    """-> {'id', 'disabled_mixins', 'redirects', 'overwrites', 'mixin_targets', 'early_loads', 'self_early_loads'}"""
+    res = {
+        "id": None,
+        "disabled_mixins": [],
+        "redirects": [],
+        "overwrites": [],
+        "mixin_targets": [],
+        "early_loads": [],
+        "self_early_loads": [],
+    }
     try:
         z = zipfile.ZipFile(io.BytesIO(data))
     except zipfile.BadZipFile:
@@ -232,6 +369,35 @@ def scan_jar(data: bytes):
                             n, d = norm_method(spec)
                             for tc in targets:
                                 res["redirects"].append([tc, n, d, tgt, req, path])
+
+    class_map, trans_roots, direct_roots, mixin_targets = {}, [], [], set()
+    _collect_early_and_targets(z, class_map, trans_roots, direct_roots, mixin_targets)
+
+    early_loads = set()
+    for root in trans_roots:
+        seen_own = set()
+        q = [root]
+        while q:
+            cur = q.pop()
+            if cur in seen_own:
+                continue
+            seen_own.add(cur)
+            if cur in class_map:
+                for ref in cp_classes(class_map[cur]):
+                    if ref in class_map:
+                        if ref not in seen_own:
+                            q.append(ref)
+                    elif not ref.startswith(_EARLY_SAFE_PREFIXES):
+                        early_loads.add(ref)
+    for root in direct_roots:
+        if root in class_map:
+            for ref in cp_classes(class_map[root]):
+                if ref not in class_map and not ref.startswith(_EARLY_SAFE_PREFIXES):
+                    early_loads.add(ref)
+
+    res["mixin_targets"] = sorted(mixin_targets)
+    res["early_loads"] = sorted(early_loads)
+    res["self_early_loads"] = sorted(early_loads & mixin_targets)
 
     for k in ("redirects", "overwrites"):
         res[k] = [list(x) for x in sorted({tuple(x) for x in res[k]})]
@@ -306,6 +472,23 @@ def collisions(index: dict, only=None):
                 add(a, b, "overwrite", "absturz",
                     f"{cls.split('/')[-1]}.{n} (beide definieren @Overwrite)")
 
+    # 3. Frühes Classloading vor Mixin-Init: Mod A lädt Nicht-MC-Klasse, die Mod B als @Mixin-Ziel nutzt
+    tgt_by_cls = defaultdict(list)
+    for s in slugs:
+        for tc in index[s].get("mixin_targets", []):
+            tgt_by_cls[tc].append(s)
+    for s in slugs:
+        for ec in index[s].get("early_loads", []):
+            for other_s in tgt_by_cls.get(ec, ()):
+                if other_s != s:
+                    add(
+                        s,
+                        other_s,
+                        "early-load",
+                        "absturz",
+                        f"{ec.split('/')[-1]} wird vor Mixin-Init geladen (MixinTargetAlreadyLoadedException)",
+                    )
+
     return list(out.values())
 
 
@@ -345,7 +528,7 @@ def update_index(files, index):
             print(f"  ! {s}: {e}"); return s, None
 
     if todo:
-        with ThreadPoolExecutor(8) as ex:
+        with ThreadPoolExecutor(16) as ex:
             for n, (s, r) in enumerate(ex.map(work, todo), 1):
                 if r: index[s] = r
                 if n % 50 == 0: print(f"  {n}/{len(todo)}")
@@ -407,7 +590,22 @@ def compute_core_hash(app, files=None):
     return hashlib.sha1("\n".join(parts).encode("utf-8")).hexdigest()
 
 
-def record_quarantine_entries(quarantine, held, core_hash, today=None):
+def is_quarantine_entry_active(q_entry: dict, files: dict, current_core_hash: str) -> bool:
+    """Prüft, ob ein Quarantäne-Eintrag unter dem aktuellen Dateistand noch greift."""
+    if not isinstance(q_entry, dict):
+        return False
+    if q_entry.get("intrinsic") is True:
+        return True
+    partners = q_entry.get("partners")
+    if isinstance(partners, dict) and partners:
+        return all(
+            p in files and len(files[p]) > 2 and files[p][2] == sha
+            for p, sha in partners.items()
+        )
+    return q_entry.get("core_hash") == current_core_hash
+
+
+def record_quarantine_entries(quarantine, held, core_hash, today=None, files=None):
     """Protokolliert zurückgehaltene SHA1-Kandidaten in quarantine[slug][sha1]."""
     if quarantine is None or not held:
         return quarantine
@@ -420,18 +618,27 @@ def record_quarantine_entries(quarantine, held, core_hash, today=None):
         art = h.get("art") or ""
         reason = h.get("grund") or ""
         is_intrinsic = (
-            art in ("mc-version", "corrupt")
+            art in ("mc-version", "corrupt", "self-early-load")
             or "erfordert Minecraft" in reason
             or "erfordert Fabric Loader" in reason
             or "beschädigt" in reason
         )
-        quarantine.setdefault(s, {})[sha1] = {
+        entry = {
             "version": h.get("neu"),
             "reason": reason,
             "date": today,
             "intrinsic": is_intrinsic,
             "core_hash": core_hash,
         }
+        if not is_intrinsic and h.get("partner") and files:
+            partners_map = {
+                p: files[p][2]
+                for p in sorted(set(h["partner"]))
+                if p in files and len(files[p]) > 2 and files[p][2]
+            }
+            if partners_map:
+                entry["partners"] = partners_map
+        quarantine.setdefault(s, {})[sha1] = entry
     return quarantine
 
 
@@ -570,7 +777,7 @@ def sync_updates_artifacts(upd, mods):
         f"</channel>\n"
         f"</rss>\n"
     )
-    (REPO / "data" / "updates.xml").write_text(xml, encoding="utf-8")
+    (REPO / "data" / "updates.xml").write_text(xml, encoding="utf-8", newline="\n")
 
     md_lines = [
         f"# Update-Stand ({mc})",
@@ -622,7 +829,7 @@ def sync_updates_artifacts(upd, mods):
         for s in next_mc.get("missing", []):
             md_lines.append(f"- fehlt noch: {name_map.get(s, s)}")
 
-    (REPO / "UPDATES.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8")
+    (REPO / "UPDATES.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8", newline="\n")
 
 
 def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, proj=None, fetch_missing=True, quarantine=None):
@@ -671,7 +878,7 @@ def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, pr
             idx.pop(s, None)
         held.append(entry)
 
-    # Step A: MC 26.3 JAR-Manifest-Prüfung für alle aktualisierten/neuen Mods (auch optionale Mods!)
+    # Step A: MC 26.3 JAR-Manifest-Prüfung & Self-Early-Load für alle aktualisierten/neuen Mods (auch optionale Mods!)
     for s in list(changed + added):
         if any(h["slug"] == s for h in held) or s not in files:
             continue
@@ -691,6 +898,21 @@ def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, pr
                     "aktuell": old_files.get(s, [None] * 7)[6],
                 })
                 print(f"ZURÜCKGEHALTEN: {s} – JAR inkompatibel mit Minecraft {mc_ver} (erfordert {mc_req})")
+                continue
+        self_early = (idx.get(s) or {}).get("self_early_loads") or []
+        if self_early:
+            new_ver = files[s][6] if len(files[s]) > 6 else None
+            grund = f"zurückgehalten: Mod lädt eigenes Mixin-Ziel ({self_early[0].split('/')[-1]}) vor Mixin-Init – wird täglich neu geprüft"
+            rollback(s, {
+                "slug": s,
+                "partner": [],
+                "wo": self_early[0],
+                "art": "self-early-load",
+                "grund": grund,
+                "neu": new_ver,
+                "aktuell": old_files.get(s, [None] * 7)[6],
+            })
+            print(f"ZURÜCKGEHALTEN: {s} – lädt eigenes Mixin-Ziel ({self_early[0]}) vor Mixin-Init")
 
     # Step B: Core-Modpack fabric.mod.json-Kompatibilitätsprüfung (CORE vs. CORE)
     for _ in range(len(changed) + len(added) + 1):
@@ -794,7 +1016,7 @@ def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, pr
             })
         app["files"] = app_files
         if quarantine is not None:
-            record_quarantine_entries(quarantine, held, compute_core_hash(app, files))
+            record_quarantine_entries(quarantine, held, compute_core_hash(app, files), files=files)
 
     for s in list(idx):
         index[s] = idx[s]

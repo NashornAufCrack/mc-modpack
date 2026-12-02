@@ -241,6 +241,24 @@ class Pack {
         errors.push(msg);
         issues.push({ id: `size-${s}`, type: "other", title: `Dateigröße 0: „${this.name(s)}“`, detail: msg, modA: s, isLockedA: this.LOCKED.has(s) });
       }
+      const qHit = this.data.quarantine_sha1s?.[String(f[2] || "").toLowerCase()];
+      if (qHit) {
+        const msg = `Quarantäne-Version erkannt bei „${this.name(s)}“ (${qHit.ver || f[6]}): ${qHit.reason}`;
+        errors.push(msg);
+        const k = `quarantine-${s}`;
+        if (!seenIssueKeys.has(k)) {
+          seenIssueKeys.add(k);
+          issues.push({
+            id: k,
+            type: "break",
+            title: `Gesperrte Fehler-Version: „${this.name(s)}“`,
+            detail: `Diese Datei (${qHit.ver || f[6]}) steht wegen eines bekannten Absturzes in Quarantäne: ${qHit.reason}`,
+            modA: s,
+            isLockedA: this.LOCKED.has(s),
+            cascadeA: this.cascadeDependentsOf(s)
+          });
+        }
+      }
       const deps = f[5].concat(this.implicit(s, r.mods));
       for (const d of deps) {
         if (DEP_IGNORE.has(d)) continue;
@@ -448,14 +466,21 @@ class Pack {
         const pairKey = [slugA, slugB].sort().join("|");
         if (seenConflictPairs.has(pairKey)) continue;
         seenConflictPairs.add(pairKey);
-        const msg = `Mixin-Absturz-Kollision zwischen „${this.name(slugA)}“ und „${this.name(slugB)}“!`;
+        const reasonInfo = this.data.mixin_crash_reasons?.[pairKey];
+        const msg = reasonInfo?.art === "early-load"
+          ? `Frühes Classloading vor Mixin-Init zwischen „${this.name(slugA)}“ und „${this.name(slugB)}“ (${reasonInfo.wo})!`
+          : `Mixin-Absturz-Kollision zwischen „${this.name(slugA)}“ und „${this.name(slugB)}“!`;
         errors.push(msg);
         const k = "mixin-" + [slugA, slugB].sort().join("-");
         issues.push({
           id: k,
           type: "conflict",
-          title: `Mixin-Konflikt: „${this.name(slugA)}“ vs. „${this.name(slugB)}“`,
-          detail: `Beide Mods verändern dieselbe Minecraft-Funktion inkompatibel (@Redirect/@Overwrite) und führen gemeinsam zum Spielabsturz.`,
+          title: reasonInfo?.art === "early-load"
+            ? `Frühstart-Konflikt: „${this.name(slugA)}“ vs. „${this.name(slugB)}“`
+            : `Mixin-Konflikt: „${this.name(slugA)}“ vs. „${this.name(slugB)}“`,
+          detail: reasonInfo?.art === "early-load"
+            ? `Frühes Classloading vor Mixin-Initialisierung (${reasonInfo.wo}) – führt beim Spielstart sofort zum Absturz.`
+            : `Beide Mods verändern dieselbe Minecraft-Funktion inkompatibel (${reasonInfo?.wo || "@Redirect/@Overwrite"}) und führen gemeinsam zum Spielabsturz.`,
           modA: slugA,
           modB: slugB,
           isLockedA: this.LOCKED.has(slugA),

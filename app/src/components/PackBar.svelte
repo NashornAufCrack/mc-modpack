@@ -315,7 +315,7 @@
         {#if rep.updated.length}
           <ul class="imp-list small">
             {#each rep.updated as u (u.slug)}
-              <li><b>{u.name}:</b> <span class="mono">{u.fromVerOrFile}</span> → <span class="mono">{u.toVer}</span></li>
+              <li><b>{u.name}:</b> <span class="mono">{u.fromVerOrFile}</span> → <span class="mono">{u.toVer}</span>{#if u.quarantineReason} <span class="badge bad">Absturz-Fix</span>{:else if u.isLibraryOrCore} <span class="badge plain">Basis/Bibliothek</span>{/if}</li>
             {/each}
           </ul>
         {/if}

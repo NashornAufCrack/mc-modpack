@@ -115,14 +115,43 @@
       };
     }
 
+    // 4b. Frühes Classloading vor Mixin-Init (MixinTargetAlreadyLoadedException)
+    const earlyM = t.match(/MixinTargetAlreadyLoadedException[\s\S]*?(?:from mod ([a-z0-9_-]+)\s+)?target\s+([a-z0-9_./$]+)\s+was loaded too early/i);
+    if (earlyM) {
+      const victimSlug = earlyM[1] || "unbekannt";
+      const victimName = pack.name(victimSlug);
+      const targetCls = earlyM[2];
+      if (/LibJF unsafe init|libjf-unsafe|dev\.jfronny\.libjf/i.test(t)) {
+        return {
+          ok: false,
+          type: "mixin" as const,
+          title: `Frühstart-Konflikt: LibJF lädt „${targetCls.split(".").pop()}“ zu früh`,
+          culprit: "LibJF",
+          details: `Nicht „${victimName}“ ist fehlerhaft, sondern LibJF (libjf-unsafe-v0) hat beim Start die Klasse „${targetCls}“ bereits vor der Mixin-Initialisierung geladen.`,
+          solution: "Importiere deine .mrpack-Datei über „📥 .mrpack importieren / updaten“ neu im Katalog und exportiere das Pack erneut, oder ersetze im mods-Ordner libjf-26.3.2.jar durch libjf-26.3.1.jar."
+        };
+      }
+      return {
+        ok: false,
+        type: "mixin" as const,
+        title: `Frühstart-Konflikt vor Mixin-Init (${victimName})`,
+        culprit: victimName,
+        details: `Eine Mod mit frühem Loader-Hook (languageAdapter oder Mixin-Plugin) hat „${targetCls}“ geladen, bevor „${victimName}“ seinen Mixin anwenden konnte.`,
+        solution: "Importiere deine .mrpack-Datei über „📥 .mrpack importieren / updaten“ im Katalog, damit bekannte Problem-Versionen automatisch korrigiert werden, oder prüfe den Start-Check."
+      };
+    }
+
     // 5. Mixin-Fehler / Mod-Crash beim Spielstart
-    const mixinM = t.match(/(?:in|from) config \[([a-z0-9_-]+)\.mixins?\.json\]/i)
-      || t.match(/Failed to apply mixin .+ in ([a-z0-9_-]+)\.mixins?\.json/i)
-      || t.match(/MixinTransformerError: .+ in ([a-z0-9_-]+)\.mixins?\.json/i)
-      || t.match(/([a-z0-9_-]+)\.mixins?\.json.+failed/i);
+    const mixinM = t.match(/(?:in|from) config \[([a-z0-9_.-]+)\.mixins?\.json\]/i)
+      || t.match(/Failed to apply mixin .+ in ([a-z0-9_.-]+)\.mixins?\.json/i)
+      || t.match(/MixinTransformerError: .+ in ([a-z0-9_.-]+)\.mixins?\.json/i)
+      || t.match(/([a-z0-9_.-]+)\.mixins?\.json.+failed/i);
 
     if (mixinM) {
-      let slug = mixinM[1].toLowerCase().replace(/^fabric-/, "").replace(/-fabric$/, "");
+      const rawCfg = mixinM[1].toLowerCase();
+      const parts = rawCfg.split(".");
+      let slug = parts[0] === "mixins" && parts[1] ? parts[1] : parts[0];
+      slug = slug.replace(/^fabric-/, "").replace(/-fabric$/, "");
       const mName = pack.name(slug);
       return {
         ok: false,
@@ -145,16 +174,21 @@
       };
     }
 
-    // 7. Allgemeiner Absturz mit bekannter Mod im Stacktrace
+    // 7. Allgemeiner Absturz mit bekannter Mod im Stacktrace / Fabric-Startfehler
+    const epMod = t.match(/Could not execute entrypoint stage ['"][^'"]+['"] due to errors, provided by ['"]([a-z0-9_-]+)['"]/i);
     const stackMod = t.match(/at net\.fabricmc\..+?\((.+?\.jar)\)/) || t.match(/-- Affected level --[\s\S]+?at (.+?)\./);
-    if (/Crash Report/i.test(t)) {
-      const hint = stackMod?.[1] ? ` Auffällige Mod-Datei im Stacktrace: „${stackMod[1]}“.` : "";
+    if (/Crash Report|A mod crashed on startup!/i.test(t)) {
+      const hint = epMod?.[1]
+        ? ` Betroffener Einstiegspunkt: „${pack.name(epMod[1])}“ (${epMod[1]}).`
+        : stackMod?.[1]
+          ? ` Auffällige Mod-Datei im Stacktrace: „${stackMod[1]}“.`
+          : "";
       return {
         ok: false,
         type: "other" as const,
         title: "Absturzbericht erkannt",
         details: `Ein Minecraft-Absturzbericht wurde erkannt, aber kein eindeutiger einzelner Mod-Auslöser gefunden.${hint}`,
-        solution: "Prüfe in der Pack-Leiste des Katalogs den „Start-Check“. Stelle sicher, dass du genügend RAM zugewiesen hast (4–6 GB) und teste das Pack ggf. mit der Vorlage „Nur Performance“."
+        solution: "Prüfe in der Pack-Leiste des Katalogs den „Start-Check“ oder importiere dein .mrpack neu. Stelle sicher, dass du genügend RAM zugewiesen hast (4–6 GB)."
       };
     }
 

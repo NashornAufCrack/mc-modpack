@@ -44,7 +44,6 @@ Zuletzt geprüft: 2026-12-02
 - 2026-12-01: **Cloth Config API** (Mod) 26.3.159+fabric → 26.3.161+fabric
 - 2026-12-01: **MossyLib** (Mod) 1.6.0+26.3+fabric → 2.0.0+26.3+fabric
 - 2026-12-01: **Polytone** (Mod) 26.3-6.8.6-alpha → 26.3-6.9.0 (beta)
-- 2026-12-01: **LibJF** (Mod) 26.3.1 → 26.3.2
 - 2026-12-01: **Async** (Mod) 0.2.5+alpha-26.3 → 0.2.6-hotfix+alpha-26.3 (alpha)
 - 2026-12-01: **TCDCommons API** (Mod) 5.8.0+fn-26.3 → 5.9.1+fn-26.3
 - 2026-12-01: **Particle Effects** (Mod) 1.6.0+26.3+fabric → 1.7.0+26.3+fabric
@@ -142,11 +141,10 @@ Zuletzt geprüft: 2026-12-02
 - 2026-12-01: **Hotwire** (Mod) 0.9.6.3-beta+mc26.1-26.3 → 0.9.7-beta+mc26.1-26.3 (beta)
 - 2026-12-01: **PolyCompose** (Mod) v3.0.10 → v3.1.1
 - 2026-12-01: **realiscraft-je-realistic-default-textures-1.1.0** (Resource Pack) 1.42.3 → 1.43.0
-- 2026-12-02: **LibJF** (Mod) 26.3.1 → 26.3.2
 - 2026-12-02: **Hotwire** (Mod) 0.9.7-beta+mc26.1-26.3 → 0.9.7.1-beta+mc26.1-26.3 (beta)
 - 2026-12-02: **primes-hd-textures** (Resource Pack) 58 → 59
 
-## Verfügbar, aber nicht automatisch übernommen (19)
+## Verfügbar, aber nicht automatisch übernommen (20)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-beta.2-fabric (nur als beta)
 - Reese's Sodium Options: mc26.3-2.2.5+fabric → mc26.3-2.2.7-beta.2+fabric (nur als beta)
@@ -167,6 +165,7 @@ Zuletzt geprüft: 2026-12-02
 - just-colored-lighting: 1.0.2 → 1.0.3 (nur als beta)
 - Zoomify: 2.17.0+mc26.3 → 2.17.1+mc26.3 (Abhängigkeit fehlt für 26.3: KotlinLangForge)
 - More Culling: 1.9.1 → 1.9.2 (zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
+- LibJF: 26.3.1 → 26.3.2 (Quarantäne: frühes Classloading vor Mixin-Init (libjf-unsafe-v0 lädt Object2LongOpenHashMap vor async FastUtilSynchronizeMixin))
 
 ## Ohne neue Version seit über einer Woche (668)
 

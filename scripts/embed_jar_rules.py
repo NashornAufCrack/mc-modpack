@@ -12,19 +12,24 @@ APP_PATH = REPO_DIR / "data" / "app-data.json"
 INSP_PATH = REPO_DIR / "data" / "jar-inspection.json"
 FILES_PATH = REPO_DIR / "data" / "files.json"
 MIXIN_CONFLICTS_PATH = REPO_DIR / "data" / "mixin-conflicts.json"
+QUARANTINE_PATH = REPO_DIR / "data" / "quarantine.json"
+
+
+def _load_mc_data(mc_data=None):
+    if mc_data is not None:
+        return mc_data
+    if MIXIN_CONFLICTS_PATH.exists():
+        try:
+            with open(MIXIN_CONFLICTS_PATH, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return {}
+    return {}
 
 
 def build_mixin_crashes(mc_data=None):
     """Extrahiert alle nicht-kooperierenden Bytecode-Mixin-Absturzpaare als sortierte Liste [[modA, modB], ...]."""
-    if mc_data is None:
-        if MIXIN_CONFLICTS_PATH.exists():
-            try:
-                with open(MIXIN_CONFLICTS_PATH, "r", encoding="utf-8") as f:
-                    mc_data = json.load(f)
-            except Exception:
-                mc_data = {}
-        else:
-            mc_data = {}
+    mc_data = _load_mc_data(mc_data)
     pairs = set()
     for c in (mc_data or {}).get("kollisionen", []):
         if c.get("stufe") != "absturz":
@@ -37,7 +42,51 @@ def build_mixin_crashes(mc_data=None):
     return [list(p) for p in sorted(pairs)]
 
 
-def build_jar_rules(app_data, insp, files, mc_data=None):
+def build_mixin_crash_reasons(mc_data=None):
+    """Liefert für jedes Absturzpaar 'modA|modB' die Art ('redirect'|'overwrite'|'early-load') und Stelle."""
+    mc_data = _load_mc_data(mc_data)
+    reasons = {}
+    for c in (mc_data or {}).get("kollisionen", []):
+        if c.get("stufe") != "absturz":
+            continue
+        mods = c.get("mods", [])
+        if len(mods) == 2:
+            p = tuple(sorted(mods))
+            if p not in COOPERATING_PAIRS:
+                reasons[f"{p[0]}|{p[1]}"] = {
+                    "art": str(c.get("art") or ""),
+                    "wo": str(c.get("wo") or ""),
+                }
+    return reasons
+
+
+def build_quarantine_sha1s(quarantine_data=None):
+    """Kompaktes Mapping sha1 -> {slug, ver, reason} aus data/quarantine.json für Browser-Check & .mrpack-Import."""
+    if quarantine_data is None:
+        if QUARANTINE_PATH.exists():
+            try:
+                with open(QUARANTINE_PATH, "r", encoding="utf-8") as f:
+                    quarantine_data = json.load(f)
+            except Exception:
+                quarantine_data = {}
+        else:
+            quarantine_data = {}
+    out = {}
+    for slug, entries in (quarantine_data or {}).items():
+        if not isinstance(entries, dict):
+            continue
+        for sha1, info in entries.items():
+            if not isinstance(info, dict) or not sha1:
+                continue
+            out[str(sha1).lower()] = {
+                "slug": str(slug),
+                "ver": str(info.get("version") or ""),
+                "reason": str(info.get("reason") or ""),
+            }
+    return out
+
+
+def build_jar_rules(app_data, insp, files, mc_data=None, quarantine_data=None):
     """Build jar_rules mapping for app-data.json from non-stale jar-inspection entries."""
     id_to_slug = {}
     for slug, item in files.items():
@@ -90,6 +139,8 @@ def build_jar_rules(app_data, insp, files, mc_data=None):
 
     if isinstance(app_data, dict):
         app_data["mixin_crashes"] = build_mixin_crashes(mc_data)
+        app_data["mixin_crash_reasons"] = build_mixin_crash_reasons(mc_data)
+        app_data["quarantine_sha1s"] = build_quarantine_sha1s(quarantine_data)
     return jar_rules
 
 
@@ -106,6 +157,8 @@ def main():
     jar_rules = build_jar_rules(app_data, insp, files)
     app_data["jar_rules"] = jar_rules
     app_data["mixin_crashes"] = build_mixin_crashes()
+    app_data["mixin_crash_reasons"] = build_mixin_crash_reasons()
+    app_data["quarantine_sha1s"] = build_quarantine_sha1s()
 
     with open(APP_PATH, "w", encoding="utf-8", newline="\n") as f:
         json.dump(app_data, f, ensure_ascii=False, separators=(",", ":"))

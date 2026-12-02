@@ -67,6 +67,14 @@ function computeCoreHash(modsList, filesObj) {
   const parts = [...core].sort().map(s => `${s}:${filesObj[s]?.[2] || ""}`);
   return crypto.createHash("sha1").update(parts.join("\n"), "utf8").digest("hex");
 }
+function isQuarantineActive(qEntry, filesObj, currentCoreHash) {
+  if (!qEntry || typeof qEntry !== "object") return false;
+  if (qEntry.intrinsic === true) return true;
+  if (qEntry.partners && typeof qEntry.partners === "object" && Object.keys(qEntry.partners).length > 0) {
+    return Object.entries(qEntry.partners).every(([p, sha]) => filesObj[p]?.[2] === sha);
+  }
+  return qEntry.core_hash === currentCoreHash;
+}
 const currentCoreHash = computeCoreHash(mods, files);
 
 const updates = [], stand = prev.stand || {};
@@ -86,7 +94,7 @@ for (const [t, loaders] of Object.entries(LOADERS)) {
       if (v && fPrim && v.version_number !== files[s][6] && (PIN.has(s) || (v.version_type !== "release" && (curType[s] || (isPre(files[s][6]) ? "beta" : "release")) === "release"))) {
         verfuegbar.push({ slug: s, name: NAME[s] || s, typ: t, aktuell: files[s][6], neu: v.version_number, art: v.version_type, grund: PIN.has(s) ? "festgelegte Version" : "nur als " + v.version_type, changelog: v.changelog ? v.changelog.trim() : null });
         if (!stand[s] || stand[s].version !== files[s][6]) stand[s] = { version: files[s][6], seit: stand[s]?.seit || null };
-      } else if (v && fPrim && v.version_number !== files[s][6] && qEntry && (qEntry.intrinsic === true || qEntry.core_hash === currentCoreHash)) {
+      } else if (v && fPrim && v.version_number !== files[s][6] && qEntry && isQuarantineActive(qEntry, files, currentCoreHash)) {
         verfuegbar.push({ slug: s, name: NAME[s] || s, typ: t, aktuell: files[s][6], neu: v.version_number, art: v.version_type, grund: "Quarantäne: " + (qEntry.reason || "inkompatibel"), changelog: v.changelog ? v.changelog.trim() : null });
         if (!stand[s] || stand[s].version !== files[s][6]) stand[s] = { version: files[s][6], seit: stand[s]?.seit || null };
       } else if (v && fPrim && v.version_number !== files[s][6]) {
@@ -139,7 +147,6 @@ for (let i = 0; i < noDate.length; i += 300) {
     for (const s of noDate.slice(i, i + 300)) { const v = r[files[s][2]]; if (v) stand[s].seit = v.date_published.slice(0, 10); } } catch {}
 }
 for (const s of Object.keys(stand)) if (!files[s]) delete stand[s];
-for (const u of updates) if (quarantine[u.slug]) { delete quarantine[u.slug]; quarantineDirty = true; }
 for (const s of Object.keys(quarantine)) {
   if (!files[s] || !quarantine[s] || typeof quarantine[s] !== "object" || Object.keys(quarantine[s]).length === 0) {
     delete quarantine[s];

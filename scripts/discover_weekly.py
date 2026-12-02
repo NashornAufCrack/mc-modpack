@@ -351,6 +351,7 @@ def check_core_compatibility(
     insp: dict,
     mc_version: str = "26.3",
     jar_bytes: bytes | None = None,
+    core_mixin_index: dict | None = None,
 ) -> dict:
     """
     Pre-check candidate compatibility against MC version and the Core Modpack:
@@ -431,6 +432,21 @@ def check_core_compatibility(
                     if t_id in cand_keys or id_to_slug.get(t_id) in cand_keys:
                         if constraint == "*" or (cand_ver and matches_predicate(normalize_target_version(cand_ver), constraint)):
                             reasons.append(f"Core-Mod '{c_slug}' schließt '{cand_mid}' ({constraint}) aus")
+
+        if jar_bytes is not None:
+            from scripts.mixin_scan import COOPERATING_PAIRS, collisions, scan_jar
+
+            scan_res = scan_jar(jar_bytes)
+            if scan_res.get("self_early_loads"):
+                reasons.append(f"Frühes Classloading auf eigenes Mixin-Ziel: {scan_res['self_early_loads'][0]}")
+            if core_mixin_index:
+                cand_slug = candidate.get("slug") or cand_mid or "__cand__"
+                sub_index = {s: core_mixin_index[s] for s in core_slugs if s in core_mixin_index}
+                sub_index[cand_slug] = scan_res
+                for c in collisions(sub_index):
+                    if c.get("stufe") == "absturz" and cand_slug in c.get("mods", []) and tuple(sorted(c["mods"])) not in COOPERATING_PAIRS:
+                        other = [m for m in c["mods"] if m != cand_slug]
+                        reasons.append(f"Mixin-/Early-Load-Kollision mit Core-Mod '{', '.join(other)}': {c.get('wo')}")
 
         if reasons:
             return {"ok": False, "status": "inkompatibel", "badge": "❌ Inkompatibel", "reasons": reasons}
@@ -685,6 +701,8 @@ def main() -> int:
 
     final_by_pt: dict[str, list[dict]] = {"m": [], "r": [], "s": [], "d": []}
     excluded_incompatible: list[dict] = []
+    mixin_index_path = DATA_DIR / "mixin-index.json"
+    core_mixin_index = _load_json(mixin_index_path, {}) if mixin_index_path.exists() else {}
 
     for pt, pool in wide_ranked.items():
         target_count = DEFAULT_LIMITS[pt]
@@ -719,6 +737,7 @@ def main() -> int:
                 insp=insp,
                 mc_version=mc_version,
                 jar_bytes=jar_bytes,
+                core_mixin_index=core_mixin_index,
             )
             cand["compat"] = compat
             cand["overlaps"] = detect_group_overlaps(cand, decisions, existing_mods)

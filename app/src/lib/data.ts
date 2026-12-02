@@ -23,6 +23,8 @@ export type AppData = {
        rpo: Record<string, { fn: string; data: any }>; rpbad?: string[]; basisfehlt?: Record<string, string[]> };
   jar_rules?: Record<string, { id: string; ver?: string; mc?: string | string[]; deps?: Record<string, any> | string[]; breaks?: Record<string, any>; conflicts?: Record<string, any> }>;
   mixin_crashes?: string[][];
+  mixin_crash_reasons?: Record<string, { art: string; wo: string }>;
+  quarantine_sha1s?: Record<string, { slug: string; ver?: string; reason: string }>;
 };
 export const ARTIFACT = import.meta.env.MODE === "artifact";
 const DATA = (import.meta.env.VITE_DATA as string) || "data/";

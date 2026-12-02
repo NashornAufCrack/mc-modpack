@@ -12,6 +12,9 @@ on:
       - "scripts/solve_pack_compatibility.py"
       - "scripts/prepare_headless_run.py"
       - ".github/workflows/runtime-test.yml"
+  workflow_run:
+    workflows: ["Wartung"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       preset:
@@ -47,6 +50,7 @@ env:
 jobs:
   static-precheck:
     name: "1. Statischer Kompatibilitäts- & Mixin-Precheck"
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     permissions:
       contents: read

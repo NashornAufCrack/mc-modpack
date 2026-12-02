@@ -92,6 +92,80 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: "4b. Prüfen ob Mod-Dateien geändert wurden"
+        id: check_files
+        run: |
+          if ! git diff --quiet HEAD -- data/files.json; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: "4c. Java 21 (Temurin) für Headless-Start-Test einrichten"
+        if: steps.check_files.outputs.changed == 'true'
+        uses: actions/setup-java@v4
+        with:
+          java-version: "21"
+          distribution: "temurin"
+
+      - name: "4d. Mod-JARs cachen"
+        if: steps.check_files.outputs.changed == 'true'
+        uses: actions/cache@v4
+        with:
+          path: run/mods
+          key: mc-mods-26-3-${{ hashFiles('data/files.json') }}
+          restore-keys: |
+            mc-mods-26-3-
+
+      - name: "4e. Resource-Pack-ZIPs cachen"
+        if: steps.check_files.outputs.changed == 'true'
+        uses: actions/cache@v4
+        with:
+          path: run/resourcepacks
+          key: mc-rps-26-3-${{ hashFiles('data/files.json') }}
+          restore-keys: |
+            mc-rps-26-3-
+
+      - name: "4f. Headless-Testumgebung vorbereiten (Preset: plus)"
+        if: steps.check_files.outputs.changed == 'true'
+        run: python3 scripts/prepare_headless_run.py --preset "plus"
+
+      - name: "4g. Mesa OpenGL / GLX & Xvfb einrichten"
+        if: steps.check_files.outputs.changed == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y mesa-utils libgl1-mesa-dri libglx-mesa0 libosmesa6 xvfb
+          echo "LIBGL_ALWAYS_SOFTWARE=1" >> "$GITHUB_ENV"
+          echo "GALLIUM_DRIVER=llvmpipe" >> "$GITHUB_ENV"
+          echo "SDL_VIDEO_DRIVER=x11" >> "$GITHUB_ENV"
+          echo "SDL_VIDEODRIVER=x11" >> "$GITHUB_ENV"
+          echo "SDL_OPENGL_FORCE_SRGB_FRAMEBUFFER=skip" >> "$GITHUB_ENV"
+
+      - name: "4h. Headless Minecraft Client Start-Gate (Xvfb + mc-runtime-test)"
+        if: steps.check_files.outputs.changed == 'true'
+        uses: headlesshq/mc-runtime-test@5.0.0
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+          GALLIUM_DRIVER: "llvmpipe"
+          SDL_VIDEO_DRIVER: "x11"
+          SDL_VIDEODRIVER: "x11"
+          SDL_OPENGL_FORCE_SRGB_FRAMEBUFFER: "skip"
+        with:
+          mc: "26.3"
+          modloader: "fabric"
+          java: "21"
+          mc-runtime-test: "fabric"
+          dummy-assets: true
+          cache-mc: "github"
+          xvfb: true
+          headlessmc-command: '--retries 1 --jvm "-Xmx8G -Djava.awt.headless=false -DMcRuntimeGameTest=false -Dsodium.checks.issue2561=false"'
+
+      - name: "4i. Temporäre Headless-Konfiguration bereinigen"
+        if: always() && steps.check_files.outputs.changed == 'true'
+        run: |
+          git checkout -- options.txt
+          git clean -fd config
+
       - name: "5. Medien & YouTube-Vorschaubilder aktualisieren"
         run: |
           node scripts/media.mjs || true
