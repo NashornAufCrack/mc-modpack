@@ -18,22 +18,28 @@ const quarantine = fs.existsSync(QUARANTINE_PATH) ? JSON.parse(fs.readFileSync(Q
 let quarantineDirty = false;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function reqJson(url, opts = {}) {
+  const backoffs = [2000, 4000, 8000, 15000];
   let lastErr;
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < 5; attempt++) {
     try {
       const r = await fetch(url, { ...opts, signal: AbortSignal.timeout(30000) });
       if (r.ok) return await r.json();
       if (r.status === 429 || r.status >= 500) {
-        const ra = Number(r.headers.get("retry-after"));
-        const waitMs = Number.isFinite(ra) && ra > 0 ? ra * 1000 : (attempt + 1) * 2000;
         lastErr = new Error(url + " " + r.status);
-        await sleep(waitMs);
+        if (attempt < 4) {
+          const ra = Number(r.headers.get("retry-after"));
+          const waitMs = Number.isFinite(ra) && ra > 0 ? Math.min(ra * 1000, 30000) : backoffs[attempt];
+          await sleep(waitMs);
+        }
         continue;
       }
-      throw new Error(url + " " + r.status);
+      const err = new Error(url + " " + r.status);
+      err.noRetry = true;
+      throw err;
     } catch (e) {
       lastErr = e;
-      if (attempt < 2) await sleep((attempt + 1) * 2000);
+      if (e?.noRetry) throw e;
+      if (attempt < 4) await sleep(backoffs[attempt]);
     }
   }
   throw lastErr;
@@ -85,7 +91,13 @@ for (const [t, loaders] of Object.entries(LOADERS)) {
   const slugs = Object.keys(files).filter(s => (files[s][8] || "m") === t && isMR(s) && files[s][2]);
   for (let i = 0; i < slugs.length; i += 300) {
     const part = slugs.slice(i, i + 300);
-    const upd = await post(`${A}/version_files/update`, { hashes: part.map(s => files[s][2]), algorithm: "sha1", loaders, game_versions: [MC] });
+    let upd;
+    try {
+      upd = await post(`${A}/version_files/update`, { hashes: part.map(s => files[s][2]), algorithm: "sha1", loaders, game_versions: [MC] });
+    } catch (e) {
+      console.warn("[WARNUNG] Modrinth Update-Batch übersprungen:", e.message || e);
+      continue;
+    }
     for (const s of part) {
       const v = upd[files[s][2]];
       const fPrim = v?.files?.length ? (v.files.find(x => x.primary) || v.files[0]) : null;

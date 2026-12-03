@@ -45,6 +45,8 @@ jobs:
     permissions:
       contents: read
     timeout-minutes: 20
+    outputs:
+      deployed_artifact: ${{ steps.upload_pages.outcome == 'success' }}
 
     steps:
       - name: Repository auschecken
@@ -52,25 +54,43 @@ jobs:
         with:
           fetch-depth: 20
 
+      - name: "Prüfen ob Lauf übersprungen werden kann (doppelter workflow_run)"
+        id: gate
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          TRIGGER_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_run" ] && [ -n "$TRIGGER_SHA" ] && [ "$(git rev-parse HEAD)" = "$TRIGGER_SHA" ]; then
+            echo "Keine neuen Commits seit workflow_run-Trigger – überspringe doppelten CI-Lauf."
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Node.js 22 einrichten
+        if: steps.gate.outputs.should_run == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: 22
 
       - name: Python 3.11 einrichten
+        if: steps.gate.outputs.should_run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: "Daten prüfen (Katalog-Integrität)"
+        if: steps.gate.outputs.should_run == 'true'
         run: python3 qa/datacheck.py --ci
 
       - name: "Unit-Tests ausführen (Python & Fabric SemVer)"
+        if: steps.gate.outputs.should_run == 'true'
         run: |
-          python3 qa/test_unit.py
+          python3 -m unittest discover -s qa -p "test_*.py"
           node --experimental-strip-types --test qa/test_fabric_semver.mjs
 
       - name: "Website: Typprüfung und Build (Testseite)"
+        if: steps.gate.outputs.should_run == 'true'
         working-directory: app
         run: |
           npm ci --no-audit --no-fund
@@ -78,23 +98,29 @@ jobs:
           VITE_OUT=../test npm run build
 
       - name: "Abläufe testen (Playwright, axe Barrierefreiheit)"
+        if: steps.gate.outputs.should_run == 'true'
         run: |
-          cd qa && npm ci --no-audit --no-fund && npx playwright install --with-deps chromium && cd ..
+          cd qa && npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium || (sudo apt-get -o Acquire::Retries=3 update && npx playwright install --with-deps chromium)
+          cd ..
           mkdir -p qa/out
           python3 -m http.server 8765 >/dev/null 2>&1 &
-          sleep 1
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:8765/test/ >/dev/null; then break; fi
+            sleep 0.5
+          done
           BASE=http://localhost:8765/test/ node qa/e2e.js qa/out
 
       - name: Prüfbericht hochladen
         uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.gate.outputs.should_run == 'true'
         with:
           name: pruefbericht
           path: qa/out/e2e-report.json
           if-no-files-found: ignore
 
       - name: "Produktionsseite bauen & Pages-Paket schnüren"
-        if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: steps.gate.outputs.should_run == 'true' && success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           VITE_OUT=../neu npm --prefix app run build
           rm -rf _site && mkdir -p _site
@@ -103,7 +129,8 @@ jobs:
           done
 
       - name: "Pages-Artifact hochladen"
-        if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        id: upload_pages
+        if: steps.gate.outputs.should_run == 'true' && success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -111,7 +138,7 @@ jobs:
   deploy:
     name: "GitHub Pages veröffentlichen"
     needs: pruefen
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: needs.pruefen.outputs.deployed_artifact == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       pages: write

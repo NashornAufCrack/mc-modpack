@@ -9,6 +9,7 @@ def D(f):
 M = D("mods.json"); F = D("files.json"); DEC = D("decisions.json")
 BY = {m["slug"]: m for m in M}
 CHOICES = D("choices.json") if os.path.exists(os.path.join(R, "data", "choices.json")) else {}
+APP_DATA = D("app-data.json") if os.path.exists(os.path.join(R, "data", "app-data.json")) else {}
 with open(os.path.join(R, "config", "project.json"), encoding="utf8") as _pf:
     PROJECT = json.load(_pf)
 with open(os.path.join(R, "config", "pack-rules.json"), encoding="utf8") as _prf:
@@ -79,18 +80,34 @@ def status():
         for m in o["behalten"]: s.setdefault(m, "drin")
     return s
 
+def _blocked_slugs():
+    app = APP_DATA
+    if not app:
+        p = os.path.join(R, "data", "app-data.json")
+        if os.path.exists(p):
+            with open(p, encoding="utf8") as fp:
+                app = json.load(fp)
+    x = (app or {}).get("x") or {}
+    rpbad = set(x.get("rpbad") or [])
+    bf = x.get("basisfehlt") or {}
+    basisfehlt = set(bf.keys()) if isinstance(bf, dict) else set(bf)
+    locked = {m["slug"] for m in M if (m.get("cat") == "P" and m.get("rolle") == "K") or m.get("pflicht")}
+    return (rpbad | basisfehlt) - locked
+
+
 def selection(plus):
     st = status(); sel = set()
+    blocked = _blocked_slugs()
     for m in M:
         s = m["slug"]
-        if s not in F or st.get(s) == "weg": continue
+        if s not in F or st.get(s) == "weg" or s in blocked: continue
         ok_cat = m["cat"] in ("P", "V") or (plus and m["cat"] in ("G", "T"))
         ok_srv = plus or m["ampel"] in ("G", "Y", "Q")
         if ok_cat and ok_srv and (m["rolle"] == "K" or st.get(s) == "drin" or m.get("pflicht")): sel.add(s)
     out, stack = set(), list(sel)
     while stack:
         s = stack.pop()
-        if s in out or s not in F: continue
+        if s in out or s not in F or s in blocked: continue
         out.add(s)
         alt = ONE_OF.get(s)
         alt_dep = ([alt[0]] if alt and not any(st.get(a) != "weg" and a in sel for a in alt) else [])

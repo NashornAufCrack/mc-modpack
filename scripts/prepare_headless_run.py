@@ -8,6 +8,7 @@ packed_packs.folderpack.json und injiziert das Stress-Test-Datapack.
 import sys
 import os
 import json
+import time
 import urllib.request
 import hashlib
 from pathlib import Path
@@ -56,18 +57,40 @@ def download_file(url: str, dest: Path, expected_sha1: str = None) -> bool:
             if hashlib.sha1(f.read()).hexdigest() == expected_sha1:
                 return True # Bereits aktuell im Cache
     encoded_url = url.replace(" ", "%20")
-    print(f"  📥 Lade herunter: {dest.name} ...")
-    try:
-        req = urllib.request.Request(
-            encoded_url,
-            headers={"User-Agent": "NashornAufCrack-Modpack-CI/1.0"}
-        )
-        with urllib.request.urlopen(req, timeout=30) as resp, open(dest, "wb") as out_file:
-            out_file.write(resp.read())
-        return True
-    except Exception as e:
-        print(f"  ❌ FEHLER beim Download von {dest.name}: {e}")
-        return False
+    backoffs = [2, 4, 8]
+    tmp_dest = dest.with_suffix(dest.suffix + ".tmp")
+    for attempt in range(4):
+        if attempt == 0:
+            print(f"  📥 Lade herunter: {dest.name} ...")
+        else:
+            print(f"  🔁 Wiederhole Download ({attempt + 1}/4): {dest.name} ...")
+        try:
+            req = urllib.request.Request(
+                encoded_url,
+                headers={"User-Agent": "NashornAufCrack-Modpack-CI/1.0"}
+            )
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                data = resp.read()
+            if len(data) == 0:
+                raise ValueError("Leere Antwort (0 Bytes)")
+            if expected_sha1:
+                actual_sha1 = hashlib.sha1(data).hexdigest()
+                if actual_sha1 != expected_sha1:
+                    raise ValueError(f"SHA1-Abweichung ({actual_sha1} != {expected_sha1})")
+            with open(tmp_dest, "wb") as out_file:
+                out_file.write(data)
+            os.replace(tmp_dest, dest)
+            return True
+        except Exception as e:
+            if tmp_dest.exists():
+                try:
+                    tmp_dest.unlink()
+                except OSError:
+                    pass
+            print(f"  ❌ FEHLER beim Download von {dest.name} (Versuch {attempt + 1}/4): {e}")
+            if attempt < 3:
+                time.sleep(backoffs[attempt])
+    return False
 
 def resolve_dependencies(selected_slugs: list[str], files: dict) -> list[str]:
     """Sammelt alle transitiven Abhängigkeiten aus files[slug][5] rekursiv ein."""
@@ -99,7 +122,7 @@ def setup_stress_test_datapack(world_dir: Path):
             "description": "Headless Client Stress Test Datapack"
         }
     }
-    with open(dp_dir / "pack.mcmeta", "w", encoding="utf-8") as f:
+    with open(dp_dir / "pack.mcmeta", "w", encoding="utf-8", newline="\n") as f:
         json.dump(mcmeta, f, indent=2)
 
     func_dir = dp_dir / "data" / "modpack_stress" / "function"
@@ -116,7 +139,7 @@ scoreboard players set @a stress_timer 0
 gamemode creative @a
 say [Stress-Test] Welt betreten - Starte Chunk-, Entity- und 3D-Model-Test!
 """
-    with open(func_dir / "load.mcfunction", "w", encoding="utf-8") as f:
+    with open(func_dir / "load.mcfunction", "w", encoding="utf-8", newline="\n") as f:
         f.write(load_mc)
 
     # tick.mcfunction: Chunk-Teleports, Mob-Spawns, 3D-Items (komprimiert auf die ersten 50 Ticks)
@@ -144,15 +167,15 @@ execute as @a[scores={stress_timer=35}] at @s run tp @s ~-35 85 ~35
 # Tick 45: Erfolgreich abgeschlossen! (Ticks 45-60 lassen GL-Fences & Worker-Threads vollständig abklingen)
 execute as @a[scores={stress_timer=45}] at @s run say [Stress-Test] ERFOLG! Alle Chunks, Animationen und 3D-Modelle ohne Crash geladen!
 """
-    with open(func_dir / "tick.mcfunction", "w", encoding="utf-8") as f:
+    with open(func_dir / "tick.mcfunction", "w", encoding="utf-8", newline="\n") as f:
         f.write(tick_mc)
 
     # Tags registrieren
     tags_dir = dp_dir / "data" / "minecraft" / "tags" / "function"
     tags_dir.mkdir(parents=True, exist_ok=True)
-    with open(tags_dir / "load.json", "w", encoding="utf-8") as f:
+    with open(tags_dir / "load.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump({"values": ["modpack_stress:load"]}, f, indent=2)
-    with open(tags_dir / "tick.json", "w", encoding="utf-8") as f:
+    with open(tags_dir / "tick.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump({"values": ["modpack_stress:tick"]}, f, indent=2)
 
     print("  ✅ Stress-Test-Datapack erfolgreich generiert.")
@@ -189,14 +212,14 @@ def setup_sodium_configs(run_dir: Path, repo_root: Path):
     # 1. In run/config
     config_dir = run_dir / "config"
     config_dir.mkdir(parents=True, exist_ok=True)
-    with open(config_dir / "sodium-fingerprint.json", "w", encoding="utf-8") as f:
+    with open(config_dir / "sodium-fingerprint.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(fingerprint, f, indent=2)
-    with open(config_dir / "sodium-options.json", "w", encoding="utf-8") as f:
+    with open(config_dir / "sodium-options.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(sodium_opts, f, indent=2)
         
     # 2. In run/config/sodium/ (Fallback)
     (config_dir / "sodium").mkdir(parents=True, exist_ok=True)
-    with open(config_dir / "sodium" / "fingerprint.json", "w", encoding="utf-8") as f:
+    with open(config_dir / "sodium" / "fingerprint.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(fingerprint, f, indent=2)
         
     # 3. In repo_root/config (falls Root als Game-Dir agiert)
@@ -204,9 +227,9 @@ def setup_sodium_configs(run_dir: Path, repo_root: Path):
     repo_cfg.mkdir(parents=True, exist_ok=True)
     repo_path_hash = hashlib.sha512(salt_bytes + str(repo_root.resolve()).encode("utf-8")).hexdigest()
     repo_fingerprint = dict(fingerprint, p=repo_path_hash)
-    with open(repo_cfg / "sodium-fingerprint.json", "w", encoding="utf-8") as f:
+    with open(repo_cfg / "sodium-fingerprint.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(repo_fingerprint, f, indent=2)
-    with open(repo_cfg / "sodium-options.json", "w", encoding="utf-8") as f:
+    with open(repo_cfg / "sodium-options.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(sodium_opts, f, indent=2)
 
     # 4. In ~/.minecraft/config falls vorhanden
@@ -215,9 +238,9 @@ def setup_sodium_configs(run_dir: Path, repo_root: Path):
         if home_mc.exists():
             home_cfg = home_mc / "config"
             home_cfg.mkdir(parents=True, exist_ok=True)
-            with open(home_cfg / "sodium-fingerprint.json", "w", encoding="utf-8") as f:
+            with open(home_cfg / "sodium-fingerprint.json", "w", encoding="utf-8", newline="\n") as f:
                 json.dump(fingerprint, f, indent=2)
-            with open(home_cfg / "sodium-options.json", "w", encoding="utf-8") as f:
+            with open(home_cfg / "sodium-options.json", "w", encoding="utf-8", newline="\n") as f:
                 json.dump(sodium_opts, f, indent=2)
     except Exception:
         pass
@@ -241,7 +264,7 @@ def setup_mod_first_run_configs(run_dir: Path, repo_root: Path):
         # 1. Punchy Moves Tutorial-Marker
         p_dir = base / "config" / "punchy_moves"
         p_dir.mkdir(parents=True, exist_ok=True)
-        with open(p_dir / "tutorial_seen_v1", "w", encoding="utf-8") as f:
+        with open(p_dir / "tutorial_seen_v1", "w", encoding="utf-8", newline="\n") as f:
             f.write("seen\n")
 
     print("  ✅ Mod First-Run Marker geschrieben (Punchy Moves TutorialScreen unterdrückt).")
@@ -329,6 +352,8 @@ def main():
             print(f"  🧹 Entferne inaktive/alte Mod aus run/mods/: {existing_file.name}")
             existing_file.unlink()
 
+    failed_downloads = []
+
     for slug in all_mod_slugs:
         if slug in HEADLESS_EXCLUDED:
             print(f"  ⏭️ Überspringe im Headless-Runner ausgeschlossene Mod: {slug}")
@@ -342,7 +367,8 @@ def main():
             continue
         safe_fname = sanitize_filename(raw_fname)
         dest = mods_run_dir / safe_fname
-        download_file(url, dest, sha1)
+        if not download_file(url, dest, sha1):
+            failed_downloads.append(f"mod:{slug} ({safe_fname})")
 
     # 2. Resource Packs herunterladen & Cache bereinigen
     rp_folder = RUN_DIR / "resourcepacks" / "Modpack"
@@ -369,13 +395,15 @@ def main():
         dest = rp_folder / safe_fname
         if download_file(url, dest, sha1):
             rp_filenames.append(safe_fname)
+        else:
+            failed_downloads.append(f"resourcepack:{slug} ({safe_fname})")
 
     # 3. packed_packs.folderpack.json anlegen
     folderpack_json = {
         "module": True,
         "packIds": [f"file/Modpack/{fname}" for fname in rp_filenames]
     }
-    with open(rp_folder / "packed_packs.folderpack.json", "w", encoding="utf-8") as f:
+    with open(rp_folder / "packed_packs.folderpack.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(folderpack_json, f, indent=2)
     print("  ✅ packed_packs.folderpack.json erstellt.")
 
@@ -399,14 +427,14 @@ def main():
         f"resourcePacks:{json.dumps(rp_options_order)}"
     ]
     options_text = "\n".join(options_lines) + "\n"
-    with open(RUN_DIR / "options.txt", "w", encoding="utf-8") as f:
+    with open(RUN_DIR / "options.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(options_text)
-    with open(REPO_ROOT / "options.txt", "w", encoding="utf-8") as f:
+    with open(REPO_ROOT / "options.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(options_text)
     try:
         home_mc = Path.home() / ".minecraft"
         if home_mc.exists():
-            with open(home_mc / "options.txt", "w", encoding="utf-8") as f:
+            with open(home_mc / "options.txt", "w", encoding="utf-8", newline="\n") as f:
                 f.write(options_text)
     except Exception:
         pass
@@ -421,6 +449,12 @@ def main():
     setup_stress_test_datapack(RUN_DIR / "saves" / "New World")
     setup_stress_test_datapack(RUN_DIR / "saves" / "world")
     setup_stress_test_datapack(RUN_DIR)
+
+    if failed_downloads:
+        print(f"\n❌ FEHLER: {len(failed_downloads)} Download(s) nach 4 Versuchen fehlgeschlagen (EX_TEMPFAIL):", file=sys.stderr)
+        for item in failed_downloads:
+            print(f"  - {item}", file=sys.stderr)
+        sys.exit(75)
 
     print("\n🚀 Headless-Vorbereitung erfolgreich abgeschlossen!")
 

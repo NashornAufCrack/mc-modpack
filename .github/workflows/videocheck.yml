@@ -17,7 +17,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q yt-dlp && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - run: pip install --retries 5 -q yt-dlp && sudo apt-get -o Acquire::Retries=3 update -qq && sudo apt-get -o Acquire::Retries=3 -qq install -y ffmpeg >/dev/null
       - env:
           IDS: ${{ inputs.ids }}
         run: |
@@ -58,6 +58,7 @@ jobs:
             fi
             sleep $((i * 5))
             git checkout -- .
+            git clean -fd
             if ! (git fetch origin main && git rebase origin/main); then
               git rebase --abort || true
             fi

@@ -13,8 +13,11 @@ import io
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.request
 import zipfile
+import zlib
 from pathlib import Path
 
 # Sofortiges Flushen der Ausgaben
@@ -49,59 +52,68 @@ SYNTHETIC_BREAKS = {
 
 def inspect_jar_bytes(data: bytes, sha1: str, ver: str, mc_version: str = MC_VERSION, slug: str | None = None) -> dict:
     """Liest fabric.mod.json sowie alle verschachtelten JiJ-JARs ('jars') aus einem JAR-Byte-Stream."""
-    zf = zipfile.ZipFile(io.BytesIO(data))
-    fmj_content = None
-    namelist = set(zf.namelist())
+    try:
+        with zipfile.ZipFile(io.BytesIO(data)) as zf:
+            fmj_content = None
+            namelist = set(zf.namelist())
 
-    if "fabric.mod.json" in namelist:
-        raw_text = zf.read("fabric.mod.json").decode("utf-8-sig", errors="ignore")
-        fmj_content = json.loads(raw_text, strict=False)
+            if "fabric.mod.json" in namelist:
+                raw_text = zf.read("fabric.mod.json").decode("utf-8-sig", errors="ignore")
+                fmj_content = json.loads(raw_text, strict=False)
 
-    if not fmj_content:
+            if not fmj_content:
+                return {
+                    "sha1": sha1,
+                    "version": ver,
+                    "jar_version": ver,
+                    "mod_id": None,
+                    "note": "Keine fabric.mod.json gefunden",
+                }
+
+            mod_id = fmj_content.get("id")
+            raw_jv = fmj_content.get("version")
+            jar_version = (
+                raw_jv.strip()
+                if (isinstance(raw_jv, str) and raw_jv.strip() and not raw_jv.strip().startswith("${"))
+                else ver
+            )
+            depends = dict(fmj_content.get("depends") or {})
+            breaks = dict(fmj_content.get("breaks") or {})
+            if slug and slug in SYNTHETIC_BREAKS:
+                for k, v in SYNTHETIC_BREAKS[slug].items():
+                    breaks.setdefault(k, v)
+            recommends = dict(fmj_content.get("recommends") or {})
+            suggests = dict(fmj_content.get("suggests") or {})
+            conflicts = dict(fmj_content.get("conflicts") or {})
+            broken_jij_list = []
+            has_compatible_jij = False
+
+            for j in fmj_content.get("jars") or []:
+                nested_file = j.get("file") if isinstance(j, dict) else None
+                if not nested_file or nested_file not in namelist:
+                    continue
+                try:
+                    with zipfile.ZipFile(io.BytesIO(zf.read(nested_file))) as nzf:
+                        if "fabric.mod.json" in nzf.namelist():
+                            nested_raw = nzf.read("fabric.mod.json").decode("utf-8-sig", errors="ignore")
+                            nested_fmj = json.loads(nested_raw, strict=False)
+                            nested_deps = nested_fmj.get("depends") or {}
+                            nested_mc = nested_deps.get("minecraft") if isinstance(nested_deps, dict) else None
+                            if nested_mc:
+                                if matches_predicate(mc_version, nested_mc):
+                                    has_compatible_jij = True
+                                else:
+                                    broken_jij_list.append((nested_file, nested_mc))
+                except Exception:
+                    continue
+    except (zipfile.BadZipFile, zlib.error, EOFError, json.JSONDecodeError) as err:
         return {
             "sha1": sha1,
             "version": ver,
             "jar_version": ver,
             "mod_id": None,
-            "note": "Keine fabric.mod.json gefunden",
+            "corrupt": f"beschädigtes JAR/Manifest: {err}",
         }
-
-    mod_id = fmj_content.get("id")
-    raw_jv = fmj_content.get("version")
-    jar_version = (
-        raw_jv.strip()
-        if (isinstance(raw_jv, str) and raw_jv.strip() and not raw_jv.strip().startswith("${"))
-        else ver
-    )
-    depends = dict(fmj_content.get("depends") or {})
-    breaks = dict(fmj_content.get("breaks") or {})
-    if slug and slug in SYNTHETIC_BREAKS:
-        for k, v in SYNTHETIC_BREAKS[slug].items():
-            breaks.setdefault(k, v)
-    recommends = dict(fmj_content.get("recommends") or {})
-    suggests = dict(fmj_content.get("suggests") or {})
-    conflicts = dict(fmj_content.get("conflicts") or {})
-    broken_jij_list = []
-    has_compatible_jij = False
-
-    for j in fmj_content.get("jars") or []:
-        nested_file = j.get("file") if isinstance(j, dict) else None
-        if not nested_file or nested_file not in namelist:
-            continue
-        try:
-            with zipfile.ZipFile(io.BytesIO(zf.read(nested_file))) as nzf:
-                if "fabric.mod.json" in nzf.namelist():
-                    nested_raw = nzf.read("fabric.mod.json").decode("utf-8-sig", errors="ignore")
-                    nested_fmj = json.loads(nested_raw, strict=False)
-                    nested_deps = nested_fmj.get("depends") or {}
-                    nested_mc = nested_deps.get("minecraft") if isinstance(nested_deps, dict) else None
-                    if nested_mc:
-                        if matches_predicate(mc_version, nested_mc):
-                            has_compatible_jij = True
-                        else:
-                            broken_jij_list.append((nested_file, nested_mc))
-        except Exception:
-            continue
 
     if broken_jij_list and not has_compatible_jij:
         depends["minecraft"] = broken_jij_list[0][1]
@@ -183,14 +195,24 @@ def run_inspection(files=None, cache=None, save=True, mc_version: str = MC_VERSI
             data = fetcher(url, slug)
         else:
             last_err = None
-            for attempt in range(3):
+            for attempt in range(4):
                 try:
                     req = urllib.request.Request(url, headers={"User-Agent": "mc-modpack-jar-inspector"})
                     with urllib.request.urlopen(req, timeout=20) as resp:
                         data = resp.read()
                     break
-                except Exception as e:
+                except urllib.error.HTTPError as e:
                     last_err = e
+                    if (e.code == 429 or 500 <= e.code < 600) and attempt < 3:
+                        time.sleep(2 * (2 ** attempt))
+                        continue
+                    raise
+                except (urllib.error.URLError, TimeoutError) as e:
+                    last_err = e
+                    if attempt < 3:
+                        time.sleep(2 * (2 ** attempt))
+                        continue
+                    raise
             else:
                 raise last_err
         return slug, inspect_jar_bytes(data, sha1, ver, mc_version=mc_version, slug=slug)
@@ -205,8 +227,6 @@ def run_inspection(files=None, cache=None, save=True, mc_version: str = MC_VERSI
             except Exception as e:
                 errors += 1
                 print(f"  [Fehler] {slug}: {e}")
-                if slug in cache and not cache[slug].get("jar_version"):
-                    cache[slug]["jar_version"] = f[6]
     else:
         with ThreadPoolExecutor(16) as ex:
             futures = {ex.submit(fetch_and_inspect, item): item for item in mods_to_inspect}
@@ -223,8 +243,6 @@ def run_inspection(files=None, cache=None, save=True, mc_version: str = MC_VERSI
                 except Exception as e:
                     errors += 1
                     print(f"  [Fehler] {slug}: {e}")
-                    if slug in cache and not cache[slug].get("jar_version"):
-                        cache[slug]["jar_version"] = f[6]
 
     save_cache()
     print("\nJAR-Inspektion abgeschlossen!")

@@ -1,7 +1,11 @@
 # Resource Packs: pack.mcmeta jeder Datei prüfen, ob sie 26.3 (Pack-Format 97.1) wirklich unterstützt.
 # Ergebnis data/rp-check.json {slug: {sha1, ok, grund}}; die Website blendet nicht passende Packs aus (app-data.x.rpbad).
-import datetime, json, io, math, zipfile, urllib.request, re
+import datetime, json, io, math, subprocess, sys, zipfile, urllib.request, re
 from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+if str(REPO) not in sys.path:
+    sys.path.insert(0, str(REPO))
 
 
 def parse_fmt(v, is_max=False):
@@ -137,6 +141,127 @@ def record_rp_quarantine(quarantine, slug, sha1, version, reason, today=None):
     return quarantine
 
 
+def _git_show_json(rel_path):
+    try:
+        out = subprocess.run(["git", "show", f"HEAD:{rel_path}"], cwd=REPO, capture_output=True, check=True).stdout
+        return json.loads(out.decode("utf-8"))
+    except Exception:
+        return None
+
+
+def _sync_rp_mods_vn(mods_list, slug, old_vn):
+    if not isinstance(mods_list, list):
+        return
+    for m in mods_list:
+        if isinstance(m, dict) and m.get("slug") == slug:
+            m["vn"] = old_vn
+
+
+def _rollback_rp_slug(s, f, old_files, old_rp, app, upd, data_mods, quelle_mods, files, out, grund):
+    old_f = old_files[s]
+    old_ver = old_f[6] if len(old_f) > 6 else ""
+    new_ver = f[6] if len(f) > 6 else ""
+    files[s] = old_f
+    if app is not None:
+        app.setdefault("files", {})[s] = old_f
+        _sync_rp_mods_vn(app.get("mods", []), s, old_ver)
+    _sync_rp_mods_vn(data_mods, s, old_ver)
+    _sync_rp_mods_vn(quelle_mods, s, old_ver)
+    if upd is not None:
+        if isinstance(upd.get("stand"), dict) and s in upd["stand"] and isinstance(upd["stand"][s], dict):
+            upd["stand"][s]["version"] = old_ver
+        u = next((u for u in upd.get("updates", []) if u.get("slug") == s), None)
+        upd["updates"] = [u_item for u_item in upd.get("updates", []) if u_item.get("slug") != s]
+        for v in upd.get("verlauf", []):
+            v["updates"] = [u_item for u_item in v.get("updates", []) if u_item.get("slug") != s]
+        upd["verlauf"] = [v for v in upd.get("verlauf", []) if v.get("updates")]
+        by_name = {m["slug"]: m.get("name", m["slug"]) for m in (app or {}).get("mods", []) if isinstance(m, dict) and m.get("slug")}
+        upd.setdefault("verfuegbar", []).append({
+            "slug": s,
+            "name": (u or {}).get("name") or by_name.get(s, s),
+            "typ": "r",
+            "aktuell": old_ver,
+            "neu": (u or {}).get("auf") or new_ver,
+            "art": (u or {}).get("art", "release"),
+            "grund": grund,
+        })
+    if isinstance(old_rp, dict) and old_rp.get(s, {}).get("sha1") == old_f[2]:
+        out[s] = old_rp[s]
+    else:
+        out[s] = {"sha1": old_f[2], "ok": True, "grund": ""}
+
+
+def evaluate_rp_updates(
+    files,
+    old_files,
+    old_rp,
+    app,
+    quarantine,
+    fmt,
+    mc_version,
+    upd=None,
+    data_mods=None,
+    quelle_mods=None,
+    fetcher=None,
+):
+    """Prüft alle Resource Packs in files; rollt defekte/inkompatible RP-Updates gegen old_files zurück."""
+    out = {}
+    rolled_back = []
+    old_rp = old_rp or {}
+    for s, f in list(files.items()):
+        if (f[8] if len(f) > 8 else "m") != "r":
+            continue
+        ver = f[6] if len(f) > 6 else ""
+        cand_sha1 = f[2]
+        # gespeichertes Ergebnis wiederverwenden; „nicht prüfbar“ höchstens 3 Läufe lang (vorübergehende Fehler)
+        if s in old_rp and old_rp[s].get("sha1") == cand_sha1 and (not old_rp[s].get("grund", "").startswith("nicht prüfbar") or old_rp[s].get("versuche", 1) >= 3):
+            out[s] = old_rp[s]
+            continue
+        try:
+            data = fetcher(f[0], s) if fetcher is not None else _download_with_retry(f[0], retries=3)
+            with zipfile.ZipFile(io.BytesIO(data)) as z:
+                name = next((n for n in z.namelist() if n.rsplit("/", 1)[-1] == "pack.mcmeta" and n.count("/") <= 1), None)
+                if not name:
+                    grund = "pack.mcmeta fehlt im Resource-Pack-ZIP"
+                    record_rp_quarantine(quarantine, s, cand_sha1, ver, grund)
+                    if old_files and s in old_files and old_files[s][2] != cand_sha1:
+                        _rollback_rp_slug(s, f, old_files, old_rp, app, upd, data_mods, quelle_mods, files, out, grund)
+                        rolled_back.append(s)
+                    else:
+                        out[s] = {"sha1": cand_sha1, "ok": False, "grund": grund}
+                    continue
+                m = json.loads(re.sub(r"^\ufeff", "", z.read(name).decode("utf-8", "replace")))
+            lo, hi = rng(m)
+            ok = lo <= fmt <= hi
+            grund = "" if ok else f"Pack-Format {fmt_str(lo)}–{fmt_str(hi)}, {mc_version} braucht {fmt_str(fmt)}"
+            if ok:
+                out[s] = {"sha1": cand_sha1, "ok": True, "von": fmt_str(lo), "bis": fmt_str(hi), "grund": ""}
+                if old_files and s in old_files and old_files[s][2] != cand_sha1:
+                    quarantine.pop(s, None)
+            else:
+                record_rp_quarantine(quarantine, s, cand_sha1, ver, grund)
+                if old_files and s in old_files and old_files[s][2] != cand_sha1:
+                    _rollback_rp_slug(s, f, old_files, old_rp, app, upd, data_mods, quelle_mods, files, out, grund)
+                    rolled_back.append(s)
+                else:
+                    out[s] = {"sha1": cand_sha1, "ok": False, "von": fmt_str(lo), "bis": fmt_str(hi), "grund": grund}
+        except zipfile.BadZipFile as e:
+            grund = "beschädigtes ZIP: " + str(e)[:80]
+            record_rp_quarantine(quarantine, s, cand_sha1, ver, grund)
+            if old_files and s in old_files and old_files[s][2] != cand_sha1:
+                _rollback_rp_slug(s, f, old_files, old_rp, app, upd, data_mods, quelle_mods, files, out, grund)
+                rolled_back.append(s)
+            else:
+                out[s] = {"sha1": cand_sha1, "ok": False, "grund": grund}
+        except Exception as e:
+            n = old_rp.get(s, {}).get("versuche", 0) + 1 if old_rp.get(s, {}).get("sha1") == cand_sha1 else 1
+            out[s] = {"sha1": cand_sha1, "ok": True, "grund": "nicht prüfbar: " + str(e)[:80], "versuche": n}
+    for s in list(quarantine.keys()):
+        if s not in files or not isinstance(quarantine[s], dict) or not quarantine[s]:
+            quarantine.pop(s, None)
+    return out, rolled_back
+
+
 def main():
     with open("config/project.json", encoding="utf-8") as _pf:
         _proj = json.load(_pf)
@@ -144,6 +269,7 @@ def main():
     MC_VERSION = _proj["minecraftVersion"]
     with open("data/files.json", encoding="utf-8") as _ff:
         files = json.load(_ff)
+    old_files = _git_show_json("data/files.json")
     with open("data/app-data.json", encoding="utf-8") as _af:
         app = json.load(_af)
     try:
@@ -160,43 +286,33 @@ def main():
     except Exception:
         quarantine = {}
 
-    out = {}
-    for s, f in files.items():
-        if (f[8] if len(f) > 8 else "m") != "r":
-            continue
-        ver = f[6] if len(f) > 6 else ""
-        # gespeichertes Ergebnis wiederverwenden; „nicht prüfbar“ höchstens 3 Läufe lang (vorübergehende Fehler)
-        if s in old and old[s].get("sha1") == f[2] and (not old[s].get("grund", "").startswith("nicht prüfbar") or old[s].get("versuche", 1) >= 3):
-            out[s] = old[s]
-            continue
-        try:
-            data = _download_with_retry(f[0], retries=3)
-            z = zipfile.ZipFile(io.BytesIO(data))
-            name = next((n for n in z.namelist() if n.rsplit("/", 1)[-1] == "pack.mcmeta" and n.count("/") <= 1), None)
-            if not name:
-                grund = "pack.mcmeta fehlt im Resource-Pack-ZIP"
-                out[s] = {"sha1": f[2], "ok": False, "grund": grund}
-                record_rp_quarantine(quarantine, s, f[2], ver, grund)
-                continue
-            m = json.loads(re.sub(r"^\ufeff", "", z.read(name).decode("utf-8", "replace")))
-            lo, hi = rng(m)
-            ok = lo <= FMT <= hi
-            grund = "" if ok else f"Pack-Format {fmt_str(lo)}–{fmt_str(hi)}, {MC_VERSION} braucht {fmt_str(FMT)}"
-            out[s] = {"sha1": f[2], "ok": ok, "von": fmt_str(lo), "bis": fmt_str(hi), "grund": grund}
-            if ok:
-                quarantine.pop(s, None)
-            else:
-                record_rp_quarantine(quarantine, s, f[2], ver, grund)
-        except zipfile.BadZipFile as e:
-            grund = "beschädigtes ZIP: " + str(e)[:80]
-            out[s] = {"sha1": f[2], "ok": False, "grund": grund}
-            record_rp_quarantine(quarantine, s, f[2], ver, grund)
-        except Exception as e:
-            n = old.get(s, {}).get("versuche", 0) + 1 if old.get(s, {}).get("sha1") == f[2] else 1
-            out[s] = {"sha1": f[2], "ok": True, "grund": "nicht prüfbar: " + str(e)[:80], "versuche": n}
-    for s in list(quarantine.keys()):
-        if s not in files or not isinstance(quarantine[s], dict) or not quarantine[s]:
-            quarantine.pop(s, None)
+    upd = json.loads(Path("data/updates.json").read_text(encoding="utf-8")) if Path("data/updates.json").exists() else None
+    data_mods = json.loads(Path("data/mods.json").read_text(encoding="utf-8")) if Path("data/mods.json").exists() else None
+    quelle_mods = json.loads(Path("quelle/mods.json").read_text(encoding="utf-8")) if Path("quelle/mods.json").exists() else None
+
+    out, rolled_back = evaluate_rp_updates(
+        files, old_files, old, app, quarantine, FMT, MC_VERSION,
+        upd=upd, data_mods=data_mods, quelle_mods=quelle_mods,
+    )
+
+    if rolled_back:
+        with open("data/files.json", "w", encoding="utf-8", newline="\n") as _ff:
+            json.dump(files, _ff, ensure_ascii=False, separators=(",", ":"))
+        if Path("quelle/files.json").exists():
+            with open("quelle/files.json", "w", encoding="utf-8", newline="\n") as _qff:
+                json.dump(files, _qff, ensure_ascii=False, separators=(",", ":"))
+        if data_mods is not None:
+            with open("data/mods.json", "w", encoding="utf-8", newline="\n") as _dmf:
+                json.dump(data_mods, _dmf, ensure_ascii=False, separators=(",", ":"))
+        if quelle_mods is not None:
+            with open("quelle/mods.json", "w", encoding="utf-8", newline="\n") as _qmf:
+                json.dump(quelle_mods, _qmf, ensure_ascii=False, separators=(",", ":"))
+        if upd is not None:
+            with open("data/updates.json", "w", encoding="utf-8", newline="\n") as _uf:
+                json.dump(upd, _uf, ensure_ascii=False, separators=(",", ":"))
+            from scripts.mixin_scan import sync_updates_artifacts
+            sync_updates_artifacts(upd, app.get("mods", []))
+
     with open("data/rp-check.json", "w", encoding="utf-8", newline="\n") as _rf:
         json.dump(out, _rf, ensure_ascii=False, indent=0)
     with open(q_path, "w", encoding="utf-8", newline="\n") as _qf:
@@ -205,7 +321,7 @@ def main():
     with open("data/app-data.json", "w", encoding="utf-8", newline="\n") as _af:
         json.dump(app, _af, ensure_ascii=False, separators=(",", ":"))
     bad = app["x"]["rpbad"]
-    print(len(out), "Packs geprüft,", len(bad), "veraltet:", ", ".join(bad))
+    print(len(out), "Packs geprüft,", len(bad), "veraltet:", ", ".join(bad), f"({len(rolled_back)} zurückgehalten)")
 
 
 if __name__ == "__main__":

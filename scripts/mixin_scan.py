@@ -26,7 +26,7 @@ Aufrufe (im Repo-Ordner):
   python3 scripts/mixin_scan.py guard            Nach dem Update-Check & JAR-Inspektion: Schutzprüfung
   python3 scripts/mixin_scan.py local <ordner>   Einen lokalen mods-Ordner prüfen (z. B. eine Modrinth-Instanz)
 """
-import datetime, hashlib, html, io, json, os, struct, subprocess, sys, urllib.request, zipfile
+import datetime, hashlib, html, io, json, os, struct, subprocess, sys, urllib.request, zipfile, zlib
 from collections import defaultdict
 from pathlib import Path
 
@@ -308,11 +308,15 @@ def scan_jar(data: bytes):
         "early_loads": [],
         "self_early_loads": [],
     }
+    if not data:
+        res["corrupt"] = True
+        return res
     try:
         z = zipfile.ZipFile(io.BytesIO(data))
-    except zipfile.BadZipFile:
+        names = set(z.namelist())
+    except (zipfile.BadZipFile, zlib.error, EOFError):
+        res["corrupt"] = True
         return res
-    names = set(z.namelist())
     fmj = {}
     if "fabric.mod.json" in names:
         try:
@@ -611,14 +615,16 @@ def record_quarantine_entries(quarantine, held, core_hash, today=None, files=Non
         return quarantine
     today = today or datetime.date.today().isoformat()
     for h in held:
+        art = h.get("art") or ""
+        if art == "transient-fetch":
+            continue
         s = h["slug"]
         sha1 = h.get("sha1") or ""
         if not sha1:
             continue
-        art = h.get("art") or ""
         reason = h.get("grund") or ""
         is_intrinsic = (
-            art in ("mc-version", "corrupt", "self-early-load")
+            art in ("mc-version", "loader-version", "corrupt", "self-early-load")
             or "erfordert Minecraft" in reason
             or "erfordert Fabric Loader" in reason
             or "beschädigt" in reason
@@ -642,13 +648,8 @@ def record_quarantine_entries(quarantine, held, core_hash, today=None, files=Non
     return quarantine
 
 
-def check_core_jar_compatibility(core_slugs, files, insp, mc_ver, loader_ver=None):
-    """
-    Prüft alle Mods im Core-Modpack gegeneinander (CORE vs. CORE) anhand von fabric.mod.json:
-    - depends.minecraft & depends.fabricloader
-    - depends auf andere Core-Mods (vorwärts & rückwärts)
-    - breaks & conflicts gegen andere Core-Mods (vorwärts & rückwärts)
-    """
+def _build_id_to_slug(files, insp):
+    """Erstellt ein Mapping von Fabric-Mod-IDs (inkl. Aliase) auf Katalog-Slugs."""
     insp = insp or {}
     id_to_slug = {}
     for s, f in files.items():
@@ -661,6 +662,96 @@ def check_core_jar_compatibility(core_slugs, files, insp, mc_ver, loader_ver=Non
     for mid, slug in _KNOWN_MOD_ID_ALIASES.items():
         if slug in files:
             id_to_slug.setdefault(mid, slug)
+    return id_to_slug
+
+
+def core_ext_pack(app, files=None):
+    """Core-Modpack erweitert um perfSet und sodium (sofern im Katalog)."""
+    if files is None:
+        files = app.get("files", {})
+    return core_pack(app, files) | (set(_PACK_RULES.get("perfSet", [])) & set(files)) | ({"sodium"} & set(files))
+
+
+def plus_preset(app, files=None):
+    """Vanilla-Plus-Preset: CORE_EXT + alle K-Mods (ohne Shader) samt transitiven Abhängigkeiten."""
+    if files is None:
+        files = app.get("files", {})
+    base = core_ext_pack(app, files) | {
+        m["slug"]
+        for m in app.get("mods", [])
+        if m.get("rolle") == "K" and m.get("cat") != "S" and (m.get("pt") or "m") == "m" and m["slug"] in files
+    }
+    out = set()
+    st = [s for s in base if s in files]
+    while st:
+        y = st.pop()
+        if y in out or y in IGNORE or y not in files:
+            continue
+        out.add(y)
+        f = files[y]
+        deps = (f[5] if len(f) > 5 else []) or []
+        st.extend(d for d in deps if d not in out and d not in IGNORE)
+    return out
+
+
+def _check_group_jar_compat(group_slugs, files, insp, id_to_slug=None):
+    """Prüft fabric.mod.json depends/breaks/conflicts innerhalb einer Mod-Menge (ohne mc/fabricloader)."""
+    insp = insp or {}
+    id_to_slug = id_to_slug if id_to_slug is not None else _build_id_to_slug(files, insp)
+    issues = []
+    for s in sorted(group_slugs):
+        if s not in files:
+            continue
+        f = files[s]
+        if (f[8] if len(f) > 8 else "m") != "m":
+            continue
+        info = insp.get(s, {})
+        if not info or (len(f) > 2 and info.get("sha1") != f[2]):
+            continue
+
+        deps = info.get("depends") or {}
+        for dep_id, constraint in deps.items():
+            if dep_id in ("minecraft", "fabricloader", "fabric-loader", "java", "fabric"):
+                continue
+            if dep_id.startswith("fabric-") and dep_id != "fabric-api" and dep_id not in id_to_slug:
+                continue
+            target_slug = "fabric-api" if dep_id == "fabric-api" else id_to_slug.get(dep_id)
+            if target_slug and target_slug in group_slugs and target_slug in files and target_slug != s:
+                tf = files[target_slug]
+                t_info = insp.get(target_slug, {})
+                t_ver = (t_info.get("jar_version") if (t_info and len(tf) > 2 and t_info.get("sha1") == tf[2]) else None) or tf[6]
+                if constraint != "*" and not matches_predicate(normalize_target_version(t_ver), constraint):
+                    issues.append({
+                        "mods": tuple(sorted((s, target_slug))),
+                        "culprit_candidates": [s, target_slug],
+                        "reason": f"{s} erfordert {target_slug} ({constraint}), im Katalog ist aber {t_ver}",
+                    })
+
+        for kind in ("breaks", "conflicts"):
+            for target_id, constraint in (info.get(kind) or {}).items():
+                target_slug = id_to_slug.get(target_id, target_id)
+                if target_slug in group_slugs and target_slug in files and target_slug != s:
+                    tf = files[target_slug]
+                    t_info = insp.get(target_slug, {})
+                    t_ver = (t_info.get("jar_version") if (t_info and len(tf) > 2 and t_info.get("sha1") == tf[2]) else None) or tf[6]
+                    if constraint == "*" or matches_predicate(normalize_target_version(t_ver), constraint):
+                        issues.append({
+                            "mods": tuple(sorted((s, target_slug))),
+                            "culprit_candidates": [s, target_slug],
+                            "reason": f"{s} ({kind}) schließt {target_slug} {t_ver} ({constraint}) aus",
+                        })
+    return issues
+
+
+def check_core_jar_compatibility(core_slugs, files, insp, mc_ver, loader_ver=None):
+    """
+    Prüft alle Mods im Core-Modpack gegeneinander (CORE vs. CORE) anhand von fabric.mod.json:
+    - depends.minecraft & depends.fabricloader
+    - depends auf andere Core-Mods (vorwärts & rückwärts)
+    - breaks & conflicts gegen andere Core-Mods (vorwärts & rückwärts)
+    """
+    insp = insp or {}
+    id_to_slug = _build_id_to_slug(files, insp)
 
     issues = []
     for s in sorted(core_slugs):
@@ -724,7 +815,7 @@ def check_core_jar_compatibility(core_slugs, files, insp, mc_ver, loader_ver=Non
     return issues
 
 
-def sync_updates_artifacts(upd, mods):
+def sync_updates_artifacts(upd, mods, repo: Path = REPO):
     """Synchronisiert UPDATES.md und data/updates.xml aus data/updates.json."""
     name_map = {m["slug"]: m.get("name", m["slug"]) for m in (mods or [])}
     mc = upd.get("mc", "26.3")
@@ -777,7 +868,7 @@ def sync_updates_artifacts(upd, mods):
         f"</channel>\n"
         f"</rss>\n"
     )
-    (REPO / "data" / "updates.xml").write_text(xml, encoding="utf-8", newline="\n")
+    (repo / "data" / "updates.xml").write_text(xml, encoding="utf-8", newline="\n")
 
     md_lines = [
         f"# Update-Stand ({mc})",
@@ -829,7 +920,7 @@ def sync_updates_artifacts(upd, mods):
         for s in next_mc.get("missing", []):
             md_lines.append(f"- fehlt noch: {name_map.get(s, s)}")
 
-    (REPO / "UPDATES.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8", newline="\n")
+    (repo / "UPDATES.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8", newline="\n")
 
 
 def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, proj=None, fetch_missing=True, quarantine=None):
@@ -843,8 +934,8 @@ def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, pr
     insp = insp if insp is not None else {}
     upd = upd if upd is not None else {}
     proj = proj or {}
-    mc_ver = proj.get("minecraftVersion", "26.3")
-    loader_ver = proj.get("loaderVersion", "0.19.5")
+    mc_ver = proj.get("minecraftVersion") or proj.get("mc") or "26.3"
+    loader_ver = proj.get("loaderVersion") or proj.get("loader_version")
 
     if index.get("_v") != INDEX_VERSION:
         index = {k: v for k, v in index.items() if not k.startswith("_")}
@@ -878,13 +969,44 @@ def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, pr
             idx.pop(s, None)
         held.append(entry)
 
-    # Step A: MC 26.3 JAR-Manifest-Prüfung & Self-Early-Load für alle aktualisierten/neuen Mods (auch optionale Mods!)
+    # Step A: Corrupt-JAR, Transient-Fetch, MC/Loader-JAR-Manifest & Self-Early-Load für alle aktualisierten/neuen Mods
     for s in list(changed + added):
         if any(h["slug"] == s for h in held) or s not in files:
             continue
         info = insp.get(s, {})
+        idx_entry = idx.get(s) or {}
+        if (info.get("sha1") == files[s][2] and info.get("corrupt")) or idx_entry.get("corrupt"):
+            new_ver = files[s][6] if len(files[s]) > 6 else None
+            corrupt_detail = info.get("corrupt") or "ungültiges JAR-Archiv"
+            grund = f"zurückgehalten: beschädigtes JAR/Manifest ({corrupt_detail}) – wird täglich neu geprüft"
+            rollback(s, {
+                "slug": s,
+                "partner": [],
+                "wo": "JAR/Manifest",
+                "art": "corrupt",
+                "grund": grund,
+                "neu": new_ver,
+                "aktuell": old_files.get(s, [None] * 7)[6],
+            })
+            print(f"ZURÜCKGEHALTEN: {s} – {corrupt_detail}")
+            continue
+        if fetch_missing and (s not in insp or insp[s].get("sha1") != files[s][2] or s not in idx):
+            new_ver = files[s][6] if len(files[s]) > 6 else None
+            grund = "zurückgehalten: Download/Prüfung vorübergehend fehlgeschlagen – wird beim nächsten Lauf erneut versucht"
+            rollback(s, {
+                "slug": s,
+                "partner": [],
+                "wo": "Download/Prüfung",
+                "art": "transient-fetch",
+                "grund": grund,
+                "neu": new_ver,
+                "aktuell": old_files.get(s, [None] * 7)[6],
+            })
+            print(f"ZURÜCKGEHALTEN: {s} – Download/Prüfung vorübergehend fehlgeschlagen")
+            continue
         if info and len(files[s]) > 2 and info.get("sha1") == files[s][2]:
-            mc_req = (info.get("depends") or {}).get("minecraft")
+            deps = info.get("depends") or {}
+            mc_req = deps.get("minecraft")
             if mc_req and not matches_predicate(mc_ver, mc_req):
                 new_ver = files[s][6] if len(files[s]) > 6 else None
                 grund = f"zurückgehalten: JAR inkompatibel mit Minecraft {mc_ver} (erfordert {mc_req}) – wird täglich neu geprüft"
@@ -899,7 +1021,22 @@ def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, pr
                 })
                 print(f"ZURÜCKGEHALTEN: {s} – JAR inkompatibel mit Minecraft {mc_ver} (erfordert {mc_req})")
                 continue
-        self_early = (idx.get(s) or {}).get("self_early_loads") or []
+            fl_req = deps.get("fabricloader") or deps.get("fabric-loader")
+            if fl_req and loader_ver and not matches_predicate(loader_ver, fl_req):
+                new_ver = files[s][6] if len(files[s]) > 6 else None
+                grund = f"zurückgehalten: JAR inkompatibel mit Fabric Loader {loader_ver} (erfordert {fl_req}) – wird täglich neu geprüft"
+                rollback(s, {
+                    "slug": s,
+                    "partner": [],
+                    "wo": f"Fabric Loader {fl_req}",
+                    "art": "loader-version",
+                    "grund": grund,
+                    "neu": new_ver,
+                    "aktuell": old_files.get(s, [None] * 7)[6],
+                })
+                print(f"ZURÜCKGEHALTEN: {s} – JAR inkompatibel mit Fabric Loader {loader_ver} (erfordert {fl_req})")
+                continue
+        self_early = idx_entry.get("self_early_loads") or []
         if self_early:
             new_ver = files[s][6] if len(files[s]) > 6 else None
             grund = f"zurückgehalten: Mod lädt eigenes Mixin-Ziel ({self_early[0].split('/')[-1]}) vor Mixin-Init – wird täglich neu geprüft"
@@ -985,9 +1122,121 @@ def guard_updates(files, old_files, app, old_app, index, insp=None, upd=None, pr
         })
         print(f"ZURÜCKGEHALTEN: {s} – neue Core-Modpack-Absturz-Kollision mit {', '.join(partner)} ({info['art']}: {info['wo']})")
 
+    # Step D: Optional vs. CORE_EXT & Vanilla-Plus Preset Guard
+    old_CORE_EXT = core_ext_pack(old_app or app, old_files)
+    before_ext_crashes = {
+        k for k in crash_pairs(before_ix, old_CORE_EXT | (set(changed) & set(old_files)))
+        if any(m in old_CORE_EXT for m in k)
+    }
+    for _ in range(len(changed) + len(added) + 1):
+        CORE = core_pack(app, files)
+        CORE_EXT = core_ext_pack(app, files)
+        held_slugs = {h["slug"] for h in held}
+        rolled = False
+        for s in changed + added:
+            if s in held_slugs or s in CORE or s not in files:
+                continue
+            ext_issues = [
+                iss for iss in _check_group_jar_compat(CORE_EXT | {s}, files, insp)
+                if s in iss["mods"] and any(m != s and m in CORE_EXT for m in iss["mods"])
+            ]
+            if ext_issues:
+                iss = ext_issues[0]
+                partner = [m for m in iss["mods"] if m != s]
+                new_ver = files.get(s, [None] * 7)[6]
+                grund = f"zurückgehalten: inkompatibel mit Core-Modpack ({iss['reason']}) – wird täglich neu geprüft"
+                rollback(s, {
+                    "slug": s,
+                    "partner": partner,
+                    "wo": iss["reason"],
+                    "art": "core-compat",
+                    "grund": grund,
+                    "neu": new_ver,
+                    "aktuell": old_files.get(s, [None] * 7)[6],
+                })
+                print(f"ZURÜCKGEHALTEN: {s} – inkompatibel mit Core-Modpack ({iss['reason']})")
+                rolled = True
+                break
+            now_ext = crash_pairs(idx, CORE_EXT | {s})
+            new_ext = {
+                k: c for k, c in now_ext.items()
+                if s in k and any(m != s and m in CORE_EXT for m in k) and k not in before_ext_crashes
+            }
+            if new_ext:
+                k, info = next(iter(new_ext.items()))
+                partner = [m for m in k if m != s]
+                new_ver = files.get(s, [None] * 7)[6]
+                grund = f"zurückgehalten: Mixin-Kollision mit Core-Mod {', '.join(partner)} ({info['wo']}) – wird täglich neu geprüft"
+                rollback(s, {
+                    "slug": s,
+                    "partner": partner,
+                    "wo": info["wo"],
+                    "art": "core-compat",
+                    "grund": grund,
+                    "neu": new_ver,
+                    "aktuell": old_files.get(s, [None] * 7)[6],
+                })
+                print(f"ZURÜCKGEHALTEN: {s} – Mixin-Kollision mit Core-Mod {', '.join(partner)} ({info['art']}: {info['wo']})")
+                rolled = True
+                break
+        if not rolled:
+            break
+
+    old_PLUS = plus_preset(old_app or app, old_files)
+    before_plus_crashes = set(crash_pairs(before_ix, old_PLUS))
+    for _ in range(len(changed) + len(added) + 1):
+        PLUS = plus_preset(app, files)
+        held_slugs = {h["slug"] for h in held}
+        plus_issues = _check_group_jar_compat(PLUS, files, insp)
+        actionable_plus = []
+        for iss in plus_issues:
+            cands = [c for c in iss["culprit_candidates"] if c in (changed + added) and c not in held_slugs]
+            if cands:
+                actionable_plus.append((cands[0], iss))
+        if actionable_plus:
+            s, iss = actionable_plus[0]
+            partner = [m for m in iss["mods"] if m != s]
+            new_ver = files.get(s, [None] * 7)[6]
+            grund = f"zurückgehalten: Vanilla-Plus-Inkompatibilität ({iss['reason']}) – wird täglich neu geprüft"
+            rollback(s, {
+                "slug": s,
+                "partner": partner,
+                "wo": iss["reason"],
+                "art": "preset-compat",
+                "grund": grund,
+                "neu": new_ver,
+                "aktuell": old_files.get(s, [None] * 7)[6],
+            })
+            print(f"ZURÜCKGEHALTEN: {s} – Vanilla-Plus-Inkompatibilität ({iss['reason']})")
+            continue
+        now_plus = crash_pairs(idx, PLUS)
+        new_plus = {k: c for k, c in now_plus.items() if k not in before_plus_crashes}
+        culprits_plus = [s for s in changed + added if s not in held_slugs and any(s in k for k in new_plus)]
+        if not culprits_plus:
+            break
+        s = culprits_plus[0]
+        partner = sorted({m for k in new_plus if s in k for m in k if m != s})
+        info = next(c for k, c in new_plus.items() if s in k)
+        new_ver = files.get(s, [None] * 7)[6]
+        grund = f"zurückgehalten: Vanilla-Plus-Mixin-Kollision mit {', '.join(partner)} ({info['wo']}) – wird täglich neu geprüft"
+        rollback(s, {
+            "slug": s,
+            "partner": partner,
+            "wo": info["wo"],
+            "art": "preset-compat",
+            "grund": grund,
+            "neu": new_ver,
+            "aktuell": old_files.get(s, [None] * 7)[6],
+        })
+        print(f"ZURÜCKGEHALTEN: {s} – Vanilla-Plus-Mixin-Kollision mit {', '.join(partner)} ({info['art']}: {info['wo']})")
+
     if held:
         app_files = app.get("files", {})
         by_name = {m["slug"]: m.get("name", m["slug"]) for m in app.get("mods", [])}
+        held_old_slugs = {h["slug"] for h in held if h["slug"] in old_files}
+        for m in app.get("mods", []):
+            if m.get("slug") in held_old_slugs:
+                m["vn"] = old_files[m["slug"]][6]
         for h in held:
             s = h["slug"]
             if s in old_files:
@@ -1056,11 +1305,186 @@ def cmd_report(ci):
         sys.exit(1)
 
 
-def git_show(path):
+def git_show(path, repo: Path = REPO):
     try:
-        return json.loads(subprocess.run(["git", "show", f"HEAD:{path}"], cwd=REPO, capture_output=True, check=True).stdout.decode("utf-8"))
+        return json.loads(subprocess.run(["git", "show", f"HEAD:{path}"], cwd=repo, capture_output=True, check=True).stdout.decode("utf-8"))
     except Exception:
         return None
+
+
+def _sync_mods_vn(mods_list, old_files, slugs):
+    """Setzt m['vn'] für zurückgerollte Slugs auf die Version aus old_files zurück."""
+    if not isinstance(mods_list, list):
+        return False
+    changed = False
+    target = {s for s in slugs if s in old_files and len(old_files[s]) > 6}
+    for m in mods_list:
+        s = m.get("slug")
+        if s in target:
+            old_vn = old_files[s][6]
+            if m.get("vn") != old_vn:
+                m["vn"] = old_vn
+                changed = True
+    return changed
+
+
+def apply_catalog_rollback(slug_reasons: list[dict], repo: Path = REPO, quarantine_mode: str = "core_hash"):
+    """
+    Rollt gegebene Slugs atomar gegen `git show HEAD:...` über alle Katalog-Artefakte zurück:
+    data/files.json, quelle/files.json, data/mods.json, quelle/mods.json, data/app-data.json,
+    data/jar-inspection.json, data/mixin-index.json, data/rp-check.json, data/updates.json,
+    UPDATES.md, data/updates.xml sowie optional data/quarantine.json
+    (quarantine_mode: 'none', 'core_hash' oder 'intrinsic').
+    """
+    if not slug_reasons:
+        return []
+
+    def rload(rel, default=None):
+        p = repo / rel
+        return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
+
+    def rsave(rel, obj, compact=True):
+        p = repo / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        txt = json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(obj, ensure_ascii=False, indent=2)
+        p.write_text(txt, encoding="utf-8", newline="\n")
+
+    files = rload("data/files.json", {}) or {}
+    old_files = git_show("data/files.json", repo=repo) or {}
+    app = rload("data/app-data.json")
+    data_mods = rload("data/mods.json")
+    quelle_mods = rload("quelle/mods.json")
+    insp = rload("data/jar-inspection.json")
+    old_insp = git_show("data/jar-inspection.json", repo=repo) or {}
+    index = rload("data/mixin-index.json")
+    old_index = git_show("data/mixin-index.json", repo=repo) or {}
+    rp = rload("data/rp-check.json")
+    old_rp = git_show("data/rp-check.json", repo=repo) or {}
+    upd = rload("data/updates.json")
+    quarantine = rload("data/quarantine.json", {}) if quarantine_mode != "none" else None
+
+    mods_ref = (app or {}).get("mods") or data_mods or quelle_mods or []
+    by_name = {m["slug"]: m.get("name", m["slug"]) for m in mods_ref if isinstance(m, dict) and m.get("slug")}
+    today = datetime.date.today().isoformat()
+    rolled_entries = []
+    q_entries = []
+
+    for item in slug_reasons:
+        s = item["slug"]
+        reason = item.get("grund") or item.get("reason") or ""
+        cur_f = files.get(s)
+        old_f = old_files.get(s)
+        rejected_sha1 = cur_f[2] if cur_f and len(cur_f) > 2 else item.get("sha1", "")
+        rejected_ver = cur_f[6] if cur_f and len(cur_f) > 6 else item.get("neu")
+        aktuell_ver = old_f[6] if old_f and len(old_f) > 6 else item.get("aktuell")
+        typ = (cur_f[8] if cur_f and len(cur_f) > 8 else None) or (old_f[8] if old_f and len(old_f) > 8 else "m")
+
+        if s in old_files:
+            files[s] = old_files[s]
+            if app is not None:
+                app.setdefault("files", {})[s] = old_files[s]
+        else:
+            files.pop(s, None)
+            if app is not None and isinstance(app.get("files"), dict):
+                app["files"].pop(s, None)
+
+        if insp is not None:
+            if s in old_insp:
+                insp[s] = old_insp[s]
+            else:
+                insp.pop(s, None)
+        if index is not None:
+            if s in old_index:
+                index[s] = old_index[s]
+            else:
+                index.pop(s, None)
+        if rp is not None:
+            if s in old_rp:
+                rp[s] = old_rp[s]
+            else:
+                rp.pop(s, None)
+
+        if upd is not None:
+            if isinstance(upd.get("stand"), dict):
+                if s in old_files and s in upd["stand"] and isinstance(upd["stand"][s], dict):
+                    upd["stand"][s]["version"] = aktuell_ver
+                elif s not in old_files:
+                    upd["stand"].pop(s, None)
+            u = next((u for u in upd.get("updates", []) if u.get("slug") == s), None)
+            upd["updates"] = [u_item for u_item in upd.get("updates", []) if u_item.get("slug") != s]
+            for v in upd.get("verlauf", []):
+                v["updates"] = [u_item for u_item in v.get("updates", []) if u_item.get("slug") != s]
+            upd["verlauf"] = [v for v in upd.get("verlauf", []) if v.get("updates")]
+            neu_ver = (u or {}).get("auf") or rejected_ver
+            upd.setdefault("verfuegbar", []).append({
+                "slug": s,
+                "name": (u or {}).get("name") or by_name.get(s, s),
+                "typ": typ,
+                "aktuell": aktuell_ver,
+                "neu": neu_ver,
+                "art": (u or {}).get("art", "release"),
+                "grund": reason,
+            })
+
+        rolled_entries.append({
+            "slug": s,
+            "sha1": rejected_sha1,
+            "neu": rejected_ver,
+            "aktuell": aktuell_ver,
+            "grund": reason,
+            "art": item.get("art", ""),
+            "partner": item.get("partner", []),
+        })
+        if quarantine_mode != "none" and rejected_sha1:
+            q_entries.append({
+                "slug": s,
+                "sha1": rejected_sha1,
+                "neu": rejected_ver,
+                "grund": reason,
+                "art": item.get("art", ""),
+                "partner": item.get("partner", []),
+            })
+
+    rolled_slugs = [item["slug"] for item in slug_reasons]
+    if app is not None:
+        _sync_mods_vn(app.get("mods", []), old_files, rolled_slugs)
+        rsave("data/app-data.json", app)
+    if data_mods is not None:
+        _sync_mods_vn(data_mods, old_files, rolled_slugs)
+        rsave("data/mods.json", data_mods)
+    if quelle_mods is not None:
+        _sync_mods_vn(quelle_mods, old_files, rolled_slugs)
+        rsave("quelle/mods.json", quelle_mods)
+
+    rsave("data/files.json", files)
+    if (repo / "quelle" / "files.json").exists():
+        rsave("quelle/files.json", files)
+    if insp is not None:
+        rsave("data/jar-inspection.json", insp, compact=False)
+    if index is not None:
+        rsave("data/mixin-index.json", index)
+    if rp is not None:
+        rsave("data/rp-check.json", rp, compact=False)
+    if upd is not None:
+        rsave("data/updates.json", upd)
+        sync_updates_artifacts(upd, mods_ref, repo=repo)
+
+    if quarantine_mode != "none" and q_entries and quarantine is not None:
+        core_hash = compute_core_hash(app or {"mods": mods_ref, "files": files}, files)
+        if quarantine_mode == "intrinsic":
+            for qe in q_entries:
+                quarantine.setdefault(qe["slug"], {})[qe["sha1"]] = {
+                    "version": qe.get("neu"),
+                    "reason": qe.get("grund") or "",
+                    "date": today,
+                    "intrinsic": True,
+                    "core_hash": core_hash,
+                }
+        else:
+            record_quarantine_entries(quarantine, q_entries, core_hash, today=today, files=files)
+        rsave("data/quarantine.json", quarantine, compact=False)
+
+    return rolled_entries
 
 
 def cmd_guard():
@@ -1078,7 +1502,7 @@ def cmd_guard():
     held, index, changed, added = guard_updates(files, old_files, app, old_app, index, insp=insp, upd=upd, proj=proj, fetch_missing=True, quarantine=quarantine)
 
     held_slugs = {h["slug"] for h in held}
-    quarantine_changed = bool(held)
+    quarantine_changed = any(h.get("art") != "transient-fetch" and h.get("sha1") for h in held)
     for s in changed:
         if s not in held_slugs and s in quarantine:
             quarantine.pop(s, None)
@@ -1103,6 +1527,11 @@ def cmd_guard():
         save("data/files.json", files)
         if (REPO / "quelle/files.json").exists():
             save("quelle/files.json", files)
+        for mods_rel in ("data/mods.json", "quelle/mods.json"):
+            if (REPO / mods_rel).exists():
+                mods_data = load(mods_rel)
+                if _sync_mods_vn(mods_data, old_files, held_slugs):
+                    save(mods_rel, mods_data)
         save("data/app-data.json", app)
         save("data/updates.json", upd)
         sync_updates_artifacts(upd, app.get("mods", []))

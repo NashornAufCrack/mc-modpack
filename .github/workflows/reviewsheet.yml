@@ -29,6 +29,7 @@ jobs:
             fi
             sleep $((i * 5))
             git checkout -- .
+            git clean -fd
             if ! (git fetch origin main && git rebase origin/main); then
               git rebase --abort || true
             fi

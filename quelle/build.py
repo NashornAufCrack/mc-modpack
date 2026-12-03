@@ -13,9 +13,14 @@ _R = str(REPO / 'data') + os.sep
 with open(REPO / 'config' / 'pack-rules.json', encoding='utf-8') as _prf:
     DEP_IGNORE = set(json.load(_prf)['depIgnore'])
 _fx = json.load(open(_R + 'deps-fix.json', encoding='utf-8')) if os.path.exists(_R + 'deps-fix.json') else {}
+_quarantine = json.load(open(_R + 'quarantine.json', encoding='utf-8')) if os.path.exists(_R + 'quarantine.json') else {}
 _F = json.load(open('files.json', encoding='utf-8'))
 _ids = _fx.get('ids', {})
-for _k, _v in _fx.get('files', {}).items(): _F.setdefault(_k, _v)
+for _k, _v in _fx.get('files', {}).items():
+    _sha1 = _v[2] if isinstance(_v, list) and len(_v) > 2 else None
+    if _sha1 and isinstance(_quarantine.get(_k), dict) and _sha1 in _quarantine[_k]:
+        continue
+    _F.setdefault(_k, _v)
 for _v in _F.values(): _v[5] = list(dict.fromkeys(_ids.get(x, x) for x in _v[5] if _ids.get(x, x) not in DEP_IGNORE))
 json.dump(_F, open('files.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False)
 # Einträge, denen eine Pflicht-Abhängigkeit für 26.3 fehlt (z. B. Addon ohne Basis-Pack), werden ausgeblendet

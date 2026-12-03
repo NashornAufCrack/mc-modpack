@@ -882,5 +882,253 @@ class TestEarlyLoadAndPartnerQuarantine(unittest.TestCase):
         self.assertIn("abcdef0123456789abcdef0123456789abcdef01", synth_app["quarantine_sha1s"])
 
 
+class GuardEngineTests(unittest.TestCase):
+    def test_corrupt_jar_inspection_and_guard_rollback(self):
+        from scripts.inspect_jar_deps import inspect_jar_bytes
+
+        res = inspect_jar_bytes(b"not-a-zip-at-all", "b" * 40, "1.2.3", mc_version="26.3", slug="bad-mod")
+        self.assertIsNone(res["mod_id"])
+        self.assertIn("corrupt", res)
+        self.assertIn("beschädigtes JAR/Manifest", res["corrupt"])
+
+        sres = scan_jar(b"not-a-zip-at-all")
+        self.assertTrue(sres.get("corrupt"))
+
+        old_files = {"bad-mod": ["u1", "bad-1.jar", "a" * 40, "a" * 128, 100, [], "1.0.0", "BadMod", "m"]}
+        new_files = {"bad-mod": ["u2", "bad-2.jar", "b" * 40, "b" * 128, 100, [], "1.2.3", "BadMod", "m"]}
+        app = {
+            "mods": [{"slug": "bad-mod", "name": "BadMod", "cat": "V", "rolle": "K", "vn": "1.2.3"}],
+            "files": dict(new_files),
+            "dec": {"beziehungen": [], "gruppen": []},
+        }
+        index = {"_v": INDEX_VERSION, "bad-mod": {**sres, "sha1": "b" * 40}}
+        insp = {"bad-mod": res}
+        quarantine = {}
+        upd = {"updates": [{"slug": "bad-mod", "name": "BadMod", "von": "1.0.0", "auf": "1.2.3", "art": "release"}], "verlauf": []}
+        held, _, _, _ = guard_updates(
+            new_files, old_files, app, app, index,
+            insp=insp, upd=upd, proj={"minecraftVersion": "26.3"},
+            fetch_missing=False, quarantine=quarantine,
+        )
+        self.assertEqual(len(held), 1)
+        self.assertEqual(held[0]["art"], "corrupt")
+        self.assertEqual(new_files["bad-mod"][2], "a" * 40)
+        self.assertEqual(app["mods"][0]["vn"], "1.0.0")
+        self.assertTrue(quarantine["bad-mod"]["b" * 40]["intrinsic"])
+
+    def test_transient_fetch_failure_rolls_back_without_quarantine(self):
+        from scripts.inspect_jar_deps import run_inspection
+
+        cache = {"opt-mod": {"sha1": "a" * 40, "version": "1.0.0", "jar_version": "1.0.0", "mod_id": "opt"}}
+        files_in = {"opt-mod": ["https://example.invalid/opt.jar", "opt-2.jar", "b" * 40, "b" * 128, 100, [], "2.0.0", "Opt", "m"]}
+
+        def failing_fetcher(_url, _slug):
+            raise TimeoutError("network timeout")
+
+        out_cache = run_inspection(files=files_in, cache=cache, save=False, mc_version="26.3", fetcher=failing_fetcher)
+        # Old valid SHA1 in cache must remain untouched
+        self.assertEqual(out_cache["opt-mod"]["sha1"], "a" * 40)
+
+        old_files = {"opt-mod": ["u1", "opt-1.jar", "a" * 40, "a" * 128, 100, [], "1.0.0", "Opt", "m"]}
+        new_files = dict(files_in)
+        app = {
+            "mods": [{"slug": "opt-mod", "name": "Opt", "cat": "V", "rolle": "E", "vn": "2.0.0"}],
+            "files": dict(new_files),
+            "dec": {"beziehungen": [], "gruppen": []},
+        }
+        quarantine = {}
+        upd = {"updates": [{"slug": "opt-mod", "name": "Opt", "von": "1.0.0", "auf": "2.0.0", "art": "release"}], "verlauf": []}
+        from unittest import mock
+        # Patch update_index so it doesn't hit network, leaving opt-mod missing from index & insp
+        with mock.patch("scripts.mixin_scan.update_index", side_effect=lambda f, ix: ix):
+            held, _, _, _ = guard_updates(
+                new_files, old_files, app, app, {"_v": INDEX_VERSION},
+                insp=out_cache, upd=upd, proj={"minecraftVersion": "26.3"},
+                fetch_missing=True, quarantine=quarantine,
+            )
+        self.assertEqual(len(held), 1)
+        self.assertEqual(held[0]["art"], "transient-fetch")
+        self.assertEqual(new_files["opt-mod"][2], "a" * 40)
+        self.assertEqual(app["mods"][0]["vn"], "1.0.0")
+        self.assertEqual(quarantine, {})
+
+    def test_fabricloader_version_mismatch_is_held_back(self):
+        old_files = {"loader-mod": ["u1", "lm-1.jar", "a" * 40, "a" * 128, 100, [], "1.0.0", "LoaderMod", "m"]}
+        new_files = {"loader-mod": ["u2", "lm-2.jar", "b" * 40, "b" * 128, 100, [], "2.0.0", "LoaderMod", "m"]}
+        app = {
+            "mods": [{"slug": "loader-mod", "name": "LoaderMod", "cat": "V", "rolle": "E", "vn": "2.0.0"}],
+            "files": dict(new_files),
+            "dec": {"beziehungen": [], "gruppen": []},
+        }
+        insp = {
+            "loader-mod": {
+                "sha1": "b" * 40,
+                "mod_id": "loader-mod",
+                "jar_version": "2.0.0",
+                "depends": {"minecraft": "26.3", "fabricloader": ">=0.20.0"},
+            }
+        }
+        quarantine = {}
+        held, _, _, _ = guard_updates(
+            new_files, old_files, app, app, {"_v": INDEX_VERSION},
+            insp=insp, upd={"updates": [], "verlauf": []},
+            proj={"minecraftVersion": "26.3", "loaderVersion": "0.19.5"},
+            fetch_missing=False, quarantine=quarantine,
+        )
+        self.assertEqual(len(held), 1)
+        self.assertEqual(held[0]["art"], "loader-version")
+        self.assertEqual(new_files["loader-mod"][2], "a" * 40)
+        self.assertTrue(quarantine["loader-mod"]["b" * 40]["intrinsic"])
+
+    def test_optional_vs_core_ext_and_plus_preset_guard(self):
+        # 1. Optional mod colliding with CORE_EXT (sodium)
+        old_files = {
+            "sodium": ["u0", "sodium.jar", "0" * 40, "0" * 128, 100, [], "0.10.0", "Sodium", "m"],
+            "opt-ext": ["u1", "opt-1.jar", "1" * 40, "1" * 128, 100, [], "1.0.0", "OptExt", "m"],
+        }
+        new_files = {
+            **old_files,
+            "opt-ext": ["u2", "opt-2.jar", "2" * 40, "2" * 128, 100, [], "2.0.0", "OptExt", "m"],
+        }
+        app = {
+            "mods": [
+                {"slug": "sodium", "name": "Sodium", "cat": "P", "rolle": "E"},
+                {"slug": "opt-ext", "name": "OptExt", "cat": "V", "rolle": "E", "vn": "2.0.0"},
+            ],
+            "files": dict(new_files),
+            "dec": {"beziehungen": [], "gruppen": []},
+        }
+        insp = {
+            "sodium": {"sha1": "0" * 40, "mod_id": "sodium", "jar_version": "0.10.0", "depends": {"minecraft": "26.3"}},
+            "opt-ext": {
+                "sha1": "2" * 40, "mod_id": "opt-ext", "jar_version": "2.0.0",
+                "depends": {"minecraft": "26.3"}, "breaks": {"sodium": "*"},
+            },
+        }
+        held, _, _, _ = guard_updates(
+            new_files, old_files, app, app, {"_v": INDEX_VERSION},
+            insp=insp, upd={"updates": [], "verlauf": []},
+            proj={"minecraftVersion": "26.3"}, fetch_missing=False, quarantine={},
+        )
+        self.assertEqual(len(held), 1)
+        self.assertEqual(held[0]["art"], "core-compat")
+        self.assertEqual(held[0]["partner"], ["sodium"])
+        self.assertEqual(new_files["opt-ext"][2], "1" * 40)
+
+        # 2. Vanilla Plus K-mod colliding with another Vanilla Plus K-mod via Mixin Overwrite
+        old_plus = {
+            "plus-a": ["ua", "pa.jar", "a" * 40, "a" * 128, 100, [], "1.0.0", "PlusA", "m"],
+            "plus-b": ["ub", "pb-1.jar", "b" * 40, "b" * 128, 100, [], "1.0.0", "PlusB", "m"],
+        }
+        new_plus = {
+            **old_plus,
+            "plus-b": ["ub2", "pb-2.jar", "c" * 40, "c" * 128, 100, [], "2.0.0", "PlusB", "m"],
+        }
+        app_plus = {
+            "mods": [
+                {"slug": "plus-a", "name": "PlusA", "cat": "G", "rolle": "K"},
+                {"slug": "plus-b", "name": "PlusB", "cat": "G", "rolle": "K", "vn": "2.0.0"},
+            ],
+            "files": dict(new_plus),
+            "dec": {"beziehungen": [], "gruppen": []},
+        }
+        index_plus = {
+            "_v": INDEX_VERSION,
+            "plus-a": {"sha1": "a" * 40, "overwrites": [["net/minecraft/Foo", "bar", "()V", "a/M.class"]], "redirects": []},
+            "plus-b": {"sha1": "c" * 40, "overwrites": [["net/minecraft/Foo", "bar", "()V", "b/M.class"]], "redirects": []},
+        }
+        held2, _, _, _ = guard_updates(
+            new_plus, old_plus, app_plus, app_plus, index_plus,
+            insp={}, upd={"updates": [], "verlauf": []},
+            proj={"minecraftVersion": "26.3"}, fetch_missing=False, quarantine={},
+        )
+        self.assertEqual(len(held2), 1)
+        self.assertEqual(held2[0]["slug"], "plus-b")
+        self.assertEqual(held2[0]["art"], "preset-compat")
+        self.assertEqual(held2[0]["partner"], ["plus-a"])
+        self.assertEqual(new_plus["plus-b"][2], "b" * 40)
+
+    def test_rpcheck_rollback_and_quarantine_preservation(self):
+        from scripts.rpcheck import evaluate_rp_updates, parse_fmt
+
+        def make_rp_zip(pack_format):
+            buf = io.BytesIO()
+            with zipfile.ZipFile(buf, "w") as zf:
+                zf.writestr("pack.mcmeta", json.dumps({"pack": {"pack_format": pack_format, "description": "test"}}))
+            return buf.getvalue()
+
+        old_files = {
+            "rp-bad": ["u1", "rp-1.zip", "1" * 40, "1" * 128, 100, [], "1.0.0", "RPBad", "r"],
+            "rp-ok": ["u2", "rp-ok.zip", "2" * 40, "2" * 128, 100, [], "1.0.0", "RPOk", "r"],
+        }
+        files = {
+            "rp-bad": ["u1b", "rp-2.zip", "9" * 40, "9" * 128, 100, [], "2.0.0", "RPBad", "r"],
+            "rp-ok": ["u2", "rp-ok.zip", "2" * 40, "2" * 128, 100, [], "1.0.0", "RPOk", "r"],
+        }
+        old_rp = {
+            "rp-bad": {"sha1": "1" * 40, "ok": True, "grund": ""},
+        }
+        app = {
+            "mods": [
+                {"slug": "rp-bad", "name": "RPBad", "vn": "2.0.0"},
+                {"slug": "rp-ok", "name": "RPOk", "vn": "1.0.0"},
+            ],
+            "files": dict(files),
+        }
+        quarantine = {
+            "rp-ok": {"deadbeef" * 5: {"version": "0.9.0", "reason": "old bad", "intrinsic": True}},
+        }
+        upd = {
+            "updates": [{"slug": "rp-bad", "name": "RPBad", "von": "1.0.0", "auf": "2.0.0", "art": "release"}],
+            "verlauf": [],
+        }
+
+        def fetcher(_url, slug):
+            if slug == "rp-bad":
+                return make_rp_zip(15)  # incompatible with 97.1
+            return make_rp_zip(97.1)
+
+        out, rolled = evaluate_rp_updates(
+            files, old_files, old_rp, app, quarantine, parse_fmt("97.1"), "26.3",
+            upd=upd, fetcher=fetcher,
+        )
+        self.assertEqual(rolled, ["rp-bad"])
+        self.assertEqual(files["rp-bad"][2], "1" * 40)
+        self.assertEqual(app["mods"][0]["vn"], "1.0.0")
+        self.assertEqual(out["rp-bad"]["sha1"], "1" * 40)
+        self.assertTrue(out["rp-bad"]["ok"])
+        self.assertIn("9" * 40, quarantine["rp-bad"])
+        # Unchanged rp-ok passing ok=True must NOT wipe its existing quarantine entry
+        self.assertIn("deadbeef" * 5, quarantine["rp-ok"])
+
+    def test_build_packwiz_filters_rpbad_and_basisfehlt(self):
+        import scripts.build_packwiz as bp
+
+        orig_app = bp.APP_DATA
+        try:
+            bp.APP_DATA = {
+                "x": {
+                    "rpbad": ["rp-test-bad"],
+                    "basisfehlt": {"addon-missing-base": ["base-pack"]},
+                }
+            }
+            orig_m = bp.M
+            orig_f = bp.F
+            bp.M = list(orig_m) + [
+                {"slug": "rp-test-bad", "name": "RPBad", "cat": "V", "rolle": "K", "ampel": "G", "pt": "r"},
+                {"slug": "addon-missing-base", "name": "Addon", "cat": "G", "rolle": "K", "ampel": "G", "pt": "r"},
+            ]
+            bp.F = dict(orig_f)
+            bp.F["rp-test-bad"] = ["u", "f.zip", "1" * 40, "1" * 128, 10, [], "1.0", "RPBad", "r"]
+            bp.F["addon-missing-base"] = ["u", "a.zip", "2" * 40, "2" * 128, 10, [], "1.0", "Addon", "r"]
+            sel = bp.selection(True)
+            self.assertNotIn("rp-test-bad", sel)
+            self.assertNotIn("addon-missing-base", sel)
+        finally:
+            bp.APP_DATA = orig_app
+            bp.M = orig_m
+            bp.F = orig_f
+
+
 if __name__ == "__main__":
     unittest.main()
