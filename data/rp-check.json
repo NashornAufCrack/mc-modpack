@@ -707,10 +707,10 @@
 "grund": ""
 },
 "rotrblocks": {
-"sha1": "bd372caea207297c95e13b82026d38d41c47147d",
+"sha1": "36430cd5bc46934a796bfff6cf1f64644faaab9e",
 "ok": true,
-"von": 4.0,
-"bis": 999.0,
+"von": "4.0",
+"bis": "999",
 "grund": ""
 },
 "small-shield-totem": {
@@ -1056,7 +1056,7 @@
 "grund": ""
 },
 "modernarch": {
-"sha1": "2b0522d51d54be9e529b128621678096166db588",
+"sha1": "97f05799e10501bb0ac2c5cdea596b8adabdc95c",
 "ok": true,
 "von": "65.0",
 "bis": "99",

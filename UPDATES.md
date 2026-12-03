@@ -1,6 +1,6 @@
 # Update-Stand (26.3)
 
-Zuletzt geprüft: 2026-12-02
+Zuletzt geprüft: 2026-12-03
 
 ## Neue Versionen in den letzten 7 Tagen (automatisch übernommen)
 
@@ -143,10 +143,25 @@ Zuletzt geprüft: 2026-12-02
 - 2026-12-01: **realiscraft-je-realistic-default-textures-1.1.0** (Resource Pack) 1.42.3 → 1.43.0
 - 2026-12-02: **Hotwire** (Mod) 0.9.7-beta+mc26.1-26.3 → 0.9.7.1-beta+mc26.1-26.3 (beta)
 - 2026-12-02: **primes-hd-textures** (Resource Pack) 58 → 59
+- 2026-12-03: **Spatial GUI** (Mod) 1.13.0-fabric+26.3 → 1.13.1-fabric+26.3
+- 2026-12-03: **Matcha Flavoured** (Mod) 1.12.9+mod → 1.12.10+mod
+- 2026-12-03: **Fabric Language Kotlin** (Mod) 1.14.2+kotlin.2.4.21 → 1.14.4+kotlin.2.5.0
+- 2026-12-03: **oneconfig** (Mod) v1.10.1 → v1.10.4
+- 2026-12-03: **Compose Multiplatform** (Mod) v3.1.1 → v3.1.2
+- 2026-12-03: **clickthrough-plus** (Mod) 3.6.5+26.3-pre-3-fabric → 3.6.6+26.3-fabric
+- 2026-12-03: **chatting** (Mod) v3.2.7 → v3.2.8
+- 2026-12-03: **vanillahud** (Mod) v3.5.21 → v3.5.22
+- 2026-12-03: **Jacaranda - Enchantment Outlines** (Mod) 1.0.7 → 1.0.8 (beta)
+- 2026-12-03: **PolyCompose** (Mod) v3.1.1 → v3.1.2
+- 2026-12-03: **Asphodel API** (Mod) 1.3.1+26.3-fabric → 1.4.1+26.3-fabric
+- 2026-12-03: **rotrblocks** (Resource Pack) V88-3D-Foliage → V89-3D-Foliage
+- 2026-12-03: **modernarch** (Resource Pack) 4.11.1 → 4.13.1
+
 
 ## Verfügbar, aber nicht automatisch übernommen (20)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-beta.2-fabric (nur als beta)
+- More Culling: 1.9.1 → 1.9.2 (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
 - Reese's Sodium Options: mc26.3-2.2.5+fabric → mc26.3-2.2.7-beta.2+fabric (nur als beta)
 - Sodium Extra: mc26.3-0.9.5+fabric → mc26.3-0.9.7-beta.2+fabric (nur als beta)
 - Animatica: 0.6.3+26.3 → 0.7.0+beta.4+26.3-fabric (nur als beta)
@@ -154,6 +169,7 @@ Zuletzt geprüft: 2026-12-02
 - Immersive Hotbar: 1.3.0-26.3 → 1.4.0.alpha.1-26.3 (nur als alpha)
 - Tectonic: 3.0.32-fabric-26.3 → 3.1.0+beta2-fabric-26.3 (nur als beta)
 - Biomes O' Plenty: 26.3.0.0.7 → 26.3.0.0.18 (nur als beta)
+- libjf: 26.3.1 → 26.3.2 (Quarantäne: zurückgehalten: frühes Classloading vor Mixin-Init (libjf-unsafe-v0 lädt Object2LongOpenHashMap vor async FastUtilSynchronizeMixin))
 - Async: 0.2.5+alpha-26.3 → 0.2.6-hotfix+alpha-26.3 (Quarantäne: MixinTargetAlreadyLoadedException: utils.FastUtilSynchronizeMixin (Runtime-Start-Test 46575017319))
 - Multi Key Bindings: 1.3.5+26.3 → 1.4.1+26.3 (nur als beta)
 - jei: 31.14.0.72 → 31.24.0.132 (nur als beta)
@@ -164,10 +180,9 @@ Zuletzt geprüft: 2026-12-02
 - 3D Harnesses x Fresh Animations: 3.0.1 → 3.0.2 (nur als beta)
 - just-colored-lighting: 1.0.2 → 1.0.3 (nur als beta)
 - Zoomify: 2.17.0+mc26.3 → 2.17.1+mc26.3 (Abhängigkeit fehlt für 26.3: KotlinLangForge)
-- More Culling: 1.9.1 → 1.9.2 (zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
-- LibJF: 26.3.1 → 26.3.2 (Quarantäne: frühes Classloading vor Mixin-Init (libjf-unsafe-v0 lädt Object2LongOpenHashMap vor async FastUtilSynchronizeMixin))
 
-## Ohne neue Version seit über einer Woche (668)
+
+## Ohne neue Version seit über einer Woche (673)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -704,7 +719,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Refined Buckets: 3.0 (seit 2026-10-29)
 - Underlay: 1.0.5-hotfix.1 (seit 2026-10-30)
 - Healing Campfire: 26.3.0-7.1-fabric+forge+neo (seit 2026-10-30)
-- Matcha Flavoured: 1.12.9+mod (seit 2026-10-31)
 - Ixeris: 4.6.11+26.3-fabric (seit 2026-10-31)
 - Iris & Oculus Search: 1.8.4-fabric (seit 2026-10-31)
 - Fabrishot: 1.19.0 (seit 2026-10-31)
@@ -745,7 +759,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Punchy! x Tiny Takeover: 2.0.5 (seit 2026-11-07)
 - Carpet AMS Addition: mc26.3-v26.4-beta.4 (seit 2026-11-07)
 - [RELEASE] Simple Overlays: 1.1 (seit 2026-11-07)
-- More Culling: 1.9.2 (seit 2026-11-08)
+- More Culling: 1.9.1 (seit 2026-11-08)
 - Villager Names: 26.3.0-9.0-fabric+forge+neo (seit 2026-11-08)
 - ChoiceTheorem's Overhauled Village: 4.2.2a (seit 2026-11-08)
 - Fusion (Connected Textures): 1.3.16a-fabric-mc26.3 (seit 2026-11-08)
@@ -833,10 +847,16 @@ Sortiert nach Alter der aktuellen Datei.
 - RAY's 3D Ladders: 2.5 (seit 2026-11-22)
 - Chimes: 2.2.0 (seit 2026-11-22)
 - Smart Block Placement: 2.1 (seit 2026-11-23)
-- Jacaranda - Enchantment Outlines: 1.0.7 (seit 2026-11-23)
 - Physics Mod: 3.2.6 (seit 2026-11-24)
 - CliffTree: 4.0.3-fabric-26.3 (seit 2026-11-24)
 - Zombified Player: 2.0.0-Fabric-mc26.3 (seit 2026-11-24)
 - Carpet TIS Addition: v1.84.0-mc26.3 (seit 2026-11-24)
 - Atmosfera: 2.7.5+mc26.3 (seit 2026-11-24)
+- C2ME: 0.4.2-alpha.0.126+26.3 (seit 2026-11-25)
+- Advanced Loot Info (ALI): 26.3-2.6.0 (seit 2026-11-25)
+- More Villagers: Re-employed: 1.26.11.2 (seit 2026-11-25)
+- clientcommands: 2.16.5 (seit 2026-11-25)
+- Terrestria: 8.2.0-alpha.2 (seit 2026-11-25)
+- RAY's 3D Rails: 3.8 (seit 2026-11-25)
+- Immersive Interfaces: 0.8.3 (seit 2026-11-25)
 
