@@ -1,6 +1,6 @@
 # Update-Stand (26.3)
 
-Zuletzt geprüft: 2026-12-03
+Zuletzt geprüft: 2026-12-04
 
 ## Neue Versionen in den letzten 7 Tagen (automatisch übernommen)
 
@@ -156,9 +156,26 @@ Zuletzt geprüft: 2026-12-03
 - 2026-12-03: **Asphodel API** (Mod) 1.3.1+26.3-fabric → 1.4.1+26.3-fabric
 - 2026-12-03: **rotrblocks** (Resource Pack) V88-3D-Foliage → V89-3D-Foliage
 - 2026-12-03: **modernarch** (Resource Pack) 4.11.1 → 4.13.1
+- 2026-12-04: **Euphoria Patches** (Mod) 1.11.2-r5.10-fabric → 1.11.3-r5.10.1-fabric
+- 2026-12-04: **Distant Horizons** (Mod) 3.3.4-26.3 → 3.4.0-26.3
+- 2026-12-04: **Spatial GUI** (Mod) 1.13.1-fabric+26.3 → 1.13.2-fabric+26.3
+- 2026-12-04: **Clutter No More** (Mod) 3.1.3+26.3-fabric → 3.1.4+26.3-fabric
+- 2026-12-04: **Polymer** (Mod) 0.18.7+26.3 → 0.18.8+26.3
+- 2026-12-04: **TCDCommons API** (Mod) 5.9.1+fn-26.3 → 5.10.0+fn-26.3
+- 2026-12-04: **Better Statistics Screen** (Mod) 5.9.0+fn-26.3 → 5.10.0+fn-26.3
+- 2026-12-04: **Particular ✨ Reforged** (Mod) 1.6.1 → 1.6.2
+- 2026-12-04: **Horseman** (Mod) 1.7.7 → 1.7.8
+- 2026-12-04: **WalksyLib** (Mod) 2.0.7+26.3 → 2.0.8+26.3
+- 2026-12-04: **Swinging Lanterns** (Mod) 26.3-2.1.1 → 26.3-2.1.2
+- 2026-12-04: **essential** (Mod) 1.5.2 → 1.5.2.1
+- 2026-12-04: **Hotwire** (Mod) 0.9.7.1-beta+mc26.1-26.3 → 0.9.7.2-beta+mc26.1-26.3 (beta)
+- 2026-12-04: **Asphodel API** (Mod) 1.4.1+26.3-fabric → 1.4.2+26.3-fabric
+- 2026-12-04: **pacp** (Resource Pack) 2.5.4_01 → 2.5.4_02
+- 2026-12-04: **Complementary Reimagined** (Shader) r5.10 → r5.10.1
+- 2026-12-04: **Complementary Unbound** (Shader) r5.10 → r5.10.1
 
 
-## Verfügbar, aber nicht automatisch übernommen (20)
+## Verfügbar, aber nicht automatisch übernommen (21)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-beta.2-fabric (nur als beta)
 - More Culling: 1.9.1 → 1.9.2 (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
@@ -177,12 +194,13 @@ Zuletzt geprüft: 2026-12-03
 - plasmo-voice: fabric-26.3-2.1.17 → fabric-26.3-2.2.0-beta.4 (nur als beta)
 - viaversion: 5.12.2 → 5.12.4-SNAPSHOT+1140 (nur als beta)
 - x-plus-autofish: 1.5.1-fabric-mc26.3 → 2.0.0-fabric-mc26.3 (nur als beta)
+- viabackwards: 5.12.3 → 5.12.4-SNAPSHOT+679 (nur als beta)
 - 3D Harnesses x Fresh Animations: 3.0.1 → 3.0.2 (nur als beta)
 - just-colored-lighting: 1.0.2 → 1.0.3 (nur als beta)
 - Zoomify: 2.17.0+mc26.3 → 2.17.1+mc26.3 (Abhängigkeit fehlt für 26.3: KotlinLangForge)
 
 
-## Ohne neue Version seit über einer Woche (673)
+## Ohne neue Version seit über einer Woche (667)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -504,7 +522,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Critical Strike: 1.0.6+26.3-fabric (seit 2026-09-28)
 - Better Days: 26.3-4.1.1.7-FABRIC (seit 2026-09-28)
 - Noble Shaders: 1.9.9 (seit 2026-09-28)
-- Distant Horizons: 3.3.4-26.3 (seit 2026-09-29)
 - Hopo Better Mineshaft: 1.3.8 (seit 2026-09-29)
 - Hopo Better Underwater Ruins: 1.2.9 (seit 2026-09-29)
 - Hopo Better Ruined Portals: 1.5.2 (seit 2026-09-29)
@@ -755,7 +772,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Incendium Biomes Only: 3.2.0-datapack (seit 2026-11-05)
 - Oh The Trees You'll Grow: 12.0.4-fabric (seit 2026-11-06)
 - Ecologics: 2.7.3-NeoFab (seit 2026-11-06)
-- Clutter No More: 3.1.3+26.3-fabric (seit 2026-11-07)
 - Punchy! x Tiny Takeover: 2.0.5 (seit 2026-11-07)
 - Carpet AMS Addition: mc26.3-v26.4-beta.4 (seit 2026-11-07)
 - [RELEASE] Simple Overlays: 1.1 (seit 2026-11-07)
@@ -780,7 +796,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Easy Magic: 26.3.1 (seit 2026-11-12)
 - Heart Crystals: 1.0.4-26.3 (seit 2026-11-12)
 - Enchanting Infuser: 26.3.1 (seit 2026-11-12)
-- Particular ✨ Reforged: 1.6.1 (seit 2026-11-13)
 - Fast Noise: 1.1.3+26.3 (seit 2026-11-13)
 - Unique Dark: 2.10 (seit 2026-11-13)
 - Packed Packs: 2.4.0+26.3 (seit 2026-11-14)
@@ -809,10 +824,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Dynamic Surroundings: 5.2.0 (seit 2026-11-17)
 - Cinematic Respawn: 26.3-fabric-1.5.0 (seit 2026-11-18)
 - Dungeons and Taverns: 6.2.0+mod (seit 2026-11-18)
-- Swinging Lanterns: 26.3-2.1.1 (seit 2026-11-18)
 - TT20 (TPS Fixer): 0.9.3 (seit 2026-11-18)
-- Complementary Reimagined: r5.10 (seit 2026-11-18)
-- Complementary Unbound: r5.10 (seit 2026-11-18)
 - Lithium: mc26.3-0.26.4-fabric (seit 2026-11-19)
 - Raise Sound Limit Simplified: 1.4.1 (seit 2026-11-19)
 - Particle Rain: v4.0.4+26.3-fabric (seit 2026-11-19)
@@ -820,12 +832,10 @@ Sortiert nach Alter der aktuellen Datei.
 - BetterEnd: 26.302.2 (seit 2026-11-19)
 - BetterNether: 26.302.2 (seit 2026-11-19)
 - No Chat Reports: Fabric-MC26.3-v2.21.3 (seit 2026-11-20)
-- Euphoria Patches: 1.11.2-r5.10-fabric (seit 2026-11-20)
 - Inventory Particles: 4.0.0+26.3+fabric (seit 2026-11-20)
 - Repurposed Structures: 7.8.5+26.3-fabric (seit 2026-11-20)
 - Diorama: 0.11.0+26.3 (seit 2026-11-20)
 - Particle Effects: 1.7.0+26.3+fabric (seit 2026-11-20)
-- Better Statistics Screen: 5.9.0+fn-26.3 (seit 2026-11-20)
 - quick pack: fabric-1.5.2+26.3 (seit 2026-11-20)
 - Inventory Interactions: 2.3.0+26.3+fabric (seit 2026-11-20)
 - EnhancedVisuals: 1.8.36 (seit 2026-11-20)
@@ -843,7 +853,6 @@ Sortiert nach Alter der aktuellen Datei.
 - JourneyMap: 26.3-6.0.11+fabric (seit 2026-11-22)
 - Chat Heads: 1.3.3 (seit 2026-11-22)
 - RightClickHarvest: 4.7.2+26.3.x (seit 2026-11-22)
-- Horseman: 1.7.7 (seit 2026-11-22)
 - RAY's 3D Ladders: 2.5 (seit 2026-11-22)
 - Chimes: 2.2.0 (seit 2026-11-22)
 - Smart Block Placement: 2.1 (seit 2026-11-23)
@@ -859,4 +868,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Terrestria: 8.2.0-alpha.2 (seit 2026-11-25)
 - RAY's 3D Rails: 3.8 (seit 2026-11-25)
 - Immersive Interfaces: 0.8.3 (seit 2026-11-25)
+- Config Manager: 1.1.6 (seit 2026-11-26)
+- Reconnectible Chains: 2.6.1+26.3-fabric (seit 2026-11-26)
+- Rustling Leaves: 2.9.0+26.3-fabric (seit 2026-11-26)
 

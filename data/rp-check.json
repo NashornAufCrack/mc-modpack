@@ -958,10 +958,10 @@
 "grund": ""
 },
 "pacp": {
-"sha1": "5a1992338b6a94f6d1611b753449d4403b45b29c",
+"sha1": "340b41ed9a1b01d7c208957abf4ab071d04d9224",
 "ok": true,
-"von": 15.0,
-"bis": 97.0,
+"von": "15.0",
+"bis": "97",
 "grund": ""
 },
 "brays-zombie-overhaul-fresh-animations": {

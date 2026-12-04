@@ -4,7 +4,7 @@
     "name": "Remove Stardust Labs Intro Message",
     "pt": "mod",
     "desc": "A datapack/mod to remove the intro message that appears with Stardust Labs projects.",
-    "dl": 4107864,
+    "dl": 4109449,
     "follows": 279,
     "icon": "https://cdn.modrinth.com/data/sk4iFZGy/0844e9e08271943a1c3f4d0e2b57533212ffc2e4_96.webp",
     "gallery": [],
@@ -20,7 +20,7 @@
     "name": "WeatherRefind",
     "pt": "mod",
     "desc": "Replaces vanilla rain & snow with improved, more polished particles. Less visual clutter, more atmosphere.",
-    "dl": 58896,
+    "dl": 59188,
     "follows": 51,
     "icon": "https://cdn.modrinth.com/data/Qyzsewil/708c58dfc8848bad7dc7022b53615c632f9b4e8f_96.webp",
     "gallery": [
@@ -41,7 +41,7 @@
     "name": "Polymer Patch for Enderscape",
     "pt": "mod",
     "desc": "A Polymer Patch mod for Enderscape, allowing it to work fully server side!",
-    "dl": 12405,
+    "dl": 12417,
     "follows": 20,
     "icon": "https://cdn.modrinth.com/data/pR93ykIA/924a2732218a2912877cc2b36636825a2d62e7ef.png",
     "gallery": [
@@ -59,7 +59,7 @@
     "name": "Return my XP farm",
     "pt": "mod",
     "desc": "Always drop experience from zombified piglins if they were angry at player",
-    "dl": 8058,
+    "dl": 8065,
     "follows": 34,
     "icon": "https://cdn.modrinth.com/data/kuRpWzg6/1b8786a186a512597a8c061cfb52d76c09b825b0.png",
     "gallery": [],
@@ -75,7 +75,7 @@
     "name": "Landmines",
     "pt": "mod",
     "desc": "Landmines adds landmines that can explode, teleport, throw potions, and much more!",
-    "dl": 134922,
+    "dl": 134956,
     "follows": 50,
     "icon": "https://cdn.modrinth.com/data/umx3sWHn/6c789b76e035d5585b09e8a351db00d2e7bec57c_96.webp",
     "gallery": [],
@@ -87,23 +87,74 @@
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "enhanced-skyrecipes",
-    "name": "Enhanced SkyRecipes",
+    "slug": "reimagined-intro",
+    "name": "Reimagined Intro v4",
     "pt": "mod",
-    "desc": "Browse 8,000+ Hypixel SkyBlock items with crafting recipes, forge recipes, mob drops, NPC shops, essence upgrades, reforges, garden mutations and more. Smart search, autocomplete, and stat filters included.",
-    "dl": 688388,
-    "follows": 6,
-    "icon": "https://cdn.modrinth.com/data/Q7VEfkvq/11a086b3b455db9804636f3cba26e08174b16d44.webp",
+    "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
+    "dl": 585222,
+    "follows": 690,
+    "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
+    "gallery": [],
+    "source_video": {
+      "id": "9G3Pue9hHTc",
+      "url": "https://www.youtube.com/watch?v=9G3Pue9hHTc",
+      "title": "Intro"
+    },
+    "query": "minecraft viral mods tiktok 26.3"
+  },
+  {
+    "slug": "falling-leaves-plus",
+    "name": "Falling Leaves Plus",
+    "pt": "mod",
+    "desc": "Beautiful tree-specific falling leaves with branches, acorns, cones, and more.",
+    "dl": 54501,
+    "follows": 133,
+    "icon": "https://cdn.modrinth.com/data/PZyzzLjz/5c55cbf79e31f146371c9196c3ed748aa51e94f2_96.webp",
+    "gallery": [],
+    "source_video": {
+      "id": "9G3Pue9hHTc",
+      "url": "https://www.youtube.com/watch?v=9G3Pue9hHTc",
+      "title": "Falling Leaves"
+    },
+    "query": "minecraft viral mods tiktok 26.3"
+  },
+  {
+    "slug": "rains-random-items",
+    "name": "Minecraft, But It Rains Random Items..",
+    "pt": "mod",
+    "desc": "Every item in Minecraft can randomly rain from the sky. Survive the chaos, collect rare loot, and customize the rain speed to create your own challenge.",
+    "dl": 3528,
+    "follows": 8,
+    "icon": "https://cdn.modrinth.com/data/Tk3XTC6b/d1a142462caadd6083d0894a6aaadb5d98524c22_96.webp",
     "gallery": [
-      "https://cdn.modrinth.com/data/Q7VEfkvq/images/9e72ff46bab6f3cf729148624eb1e7412e81d1e6_350.webp",
-      "https://cdn.modrinth.com/data/Q7VEfkvq/images/09a6a8b81a5ebb8ea5c8fe04d3d21819521c5b54_350.webp",
-      "https://cdn.modrinth.com/data/Q7VEfkvq/images/075bd5bf4ee0a1dc27ff32244b57a3e8bce39133_350.webp",
-      "https://cdn.modrinth.com/data/Q7VEfkvq/images/6feaf7642771990c44db26adfed78d9479964e88_350.webp"
+      "https://cdn.modrinth.com/data/Tk3XTC6b/images/91979017f67cd9ba29e30f206e810b90f4a063c2_350.webp",
+      "https://cdn.modrinth.com/data/Tk3XTC6b/images/5af3bb1333e6da1bc99d5af8bebe2fe415e92969_350.webp"
     ],
     "source_video": {
-      "id": "6rJchjEiTLc",
-      "url": "https://www.youtube.com/watch?v=6rJchjEiTLc",
-      "title": "Search filters"
+      "id": "ozYYRiSdDdI",
+      "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
+      "title": "Create: Sky (NeoForge)"
+    },
+    "query": "minecraft aesthetic mods 26.3 fabric"
+  },
+  {
+    "slug": "cirrus",
+    "name": "Cirrus",
+    "pt": "mod",
+    "desc": "Cloud & skybox overhaul mod.",
+    "dl": 134016,
+    "follows": 497,
+    "icon": "https://cdn.modrinth.com/data/SJDzFJH7/d71c242ef0053e5979117d1b0755e35671ee88fb_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/SJDzFJH7/images/d71c242ef0053e5979117d1b0755e35671ee88fb_350.webp",
+      "https://cdn.modrinth.com/data/SJDzFJH7/images/b0c6ed3c7841461b7c4234a9fe372889ad58c6a2_350.webp",
+      "https://cdn.modrinth.com/data/SJDzFJH7/images/24f0fbb78731ae7905535bcfbf606086989df85c_350.webp",
+      "https://cdn.modrinth.com/data/SJDzFJH7/images/da07eab86e92eb28d72758a095c05a95b74fd82f_350.webp"
+    ],
+    "source_video": {
+      "id": "ozYYRiSdDdI",
+      "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
+      "title": "Cirrus (Fabric / NeoForge)"
     },
     "query": "minecraft aesthetic mods 26.3 fabric"
   },
@@ -112,7 +163,7 @@
     "name": "E-LITE shaders (MakeUp edit)",
     "pt": "shader",
     "desc": "A MakeUp - Ultra Fast shaders edit that is highly customizable, beautiful, and fast!",
-    "dl": 1795066,
+    "dl": 1798004,
     "follows": 397,
     "icon": "https://cdn.modrinth.com/data/LTvf5Tji/072376c650c8cec851cae74e2686599454d446f8_96.webp",
     "gallery": [
@@ -133,7 +184,7 @@
     "name": "Spudlight Shaders",
     "pt": "shader",
     "desc": "A lightweight shader pack with basic shadows, god rays, and waving leaves/water built and tuned for low-end GPUs. It is a fork of Mellow Shaders by TheCMK",
-    "dl": 2225,
+    "dl": 2254,
     "follows": 2,
     "icon": "https://cdn.modrinth.com/data/dSmVRdkN/3c5e694d863d0962576e2b40a414d87c879aedaf_96.webp",
     "gallery": [
@@ -146,5 +197,127 @@
       "title": "Mellow Shaders"
     },
     "query": "best minecraft shaders 26.3 iris"
+  },
+  {
+    "slug": "faithful-64x-fusion-glowing-ores-addon",
+    "name": "Faithful Fusion Glowing Ores 64x Addon",
+    "pt": "resourcepack",
+    "desc": "Addon for Faithful 64x texture pack. Make Ores Glow for non-Optifine users.",
+    "dl": 7044,
+    "follows": 5,
+    "icon": "https://cdn.modrinth.com/data/ph2BmwYS/58244d682337aef22242af72ff8d5c4cf87a8f2d_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/ph2BmwYS/images/d566153125f3d6c9fad3dc72c184bec9706897fa_350.webp",
+      "https://cdn.modrinth.com/data/ph2BmwYS/images/5d114b241580ca16a79a5823ebd6c6bf0c4ad3af_350.webp"
+    ],
+    "source_video": {
+      "id": "32YTDalzJvY",
+      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
+      "title": "Faithful 64x Texture Pack"
+    },
+    "query": "minecraft 26.3 resource packs showcase"
+  },
+  {
+    "slug": "anti-xray-pack",
+    "name": "Anti Xray",
+    "pt": "resourcepack",
+    "desc": "This is a simple resource pack which tries to prevent xray texture packs in 1.15+ when used as a server resource pack.",
+    "dl": 711971,
+    "follows": 144,
+    "icon": "https://cdn.modrinth.com/data/L6A5jvYc/56997b4c7d05f70664e024b0c0544d5cdeb6aa93_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/L6A5jvYc/images/5ba0d5157bcc3f86dfc91fb0ef6792010230a6bc_350.webp",
+      "https://cdn.modrinth.com/data/L6A5jvYc/images/5919b0394877ba07cbe82a9d04a3b3f43e26eb11_350.webp",
+      "https://cdn.modrinth.com/data/L6A5jvYc/images/328a386dab0b430d8bb2c4e9fd1e0502b95164e8_350.webp",
+      "https://cdn.modrinth.com/data/L6A5jvYc/images/6f0e4e47eebb482a06cdd35414f6f468e812d21b_350.webp"
+    ],
+    "source_video": {
+      "id": "32YTDalzJvY",
+      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
+      "title": "XRay Texture Pack"
+    },
+    "query": "minecraft 26.3 resource packs showcase"
+  },
+  {
+    "slug": "bare-bones-pbr-x-fresh-animations",
+    "name": "Bare Bones PBR x Fresh Animations",
+    "pt": "resourcepack",
+    "desc": "This pack adds specular texture to Fresh Animations | Reflective and emissive like the trailers !",
+    "dl": 24344,
+    "follows": 23,
+    "icon": "https://cdn.modrinth.com/data/8K3B1T4J/befc1dd4c62b08c347aeee40b60d183a231a2432_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/8K3B1T4J/images/71fccf576e299fdf9268c8a459ae81dcf7e336af_350.webp",
+      "https://cdn.modrinth.com/data/8K3B1T4J/images/1a6ee29f1c29d414caef95179e5e44eb4a81166c_350.webp",
+      "https://cdn.modrinth.com/data/8K3B1T4J/images/dc436e36fb1e1ece7a9dfc79afa41f7dfd7be1ef_350.webp",
+      "https://cdn.modrinth.com/data/8K3B1T4J/images/b3f9ff36e61b08f9f24b295ad0332fe4fd7184d0_350.webp"
+    ],
+    "source_video": {
+      "id": "32YTDalzJvY",
+      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
+      "title": "Fresh Animations Texture Pack"
+    },
+    "query": "minecraft 26.3 resource packs showcase"
+  },
+  {
+    "slug": "fullbright-sp",
+    "name": "Fullbright SP",
+    "pt": "resourcepack",
+    "desc": "Fullbright SP texture pack (Sodium with PolyTone)",
+    "dl": 169777,
+    "follows": 36,
+    "icon": "https://cdn.modrinth.com/data/RgVos2bo/625bf2722e27eb6b50a8eff3eb03c3842437241d_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/RgVos2bo/images/2a8b9866dc4e9aa9f902d47da110c8821fbf4f03_350.webp",
+      "https://cdn.modrinth.com/data/RgVos2bo/images/ebb2170d4ed045ea971e9cd96ce7441a8555e5d6_350.webp",
+      "https://cdn.modrinth.com/data/RgVos2bo/images/69d666e87d8e555bdad04a8a39bac037774feb99_350.webp",
+      "https://cdn.modrinth.com/data/RgVos2bo/images/f06b121dda3467bd6f0d4af2183170bc2c930caf_350.webp"
+    ],
+    "source_video": {
+      "id": "32YTDalzJvY",
+      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
+      "title": "FullBright Texture Pack"
+    },
+    "query": "minecraft 26.3 resource packs showcase"
+  },
+  {
+    "slug": "experience-orb-optimizer",
+    "name": "[EOO] Experience Orb Optimizer",
+    "pt": "mod",
+    "desc": "A lightweight Minecraft datapack that combines nearby experience orbs to reduce entity clutter and keep XP collection more manageable.",
+    "dl": 94,
+    "follows": 0,
+    "icon": "https://cdn.modrinth.com/data/zrHftCh7/e2f09d390cd494de09e35218fd8b72bebca77b8c_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/zrHftCh7/images/3633791821d78c3ea3e3661e8971ab66e95e667f_350.webp",
+      "https://cdn.modrinth.com/data/zrHftCh7/images/9a19ec76dc77ce08b03675b754372ad8a4a831d9_350.webp"
+    ],
+    "source_video": {
+      "id": "tOAXyCXY7ig",
+      "url": "https://www.youtube.com/watch?v=tOAXyCXY7ig",
+      "title": "Intro"
+    },
+    "query": "minecraft 26.3 datapacks"
+  },
+  {
+    "slug": "canyons_and_cliffs_and_biomes",
+    "name": "Canyons_and_Cliffs_and_Biomes",
+    "pt": "mod",
+    "desc": "The generation probability of canyons has been adjusted, and their size has been increased, while height limits have been optimized. The maximum height limit is now 1664, and the minimum height limit is -256. The resulting terrain generation will be improv",
+    "dl": 4055,
+    "follows": 7,
+    "icon": "https://cdn.modrinth.com/data/yMddyJ3X/a7d296b383f4a96dd7ceacb87fd6455c68a72f82_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/yMddyJ3X/images/eadb56700ccd28a951451ae463a9e50dcdb975c7_350.webp",
+      "https://cdn.modrinth.com/data/yMddyJ3X/images/449cac6a5d322836c7f574216aff8aa890155397_350.webp",
+      "https://cdn.modrinth.com/data/yMddyJ3X/images/aa89857b99dec7e635f5e264f2c2eccd6e38641c_350.webp",
+      "https://cdn.modrinth.com/data/yMddyJ3X/images/bf3901e927795b34ec8dc4681a2fba50902e5067_350.webp"
+    ],
+    "source_video": {
+      "id": "tOAXyCXY7ig",
+      "url": "https://www.youtube.com/watch?v=tOAXyCXY7ig",
+      "title": "Result"
+    },
+    "query": "minecraft 26.3 datapacks"
   }
 ]

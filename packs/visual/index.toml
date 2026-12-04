@@ -390,7 +390,7 @@ metafile = true
 
 [[files]]
 file = "mods/spatial-gui.pw.toml"
-hash = "af8eb24dd993e441cdc880b7bdafa44a8cbf7b8800ad4d55b38cc29b32ba9af8"
+hash = "3bfd4b546e69e8e1262754921c954b5eeb086593b3bbf606900e9a8b353b40de"
 metafile = true
 
 [[files]]
@@ -420,7 +420,7 @@ metafile = true
 
 [[files]]
 file = "mods/walksylib.pw.toml"
-hash = "a6e71632e3fc07727c6adfad3c8fac0f1bcc69a063e1cd2780eab867cd999d6e"
+hash = "46335518541fba996144d6fd42209592c82be446e049cef0b94e298369b38e8b"
 metafile = true
 
 [[files]]
