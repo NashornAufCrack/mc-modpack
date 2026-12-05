@@ -567,6 +567,22 @@
     "assets": []
   },
   {
+    "slug": "fabric-api",
+    "repo": "FabricMC/fabric-api",
+    "cur_ver": "0.168.0+26.3",
+    "gh_tag": "0.169.0+26.3",
+    "gh_name": "[26.3] Fabric API 0.169.0+26.3",
+    "published": "2026-12-04",
+    "prerelease": false,
+    "url": "https://github.com/FabricMC/fabric-api/releases/tag/0.169.0%2B26.3",
+    "assets": [
+      {
+        "name": "fabric-api-0.169.0+26.3.jar",
+        "url": "https://github.com/FabricMC/fabric-api/releases/download/0.169.0%2B26.3/fabric-api-0.169.0%2B26.3.jar"
+      }
+    ]
+  },
+  {
     "slug": "sodium-shadowy-path-blocks",
     "repo": "Rynnavinx/sodium-shadowy-path-blocks",
     "cur_ver": "8.0.0-fabric",
@@ -1704,6 +1720,22 @@
     "prerelease": false,
     "url": "https://github.com/RakambdaOrg/FallingTree/releases/tag/26.3.0.5",
     "assets": []
+  },
+  {
+    "slug": "universal-graves",
+    "repo": "Patbox/UniversalGraves",
+    "cur_ver": "3.13.0+26.3",
+    "gh_tag": "3.14.0+26.4",
+    "gh_name": "3.14.0+26.4",
+    "published": "2026-12-05",
+    "prerelease": false,
+    "url": "https://github.com/Patbox/UniversalGraves/releases/tag/3.14.0%2B26.4",
+    "assets": [
+      {
+        "name": "graves-3.14.0+26.4.jar",
+        "url": "https://github.com/Patbox/UniversalGraves/releases/download/3.14.0%2B26.4/graves-3.14.0%2B26.4.jar"
+      }
+    ]
   },
   {
     "slug": "leaves-be-gone",
@@ -3685,20 +3717,20 @@
   {
     "slug": "commandkeys",
     "repo": "TerminalMC/CommandKeys",
-    "cur_ver": "3.104.1+26.3",
-    "gh_tag": "v3.104.1+26.3-neoforge",
-    "gh_name": "v3.104.1+26.3-NeoForge",
-    "published": "2026-10-09",
+    "cur_ver": "3.104.2+26.3",
+    "gh_tag": "v3.104.2+26.3-neoforge",
+    "gh_name": "v3.104.2+26.3-NeoForge",
+    "published": "2026-12-05",
     "prerelease": false,
-    "url": "https://github.com/TerminalMC/CommandKeys/releases/tag/v3.104.1%2B26.3-neoforge",
+    "url": "https://github.com/TerminalMC/CommandKeys/releases/tag/v3.104.2%2B26.3-neoforge",
     "assets": [
       {
-        "name": "commandkeys-neoforge-3.104.1+26.3-sources.jar",
-        "url": "https://github.com/TerminalMC/CommandKeys/releases/download/v3.104.1%2B26.3-neoforge/commandkeys-neoforge-3.104.1%2B26.3-sources.jar"
+        "name": "commandkeys-neoforge-3.104.2+26.3-sources.jar",
+        "url": "https://github.com/TerminalMC/CommandKeys/releases/download/v3.104.2%2B26.3-neoforge/commandkeys-neoforge-3.104.2%2B26.3-sources.jar"
       },
       {
-        "name": "commandkeys-neoforge-3.104.1+26.3.jar",
-        "url": "https://github.com/TerminalMC/CommandKeys/releases/download/v3.104.1%2B26.3-neoforge/commandkeys-neoforge-3.104.1%2B26.3.jar"
+        "name": "commandkeys-neoforge-3.104.2+26.3.jar",
+        "url": "https://github.com/TerminalMC/CommandKeys/releases/download/v3.104.2%2B26.3-neoforge/commandkeys-neoforge-3.104.2%2B26.3.jar"
       }
     ]
   },

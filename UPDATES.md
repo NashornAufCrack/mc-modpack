@@ -1,6 +1,6 @@
 # Update-Stand (26.3)
 
-Zuletzt geprüft: 2026-12-04
+Zuletzt geprüft: 2026-12-05
 
 ## Neue Versionen in den letzten 7 Tagen (automatisch übernommen)
 
@@ -173,12 +173,34 @@ Zuletzt geprüft: 2026-12-04
 - 2026-12-04: **pacp** (Resource Pack) 2.5.4_01 → 2.5.4_02
 - 2026-12-04: **Complementary Reimagined** (Shader) r5.10 → r5.10.1
 - 2026-12-04: **Complementary Unbound** (Shader) r5.10 → r5.10.1
+- 2026-12-05: **Spatial GUI** (Mod) 1.13.2-fabric+26.3 → 1.13.2-hotfix-fabric+26.3
+- 2026-12-05: **Little Joys** (Mod) 26.3.0.2+fabric-26.3 → 26.3.0.3+fabric-26.3
+- 2026-12-05: **Waystones** (Mod) 26.3.0.3+fabric-26.3 → 26.3.0.4+fabric-26.3
+- 2026-12-05: **GGTU** (Mod) 1.2.3+mc26.3 → 1.2.4+mc26.3
+- 2026-12-05: **Balm** (Mod) 26.3.0.3+fabric-26.3 → 26.3.0.4+fabric-26.3
+- 2026-12-05: **Moog's Structure Lib (moogs_structures)** (Mod) 3.4.2-fabric-26.3 → 4.1.0-fabric-26.3
+- 2026-12-05: **Fusion (Connected Textures)** (Mod) 1.3.16a-fabric-mc26.3 → 1.3.17-fabric-mc26.3
+- 2026-12-05: **inventory-essentials** (Mod) 26.3.0.5+fabric-26.3 → 26.3.0.6+fabric-26.3
+- 2026-12-05: **Client Tweaks** (Mod) 26.3.0.1+fabric-26.3 → 26.3.0.2+fabric-26.3
+- 2026-12-05: **Command Keys** (Mod) 3.104.1+26.3 → 3.104.2+26.3
+- 2026-12-05: **Compose Multiplatform** (Mod) v3.1.2 → v3.1.3
+- 2026-12-05: **5555ff-lib** (Mod) v1.3.7+mod → v1.3.8+mod
+- 2026-12-05: **Hotwire** (Mod) 0.9.7.2-beta+mc26.1-26.3 → 0.9.7.3-beta+mc26.1-26.3 (beta)
+- 2026-12-05: **PolyCompose** (Mod) v3.1.2 → v3.1.3
+- 2026-12-05: **Fresh Animations: Extensions** (Resource Pack) 1.10.1 → 1.10.2
+- 2026-12-05: **fresh-animations-details** (Resource Pack) 2.4.0 → 2.4.1
+- 2026-12-05: **Fresh Animations: Quivers** (Resource Pack) 2.3.0 → 2.3.1
+- 2026-12-05: **Translations for Sodium** (Resource Pack) v9.1.0 → v9.2.0
+- 2026-12-05: **chat-reporting-helper** (Resource Pack) 7.0.3 → 8.0
+- 2026-12-05: **enchantment-glows** (Resource Pack) 1.12.1 → 1.12.2
+- 2026-12-05: **modded-omelet** (Resource Pack) 1.7.1 → 1.7.2
 
 
-## Verfügbar, aber nicht automatisch übernommen (21)
+## Verfügbar, aber nicht automatisch übernommen (22)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-beta.2-fabric (nur als beta)
 - More Culling: 1.9.1 → 1.9.2 (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium 0.9.2+mc26.3 (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
+- Fabric API: 0.168.0+26.3 → 0.169.0+26.3 (nur als beta)
 - Reese's Sodium Options: mc26.3-2.2.5+fabric → mc26.3-2.2.7-beta.2+fabric (nur als beta)
 - Sodium Extra: mc26.3-0.9.5+fabric → mc26.3-0.9.7-beta.2+fabric (nur als beta)
 - Animatica: 0.6.3+26.3 → 0.7.0+beta.4+26.3-fabric (nur als beta)
@@ -192,15 +214,15 @@ Zuletzt geprüft: 2026-12-04
 - jei: 31.14.0.72 → 31.24.0.132 (nur als beta)
 - Controlify (Controller support): 3.5.3+mc26.3 → 4.0.0-beta.1+mc26.3 (nur als beta)
 - plasmo-voice: fabric-26.3-2.1.17 → fabric-26.3-2.2.0-beta.4 (nur als beta)
-- viaversion: 5.12.2 → 5.12.4-SNAPSHOT+1140 (nur als beta)
+- viaversion: 5.12.2 → 5.12.4-SNAPSHOT+1145 (nur als beta)
 - x-plus-autofish: 1.5.1-fabric-mc26.3 → 2.0.0-fabric-mc26.3 (nur als beta)
-- viabackwards: 5.12.3 → 5.12.4-SNAPSHOT+679 (nur als beta)
+- viabackwards: 5.12.3 → 5.12.4-SNAPSHOT+683 (nur als beta)
 - 3D Harnesses x Fresh Animations: 3.0.1 → 3.0.2 (nur als beta)
 - just-colored-lighting: 1.0.2 → 1.0.3 (nur als beta)
 - Zoomify: 2.17.0+mc26.3 → 2.17.1+mc26.3 (Abhängigkeit fehlt für 26.3: KotlinLangForge)
 
 
-## Ohne neue Version seit über einer Woche (667)
+## Ohne neue Version seit über einer Woche (665)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -328,7 +350,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Capes: 1.5.10+26.3 (seit 2026-09-16)
 - Default Options: 26.3.0.1+fabric-26.3 (seit 2026-09-16)
 - InvMove: 0.9.6+26.3-fabric (seit 2026-09-16)
-- Client Tweaks: 26.3.0.1+fabric-26.3 (seit 2026-09-16)
 - No Fog: 26.3_Fabric (seit 2026-09-16)
 - Vectorientation: 1.1 (seit 2026-09-16)
 - Animated Doors: 2.0.2 (seit 2026-09-16)
@@ -610,7 +631,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Controlling: 26.3.4 (seit 2026-10-09)
 - Sound Culling: 2.1.0 (seit 2026-10-09)
 - Held Item Info: 1.9.3 (seit 2026-10-09)
-- Command Keys: 3.104.1+26.3 (seit 2026-10-09)
 - EMF Compat: Not Enough Animations: 1.2.1 (seit 2026-10-09)
 - Ambience: 2.2.0+26.3 (seit 2026-10-09)
 - Shield Fixes: 2.1.0+26.3 (seit 2026-10-09)
@@ -739,7 +759,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Ixeris: 4.6.11+26.3-fabric (seit 2026-10-31)
 - Iris & Oculus Search: 1.8.4-fabric (seit 2026-10-31)
 - Fabrishot: 1.19.0 (seit 2026-10-31)
-- Fresh Animations: Extensions: 1.10.1 (seit 2026-10-31)
 - Visual Effects+: 1.4.0 (seit 2026-10-31)
 - Mellow: 3.5 (seit 2026-10-31)
 - rainbow's foliage: polytone: 2.2 (seit 2026-10-31)
@@ -747,7 +766,6 @@ Sortiert nach Alter der aktuellen Datei.
 - This Rocks!: 1.10.0+26.3-fabric (seit 2026-11-01)
 - Fresh Animations: 1.11.2 (seit 2026-11-01)
 - Fresh Seeds: 1.3.2 (seit 2026-11-01)
-- Little Joys: 26.3.0.2+fabric-26.3 (seit 2026-11-02)
 - Spooky Doors: 26.3.0.2+fabric-26.3 (seit 2026-11-02)
 - TrashSlot: 26.3.0.2+fabric-26.3 (seit 2026-11-02)
 - Snow: 3.0.1+26.3-fabric (seit 2026-11-02)
@@ -778,7 +796,6 @@ Sortiert nach Alter der aktuellen Datei.
 - More Culling: 1.9.1 (seit 2026-11-08)
 - Villager Names: 26.3.0-9.0-fabric+forge+neo (seit 2026-11-08)
 - ChoiceTheorem's Overhauled Village: 4.2.2a (seit 2026-11-08)
-- Fusion (Connected Textures): 1.3.16a-fabric-mc26.3 (seit 2026-11-08)
 - Voxy Extra: 0.3.0+26.3 (seit 2026-11-08)
 - Fancy Crops: 1.4 (seit 2026-11-08)
 - Default-Style Christmas Pack: 26.3_v3.3 (seit 2026-11-08)
@@ -807,7 +824,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Beautify: Refabricated: 3.7.0-fabric+26.3 (seit 2026-11-14)
 - Streams Reflowing: 2.17.5 (seit 2026-11-15)
 - FallingTree: 26.3-26.3.0.5 (seit 2026-11-15)
-- Waystones: 26.3.0.3+fabric-26.3 (seit 2026-11-15)
 - Snow Under Trees: v1.7 (seit 2026-11-15)
 - My Totem Doll: 2.7.1+26.3+fabric (seit 2026-11-15)
 - Better Render Distance: 1.2.3 (seit 2026-11-15)
@@ -840,7 +856,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Inventory Interactions: 2.3.0+26.3+fabric (seit 2026-11-20)
 - EnhancedVisuals: 1.8.36 (seit 2026-11-20)
 - Punchy! Moves: 1.0.9b (seit 2026-11-21)
-- GGTU: 1.2.3+mc26.3 (seit 2026-11-21)
 - Offgrid: 1.0.7+26.3-fabric (seit 2026-11-21)
 - Elytra Trims: 4.9.6 (seit 2026-11-21)
 - Extreme sound muffler: 4.06-26.3 (seit 2026-11-21)
@@ -871,4 +886,9 @@ Sortiert nach Alter der aktuellen Datei.
 - Config Manager: 1.1.6 (seit 2026-11-26)
 - Reconnectible Chains: 2.6.1+26.3-fabric (seit 2026-11-26)
 - Rustling Leaves: 2.9.0+26.3-fabric (seit 2026-11-26)
+- ScalableLux: 0.3.0-alpha.0.7+26.3 (seit 2026-11-27)
+- Fancy World Animations: 1.3.12 (seit 2026-11-27)
+- Iris/Oculus Shader Folder: 1.4.4-fabric (seit 2026-11-27)
+- Voxy Server Side: 0.24.0 (seit 2026-11-27)
+- Lumenite Shaders: 2.29.13 (seit 2026-11-27)
 

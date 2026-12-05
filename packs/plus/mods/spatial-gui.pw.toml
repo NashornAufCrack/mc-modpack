@@ -1,13 +1,13 @@
 name = "Spatial GUI"
-filename = "spatial-gui-1.13.2+26.3-fabric.jar"
+filename = "spatial-gui-1.13.2-hotfix+26.3-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/zLBn2IE4/versions/8b9CnPz7/spatial-gui-1.13.2%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/zLBn2IE4/versions/s1XY1Onw/spatial-gui-1.13.2-hotfix%2B26.3-fabric.jar"
 hash-format = "sha512"
-hash = "7ca2899e6be5ec0b8e2f924feb3a1963e9857f811aaf42b78c50478897a644b1b4e8a6cb025613f2a5526f64603f8237448ecce15953c6044e291f69210aeb8e"
+hash = "818425845c1c0a951a4160497aa92d2d8f3a21af597c6e1360cd1c6cc090a10492032197c4aa80492461365559006056f2c772023a6f4aab91396be3599850cf"
 
 [update]
 [update.modrinth]
 mod-id = "zLBn2IE4"
-version = "8b9CnPz7"
+version = "s1XY1Onw"

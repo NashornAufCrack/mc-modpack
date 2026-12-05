@@ -1,129 +1,136 @@
 [
   {
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "pt": "mod",
+    "desc": "NeoForge's & Forge's config systems provided to other modding ecosystems. Designed for a multiloader architecture.",
+    "dl": 73421549,
+    "follows": 5200,
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "gallery": [],
+    "source_video": {
+      "id": "-s0UlXCmuI0",
+      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
+      "title": "Top 10 Minecraft Mods for 26.3!"
+    },
+    "query": "minecraft mods 26.3 showcase"
+  },
+  {
     "slug": "remove-terralith-intro-message",
     "name": "Remove Stardust Labs Intro Message",
     "pt": "mod",
     "desc": "A datapack/mod to remove the intro message that appears with Stardust Labs projects.",
-    "dl": 4109449,
-    "follows": 279,
+    "dl": 4111015,
+    "follows": 280,
     "icon": "https://cdn.modrinth.com/data/sk4iFZGy/0844e9e08271943a1c3f4d0e2b57533212ffc2e4_96.webp",
     "gallery": [],
     "source_video": {
-      "id": "Wk7b_VCPuBU",
-      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
-      "title": "Intro"
+      "id": "-s0UlXCmuI0",
+      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
+      "title": "INTRO"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "weatherrefind",
-    "name": "WeatherRefind",
+    "slug": "mielons-the-sift",
+    "name": "Mielon's The Sift 2.0",
     "pt": "mod",
-    "desc": "Replaces vanilla rain & snow with improved, more polished particles. Less visual clutter, more atmosphere.",
-    "dl": 59188,
-    "follows": 51,
-    "icon": "https://cdn.modrinth.com/data/Qyzsewil/708c58dfc8848bad7dc7022b53615c632f9b4e8f_96.webp",
+    "desc": "Explore The Sift: a strange dimension of Ichor, sculk, ancient life and resonant souls.",
+    "dl": 649425,
+    "follows": 407,
+    "icon": "https://cdn.modrinth.com/data/j0IfTxBq/1c915be0e740f0f3bb6c104dc15cee209b038587_96.webp",
     "gallery": [
-      "https://cdn.modrinth.com/data/Qyzsewil/images/e78defc53bb3b0c151c2075c3e174343fa8a368b_350.webp",
-      "https://cdn.modrinth.com/data/Qyzsewil/images/2e9b7a2db8fe5c01f0e30d129163ff855bc97607_350.webp",
-      "https://cdn.modrinth.com/data/Qyzsewil/images/2b03b4c86b47ff97fdbd7667617de43b37870b2d_350.webp",
-      "https://cdn.modrinth.com/data/Qyzsewil/images/051ffbdee4444a23e190930be1d178fef725f070_350.webp"
+      "https://cdn.modrinth.com/data/j0IfTxBq/images/27ee7aebe86ffe0bdb1e0b29ff37f3f708604dc2_350.webp",
+      "https://cdn.modrinth.com/data/j0IfTxBq/images/6c291bb44de69f71b1a4d9431723c3d958c4028a_350.webp",
+      "https://cdn.modrinth.com/data/j0IfTxBq/images/4184d95d1727f1e3567d169f532a180edc8e7327_350.webp",
+      "https://cdn.modrinth.com/data/j0IfTxBq/images/807058c7d164d45f7c05dc2dd7dabcd14b421452_350.webp"
     ],
     "source_video": {
-      "id": "Wk7b_VCPuBU",
-      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
-      "title": "Clutter No More (NeoForge, Fabric)"
+      "id": "-s0UlXCmuI0",
+      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
+      "title": "Mielon's The Sift"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "enderscape-polymer",
-    "name": "Polymer Patch for Enderscape",
+    "slug": "client-maps",
+    "name": "Client Maps",
     "pt": "mod",
-    "desc": "A Polymer Patch mod for Enderscape, allowing it to work fully server side!",
-    "dl": 12417,
-    "follows": 20,
-    "icon": "https://cdn.modrinth.com/data/pR93ykIA/924a2732218a2912877cc2b36636825a2d62e7ef.png",
+    "desc": "Save map data locally, leave servers without losing map data.\nUseful with Map In Slot, Minihud, Tweakeroo and other in inventory map display mods.",
+    "dl": 147244,
+    "follows": 113,
+    "icon": "https://cdn.modrinth.com/data/K7BL4mb2/9761dc774ba2b5c0fc74e9327497779bf1931f24.png",
     "gallery": [
-      "https://cdn.modrinth.com/data/pR93ykIA/images/31b9bc1a29c874f0ee11705377eb68a303bc037d_350.webp"
+      "https://cdn.modrinth.com/data/K7BL4mb2/images/9f15001da59a99de18c4da9191ca10fe529a3f09.png",
+      "https://cdn.modrinth.com/data/K7BL4mb2/images/7592b32849ff61dfb76abbdc15c983c9f7ff62fd.png",
+      "https://cdn.modrinth.com/data/K7BL4mb2/images/94a246449af0846ae225d24387f2c8f263db4438.png"
     ],
     "source_video": {
-      "id": "Wk7b_VCPuBU",
-      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
-      "title": "Enderscape (NeoForge, Fabric)"
+      "id": "-s0UlXCmuI0",
+      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
+      "title": "3D Maps"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "return-my-gold-farm",
-    "name": "Return my XP farm",
+    "slug": "moogs-glow-up",
+    "name": "Moog's Glow Up",
     "pt": "mod",
-    "desc": "Always drop experience from zombified piglins if they were angry at player",
-    "dl": 8065,
-    "follows": 34,
-    "icon": "https://cdn.modrinth.com/data/kuRpWzg6/1b8786a186a512597a8c061cfb52d76c09b825b0.png",
+    "desc": "I thought glow ink was pretty cool but didn't have enough uses, so I added a bunch of vanilla-feeling features that make it more fun to play around with.",
+    "dl": 322542,
+    "follows": 78,
+    "icon": "https://cdn.modrinth.com/data/iLlwyhcZ/941d94d2690d68769fa206e63190f84ccbd2fa65.gif",
     "gallery": [],
     "source_video": {
-      "id": "Wk7b_VCPuBU",
-      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
-      "title": "Zombified Player (NeoForge, Fabric)"
+      "id": "-s0UlXCmuI0",
+      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
+      "title": "Moog's Glow Up"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "landmines",
-    "name": "Landmines",
+    "slug": "enhanced-skyrecipes",
+    "name": "Enhanced SkyRecipes",
     "pt": "mod",
-    "desc": "Landmines adds landmines that can explode, teleport, throw potions, and much more!",
-    "dl": 134956,
-    "follows": 50,
-    "icon": "https://cdn.modrinth.com/data/umx3sWHn/6c789b76e035d5585b09e8a351db00d2e7bec57c_96.webp",
-    "gallery": [],
+    "desc": "Browse 8,000+ Hypixel SkyBlock items with crafting recipes, forge recipes, mob drops, NPC shops, essence upgrades, reforges, garden mutations and more. Smart search, autocomplete, and stat filters included.",
+    "dl": 699600,
+    "follows": 6,
+    "icon": "https://cdn.modrinth.com/data/Q7VEfkvq/11a086b3b455db9804636f3cba26e08174b16d44.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/Q7VEfkvq/images/9e72ff46bab6f3cf729148624eb1e7412e81d1e6_350.webp",
+      "https://cdn.modrinth.com/data/Q7VEfkvq/images/09a6a8b81a5ebb8ea5c8fe04d3d21819521c5b54_350.webp",
+      "https://cdn.modrinth.com/data/Q7VEfkvq/images/075bd5bf4ee0a1dc27ff32244b57a3e8bce39133_350.webp",
+      "https://cdn.modrinth.com/data/Q7VEfkvq/images/6feaf7642771990c44db26adfed78d9479964e88_350.webp"
+    ],
     "source_video": {
-      "id": "Wk7b_VCPuBU",
-      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
-      "title": "Landmines (NeoForge, Fabric)"
+      "id": "VUDB4FJ5phw",
+      "url": "https://www.youtube.com/watch?v=VUDB4FJ5phw",
+      "title": "Search filters"
     },
-    "query": "minecraft mods 26.3 showcase"
+    "query": "minecraft viral mods tiktok 26.3"
   },
   {
     "slug": "reimagined-intro",
     "name": "Reimagined Intro v4",
     "pt": "mod",
     "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
-    "dl": 585222,
+    "dl": 585926,
     "follows": 690,
     "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
     "gallery": [],
     "source_video": {
-      "id": "9G3Pue9hHTc",
-      "url": "https://www.youtube.com/watch?v=9G3Pue9hHTc",
+      "id": "ozYYRiSdDdI",
+      "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
       "title": "Intro"
     },
-    "query": "minecraft viral mods tiktok 26.3"
-  },
-  {
-    "slug": "falling-leaves-plus",
-    "name": "Falling Leaves Plus",
-    "pt": "mod",
-    "desc": "Beautiful tree-specific falling leaves with branches, acorns, cones, and more.",
-    "dl": 54501,
-    "follows": 133,
-    "icon": "https://cdn.modrinth.com/data/PZyzzLjz/5c55cbf79e31f146371c9196c3ed748aa51e94f2_96.webp",
-    "gallery": [],
-    "source_video": {
-      "id": "9G3Pue9hHTc",
-      "url": "https://www.youtube.com/watch?v=9G3Pue9hHTc",
-      "title": "Falling Leaves"
-    },
-    "query": "minecraft viral mods tiktok 26.3"
+    "query": "minecraft aesthetic mods 26.3 fabric"
   },
   {
     "slug": "rains-random-items",
     "name": "Minecraft, But It Rains Random Items..",
     "pt": "mod",
     "desc": "Every item in Minecraft can randomly rain from the sky. Survive the chaos, collect rare loot, and customize the rain speed to create your own challenge.",
-    "dl": 3528,
+    "dl": 3541,
     "follows": 8,
     "icon": "https://cdn.modrinth.com/data/Tk3XTC6b/d1a142462caadd6083d0894a6aaadb5d98524c22_96.webp",
     "gallery": [
@@ -142,8 +149,8 @@
     "name": "Cirrus",
     "pt": "mod",
     "desc": "Cloud & skybox overhaul mod.",
-    "dl": 134016,
-    "follows": 497,
+    "dl": 135027,
+    "follows": 499,
     "icon": "https://cdn.modrinth.com/data/SJDzFJH7/d71c242ef0053e5979117d1b0755e35671ee88fb_96.webp",
     "gallery": [
       "https://cdn.modrinth.com/data/SJDzFJH7/images/d71c242ef0053e5979117d1b0755e35671ee88fb_350.webp",
@@ -163,8 +170,8 @@
     "name": "E-LITE shaders (MakeUp edit)",
     "pt": "shader",
     "desc": "A MakeUp - Ultra Fast shaders edit that is highly customizable, beautiful, and fast!",
-    "dl": 1798004,
-    "follows": 397,
+    "dl": 1801040,
+    "follows": 398,
     "icon": "https://cdn.modrinth.com/data/LTvf5Tji/072376c650c8cec851cae74e2686599454d446f8_96.webp",
     "gallery": [
       "https://cdn.modrinth.com/data/LTvf5Tji/images/20136478b4568176829c5af5b16b2f7a32dc8540_350.webp",
@@ -184,7 +191,7 @@
     "name": "Spudlight Shaders",
     "pt": "shader",
     "desc": "A lightweight shader pack with basic shadows, god rays, and waving leaves/water built and tuned for low-end GPUs. It is a fork of Mellow Shaders by TheCMK",
-    "dl": 2254,
+    "dl": 2291,
     "follows": 2,
     "icon": "https://cdn.modrinth.com/data/dSmVRdkN/3c5e694d863d0962576e2b40a414d87c879aedaf_96.webp",
     "gallery": [
@@ -203,7 +210,7 @@
     "name": "Faithful Fusion Glowing Ores 64x Addon",
     "pt": "resourcepack",
     "desc": "Addon for Faithful 64x texture pack. Make Ores Glow for non-Optifine users.",
-    "dl": 7044,
+    "dl": 7051,
     "follows": 5,
     "icon": "https://cdn.modrinth.com/data/ph2BmwYS/58244d682337aef22242af72ff8d5c4cf87a8f2d_96.webp",
     "gallery": [
@@ -222,7 +229,7 @@
     "name": "Anti Xray",
     "pt": "resourcepack",
     "desc": "This is a simple resource pack which tries to prevent xray texture packs in 1.15+ when used as a server resource pack.",
-    "dl": 711971,
+    "dl": 712478,
     "follows": 144,
     "icon": "https://cdn.modrinth.com/data/L6A5jvYc/56997b4c7d05f70664e024b0c0544d5cdeb6aa93_96.webp",
     "gallery": [
@@ -243,7 +250,7 @@
     "name": "Bare Bones PBR x Fresh Animations",
     "pt": "resourcepack",
     "desc": "This pack adds specular texture to Fresh Animations | Reflective and emissive like the trailers !",
-    "dl": 24344,
+    "dl": 24391,
     "follows": 23,
     "icon": "https://cdn.modrinth.com/data/8K3B1T4J/befc1dd4c62b08c347aeee40b60d183a231a2432_96.webp",
     "gallery": [
@@ -264,7 +271,7 @@
     "name": "Fullbright SP",
     "pt": "resourcepack",
     "desc": "Fullbright SP texture pack (Sodium with PolyTone)",
-    "dl": 169777,
+    "dl": 169909,
     "follows": 36,
     "icon": "https://cdn.modrinth.com/data/RgVos2bo/625bf2722e27eb6b50a8eff3eb03c3842437241d_96.webp",
     "gallery": [
@@ -279,45 +286,5 @@
       "title": "FullBright Texture Pack"
     },
     "query": "minecraft 26.3 resource packs showcase"
-  },
-  {
-    "slug": "experience-orb-optimizer",
-    "name": "[EOO] Experience Orb Optimizer",
-    "pt": "mod",
-    "desc": "A lightweight Minecraft datapack that combines nearby experience orbs to reduce entity clutter and keep XP collection more manageable.",
-    "dl": 94,
-    "follows": 0,
-    "icon": "https://cdn.modrinth.com/data/zrHftCh7/e2f09d390cd494de09e35218fd8b72bebca77b8c_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/zrHftCh7/images/3633791821d78c3ea3e3661e8971ab66e95e667f_350.webp",
-      "https://cdn.modrinth.com/data/zrHftCh7/images/9a19ec76dc77ce08b03675b754372ad8a4a831d9_350.webp"
-    ],
-    "source_video": {
-      "id": "tOAXyCXY7ig",
-      "url": "https://www.youtube.com/watch?v=tOAXyCXY7ig",
-      "title": "Intro"
-    },
-    "query": "minecraft 26.3 datapacks"
-  },
-  {
-    "slug": "canyons_and_cliffs_and_biomes",
-    "name": "Canyons_and_Cliffs_and_Biomes",
-    "pt": "mod",
-    "desc": "The generation probability of canyons has been adjusted, and their size has been increased, while height limits have been optimized. The maximum height limit is now 1664, and the minimum height limit is -256. The resulting terrain generation will be improv",
-    "dl": 4055,
-    "follows": 7,
-    "icon": "https://cdn.modrinth.com/data/yMddyJ3X/a7d296b383f4a96dd7ceacb87fd6455c68a72f82_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/yMddyJ3X/images/eadb56700ccd28a951451ae463a9e50dcdb975c7_350.webp",
-      "https://cdn.modrinth.com/data/yMddyJ3X/images/449cac6a5d322836c7f574216aff8aa890155397_350.webp",
-      "https://cdn.modrinth.com/data/yMddyJ3X/images/aa89857b99dec7e635f5e264f2c2eccd6e38641c_350.webp",
-      "https://cdn.modrinth.com/data/yMddyJ3X/images/bf3901e927795b34ec8dc4681a2fba50902e5067_350.webp"
-    ],
-    "source_video": {
-      "id": "tOAXyCXY7ig",
-      "url": "https://www.youtube.com/watch?v=tOAXyCXY7ig",
-      "title": "Result"
-    },
-    "query": "minecraft 26.3 datapacks"
   }
 ]

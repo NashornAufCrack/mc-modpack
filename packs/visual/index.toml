@@ -50,7 +50,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "3f529d5fd5e99dbcba1364cfc68eefc9235e6956dcd05f4c6554116f89d9c9c9"
+hash = "46be4d885638873ee0ffe3aba8f661fababa4a0ee1ce0ac56d896ecac31c5338"
 metafile = true
 
 [[files]]
@@ -390,7 +390,7 @@ metafile = true
 
 [[files]]
 file = "mods/spatial-gui.pw.toml"
-hash = "3bfd4b546e69e8e1262754921c954b5eeb086593b3bbf606900e9a8b353b40de"
+hash = "c3b9383463c8c052de672250e6ad5400b736b81c2a2bb45eb8e3a2c74af8f7ba"
 metafile = true
 
 [[files]]
