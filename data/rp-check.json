@@ -602,7 +602,7 @@
 "grund": ""
 },
 "chat-reporting-helper": {
-"sha1": "5101f417ddcfd60bcd1f3b3950d967ae8030a73e",
+"sha1": "44019c93133a108eb6307b86d94c083a672ea5cf",
 "ok": true,
 "von": "18.0",
 "bis": "104",
@@ -930,7 +930,7 @@
 "grund": ""
 },
 "dark-smooth-gui": {
-"sha1": "cb5b323a5bc62f28dd0dbf1b05f5b82c66dee561",
+"sha1": "f186d1ca639a6d6e192f42c1a85303d36d0f8522",
 "ok": true,
 "von": "97.1",
 "bis": "97.1",
@@ -1399,10 +1399,10 @@
 "grund": ""
 },
 "better-moss": {
-"sha1": "966e03e34aeabbe551ae79603510f56422b04c25",
+"sha1": "225ffc01f60a9f6742b66e92151c211197c11250",
 "ok": true,
-"von": 97.1,
-"bis": 97.1,
+"von": "97.1",
+"bis": "97.1",
 "grund": ""
 },
 "hanging-leaves": {

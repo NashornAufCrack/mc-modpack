@@ -1,13 +1,13 @@
 name = "Diorama"
-filename = "diorama-0.11.0+26.3.jar"
+filename = "diorama-0.13.0+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/kwpTgbCk/versions/tczgYwKG/diorama-0.11.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/kwpTgbCk/versions/cHBVFOad/diorama-0.13.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "38fa077530fe3a55cdbc83d3621df6b1c0a6a1186f0181a7e13ffe4378c0f40b7c5426bdbc88f673109e3132241ad98e8af6eaf9039ef2cab11eb75b232d95b3"
+hash = "516d1b9808b7dc15d5b5aabc03ffda00d157172c429e61c8635a0074cc4e4f28ade59fc10af52c5d371ed308107cbc88b6ba93fdd49b2593b4f93cdc63ebacf2"
 
 [update]
 [update.modrinth]
 mod-id = "kwpTgbCk"
-version = "tczgYwKG"
+version = "cHBVFOad"

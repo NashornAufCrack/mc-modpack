@@ -1,4 +1,17 @@
 {
-  "datum": "2026-12-05",
-  "zurueckgehalten": []
+  "datum": "2026-12-06",
+  "zurueckgehalten": [
+    {
+      "slug": "iris",
+      "partner": [
+        "sodium"
+      ],
+      "wo": "iris erfordert sodium (['>=0.9.3-']), im Katalog ist aber 0.9.2+mc26.3",
+      "art": "core-compat",
+      "grund": "zurückgehalten: inkompatibel mit Core-Modpack (iris erfordert sodium (['>=0.9.3-']), im Katalog ist aber 0.9.2+mc26.3) – wird täglich neu geprüft",
+      "neu": "1.12.3+26.3-fabric",
+      "aktuell": "1.11.7+26.3-fabric",
+      "sha1": "49a06bbc38247351712248fcca0609e3e408a7aa"
+    }
+  ]
 }
