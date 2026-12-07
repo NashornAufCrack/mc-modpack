@@ -902,10 +902,10 @@
 "grund": ""
 },
 "spbr": {
-"sha1": "22873c8603fd351dc9663884ad3b4e2c18411b6e",
+"sha1": "13d33ff6a1f6367c3d55efaf73da5e6b02d80b21",
 "ok": true,
-"von": 65.0,
-"bis": 120.0,
+"von": "65.0",
+"bis": "120",
 "grund": ""
 },
 "excal": {
@@ -1140,10 +1140,10 @@
 "grund": ""
 },
 "xekrsquarepattern": {
-"sha1": "ca0bfd45b2f7c08d434735929641e5f0ff002469",
+"sha1": "19b83e802b4b21dd67f510e89a102cbcd2185cad",
 "ok": true,
-"von": 16.0,
-"bis": 999.0,
+"von": "16.0",
+"bis": "999",
 "grund": ""
 },
 "fresh-weapons-and-tools": {

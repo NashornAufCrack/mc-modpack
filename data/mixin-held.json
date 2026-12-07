@@ -1,14 +1,38 @@
 {
-  "datum": "2026-12-06",
+  "datum": "2026-12-07",
   "zurueckgehalten": [
+    {
+      "slug": "sodium",
+      "partner": [
+        "nvidium"
+      ],
+      "wo": "nvidium erfordert sodium (['0.9.2', '0.9.3']), im Core-Modpack ist aber 0.9.4+mc26.3",
+      "art": "jar-manifest",
+      "grund": "zurückgehalten: Core-Modpack-Inkompatibilität (nvidium erfordert sodium (['0.9.2', '0.9.3']), im Core-Modpack ist aber 0.9.4+mc26.3) – wird täglich neu geprüft",
+      "neu": "mc26.3-0.9.4-fabric",
+      "aktuell": "mc26.3-0.9.2-fabric",
+      "sha1": "861d8a780378d6b4ee7aa0ec4b15a41ae8ef9d72"
+    },
+    {
+      "slug": "moreculling",
+      "partner": [
+        "sodium"
+      ],
+      "wo": "moreculling (breaks) schließt Core-Mod sodium mc26.3-0.9.2-fabric (<=0.9.3-beta.1) aus",
+      "art": "jar-manifest",
+      "grund": "zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium mc26.3-0.9.2-fabric (<=0.9.3-beta.1) aus) – wird täglich neu geprüft",
+      "neu": "1.9.2",
+      "aktuell": "1.9.1",
+      "sha1": "4acecf7b1414950c6eb853a8ff2820a7eb2b0069"
+    },
     {
       "slug": "iris",
       "partner": [
         "sodium"
       ],
-      "wo": "iris erfordert sodium (['>=0.9.3-']), im Katalog ist aber 0.9.2+mc26.3",
+      "wo": "iris erfordert sodium (['>=0.9.3-']), im Katalog ist aber mc26.3-0.9.2-fabric",
       "art": "core-compat",
-      "grund": "zurückgehalten: inkompatibel mit Core-Modpack (iris erfordert sodium (['>=0.9.3-']), im Katalog ist aber 0.9.2+mc26.3) – wird täglich neu geprüft",
+      "grund": "zurückgehalten: inkompatibel mit Core-Modpack (iris erfordert sodium (['>=0.9.3-']), im Katalog ist aber mc26.3-0.9.2-fabric) – wird täglich neu geprüft",
       "neu": "1.12.3+26.3-fabric",
       "aktuell": "1.11.7+26.3-fabric",
       "sha1": "49a06bbc38247351712248fcca0609e3e408a7aa"

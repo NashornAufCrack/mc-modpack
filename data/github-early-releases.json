@@ -2,35 +2,35 @@
   {
     "slug": "sodium",
     "repo": "CaffeineMC/sodium-fabric",
-    "cur_ver": "mc26.3-0.9.2-fabric",
-    "gh_tag": "mc26.3-0.9.4-beta.3",
-    "gh_name": "Sodium 0.9.4-beta.3 for Minecraft 26.3",
-    "published": "2026-12-05",
-    "prerelease": true,
-    "url": "https://github.com/CaffeineMC/sodium/releases/tag/mc26.3-0.9.4-beta.3",
+    "cur_ver": "mc26.3-0.9.4-fabric",
+    "gh_tag": "mc26.3-0.9.4",
+    "gh_name": "Sodium 0.9.4 for Minecraft 26.3",
+    "published": "2026-12-07",
+    "prerelease": false,
+    "url": "https://github.com/CaffeineMC/sodium/releases/tag/mc26.3-0.9.4",
     "assets": []
   },
   {
     "slug": "lithium",
     "repo": "CaffeineMC/lithium-fabric",
-    "cur_ver": "mc26.3-0.26.4-fabric",
-    "gh_tag": "mc26.3-0.26.4",
-    "gh_name": "Lithium 0.26.4 for Minecraft 26.3.x Fabric and Neoforge",
-    "published": "2026-11-19",
+    "cur_ver": "mc26.3-0.26.5-fabric",
+    "gh_tag": "mc26.3-0.26.5",
+    "gh_name": "Lithium 0.26.5 for Minecraft 26.3.x Fabric and Neoforge",
+    "published": "2026-12-06",
     "prerelease": false,
-    "url": "https://github.com/CaffeineMC/lithium/releases/tag/mc26.3-0.26.4",
+    "url": "https://github.com/CaffeineMC/lithium/releases/tag/mc26.3-0.26.5",
     "assets": [
       {
-        "name": "lithium-0.26.4+mc26.3-api.jar",
-        "url": "https://github.com/CaffeineMC/lithium/releases/download/mc26.3-0.26.4/lithium-0.26.4%2Bmc26.3-api.jar"
+        "name": "lithium-0.26.5+mc26.3-api.jar",
+        "url": "https://github.com/CaffeineMC/lithium/releases/download/mc26.3-0.26.5/lithium-0.26.5%2Bmc26.3-api.jar"
       },
       {
-        "name": "lithium-fabric-0.26.4+mc26.3.jar",
-        "url": "https://github.com/CaffeineMC/lithium/releases/download/mc26.3-0.26.4/lithium-fabric-0.26.4%2Bmc26.3.jar"
+        "name": "lithium-fabric-0.26.5+mc26.3.jar",
+        "url": "https://github.com/CaffeineMC/lithium/releases/download/mc26.3-0.26.5/lithium-fabric-0.26.5%2Bmc26.3.jar"
       },
       {
-        "name": "lithium-neoforge-0.26.4+mc26.3.jar",
-        "url": "https://github.com/CaffeineMC/lithium/releases/download/mc26.3-0.26.4/lithium-neoforge-0.26.4%2Bmc26.3.jar"
+        "name": "lithium-neoforge-0.26.5+mc26.3.jar",
+        "url": "https://github.com/CaffeineMC/lithium/releases/download/mc26.3-0.26.5/lithium-neoforge-0.26.5%2Bmc26.3.jar"
       }
     ]
   },
@@ -4629,6 +4629,22 @@
     ]
   },
   {
+    "slug": "styled-nicknames",
+    "repo": "Patbox/StyledNicknames",
+    "cur_ver": "1.14.0+26.3",
+    "gh_tag": "1.15.0+26.4",
+    "gh_name": "1.15.0+26.4",
+    "published": "2026-12-06",
+    "prerelease": false,
+    "url": "https://github.com/Patbox/StyledNicknames/releases/tag/1.15.0%2B26.4",
+    "assets": [
+      {
+        "name": "styled-nicknames-1.15.0+26.4.jar",
+        "url": "https://github.com/Patbox/StyledNicknames/releases/download/1.15.0%2B26.4/styled-nicknames-1.15.0%2B26.4.jar"
+      }
+    ]
+  },
+  {
     "slug": "boatview360",
     "repo": "AsOne2020/BoatView360",
     "cur_ver": "v1.0.6-mc26.3-fabric",
@@ -5167,15 +5183,15 @@
     "slug": "sleep-warp-updated",
     "repo": "Patbox/SleepWarp",
     "cur_ver": "2.13.0+26.3-rc-3",
-    "gh_tag": "2.13.0+26.3",
-    "gh_name": "2.13.0+26.3",
-    "published": "2026-09-14",
+    "gh_tag": "2.14.0+26.4",
+    "gh_name": "2.14.0+26.4",
+    "published": "2026-12-06",
     "prerelease": false,
-    "url": "https://github.com/Patbox/SleepWarp/releases/tag/2.13.0%2B26.3",
+    "url": "https://github.com/Patbox/SleepWarp/releases/tag/2.14.0%2B26.4",
     "assets": [
       {
-        "name": "sleepwarp-2.13.0+26.3-rc-3.jar",
-        "url": "https://github.com/Patbox/SleepWarp/releases/download/2.13.0%2B26.3/sleepwarp-2.13.0%2B26.3-rc-3.jar"
+        "name": "sleepwarp-2.14.0+26.4-rc-1.jar",
+        "url": "https://github.com/Patbox/SleepWarp/releases/download/2.14.0%2B26.4/sleepwarp-2.14.0%2B26.4-rc-1.jar"
       }
     ]
   },
@@ -5423,60 +5439,60 @@
   {
     "slug": "beautify-refabricated",
     "repo": "Suel-ki/beautify-stonecutter",
-    "cur_ver": "3.7.0-fabric+26.3",
-    "gh_tag": "3.7.0",
-    "gh_name": "beautify-stonecutter 3.7.0",
-    "published": "2026-11-14",
+    "cur_ver": "3.7.5-fabric+26.3",
+    "gh_tag": "3.7.5",
+    "gh_name": "beautify-stonecutter 3.7.5",
+    "published": "2026-12-07",
     "prerelease": false,
-    "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/tag/3.7.0",
+    "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/tag/3.7.5",
     "assets": [
       {
-        "name": "beautify-3.7.0-fabric+1.20.1-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B1.20.1-sources.jar"
+        "name": "beautify-3.7.5-fabric+1.20.1-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.20.1-sources.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+1.20.1.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B1.20.1.jar"
+        "name": "beautify-3.7.5-fabric+1.20.1.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.20.1.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+1.21.1-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B1.21.1-sources.jar"
+        "name": "beautify-3.7.5-fabric+1.21.1-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.21.1-sources.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+1.21.1.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B1.21.1.jar"
+        "name": "beautify-3.7.5-fabric+1.21.1.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.21.1.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+1.21.11-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B1.21.11-sources.jar"
+        "name": "beautify-3.7.5-fabric+1.21.11-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.21.11-sources.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+1.21.11.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B1.21.11.jar"
+        "name": "beautify-3.7.5-fabric+1.21.11.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.21.11.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+26.1.2-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B26.1.2-sources.jar"
+        "name": "beautify-3.7.5-fabric+26.1.2-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.1.2-sources.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+26.1.2.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B26.1.2.jar"
+        "name": "beautify-3.7.5-fabric+26.1.2.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.1.2.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+26.2-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B26.2-sources.jar"
+        "name": "beautify-3.7.5-fabric+26.2-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.2-sources.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+26.2.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B26.2.jar"
+        "name": "beautify-3.7.5-fabric+26.2.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.2.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+26.3-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B26.3-sources.jar"
+        "name": "beautify-3.7.5-fabric+26.3-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.3-sources.jar"
       },
       {
-        "name": "beautify-3.7.0-fabric+26.3.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.0/beautify-3.7.0-fabric%2B26.3.jar"
+        "name": "beautify-3.7.5-fabric+26.3.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.3.jar"
       }
     ]
   },
@@ -5774,36 +5790,36 @@
   {
     "slug": "better-tridents",
     "repo": "Fuzss/bettertridents",
-    "cur_ver": "26.3.1",
-    "gh_tag": "v26.3.1-mc26.3.x",
-    "gh_name": "v26.3.1-mc26.3.x",
-    "published": "2026-09-29",
+    "cur_ver": "26.3.2",
+    "gh_tag": "v26.3.2-mc26.3.x",
+    "gh_name": "v26.3.2-mc26.3.x",
+    "published": "2026-12-06",
     "prerelease": false,
-    "url": "https://github.com/Fuzss/better-tridents/releases/tag/v26.3.1-mc26.3.x",
+    "url": "https://github.com/Fuzss/better-tridents/releases/tag/v26.3.2-mc26.3.x",
     "assets": [
       {
-        "name": "bettertridents-v26.3.1-mc26.3.x+fabric-javadoc.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.1-mc26.3.x/bettertridents-v26.3.1-mc26.3.x%2Bfabric-javadoc.jar"
+        "name": "bettertridents-v26.3.2-mc26.3.x+fabric-javadoc.jar",
+        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bfabric-javadoc.jar"
       },
       {
-        "name": "bettertridents-v26.3.1-mc26.3.x+fabric-sources.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.1-mc26.3.x/bettertridents-v26.3.1-mc26.3.x%2Bfabric-sources.jar"
+        "name": "bettertridents-v26.3.2-mc26.3.x+fabric-sources.jar",
+        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bfabric-sources.jar"
       },
       {
-        "name": "bettertridents-v26.3.1-mc26.3.x+fabric.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.1-mc26.3.x/bettertridents-v26.3.1-mc26.3.x%2Bfabric.jar"
+        "name": "bettertridents-v26.3.2-mc26.3.x+fabric.jar",
+        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bfabric.jar"
       },
       {
-        "name": "bettertridents-v26.3.1-mc26.3.x+neoforge-javadoc.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.1-mc26.3.x/bettertridents-v26.3.1-mc26.3.x%2Bneoforge-javadoc.jar"
+        "name": "bettertridents-v26.3.2-mc26.3.x+neoforge-javadoc.jar",
+        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bneoforge-javadoc.jar"
       },
       {
-        "name": "bettertridents-v26.3.1-mc26.3.x+neoforge-sources.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.1-mc26.3.x/bettertridents-v26.3.1-mc26.3.x%2Bneoforge-sources.jar"
+        "name": "bettertridents-v26.3.2-mc26.3.x+neoforge-sources.jar",
+        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bneoforge-sources.jar"
       },
       {
-        "name": "bettertridents-v26.3.1-mc26.3.x+neoforge.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.1-mc26.3.x/bettertridents-v26.3.1-mc26.3.x%2Bneoforge.jar"
+        "name": "bettertridents-v26.3.2-mc26.3.x+neoforge.jar",
+        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bneoforge.jar"
       }
     ]
   },
@@ -6174,20 +6190,16 @@
   {
     "slug": "slabbed",
     "repo": "peetsamods/slabbed",
-    "cur_ver": "0.7.2-alpha+26.2-26.3",
-    "gh_tag": "slabbed-0.7.2-alpha+26.2-26.3",
-    "gh_name": "Slabbed 0.7.2-alpha+26.2-26.3",
-    "published": "2026-11-21",
+    "cur_ver": "0.7.3-alpha+26.2-26.3",
+    "gh_tag": "slabbed-0.7.3-alpha+26.2-26.3",
+    "gh_name": "Slabbed 0.7.3-alpha+26.2-26.3",
+    "published": "2026-12-06",
     "prerelease": true,
-    "url": "https://github.com/peetsamods/slabbed/releases/tag/slabbed-0.7.2-alpha%2B26.2-26.3",
+    "url": "https://github.com/peetsamods/slabbed/releases/tag/slabbed-0.7.3-alpha%2B26.2-26.3",
     "assets": [
       {
-        "name": "slabbed-0.7.2-alpha+26.2-26.3-sources.jar",
-        "url": "https://github.com/peetsamods/slabbed/releases/download/slabbed-0.7.2-alpha%2B26.2-26.3/slabbed-0.7.2-alpha%2B26.2-26.3-sources.jar"
-      },
-      {
-        "name": "slabbed-0.7.2-alpha+26.2-26.3.jar",
-        "url": "https://github.com/peetsamods/slabbed/releases/download/slabbed-0.7.2-alpha%2B26.2-26.3/slabbed-0.7.2-alpha%2B26.2-26.3.jar"
+        "name": "slabbed-0.7.3-alpha+26.2-26.3.jar",
+        "url": "https://github.com/peetsamods/slabbed/releases/download/slabbed-0.7.3-alpha%2B26.2-26.3/slabbed-0.7.3-alpha%2B26.2-26.3.jar"
       }
     ]
   },
