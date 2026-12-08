@@ -791,10 +791,10 @@
 "grund": ""
 },
 "oct": {
-"sha1": "645e8e898db03a037ccc8c24e2dfb85cd1d96cec",
+"sha1": "64aaa1c556295cf82ecef9a49f6e8ff5506fb130",
 "ok": true,
-"grund": "nicht prüfbar: Extra data: line 8 column 1 (char 152)",
-"versuche": 3
+"grund": "nicht prüfbar: Extra data: line 8 column 1 (char 153)",
+"versuche": 1
 },
 "actually-3d-stuff": {
 "sha1": "f1a414190b379292602a3f01c0add6e733fe3849",
@@ -1140,7 +1140,7 @@
 "grund": ""
 },
 "xekrsquarepattern": {
-"sha1": "19b83e802b4b21dd67f510e89a102cbcd2185cad",
+"sha1": "8a955dd75ceb2647676249bd14590aabab0a0ff2",
 "ok": true,
 "von": "16.0",
 "bis": "999",
@@ -1287,9 +1287,9 @@
 "grund": ""
 },
 "realiscraft-je-realistic-default-textures-1.1.0": {
-"sha1": "0292b21f200f4785f982aca12a3150a065696c40",
+"sha1": "71c5c36c99f418a1422a4c1148559648de424150",
 "ok": true,
-"von": "65.0",
+"von": "84.0",
 "bis": "99",
 "grund": ""
 },

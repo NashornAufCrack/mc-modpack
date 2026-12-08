@@ -1,6 +1,6 @@
 # Update-Stand (26.3)
 
-Zuletzt geprüft: 2026-12-07
+Zuletzt geprüft: 2026-12-08
 
 ## Neue Versionen in den letzten 7 Tagen (automatisch übernommen)
 
@@ -237,12 +237,36 @@ Zuletzt geprüft: 2026-12-07
 - 2026-12-07: **xekrsquarepattern** (Resource Pack) v26.3.1_beta → v26.4.0
 - 2026-12-07: **mello** (Shader) 0.734 → 0.7341 (beta)
 - 2026-12-07: **Lumenite Shaders** (Shader) 2.29.13 → 2.29.25
+- 2026-12-08: **Lithium** (Mod) mc26.3-0.26.5-fabric → mc26.3-0.26.6-fabric
+- 2026-12-08: **Euphoria Patches** (Mod) 1.11.5-r5.10.1-fabric → 1.11.6-r5.10.1-fabric
+- 2026-12-08: **LambDynamicLights** (Mod) 4.13.0+26.3 → 4.13.1+26.3
+- 2026-12-08: **Xaero's Minimap** (Mod) fabric-26.3-26.6.2 → fabric-26.3-26.6.3
+- 2026-12-08: **Xaero's World Map** (Mod) fabric-26.3-1.47.2 → fabric-26.3-1.47.3
+- 2026-12-08: **Modonomicon** (Mod) 26.3-2.24.1 → 26.3-2.26.0
+- 2026-12-08: **Iris & Oculus Search** (Mod) 1.8.4-fabric → 1.8.5-fabric
+- 2026-12-08: **resourcify** (Mod) 1.8.7 → 1.8.8
+- 2026-12-08: **Horseman** (Mod) 1.7.8 → 1.7.9
+- 2026-12-08: **Iris/Oculus Shader Folder** (Mod) 1.4.4-fabric → 1.4.5-fabric
+- 2026-12-08: **overflowparticles** (Mod) v1.2.8 → v1.2.9
+- 2026-12-08: **2032 World Height** (Mod) 1.3+mod → 1.4+mod
+- 2026-12-08: **axiom** (Mod) 6.1.5 → 6.2.0
+- 2026-12-08: **xaeroplus** (Mod) 2.37.2+fabric-26.3 → 2.37.3+fabric-26.3
+- 2026-12-08: **azurelib** (Mod) 4.1.11 → 4.1.12
+- 2026-12-08: **StrawberryLib** (Mod) 26.3-r1 → 26.3-r2
+- 2026-12-08: **Ice Caves Backport** (Mod) 0.1.11+26.3-fabric → 0.1.11.1+26.3-fabric
+- 2026-12-08: **Hotwire** (Mod) 0.9.7.4-beta+mc26.1-26.3 → 0.9.7.5-beta+mc26.1-26.4 (beta)
+- 2026-12-08: **Asphodel API** (Mod) 1.4.2+26.3-fabric → 1.4.3+26.3-fabric
+- 2026-12-08: **oct** (Resource Pack) 1.2 → 1.2.1
+- 2026-12-08: **xekrsquarepattern** (Resource Pack) v26.4.0 → v26.4.1
+- 2026-12-08: **realiscraft-je-realistic-default-textures-1.1.0** (Resource Pack) 1.43.0 → 1.43.1
+- 2026-12-08: **BSL** (Shader) 10.1.8 → 10.1.9
 
-## Verfügbar, aber nicht automatisch übernommen (24)
+## Verfügbar, aber nicht automatisch übernommen (25)
 
+- Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-fabric (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (nvidium erfordert sodium (['0.9.2', '0.9.3']), im Core-Modpack ist aber 0.9.4+mc26.3) – wird täglich neu geprüft)
+- More Culling: 1.9.1 → 1.9.2 (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium mc26.3-0.9.2-fabric (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
 - Fabric API: 0.168.0+26.3 → 0.169.0+26.3 (nur als beta)
-- Reese's Sodium Options: mc26.3-2.2.5+fabric → mc26.3-2.2.7-beta.2+fabric (nur als beta)
-- Sodium Extra: mc26.3-0.9.5+fabric → mc26.3-0.9.7-beta.2+fabric (nur als beta)
+- Iris Shaders: 1.11.7+26.3-fabric → 1.12.3+26.3-fabric (Quarantäne: zurückgehalten: inkompatibel mit Core-Modpack (iris erfordert sodium (['>=0.9.3-']), im Katalog ist aber mc26.3-0.9.2-fabric) – wird täglich neu geprüft)
 - Animatica: 0.6.3+26.3 → 0.7.0+beta.4+26.3-fabric (nur als beta)
 - Detail Armor Bar: 5.3.2-26.3-fabric → 5.3.3-beta.1-26.3-fabric (nur als beta)
 - Immersive Hotbar: 1.3.0-26.3 → 1.4.0.alpha.1-26.3 (nur als alpha)
@@ -261,11 +285,11 @@ Zuletzt geprüft: 2026-12-07
 - gen-assets: 0.7.0 → 0.7.1 (Quarantäne: Pack-Format 42.0–92, 26.3 braucht 97.1)
 - just-colored-lighting: 1.0.2 → 1.0.3 (nur als beta)
 - Zoomify: 2.17.0+mc26.3 → 2.17.1+mc26.3 (Abhängigkeit fehlt für 26.3: KotlinLangForge)
-- Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-fabric (zurückgehalten: Core-Modpack-Inkompatibilität (nvidium erfordert sodium (['0.9.2', '0.9.3']), im Core-Modpack ist aber 0.9.4+mc26.3) – wird täglich neu geprüft)
-- More Culling: 1.9.1 → 1.9.2 (zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium mc26.3-0.9.2-fabric (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
-- Iris Shaders: 1.11.7+26.3-fabric → 1.12.3+26.3-fabric (zurückgehalten: inkompatibel mit Core-Modpack (iris erfordert sodium (['>=0.9.3-']), im Katalog ist aber mc26.3-0.9.2-fabric) – wird täglich neu geprüft)
+- Reese's Sodium Options: mc26.3-2.2.5+fabric → mc26.3-2.2.7+fabric (zurückgehalten: Core-Modpack-Inkompatibilität (reeses-sodium-options erfordert sodium (=0.9.4+mc26.3), im Core-Modpack ist aber 0.9.2+mc26.3) – wird täglich neu geprüft)
+- Sodium Extra: mc26.3-0.9.5+fabric → mc26.3-0.9.7+fabric (zurückgehalten: Core-Modpack-Inkompatibilität (sodium-extra erfordert sodium (0.9.4+mc26.3), im Core-Modpack ist aber 0.9.2+mc26.3) – wird täglich neu geprüft)
+- Chunks fade in: v3.0.29-26.3-fabric → v3.0.30-26.3-fabric (zurückgehalten: inkompatibel mit Core-Modpack (chunks-fade-in erfordert sodium (>=0.9.4), im Katalog ist aber 0.9.2+mc26.3) – wird täglich neu geprüft)
 
-## Ohne neue Version seit über einer Woche (657)
+## Ohne neue Version seit über einer Woche (652)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -320,7 +344,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Bushier Bushes: v3.2.0 (seit 2026-06-23)
 - Make Bubbles Pop: 0.3.4-fabric (seit 2026-07-02)
 - Just Expressions: 1.2.1 (seit 2026-07-05)
-- 2032 World Height: 1.3+mod (seit 2026-07-06)
 - Cosy Critters & Creepy Crawlies: v0.3.3+26.2-fabric (seit 2026-07-07)
 - AL's Skeletons Revamped x Fresh Animations: 2.0 (seit 2026-07-09)
 - 3D Harnesses x Fresh Animations: 3.0.1 (seit 2026-07-11)
@@ -351,7 +374,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Motschen's Better Leaves: 9.6 (seit 2026-09-14)
 - qrafty's Dappled Villages: 1.0+mod (seit 2026-09-14)
 - Dynamic FPS: 3.11.10 (seit 2026-09-15)
-- LambDynamicLights: 4.13.0+26.3 (seit 2026-09-15)
 - Falling Leaves: 2.0.8+26.3 (seit 2026-09-15)
 - Mouse Tweaks: 26.3-2.31-fabric (seit 2026-09-15)
 - Map Preview Icons: 0.2.0+mod (seit 2026-09-15)
@@ -439,7 +461,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Pickup Notifications: 3.0.1+26.3-fabric (seit 2026-09-17)
 - Icons: 1.14 (seit 2026-09-17)
 - Festive Mash-up: 1.0.19 (seit 2026-09-17)
-- Chunks fade in: v3.0.29-26.3-fabric (seit 2026-09-18)
 - Carpet: 26.3 (seit 2026-09-18)
 - Centered Crosshair: 1.6.0 (seit 2026-09-18)
 - Too Cheap!: 1.4.1+mc26.3 (seit 2026-09-18)
@@ -497,7 +518,6 @@ Sortiert nach Alter der aktuellen Datei.
 - VanitySlots: 3.0.1+26.3 (seit 2026-09-21)
 - Os' Colorful Grasses: Tall-26.3 (seit 2026-09-21)
 - Vanilla Experience+: v2.0 (seit 2026-09-21)
-- BSL: 10.1.8 (seit 2026-09-21)
 - Delete Worlds To Trash: 26.3.0 (seit 2026-09-22)
 - Item Highlighter: 1.2.3 (seit 2026-09-22)
 - Legendary Tooltips: 1.6.3 (seit 2026-09-22)
@@ -522,7 +542,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Controlify (Controller support): 3.5.3+mc26.3 (seit 2026-09-23)
 - Diagonal Fences: 26.3.0 (seit 2026-09-23)
 - PatPat [Mod & Plugin]: 1.3.2+26.3+fabric (seit 2026-09-23)
-- Reese's Sodium Options: mc26.3-2.2.5+fabric (seit 2026-09-24)
 - Debugify: 26.3.0.0 (seit 2026-09-24)
 - Geophilic: 3.7 (seit 2026-09-24)
 - Structory: 1.3.18+26.3 (seit 2026-09-24)
@@ -757,9 +776,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Steadfast: 0.9.0 (seit 2026-10-24)
 - Jutting Ores: 1.1 (seit 2026-10-24)
 - Beautify Shaders: 1.3.5 (seit 2026-10-24)
-- Sodium Extra: mc26.3-0.9.5+fabric (seit 2026-10-25)
-- Xaero's Minimap: fabric-26.3-26.6.2 (seit 2026-10-25)
-- Xaero's World Map: fabric-26.3-1.47.2 (seit 2026-10-25)
 - Shulker Box Tooltip: 5.4.3+26.3-fabric (seit 2026-10-25)
 - Tectonic: 3.0.32-fabric-26.3 (seit 2026-10-25)
 - InventoryHUD+: 3.4.37 (seit 2026-10-25)
@@ -789,7 +805,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Underlay: 1.0.5-hotfix.1 (seit 2026-10-30)
 - Healing Campfire: 26.3.0-7.1-fabric+forge+neo (seit 2026-10-30)
 - Ixeris: 4.6.11+26.3-fabric (seit 2026-10-31)
-- Iris & Oculus Search: 1.8.4-fabric (seit 2026-10-31)
 - Fabrishot: 1.19.0 (seit 2026-10-31)
 - Visual Effects+: 1.4.0 (seit 2026-10-31)
 - Mellow: 3.5 (seit 2026-10-31)
@@ -813,7 +828,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Crafting Tweaks: 26.3.0.2+fabric-26.3 (seit 2026-11-03)
 - Vocal Villagers: 1.5 (seit 2026-11-03)
 - Drigo 3D Lanterns x Punchy: 1.1.0 (seit 2026-11-03)
-- Ice Caves Backport: 0.1.11+26.3-fabric (seit 2026-11-03)
 - Chunky: 1.5.66 (seit 2026-11-04)
 - Chunky Border: 1.2.75 (seit 2026-11-04)
 - Emotecraft: 3.5.0-b.build.179 (seit 2026-11-04)
@@ -825,7 +839,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Punchy! x Tiny Takeover: 2.0.5 (seit 2026-11-07)
 - Carpet AMS Addition: mc26.3-v26.4-beta.4 (seit 2026-11-07)
 - [RELEASE] Simple Overlays: 1.1 (seit 2026-11-07)
-- More Culling: 1.9.2 (seit 2026-11-08)
+- More Culling: 1.9.1 (seit 2026-11-08)
 - Villager Names: 26.3.0-9.0-fabric+forge+neo (seit 2026-11-08)
 - ChoiceTheorem's Overhauled Village: 4.2.2a (seit 2026-11-08)
 - Voxy Extra: 0.3.0+26.3 (seit 2026-11-08)
@@ -911,7 +925,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Rustling Leaves: 2.9.0+26.3-fabric (seit 2026-11-26)
 - ScalableLux: 0.3.0-alpha.0.7+26.3 (seit 2026-11-27)
 - Fancy World Animations: 1.3.12 (seit 2026-11-27)
-- Iris/Oculus Shader Folder: 1.4.4-fabric (seit 2026-11-27)
 - Voxy Server Side: 0.24.0 (seit 2026-11-27)
 - BadOptimizations: 3.0.1 (seit 2026-11-28)
 - Flashback: 0.50.0 (seit 2026-11-28)
@@ -926,4 +939,10 @@ Sortiert nach Alter der aktuellen Datei.
 - Grim kingdoms: Lost structures & ruins Vanilla Edition: 2.0.1 (seit 2026-11-29)
 - AR1 Animated Typing: 2.0.1 (seit 2026-11-29)
 - Lumarit: 1.4 (seit 2026-11-29)
+- Mod Menu: 21.0.2 (seit 2026-11-30)
+- Better End Sky: 0.3.2+26.3 (seit 2026-11-30)
+- Presence Footsteps: 1.14.2+26.3 (seit 2026-11-30)
+- Friends & Foes: fabric-5.0.6+mc26.3 (seit 2026-11-30)
+- Litematica: 0.29.2 (seit 2026-11-30)
+- Tweakeroo: 0.30.2 (seit 2026-11-30)
 

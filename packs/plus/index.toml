@@ -245,7 +245,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "abd08c305d1aed7dd7d118b15da9c31518f806c42dc9c20870558c679c25c532"
+hash = "e8b968bda9693ac59b6b09b414e5a668bf64fbb8e3234d2421cbc4916a72cc8a"
 metafile = true
 
 [[files]]
@@ -260,7 +260,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "0f4b5beb0b221fa668c1ba5543c7c2a9abc15a055462a5e0f6099bcce9231444"
+hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
 metafile = true
 
 [[files]]

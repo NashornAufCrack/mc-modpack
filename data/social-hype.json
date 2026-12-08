@@ -4,7 +4,7 @@
     "name": "Remove Stardust Labs Intro Message",
     "pt": "mod",
     "desc": "A datapack/mod to remove the intro message that appears with Stardust Labs projects.",
-    "dl": 4116963,
+    "dl": 4119000,
     "follows": 281,
     "icon": "https://cdn.modrinth.com/data/sk4iFZGy/0844e9e08271943a1c3f4d0e2b57533212ffc2e4_96.webp",
     "gallery": [],
@@ -20,7 +20,7 @@
     "name": "WeatherRefind",
     "pt": "mod",
     "desc": "Replaces vanilla rain & snow with improved, more polished particles. Less visual clutter, more atmosphere.",
-    "dl": 60942,
+    "dl": 61322,
     "follows": 51,
     "icon": "https://cdn.modrinth.com/data/Qyzsewil/708c58dfc8848bad7dc7022b53615c632f9b4e8f_96.webp",
     "gallery": [
@@ -41,7 +41,7 @@
     "name": "Polymer Patch for Enderscape",
     "pt": "mod",
     "desc": "A Polymer Patch mod for Enderscape, allowing it to work fully server side!",
-    "dl": 12486,
+    "dl": 12513,
     "follows": 20,
     "icon": "https://cdn.modrinth.com/data/pR93ykIA/924a2732218a2912877cc2b36636825a2d62e7ef.png",
     "gallery": [
@@ -59,7 +59,7 @@
     "name": "Return my XP farm",
     "pt": "mod",
     "desc": "Always drop experience from zombified piglins if they were angry at player",
-    "dl": 8099,
+    "dl": 8116,
     "follows": 34,
     "icon": "https://cdn.modrinth.com/data/kuRpWzg6/1b8786a186a512597a8c061cfb52d76c09b825b0.png",
     "gallery": [],
@@ -75,7 +75,7 @@
     "name": "Landmines",
     "pt": "mod",
     "desc": "Landmines adds landmines that can explode, teleport, throw potions, and much more!",
-    "dl": 135175,
+    "dl": 135258,
     "follows": 50,
     "icon": "https://cdn.modrinth.com/data/umx3sWHn/6c789b76e035d5585b09e8a351db00d2e7bec57c_96.webp",
     "gallery": [],
@@ -91,24 +91,24 @@
     "name": "Reimagined Intro v4",
     "pt": "mod",
     "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
-    "dl": 588289,
+    "dl": 589211,
     "follows": 691,
     "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
     "gallery": [],
     "source_video": {
-      "id": "MelZXIQ0hto",
-      "url": "https://www.youtube.com/watch?v=MelZXIQ0hto",
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
       "title": "Intro"
     },
-    "query": "minecraft aesthetic mods 26.3 fabric"
+    "query": "minecraft viral mods tiktok 26.3"
   },
   {
     "slug": "chefs-delight",
     "name": "Chef's Delight - Farmer's Delight Villagers",
     "pt": "mod",
     "desc": "Add-on for the Farmer's Delight mod. Adds 2 new professions to villagers. Chef and Cook.\n\nDepends on Farmer's Delight.",
-    "dl": 9689436,
-    "follows": 1044,
+    "dl": 9698459,
+    "follows": 1047,
     "icon": "https://cdn.modrinth.com/data/pvcsfne4/4c31bd820651aaea721c87186a1007a415f1311e_96.webp",
     "gallery": [
       "https://cdn.modrinth.com/data/pvcsfne4/images/d56449788024587c0ff8f344089b26cc9aee6df2_350.webp",
@@ -128,7 +128,7 @@
     "name": "wind chimes",
     "pt": "mod",
     "desc": "gentle windchimes with smooth animations that sway and ring in the breeze",
-    "dl": 33882,
+    "dl": 34057,
     "follows": 39,
     "icon": "https://cdn.modrinth.com/data/I6BSgJNV/b5f04446ad4555509d134dee3a610656620189f3.png",
     "gallery": [
@@ -148,7 +148,7 @@
     "name": "Physical Falling Trees",
     "pt": "mod",
     "desc": "Cut down all the trees! \nDown with the floating trees!",
-    "dl": 182014,
+    "dl": 182457,
     "follows": 293,
     "icon": "https://cdn.modrinth.com/data/Lex0Jv5I/80da7f0660fc113a49c029977a0d8cdbd463d4e6_96.webp",
     "gallery": [
@@ -168,7 +168,7 @@
     "name": "E-LITE shaders (MakeUp edit)",
     "pt": "shader",
     "desc": "A MakeUp - Ultra Fast shaders edit that is highly customizable, beautiful, and fast!",
-    "dl": 1811933,
+    "dl": 1816046,
     "follows": 399,
     "icon": "https://cdn.modrinth.com/data/LTvf5Tji/072376c650c8cec851cae74e2686599454d446f8_96.webp",
     "gallery": [
@@ -189,7 +189,7 @@
     "name": "Spudlight Shaders",
     "pt": "shader",
     "desc": "A lightweight shader pack with basic shadows, god rays, and waving leaves/water built and tuned for low-end GPUs. It is a fork of Mellow Shaders by TheCMK",
-    "dl": 2420,
+    "dl": 2490,
     "follows": 2,
     "icon": "https://cdn.modrinth.com/data/dSmVRdkN/3c5e694d863d0962576e2b40a414d87c879aedaf_96.webp",
     "gallery": [
@@ -204,84 +204,41 @@
     "query": "best minecraft shaders 26.3 iris"
   },
   {
-    "slug": "faithful-64x-fusion-glowing-ores-addon",
-    "name": "Faithful Fusion Glowing Ores 64x Addon",
+    "slug": "basically-better-vanilla-hud",
+    "name": "Basically Better Vanilla Hud",
     "pt": "resourcepack",
-    "desc": "Addon for Faithful 64x texture pack. Make Ores Glow for non-Optifine users.",
-    "dl": 7070,
-    "follows": 5,
-    "icon": "https://cdn.modrinth.com/data/ph2BmwYS/58244d682337aef22242af72ff8d5c4cf87a8f2d_96.webp",
+    "desc": "this project adds new better enhanced vanilla-like Hud to your game. it looks good and keeps it steady for vanilla ! its taken from my original resource pack called \"basically Vanilla +\" if you want check it out !",
+    "dl": 116,
+    "follows": 1,
+    "icon": "https://cdn.modrinth.com/data/gl1yiTWk/d7e28d7f695b23e42fe6a015630665b57c25b32c_96.webp",
     "gallery": [
-      "https://cdn.modrinth.com/data/ph2BmwYS/images/d566153125f3d6c9fad3dc72c184bec9706897fa_350.webp",
-      "https://cdn.modrinth.com/data/ph2BmwYS/images/5d114b241580ca16a79a5823ebd6c6bf0c4ad3af_350.webp"
+      "https://cdn.modrinth.com/data/gl1yiTWk/images/b792655078ffb91a086265a1852bdf8f6f3efb89_350.webp"
     ],
     "source_video": {
-      "id": "32YTDalzJvY",
-      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
-      "title": "Faithful 64x Texture Pack"
+      "id": "0mwyZNvcRhg",
+      "url": "https://www.youtube.com/watch?v=0mwyZNvcRhg",
+      "title": "Enhanced vanilla looks"
     },
     "query": "minecraft 26.3 resource packs showcase"
   },
   {
-    "slug": "anti-xray-pack",
-    "name": "Anti Xray",
+    "slug": "smart-boost",
+    "name": "SMART BOOST",
     "pt": "resourcepack",
-    "desc": "This is a simple resource pack which tries to prevent xray texture packs in 1.15+ when used as a server resource pack.",
-    "dl": 714357,
-    "follows": 144,
-    "icon": "https://cdn.modrinth.com/data/L6A5jvYc/56997b4c7d05f70664e024b0c0544d5cdeb6aa93_96.webp",
+    "desc": "SMART BOOST is a minimalist texture pack, which is inspired by Minecraft trailer graphics.\nvery minimal and smooth graphics with cool and beautiful looks.\nSMART BOOST is a 16 pixel texture pack.\nversion from 1.16 to latest",
+    "dl": 42633,
+    "follows": 17,
+    "icon": "https://cdn.modrinth.com/data/N7pdPOrX/91fe0dcfdd6a49d81cf0cdc11af79d603ceff1f6.png",
     "gallery": [
-      "https://cdn.modrinth.com/data/L6A5jvYc/images/5ba0d5157bcc3f86dfc91fb0ef6792010230a6bc_350.webp",
-      "https://cdn.modrinth.com/data/L6A5jvYc/images/5919b0394877ba07cbe82a9d04a3b3f43e26eb11_350.webp",
-      "https://cdn.modrinth.com/data/L6A5jvYc/images/328a386dab0b430d8bb2c4e9fd1e0502b95164e8_350.webp",
-      "https://cdn.modrinth.com/data/L6A5jvYc/images/6f0e4e47eebb482a06cdd35414f6f468e812d21b_350.webp"
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/1dc9b07f4e2f84f0217df8e672afdb3d337b5bbe_350.webp",
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/93c30c43b18986319b6397e7fedbb5097882a824_350.webp",
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/670eb91242f6b58e26f6b18637d2c62855c514a9_350.webp",
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/4dbcc68a46acf9337e3b4d0bcbb85e711e92099b_350.webp"
     ],
     "source_video": {
-      "id": "32YTDalzJvY",
-      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
-      "title": "XRay Texture Pack"
-    },
-    "query": "minecraft 26.3 resource packs showcase"
-  },
-  {
-    "slug": "bare-bones-pbr-x-fresh-animations",
-    "name": "Bare Bones PBR x Fresh Animations",
-    "pt": "resourcepack",
-    "desc": "This pack adds specular texture to Fresh Animations | Reflective and emissive like the trailers !",
-    "dl": 24557,
-    "follows": 22,
-    "icon": "https://cdn.modrinth.com/data/8K3B1T4J/befc1dd4c62b08c347aeee40b60d183a231a2432_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/8K3B1T4J/images/71fccf576e299fdf9268c8a459ae81dcf7e336af_350.webp",
-      "https://cdn.modrinth.com/data/8K3B1T4J/images/1a6ee29f1c29d414caef95179e5e44eb4a81166c_350.webp",
-      "https://cdn.modrinth.com/data/8K3B1T4J/images/dc436e36fb1e1ece7a9dfc79afa41f7dfd7be1ef_350.webp",
-      "https://cdn.modrinth.com/data/8K3B1T4J/images/b3f9ff36e61b08f9f24b295ad0332fe4fd7184d0_350.webp"
-    ],
-    "source_video": {
-      "id": "32YTDalzJvY",
-      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
-      "title": "Fresh Animations Texture Pack"
-    },
-    "query": "minecraft 26.3 resource packs showcase"
-  },
-  {
-    "slug": "fullbright-sp",
-    "name": "Fullbright SP",
-    "pt": "resourcepack",
-    "desc": "Fullbright SP texture pack (Sodium with PolyTone)",
-    "dl": 170308,
-    "follows": 36,
-    "icon": "https://cdn.modrinth.com/data/RgVos2bo/625bf2722e27eb6b50a8eff3eb03c3842437241d_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/RgVos2bo/images/2a8b9866dc4e9aa9f902d47da110c8821fbf4f03_350.webp",
-      "https://cdn.modrinth.com/data/RgVos2bo/images/ebb2170d4ed045ea971e9cd96ce7441a8555e5d6_350.webp",
-      "https://cdn.modrinth.com/data/RgVos2bo/images/69d666e87d8e555bdad04a8a39bac037774feb99_350.webp",
-      "https://cdn.modrinth.com/data/RgVos2bo/images/f06b121dda3467bd6f0d4af2183170bc2c930caf_350.webp"
-    ],
-    "source_video": {
-      "id": "32YTDalzJvY",
-      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
-      "title": "FullBright Texture Pack"
+      "id": "0mwyZNvcRhg",
+      "url": "https://www.youtube.com/watch?v=0mwyZNvcRhg",
+      "title": "Trailer-inspired graphics"
     },
     "query": "minecraft 26.3 resource packs showcase"
   },
@@ -289,9 +246,9 @@
     "slug": "mini-blocks-datapack",
     "name": "Mini Blocks",
     "pt": "mod",
-    "desc": "550+ Mini Blocks in survival for both decoration and sound design!",
-    "dl": 53317,
-    "follows": 183,
+    "desc": "600+ Mini Blocks in survival for both decoration and sound design!",
+    "dl": 53490,
+    "follows": 184,
     "icon": "https://cdn.modrinth.com/data/sqhvLNrE/a33cac1dcfb1f0d56e26fc5701ab3442858ffb43_96.webp",
     "gallery": [
       "https://cdn.modrinth.com/data/sqhvLNrE/images/b9d6d519cf6dd1c4150f4e88730dc467d28ca965_350.webp",
@@ -310,7 +267,7 @@
     "name": "Display Cases",
     "pt": "mod",
     "desc": "Simple, interactive display cases that can store and showcase items in the world.",
-    "dl": 10629,
+    "dl": 10653,
     "follows": 70,
     "icon": "https://cdn.modrinth.com/data/eZ8HdbsB/5d7dffbc9170769c05d087edd5a1d1a94cc31580_96.webp",
     "gallery": [
@@ -330,7 +287,7 @@
     "name": "Fancy Doors",
     "pt": "mod",
     "desc": "A datapack that adds tools for building smooth-moving doors using block displays.",
-    "dl": 20,
+    "dl": 21,
     "follows": 0,
     "icon": "https://cdn.modrinth.com/data/16HLWqAO/749ae11bcfc92cfef8dc1a3ce0072818cf052a58_96.webp",
     "gallery": [
@@ -351,7 +308,7 @@
     "name": "Bow Armor Trims",
     "pt": "mod",
     "desc": "Make your bow trimmable just like your armor, choose between 198 different styles !",
-    "dl": 307,
+    "dl": 322,
     "follows": 4,
     "icon": "https://cdn.modrinth.com/data/cdOOEJ7n/33be107646b9d2e2316e40aed25a8c873fd4b149_96.webp",
     "gallery": [
@@ -371,7 +328,7 @@
     "name": "[EOO] Experience Orb Optimizer",
     "pt": "mod",
     "desc": "A lightweight Minecraft datapack that combines nearby experience orbs to reduce entity clutter and keep XP collection more manageable.",
-    "dl": 100,
+    "dl": 103,
     "follows": 0,
     "icon": "https://cdn.modrinth.com/data/zrHftCh7/e2f09d390cd494de09e35218fd8b72bebca77b8c_96.webp",
     "gallery": [
@@ -379,30 +336,9 @@
       "https://cdn.modrinth.com/data/zrHftCh7/images/9a19ec76dc77ce08b03675b754372ad8a4a831d9_350.webp"
     ],
     "source_video": {
-      "id": "ZwmogE_9xmQ",
-      "url": "https://www.youtube.com/watch?v=ZwmogE_9xmQ",
+      "id": "tOAXyCXY7ig",
+      "url": "https://www.youtube.com/watch?v=tOAXyCXY7ig",
       "title": "Intro"
-    },
-    "query": "minecraft 26.3 datapacks"
-  },
-  {
-    "slug": "dynamic-torches",
-    "name": "Dynamic Lights",
-    "pt": "mod",
-    "desc": "Adds dynamic lights for players, items, mobs, etc.",
-    "dl": 867276,
-    "follows": 688,
-    "icon": "https://cdn.modrinth.com/data/AK1n0IqM/aaafa5ece7b21224016b4c345cd2bcd092b39718_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/AK1n0IqM/images/c34666665ca6f8c47629e0758d2670c0d020fc1b_350.webp",
-      "https://cdn.modrinth.com/data/AK1n0IqM/images/f0c45513138d64c43f854445d4c43c2788980227_350.webp",
-      "https://cdn.modrinth.com/data/AK1n0IqM/images/28b51c7b159b85893ee287f14069881ad9e944c2_350.webp",
-      "https://cdn.modrinth.com/data/AK1n0IqM/images/c2aa8a4cb1b169d763e59a6c685a7870af326fce_350.webp"
-    ],
-    "source_video": {
-      "id": "ZwmogE_9xmQ",
-      "url": "https://www.youtube.com/watch?v=ZwmogE_9xmQ",
-      "title": "Dynamic Torches"
     },
     "query": "minecraft 26.3 datapacks"
   }

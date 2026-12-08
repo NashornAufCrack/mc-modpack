@@ -1,4 +1,4 @@
-Modrinth-Kandidaten: 517, CurseForge gefunden: 1021, davon mit 26.3-Fabric-Datei: 1008, Verteilung erlaubt: 956
+Modrinth-Kandidaten: 518, CurseForge gefunden: 1021, davon mit 26.3-Fabric-Datei: 1008, Verteilung erlaubt: 956
 {"n":"Cinematic Interactions","slug":"cinematic-interactions","v":true,"d":{"name":"Cinematic Interaction-Fabric-26.3-0.18.30.jar","url":"https://edge.forgecdn.net/files/9345/442/Cinematic%20Interaction-Fabric-26.3-0.18.30.jar","vers":["Client","Fabric","26.3"]}}
 {"n":"Cinematic Zoom","slug":"cinematic-zoom","v":true,"d":{"name":"CinematicZoom-Fabric-26.3-1.3.7.jar","url":"https://edge.forgecdn.net/files/9055/665/CinematicZoom-Fabric-26.3-1.3.7.jar","vers":["Client","Fabric","26.3"]}}
 {"n":"Cinematic Respawn","slug":"cinematic-respawn","v":true,"d":{"name":"cinematic_respawn-26.3-fabric-1.5.0.jar","url":"https://edge.forgecdn.net/files/9682/178/cinematic_respawn-26.3-fabric-1.5.0.jar","vers":["Client","Fabric","26.3"]}}
