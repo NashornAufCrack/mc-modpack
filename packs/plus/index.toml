@@ -50,7 +50,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
+hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
 metafile = true
 
 [[files]]
@@ -135,12 +135,12 @@ metafile = true
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
-hash = "84d6a2b87db74408c8fd2fd15792bad981ffbab43e1ee96b79aabded2604141c"
+hash = "4b17d4ef5dd3aece981665024cfeac12b88f869ca104ee276397543ef35b102b"
 metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "a656e88f492e67cf22bcc0bb1882f7d0432009534813a524c9ef78a5e3bd0770"
+hash = "3098eb28f31c73239d961a5037abe6bf1ac7022654fa48121e28379838266a65"
 metafile = true
 
 [[files]]
@@ -150,17 +150,17 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "de2e449e1257069f5b9570c66c52e30767b498c5722971a9f75a057794114d03"
+hash = "776163886f16a283c807b51dc8be1a544c90a4c7eec92a4cc435db71f339a5eb"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "1dd85d191486a7cd92c23ae734850a6a9d3041b0cea98da1a20ee47e599d2196"
+hash = "78068850df90327528e947a68fbc25754a3a9b2d84d4bd084c83c76b6594b40f"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "f2e351c2b4718afe539ee57231dfedd0570099b9f2705a676c38b26ab7bd9037"
+hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
 metafile = true
 
 [[files]]
@@ -220,7 +220,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "3bb2439ed9e9fb3fa980112396aead7723bd206289b4055db74b3f560b472f7f"
+hash = "66b2458cdd67910f0d12163ea71968471cafb6452c279c599a662317a7645234"
 metafile = true
 
 [[files]]
@@ -240,7 +240,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdabettergrass.pw.toml"
-hash = "12d175ee4acef193415be7dad383b66fb134583352c0b3ad8009c5b25f1bc621"
+hash = "b87d00106ba944cb9a4e16e3d440e1925c8830a185f73c3ea3b71ebcfef407c3"
 metafile = true
 
 [[files]]
@@ -340,12 +340,12 @@ metafile = true
 
 [[files]]
 file = "mods/punchy-fpa.pw.toml"
-hash = "0d3a998403deb41fd23ef0bed98fe7ec5cfeea92a265c39fe235b05d7a275b19"
+hash = "7eebd0c934822a6261197528ca9ca31e7c1b126e67a43f41cf7a3d5e0e9e984b"
 metafile = true
 
 [[files]]
 file = "mods/punchymoves.pw.toml"
-hash = "a3f230f892ce9793fbdcd71307f73fc061155dd3ff3a6938a5bdd490b7c12eec"
+hash = "1fbf2ae877574d1f85de5cba504519a9db35536a076a1deeafc87c5d0b96299a"
 metafile = true
 
 [[files]]
@@ -480,7 +480,7 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "7b82bfcde20d2ac0fb158c003caf5288523272ca462f519864ee424912e4e4dd"
+hash = "b8cf7111acc042453d826d6fa7725813ac32b65e7b1d026741323387023159a6"
 metafile = true
 
 [[files]]

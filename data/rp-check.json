@@ -35,10 +35,10 @@
 "grund": ""
 },
 "glowing-glints": {
-"sha1": "8702b133610f4b0eca7a91c45beaae8db48d2a10",
+"sha1": "3f38aac8df4c9ae74dacc94081a156168fdb0a86",
 "ok": true,
-"von": 15.0,
-"bis": 128.0,
+"von": "15.0",
+"bis": "128",
 "grund": ""
 },
 "recolourful-containers-gui": {
@@ -497,10 +497,10 @@
 "grund": ""
 },
 "fresh-skeleton-physics": {
-"sha1": "a6aef13b6c234622f9aff13da90ca971464f232d",
+"sha1": "9161bbac208d1752929b1b3b34dc5e2a666b9fc4",
 "ok": true,
-"von": 84.0,
-"bis": 97.0,
+"von": "84.0",
+"bis": "104",
 "grund": ""
 },
 "assorted-allays-x-fresh-animations": {
@@ -553,10 +553,10 @@
 "grund": ""
 },
 "3d-default": {
-"sha1": "1653ce04cd71f0dc94c3b2c47013e5d3c6e76dc2",
+"sha1": "fba32684b248c7694e48444c7b6c4e95f8a945d8",
 "ok": true,
-"von": 35.0,
-"bis": 97.114514,
+"von": "35.0",
+"bis": "104.114514",
 "grund": ""
 },
 "torches-reimagined": {
@@ -595,10 +595,10 @@
 "grund": ""
 },
 "translations-for-sodium": {
-"sha1": "8449f194e4f8913989c1520bd7acbc31084179dd",
+"sha1": "e183920fe24c610967d164dc998f2eef986d2319",
 "ok": true,
 "von": "15.0",
-"bis": "97",
+"bis": "104",
 "grund": ""
 },
 "chat-reporting-helper": {
@@ -623,10 +623,10 @@
 "grund": ""
 },
 "programmer-art-fix": {
-"sha1": "8082cef3aa75a5d8302acffd676fde87d5ac2843",
+"sha1": "35bcd781e2dc002d95e39da9fddbe50b3575df3b",
 "ok": true,
-"von": 77.0,
-"bis": 99.0,
+"von": "77.0",
+"bis": "104",
 "grund": ""
 },
 "enhanced-boss-bars": {
@@ -651,7 +651,7 @@
 "grund": ""
 },
 "unique-dark": {
-"sha1": "03240957f0da9e772886792644c86633a35ec918",
+"sha1": "bc04f054ade7d686b3436138fd2606d30a943054",
 "ok": true,
 "von": "18.0",
 "bis": "999",
@@ -679,10 +679,10 @@
 "grund": ""
 },
 "ashen": {
-"sha1": "a3645a8233ee6acbb4206cba7a411af15867729b",
+"sha1": "3e5445059463a2ede01ee74fdbc3462c8704aa11",
 "ok": true,
-"von": 22.0,
-"bis": 1000.0,
+"von": "22.0",
+"bis": "1000.0",
 "grund": ""
 },
 "cozyui-plus": {
@@ -770,7 +770,7 @@
 "grund": ""
 },
 "enchantment-glows": {
-"sha1": "8ae45d52b1b76a48574a7b204096516f00c699ba",
+"sha1": "dd8617e2cb844f05b2c96e8966fc92faca5442c6",
 "ok": true,
 "von": "34.0",
 "bis": "199",
@@ -794,7 +794,7 @@
 "sha1": "64aaa1c556295cf82ecef9a49f6e8ff5506fb130",
 "ok": true,
 "grund": "nicht prüfbar: Extra data: line 8 column 1 (char 153)",
-"versuche": 1
+"versuche": 2
 },
 "actually-3d-stuff": {
 "sha1": "f1a414190b379292602a3f01c0add6e733fe3849",
@@ -874,10 +874,10 @@
 "grund": ""
 },
 "mini-items-pack": {
-"sha1": "bb58c266b87f03153ecfbb242c1835cd0063e324",
+"sha1": "4017a1b726c254a29f068e05222ebb8e35e5fade",
 "ok": true,
-"von": 69.0,
-"bis": 97.0,
+"von": "69.0",
+"bis": "104",
 "grund": ""
 },
 "sparkles": {
@@ -888,10 +888,10 @@
 "grund": ""
 },
 "resprited": {
-"sha1": "9d1e6196e14ddc56725e6b180b50bbd16d9dd0a0",
+"sha1": "4cbec7a7cbaab39ce4241c49f6afb266ccdb0f74",
 "ok": true,
-"von": 55.0,
-"bis": 97.0,
+"von": "55.0",
+"bis": "104",
 "grund": ""
 },
 "better-flame-particles": {
@@ -958,10 +958,10 @@
 "grund": ""
 },
 "pacp": {
-"sha1": "340b41ed9a1b01d7c208957abf4ab071d04d9224",
+"sha1": "b65b4123bbdf132604b727fda9c23f4b40dcc4e0",
 "ok": true,
 "von": "15.0",
-"bis": "97",
+"bis": "104",
 "grund": ""
 },
 "brays-zombie-overhaul-fresh-animations": {
@@ -986,10 +986,10 @@
 "grund": ""
 },
 "small-held-items": {
-"sha1": "7e84b0d9eaafcf6d957ef2bbcec4a5a32a1e47b4",
+"sha1": "842dd39b869e87913f11e4d8e74dce43402821f2",
 "ok": true,
-"von": 34.0,
-"bis": 1000.0,
+"von": "34.0",
+"bis": "1000",
 "grund": ""
 },
 "story-mode-clouds": {
@@ -1014,10 +1014,10 @@
 "grund": "Pack-Format 69.0–88.0, 26.3 braucht 97.1"
 },
 "minecarts-with-wheels": {
-"sha1": "b9f4ef3197508f9ee326f98c93bec30de1de966a",
+"sha1": "a9e0cf050209b5ca2d16eac2f9979174c8c2b3a8",
 "ok": true,
-"von": 69.0,
-"bis": 97.0,
+"von": "69.0",
+"bis": "104",
 "grund": ""
 },
 "plastic-texture-pack": {
@@ -1203,10 +1203,10 @@
 "grund": ""
 },
 "rethoughted-spawn-eggs": {
-"sha1": "e6bbb7ca9580c1df29dc5b013cc155da2fbe29fd",
+"sha1": "017ccb777844294d3f8bf240517cbdd9400d7873",
 "ok": true,
-"von": 75.0,
-"bis": 97.0,
+"von": "75.0",
+"bis": "104",
 "grund": ""
 },
 "no-enchant-glint": {
@@ -1217,10 +1217,10 @@
 "grund": ""
 },
 "hypixel-skyblock-legacy": {
-"sha1": "3888862ea7263d9ad1fde3a9d15ab1bb3d5c3914",
+"sha1": "d77094f775bebb5d6a24b6cc894bb7b292e56aa2",
 "ok": true,
-"von": 75.0,
-"bis": 97.1,
+"von": "75.0",
+"bis": "104.0",
 "grund": ""
 },
 "mace-fusion": {

@@ -1,13 +1,13 @@
 name = "Punchy!"
-filename = "punchy-3.2b-fabric-26.3.jar"
+filename = "punchy-3.2c-fabric-26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/8aoMKplv/versions/JRytS9VK/punchy-3.2b-fabric-26.3.jar"
+url = "https://cdn.modrinth.com/data/8aoMKplv/versions/yXF9lsEp/punchy-3.2c-fabric-26.3.jar"
 hash-format = "sha512"
-hash = "58beb164c5f385ad73c3fc3bd75ff69b1fb87c69ddfc0697c99519692c4d83c5fe3dae184d0d025fb5c7f9bf2e1d05b9d0216ed632b7129c7b6b917a39e37b8f"
+hash = "8020e7c32f692b2f165a9b846e4a386fc2f1e53636f6a6dff8593d2e47c730d7514de3ee917813bd348d3843c22e427ff69436c0bbfec30b50ad5b224e3a40db"
 
 [update]
 [update.modrinth]
 mod-id = "8aoMKplv"
-version = "JRytS9VK"
+version = "yXF9lsEp"

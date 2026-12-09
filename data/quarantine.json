@@ -75,6 +75,16 @@
       "partners": {
         "sodium": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"
       }
+    },
+    "cab85f9954218be80ac8e79f4c3820ba04954ba4": {
+      "version": "mc26.3-2.2.9+fabric",
+      "reason": "zurückgehalten: Core-Modpack-Inkompatibilität (reeses-sodium-options erfordert sodium (=0.9.4+mc26.3), im Core-Modpack ist aber 0.9.2+mc26.3) – wird täglich neu geprüft",
+      "date": "2026-12-09",
+      "intrinsic": false,
+      "core_hash": "a5af0704b899d52b79fbb6a85c86a02ad531f8c3",
+      "partners": {
+        "sodium": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"
+      }
     }
   },
   "sodium-extra": {
@@ -96,6 +106,18 @@
       "date": "2026-12-08",
       "intrinsic": false,
       "core_hash": "89ac2f188f8797dac0599ed28218ae30c7e179fa",
+      "partners": {
+        "sodium": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"
+      }
+    }
+  },
+  "voxy": {
+    "aa67d42e163f25edacc9d69ebbfa4e7312288f3c": {
+      "version": "0.2.21-beta",
+      "reason": "zurückgehalten: inkompatibel mit Core-Modpack (voxy erfordert sodium (['=0.9.3', '>=0.9.4- <=0.9.4']), im Katalog ist aber 0.9.2+mc26.3) – wird täglich neu geprüft",
+      "date": "2026-12-09",
+      "intrinsic": false,
+      "core_hash": "a5af0704b899d52b79fbb6a85c86a02ad531f8c3",
       "partners": {
         "sodium": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"
       }
