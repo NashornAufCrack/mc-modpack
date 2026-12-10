@@ -3,11 +3,11 @@ filename = "Luminous Lanterns.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/9k8RMjsM/versions/S2z4ITQ6/Luminous%20Lanterns.zip"
+url = "https://cdn.modrinth.com/data/9k8RMjsM/versions/nMwRUjoE/Luminous%20Lanterns.zip"
 hash-format = "sha512"
-hash = "7a480a3d77d636b42142d707414aff7ecb45d27ef7d6a77b26bd0da03f9c9f9ab6b4594ff7b99ef4498b7a2b20c3f6398e993453007c0db28e241e95665280f6"
+hash = "df8aab3fd0f5c4b1e11349566b8b9b8c5dc68ced87b9bebfbc28a3a696a9c35c5e4856ad546cc8ba8b5e0462b97e6339868d8cc15e85441fbaa358e064820670"
 
 [update]
 [update.modrinth]
 mod-id = "9k8RMjsM"
-version = "S2z4ITQ6"
+version = "nMwRUjoE"

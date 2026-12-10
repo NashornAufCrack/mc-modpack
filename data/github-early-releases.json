@@ -473,7 +473,7 @@
   {
     "slug": "reeses-sodium-options",
     "repo": "FlashyReese/reeses-sodium-options",
-    "cur_ver": "mc26.3-2.2.9+fabric",
+    "cur_ver": "mc26.3-2.2.5+fabric",
     "gh_tag": "mc26.3-2.2.9",
     "gh_name": "mc26.3-2.2.9",
     "published": "2026-12-09",
@@ -893,124 +893,188 @@
   {
     "slug": "3dskinlayers",
     "repo": "tr7zw/3d-skin-layers",
-    "cur_ver": "1.11.4",
-    "gh_tag": "1.11.3",
-    "gh_name": "1.11.3(26.3.x-1.16.5)",
-    "published": "2026-09-17",
+    "cur_ver": "1.12.0",
+    "gh_tag": "1.11.4",
+    "gh_name": "1.11.4(26.3.x-1.16.5) ",
+    "published": "2026-10-18",
     "prerelease": false,
-    "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/tag/1.11.3",
+    "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/tag/1.11.4",
     "assets": [
       {
-        "name": "skinlayers3d-fabric-1.11.3-mc1.20.1.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-fabric-1.11.3-mc1.20.1.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.18.2.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.18.2.jar"
       },
       {
-        "name": "skinlayers3d-forge-1.11.3-mc1.21.1.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-forge-1.11.3-mc1.21.1.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.20.1.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.20.1.jar"
       },
       {
-        "name": "skinlayers3d-neoforge-1.11.3-mc1.20.2.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-neoforge-1.11.3-mc1.20.2.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.21.1.jar"
       },
       {
-        "name": "skinlayers3d-fabric-1.11.3-mc1.21.1.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-fabric-1.11.3-mc1.21.1.jar"
+        "name": "skinlayers3d-neoforge-1.11.4-mc1.20.4.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc1.20.4.jar"
       },
       {
-        "name": "skinlayers3d-forge-1.11.3-mc1.19.4.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-forge-1.11.3-mc1.19.4.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.20.6.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.20.6.jar"
       },
       {
-        "name": "skinlayers3d-forge-1.11.3-mc1.18.2.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-forge-1.11.3-mc1.18.2.jar"
+        "name": "skinlayers3d-neoforge-1.11.4-mc1.20.6.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc1.20.6.jar"
       },
       {
-        "name": "skinlayers3d-fabric-1.11.3-mc1.20.2.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-fabric-1.11.3-mc1.20.2.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.19.4.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.19.4.jar"
       },
       {
-        "name": "skinlayers3d-forge-1.11.3-mc1.19.2.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-forge-1.11.3-mc1.19.2.jar"
+        "name": "skinlayers3d-forge-1.11.4-mc1.20.6.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.20.6.jar"
       },
       {
-        "name": "skinlayers3d-neoforge-1.11.3-mc1.21.1.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-neoforge-1.11.3-mc1.21.1.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.21.3.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.21.3.jar"
       },
       {
-        "name": "skinlayers3d-neoforge-1.11.3-mc1.21.4.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-neoforge-1.11.3-mc1.21.4.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.19.2.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.19.2.jar"
       },
       {
-        "name": "skinlayers3d-fabric-1.11.3-mc1.16.5.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-fabric-1.11.3-mc1.16.5.jar"
+        "name": "skinlayers3d-forge-1.11.4-mc1.19.2.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.19.2.jar"
       },
       {
-        "name": "skinlayers3d-fabric-1.11.3-mc1.21.4.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-fabric-1.11.3-mc1.21.4.jar"
+        "name": "skinlayers3d-forge-1.11.4-mc1.18.2.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.18.2.jar"
       },
       {
-        "name": "skinlayers3d-forge-1.11.3-mc1.20.4.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-forge-1.11.3-mc1.20.4.jar"
+        "name": "skinlayers3d-forge-1.11.4-mc1.20.1.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.20.1.jar"
       },
       {
-        "name": "skinlayers3d-forge-1.11.3-mc1.20.1.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-forge-1.11.3-mc1.20.1.jar"
+        "name": "skinlayers3d-neoforge-1.11.4-mc1.20.2.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc1.20.2.jar"
       },
       {
-        "name": "skinlayers3d-fabric-1.11.3-mc1.19.2.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-fabric-1.11.3-mc1.19.2.jar"
+        "name": "skinlayers3d-neoforge-1.11.4-mc1.21.10.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc1.21.10.jar"
       },
       {
-        "name": "skinlayers3d-neoforge-1.11.3-mc1.21.3.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-neoforge-1.11.3-mc1.21.3.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.20.2.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.20.2.jar"
       },
       {
-        "name": "skinlayers3d-neoforge-1.11.3-mc1.20.4.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-neoforge-1.11.3-mc1.20.4.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.20.4.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.20.4.jar"
       },
       {
-        "name": "skinlayers3d-neoforge-1.11.3-mc1.21.11.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-neoforge-1.11.3-mc1.21.11.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.16.5.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.16.5.jar"
       },
       {
-        "name": "skinlayers3d-neoforge-1.11.3-mc1.21.10.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-neoforge-1.11.3-mc1.21.10.jar"
+        "name": "skinlayers3d-forge-1.11.4-mc1.20.2.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.20.2.jar"
       },
       {
-        "name": "skinlayers3d-forge-1.11.3-mc1.21.10.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-forge-1.11.3-mc1.21.10.jar"
+        "name": "skinlayers3d-forge-1.11.4-mc1.21.1.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.21.1.jar"
       },
       {
-        "name": "skinlayers3d-fabric-1.11.3-mc1.20.6.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-fabric-1.11.3-mc1.20.6.jar"
+        "name": "skinlayers3d-forge-1.11.4-mc1.21.10.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.21.10.jar"
       },
       {
-        "name": "skinlayers3d-forge-1.11.3-mc1.21.3.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-forge-1.11.3-mc1.21.3.jar"
+        "name": "skinlayers3d-neoforge-1.11.4-mc1.21.8.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc1.21.8.jar"
       },
       {
-        "name": "skinlayers3d-fabric-1.11.3-mc1.21.5.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-fabric-1.11.3-mc1.21.5.jar"
+        "name": "skinlayers3d-forge-1.11.4-mc1.21.5.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.21.5.jar"
       },
       {
-        "name": "skinlayers3d-neoforge-1.11.3-mc26.3.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-neoforge-1.11.3-mc26.3.jar"
+        "name": "skinlayers3d-forge-1.11.4-mc1.21.8.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.21.8.jar"
       },
       {
-        "name": "skinlayers3d-forge-1.11.3-mc1.21.8.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-forge-1.11.3-mc1.21.8.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.21.10.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.21.10.jar"
       },
       {
-        "name": "skinlayers3d-fabric-1.11.3-mc26.2.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-fabric-1.11.3-mc26.2.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.21.8.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.21.8.jar"
       },
       {
-        "name": "skinlayers3d-neoforge-1.11.3-mc26.1.2.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-neoforge-1.11.3-mc26.1.2.jar"
+        "name": "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
       },
       {
-        "name": "skinlayers3d-fabric-1.11.3-mc26.3.jar",
-        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.3/skinlayers3d-fabric-1.11.3-mc26.3.jar"
+        "name": "skinlayers3d-fabric-1.11.4-mc1.21.11.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.21.11.jar"
+      },
+      {
+        "name": "skinlayers3d-neoforge-1.11.4-mc1.21.4.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc1.21.4.jar"
+      },
+      {
+        "name": "skinlayers3d-forge-1.11.4-mc1.19.4.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.19.4.jar"
+      },
+      {
+        "name": "skinlayers3d-neoforge-1.11.4-mc1.21.5.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc1.21.5.jar"
+      },
+      {
+        "name": "skinlayers3d-fabric-1.11.4-mc1.21.4.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.21.4.jar"
+      },
+      {
+        "name": "skinlayers3d-neoforge-1.11.4-mc26.2.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc26.2.jar"
+      },
+      {
+        "name": "skinlayers3d-neoforge-1.11.4-mc1.21.3.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc1.21.3.jar"
+      },
+      {
+        "name": "skinlayers3d-forge-1.11.4-mc1.20.4.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.20.4.jar"
+      },
+      {
+        "name": "skinlayers3d-forge-1.11.4-mc1.21.4.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.21.4.jar"
+      },
+      {
+        "name": "skinlayers3d-fabric-1.11.4-mc26.2.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc26.2.jar"
+      },
+      {
+        "name": "skinlayers3d-neoforge-1.11.4-mc1.21.11.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc1.21.11.jar"
+      },
+      {
+        "name": "skinlayers3d-neoforge-1.11.4-mc26.1.2.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc26.1.2.jar"
+      },
+      {
+        "name": "skinlayers3d-fabric-1.11.4-mc26.3.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc26.3.jar"
+      },
+      {
+        "name": "skinlayers3d-fabric-1.11.4-mc26.1.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc26.1.jar"
+      },
+      {
+        "name": "skinlayers3d-neoforge-1.11.4-mc26.3.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-neoforge-1.11.4-mc26.3.jar"
+      },
+      {
+        "name": "skinlayers3d-fabric-1.11.4-mc1.21.5.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-fabric-1.11.4-mc1.21.5.jar"
+      },
+      {
+        "name": "skinlayers3d-forge-1.11.4-mc1.21.3.jar",
+        "url": "https://github.com/tr7zw/3d-Skin-Layers/releases/download/1.11.4/skinlayers3d-forge-1.11.4-mc1.21.3.jar"
       }
     ]
   },
@@ -1283,50 +1347,6 @@
     ]
   },
   {
-    "slug": "sound",
-    "repo": "IMB11-Mods/JavaEditionMods",
-    "cur_ver": "2.6.0+26.3-fabric",
-    "gh_tag": "skinshuffle/v2.15.1",
-    "gh_name": "SkinShuffle 2.15.1",
-    "published": "2026-12-09",
-    "prerelease": false,
-    "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/tag/skinshuffle/v2.15.1",
-    "assets": [
-      {
-        "name": "skinshuffle-2.15.1+26.2-fabric-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-fabric-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.2-fabric.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-fabric.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.2-neoforge-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-neoforge-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.2-neoforge.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-neoforge.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-fabric-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-fabric-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-fabric.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-fabric.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-neoforge-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-neoforge-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-neoforge.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-neoforge.jar"
-      }
-    ]
-  },
-  {
     "slug": "shulkerboxtooltip",
     "repo": "MisterPeModder/ShulkerBoxTooltip",
     "cur_ver": "5.4.3+26.3-fabric",
@@ -1365,76 +1385,84 @@
   {
     "slug": "freecam",
     "repo": "MinecraftFreecam/Freecam",
-    "cur_ver": "1.5.1",
-    "gh_tag": "v1.5.0",
-    "gh_name": "1.5.0 (2026-10-15)",
-    "published": "2026-10-15",
+    "cur_ver": "1.6.1",
+    "gh_tag": "v1.6.0",
+    "gh_name": "1.6.0 (2026-12-10)",
+    "published": "2026-12-10",
     "prerelease": false,
-    "url": "https://github.com/MinecraftFreecam/Freecam/releases/tag/v1.5.0",
+    "url": "https://github.com/MinecraftFreecam/Freecam/releases/tag/v1.6.0",
     "assets": [
       {
-        "name": "freecam-fabric-1.5.0+mc1.17.1.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-fabric-1.5.0%2Bmc1.17.1.jar"
+        "name": "freecam-fabric-1.6.0+mc1.17.1.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-fabric-1.6.0%2Bmc1.17.1.jar"
       },
       {
-        "name": "freecam-fabric-1.5.0+mc1.18.2.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-fabric-1.5.0%2Bmc1.18.2.jar"
+        "name": "freecam-fabric-1.6.0+mc1.18.2.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-fabric-1.6.0%2Bmc1.18.2.jar"
       },
       {
-        "name": "freecam-fabric-1.5.0+mc1.19.4.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-fabric-1.5.0%2Bmc1.19.4.jar"
+        "name": "freecam-fabric-1.6.0+mc1.19.4.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-fabric-1.6.0%2Bmc1.19.4.jar"
       },
       {
-        "name": "freecam-fabric-1.5.0+mc1.20.6.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-fabric-1.5.0%2Bmc1.20.6.jar"
+        "name": "freecam-fabric-1.6.0+mc1.20.6.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-fabric-1.6.0%2Bmc1.20.6.jar"
       },
       {
-        "name": "freecam-fabric-1.5.0+mc1.21.11.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-fabric-1.5.0%2Bmc1.21.11.jar"
+        "name": "freecam-fabric-1.6.0+mc1.21.11.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-fabric-1.6.0%2Bmc1.21.11.jar"
       },
       {
-        "name": "freecam-fabric-1.5.0+mc26.1.2.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-fabric-1.5.0%2Bmc26.1.2.jar"
+        "name": "freecam-fabric-1.6.0+mc26.1.2.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-fabric-1.6.0%2Bmc26.1.2.jar"
       },
       {
-        "name": "freecam-fabric-1.5.0+mc26.2.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-fabric-1.5.0%2Bmc26.2.jar"
+        "name": "freecam-fabric-1.6.0+mc26.2.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-fabric-1.6.0%2Bmc26.2.jar"
       },
       {
-        "name": "freecam-fabric-1.5.0+mc26.3.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-fabric-1.5.0%2Bmc26.3.jar"
+        "name": "freecam-fabric-1.6.0+mc26.3.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-fabric-1.6.0%2Bmc26.3.jar"
       },
       {
-        "name": "freecam-forge-1.5.0+mc1.17.1.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-forge-1.5.0%2Bmc1.17.1.jar"
+        "name": "freecam-fabric-1.6.0+mc26.4.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-fabric-1.6.0%2Bmc26.4.jar"
       },
       {
-        "name": "freecam-forge-1.5.0+mc1.18.2.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-forge-1.5.0%2Bmc1.18.2.jar"
+        "name": "freecam-forge-1.6.0+mc1.17.1.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-forge-1.6.0%2Bmc1.17.1.jar"
       },
       {
-        "name": "freecam-forge-1.5.0+mc1.19.4.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-forge-1.5.0%2Bmc1.19.4.jar"
+        "name": "freecam-forge-1.6.0+mc1.18.2.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-forge-1.6.0%2Bmc1.18.2.jar"
       },
       {
-        "name": "freecam-neoforge-1.5.0+mc1.20.6.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-neoforge-1.5.0%2Bmc1.20.6.jar"
+        "name": "freecam-forge-1.6.0+mc1.19.4.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-forge-1.6.0%2Bmc1.19.4.jar"
       },
       {
-        "name": "freecam-neoforge-1.5.0+mc1.21.11.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-neoforge-1.5.0%2Bmc1.21.11.jar"
+        "name": "freecam-neoforge-1.6.0+mc1.20.6.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-neoforge-1.6.0%2Bmc1.20.6.jar"
       },
       {
-        "name": "freecam-neoforge-1.5.0+mc26.1.2.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-neoforge-1.5.0%2Bmc26.1.2.jar"
+        "name": "freecam-neoforge-1.6.0+mc1.21.11.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-neoforge-1.6.0%2Bmc1.21.11.jar"
       },
       {
-        "name": "freecam-neoforge-1.5.0+mc26.2.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-neoforge-1.5.0%2Bmc26.2.jar"
+        "name": "freecam-neoforge-1.6.0+mc26.1.2.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-neoforge-1.6.0%2Bmc26.1.2.jar"
       },
       {
-        "name": "freecam-neoforge-1.5.0+mc26.3.jar",
-        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.5.0/freecam-neoforge-1.5.0%2Bmc26.3.jar"
+        "name": "freecam-neoforge-1.6.0+mc26.2.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-neoforge-1.6.0%2Bmc26.2.jar"
+      },
+      {
+        "name": "freecam-neoforge-1.6.0+mc26.3.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-neoforge-1.6.0%2Bmc26.3.jar"
+      },
+      {
+        "name": "freecam-neoforge-1.6.0+mc26.4.jar",
+        "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-neoforge-1.6.0%2Bmc26.4.jar"
       }
     ]
   },
@@ -1910,11 +1938,11 @@
     "slug": "fallingtree",
     "repo": "RakambdaOrg/FallingTree",
     "cur_ver": "26.3-26.3.0.5",
-    "gh_tag": "26.3.0.5",
-    "gh_name": "26.3.0.5",
-    "published": "2026-11-15",
+    "gh_tag": "26.4.0.1",
+    "gh_name": "26.4.0.1",
+    "published": "2026-12-09",
     "prerelease": false,
-    "url": "https://github.com/RakambdaOrg/FallingTree/releases/tag/26.3.0.5",
+    "url": "https://github.com/RakambdaOrg/FallingTree/releases/tag/26.4.0.1",
     "assets": []
   },
   {
@@ -2335,7 +2363,7 @@
   {
     "slug": "moogs-voyager-structures",
     "repo": "Moog-s-Mods/MoogsVoyagerStructures",
-    "cur_ver": "5.2.0",
+    "cur_ver": "5.2.1",
     "gh_tag": "5.2.0-1.21",
     "gh_name": "5.2.0-1.21",
     "published": "2026-12-05",
@@ -2567,452 +2595,476 @@
   {
     "slug": "raised",
     "repo": "yurisuika/Raised",
-    "cur_ver": "Fabric-26.3-6.0.2",
-    "gh_tag": "6.0.2",
-    "gh_name": "6.0.2",
-    "published": "2026-09-23",
+    "cur_ver": "Fabric-26.3-6.0.3",
+    "gh_tag": "6.0.3",
+    "gh_name": "6.0.3",
+    "published": "2026-12-10",
     "prerelease": false,
-    "url": "https://github.com/yurisuika/Raised/releases/tag/6.0.2",
+    "url": "https://github.com/yurisuika/Raised/releases/tag/6.0.3",
     "assets": [
       {
-        "name": "raised-fabric-1.16.5-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.16.5-6.0.2-sources.jar"
+        "name": "raised-fabric-1.16.5-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.16.5-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.16.5-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.16.5-6.0.2.jar"
+        "name": "raised-fabric-1.16.5-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.16.5-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.17.1-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.17.1-6.0.2-sources.jar"
+        "name": "raised-fabric-1.17.1-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.17.1-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.17.1-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.17.1-6.0.2.jar"
+        "name": "raised-fabric-1.17.1-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.17.1-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.18.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.18.2-6.0.2-sources.jar"
+        "name": "raised-fabric-1.18.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.18.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.18.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.18.2-6.0.2.jar"
+        "name": "raised-fabric-1.18.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.18.2-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.19-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.19-6.0.2-sources.jar"
+        "name": "raised-fabric-1.19-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.19-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.19-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.19-6.0.2.jar"
+        "name": "raised-fabric-1.19-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.19-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.19.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.19.2-6.0.2-sources.jar"
+        "name": "raised-fabric-1.19.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.19.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.19.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.19.2-6.0.2.jar"
+        "name": "raised-fabric-1.19.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.19.2-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.19.3-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.19.3-6.0.2-sources.jar"
+        "name": "raised-fabric-1.19.3-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.19.3-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.19.3-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.19.3-6.0.2.jar"
+        "name": "raised-fabric-1.19.3-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.19.3-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.19.4-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.19.4-6.0.2-sources.jar"
+        "name": "raised-fabric-1.19.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.19.4-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.19.4-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.19.4-6.0.2.jar"
+        "name": "raised-fabric-1.19.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.19.4-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.20.1-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.20.1-6.0.2-sources.jar"
+        "name": "raised-fabric-1.20.1-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.20.1-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.20.1-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.20.1-6.0.2.jar"
+        "name": "raised-fabric-1.20.1-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.20.1-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.20.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.20.2-6.0.2-sources.jar"
+        "name": "raised-fabric-1.20.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.20.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.20.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.20.2-6.0.2.jar"
+        "name": "raised-fabric-1.20.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.20.2-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.20.4-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.20.4-6.0.2-sources.jar"
+        "name": "raised-fabric-1.20.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.20.4-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.20.4-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.20.4-6.0.2.jar"
+        "name": "raised-fabric-1.20.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.20.4-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.20.6-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.20.6-6.0.2-sources.jar"
+        "name": "raised-fabric-1.20.6-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.20.6-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.20.6-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.20.6-6.0.2.jar"
+        "name": "raised-fabric-1.20.6-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.20.6-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.21.1-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.1-6.0.2-sources.jar"
+        "name": "raised-fabric-1.21.1-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.1-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.21.1-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.1-6.0.2.jar"
+        "name": "raised-fabric-1.21.1-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.1-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.21.10-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.10-6.0.2-sources.jar"
+        "name": "raised-fabric-1.21.10-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.10-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.21.10-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.10-6.0.2.jar"
+        "name": "raised-fabric-1.21.10-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.10-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.21.11-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.11-6.0.2-sources.jar"
+        "name": "raised-fabric-1.21.11-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.11-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.21.11-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.11-6.0.2.jar"
+        "name": "raised-fabric-1.21.11-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.11-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.21.3-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.3-6.0.2-sources.jar"
+        "name": "raised-fabric-1.21.3-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.3-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.21.3-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.3-6.0.2.jar"
+        "name": "raised-fabric-1.21.3-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.3-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.21.4-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.4-6.0.2-sources.jar"
+        "name": "raised-fabric-1.21.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.4-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.21.4-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.4-6.0.2.jar"
+        "name": "raised-fabric-1.21.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.4-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.21.5-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.5-6.0.2-sources.jar"
+        "name": "raised-fabric-1.21.5-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.5-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.21.5-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.5-6.0.2.jar"
+        "name": "raised-fabric-1.21.5-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.5-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-1.21.8-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.8-6.0.2-sources.jar"
+        "name": "raised-fabric-1.21.8-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.8-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-1.21.8-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-1.21.8-6.0.2.jar"
+        "name": "raised-fabric-1.21.8-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-1.21.8-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-26.1.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-26.1.2-6.0.2-sources.jar"
+        "name": "raised-fabric-26.1.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-26.1.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-26.1.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-26.1.2-6.0.2.jar"
+        "name": "raised-fabric-26.1.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-26.1.2-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-26.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-26.2-6.0.2-sources.jar"
+        "name": "raised-fabric-26.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-26.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-26.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-26.2-6.0.2.jar"
+        "name": "raised-fabric-26.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-26.2-6.0.3.jar"
       },
       {
-        "name": "raised-fabric-26.3-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-26.3-6.0.2-sources.jar"
+        "name": "raised-fabric-26.3-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-26.3-6.0.3-sources.jar"
       },
       {
-        "name": "raised-fabric-26.3-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-fabric-26.3-6.0.2.jar"
+        "name": "raised-fabric-26.3-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-26.3-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.16.5-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.16.5-6.0.2-sources.jar"
+        "name": "raised-fabric-26.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-26.4-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.16.5-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.16.5-6.0.2.jar"
+        "name": "raised-fabric-26.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-fabric-26.4-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.17.1-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.17.1-6.0.2-sources.jar"
+        "name": "raised-forge-1.16.5-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.16.5-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.17.1-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.17.1-6.0.2.jar"
+        "name": "raised-forge-1.16.5-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.16.5-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.18.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.18.2-6.0.2-sources.jar"
+        "name": "raised-forge-1.17.1-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.17.1-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.18.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.18.2-6.0.2.jar"
+        "name": "raised-forge-1.17.1-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.17.1-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.19-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.19-6.0.2-sources.jar"
+        "name": "raised-forge-1.18.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.18.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.19-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.19-6.0.2.jar"
+        "name": "raised-forge-1.18.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.18.2-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.19.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.19.2-6.0.2-sources.jar"
+        "name": "raised-forge-1.19-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.19-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.19.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.19.2-6.0.2.jar"
+        "name": "raised-forge-1.19-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.19-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.19.3-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.19.3-6.0.2-sources.jar"
+        "name": "raised-forge-1.19.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.19.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.19.3-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.19.3-6.0.2.jar"
+        "name": "raised-forge-1.19.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.19.2-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.19.4-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.19.4-6.0.2-sources.jar"
+        "name": "raised-forge-1.19.3-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.19.3-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.19.4-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.19.4-6.0.2.jar"
+        "name": "raised-forge-1.19.3-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.19.3-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.20.1-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.20.1-6.0.2-sources.jar"
+        "name": "raised-forge-1.19.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.19.4-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.20.1-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.20.1-6.0.2.jar"
+        "name": "raised-forge-1.19.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.19.4-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.20.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.20.2-6.0.2-sources.jar"
+        "name": "raised-forge-1.20.1-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.20.1-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.20.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.20.2-6.0.2.jar"
+        "name": "raised-forge-1.20.1-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.20.1-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.20.4-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.20.4-6.0.2-sources.jar"
+        "name": "raised-forge-1.20.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.20.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.20.4-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.20.4-6.0.2.jar"
+        "name": "raised-forge-1.20.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.20.2-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.20.6-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.20.6-6.0.2-sources.jar"
+        "name": "raised-forge-1.20.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.20.4-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.20.6-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.20.6-6.0.2.jar"
+        "name": "raised-forge-1.20.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.20.4-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.21.1-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.1-6.0.2-sources.jar"
+        "name": "raised-forge-1.20.6-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.20.6-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.21.1-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.1-6.0.2.jar"
+        "name": "raised-forge-1.20.6-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.20.6-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.21.10-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.10-6.0.2-sources.jar"
+        "name": "raised-forge-1.21.1-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.1-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.21.10-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.10-6.0.2.jar"
+        "name": "raised-forge-1.21.1-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.1-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.21.11-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.11-6.0.2-sources.jar"
+        "name": "raised-forge-1.21.10-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.10-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.21.11-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.11-6.0.2.jar"
+        "name": "raised-forge-1.21.10-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.10-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.21.3-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.3-6.0.2-sources.jar"
+        "name": "raised-forge-1.21.11-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.11-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.21.3-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.3-6.0.2.jar"
+        "name": "raised-forge-1.21.11-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.11-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.21.4-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.4-6.0.2-sources.jar"
+        "name": "raised-forge-1.21.3-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.3-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.21.4-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.4-6.0.2.jar"
+        "name": "raised-forge-1.21.3-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.3-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.21.5-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.5-6.0.2-sources.jar"
+        "name": "raised-forge-1.21.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.4-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.21.5-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.5-6.0.2.jar"
+        "name": "raised-forge-1.21.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.4-6.0.3.jar"
       },
       {
-        "name": "raised-forge-1.21.8-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.8-6.0.2-sources.jar"
+        "name": "raised-forge-1.21.5-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.5-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-1.21.8-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-1.21.8-6.0.2.jar"
+        "name": "raised-forge-1.21.5-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.5-6.0.3.jar"
       },
       {
-        "name": "raised-forge-26.1.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-26.1.2-6.0.2-sources.jar"
+        "name": "raised-forge-1.21.8-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.8-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-26.1.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-26.1.2-6.0.2.jar"
+        "name": "raised-forge-1.21.8-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-1.21.8-6.0.3.jar"
       },
       {
-        "name": "raised-forge-26.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-26.2-6.0.2-sources.jar"
+        "name": "raised-forge-26.1.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-26.1.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-26.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-26.2-6.0.2.jar"
+        "name": "raised-forge-26.1.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-26.1.2-6.0.3.jar"
       },
       {
-        "name": "raised-forge-26.3-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-26.3-6.0.2-sources.jar"
+        "name": "raised-forge-26.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-26.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-forge-26.3-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-forge-26.3-6.0.2.jar"
+        "name": "raised-forge-26.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-26.2-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-1.20.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.20.2-6.0.2-sources.jar"
+        "name": "raised-forge-26.3-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-26.3-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-1.20.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.20.2-6.0.2.jar"
+        "name": "raised-forge-26.3-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-26.3-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-1.20.4-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.20.4-6.0.2-sources.jar"
+        "name": "raised-forge-26.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-26.4-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-1.20.4-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.20.4-6.0.2.jar"
+        "name": "raised-forge-26.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-forge-26.4-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-1.20.6-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.20.6-6.0.2-sources.jar"
+        "name": "raised-neoforge-1.20.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.20.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-1.20.6-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.20.6-6.0.2.jar"
+        "name": "raised-neoforge-1.20.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.20.2-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-1.21.1-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.1-6.0.2-sources.jar"
+        "name": "raised-neoforge-1.20.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.20.4-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-1.21.1-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.1-6.0.2.jar"
+        "name": "raised-neoforge-1.20.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.20.4-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-1.21.10-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.10-6.0.2-sources.jar"
+        "name": "raised-neoforge-1.20.6-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.20.6-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-1.21.10-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.10-6.0.2.jar"
+        "name": "raised-neoforge-1.20.6-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.20.6-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-1.21.11-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.11-6.0.2-sources.jar"
+        "name": "raised-neoforge-1.21.1-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.1-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-1.21.11-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.11-6.0.2.jar"
+        "name": "raised-neoforge-1.21.1-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.1-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-1.21.3-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.3-6.0.2-sources.jar"
+        "name": "raised-neoforge-1.21.10-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.10-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-1.21.3-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.3-6.0.2.jar"
+        "name": "raised-neoforge-1.21.10-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.10-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-1.21.4-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.4-6.0.2-sources.jar"
+        "name": "raised-neoforge-1.21.11-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.11-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-1.21.4-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.4-6.0.2.jar"
+        "name": "raised-neoforge-1.21.11-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.11-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-1.21.5-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.5-6.0.2-sources.jar"
+        "name": "raised-neoforge-1.21.3-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.3-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-1.21.5-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.5-6.0.2.jar"
+        "name": "raised-neoforge-1.21.3-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.3-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-1.21.8-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.8-6.0.2-sources.jar"
+        "name": "raised-neoforge-1.21.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.4-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-1.21.8-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-1.21.8-6.0.2.jar"
+        "name": "raised-neoforge-1.21.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.4-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-26.1.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-26.1.2-6.0.2-sources.jar"
+        "name": "raised-neoforge-1.21.5-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.5-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-26.1.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-26.1.2-6.0.2.jar"
+        "name": "raised-neoforge-1.21.5-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.5-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-26.2-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-26.2-6.0.2-sources.jar"
+        "name": "raised-neoforge-1.21.8-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.8-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-26.2-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-26.2-6.0.2.jar"
+        "name": "raised-neoforge-1.21.8-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-1.21.8-6.0.3.jar"
       },
       {
-        "name": "raised-neoforge-26.3-6.0.2-sources.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-26.3-6.0.2-sources.jar"
+        "name": "raised-neoforge-26.1.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-26.1.2-6.0.3-sources.jar"
       },
       {
-        "name": "raised-neoforge-26.3-6.0.2.jar",
-        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.2/raised-neoforge-26.3-6.0.2.jar"
+        "name": "raised-neoforge-26.1.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-26.1.2-6.0.3.jar"
+      },
+      {
+        "name": "raised-neoforge-26.2-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-26.2-6.0.3-sources.jar"
+      },
+      {
+        "name": "raised-neoforge-26.2-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-26.2-6.0.3.jar"
+      },
+      {
+        "name": "raised-neoforge-26.3-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-26.3-6.0.3-sources.jar"
+      },
+      {
+        "name": "raised-neoforge-26.3-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-26.3-6.0.3.jar"
+      },
+      {
+        "name": "raised-neoforge-26.4-6.0.3-sources.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-26.4-6.0.3-sources.jar"
+      },
+      {
+        "name": "raised-neoforge-26.4-6.0.3.jar",
+        "url": "https://github.com/yurisuika/Raised/releases/download/6.0.3/raised-neoforge-26.4-6.0.3.jar"
       }
     ]
   },
@@ -3080,6 +3132,50 @@
       {
         "name": "friendsandfoes-fabric-5.0.7+mc26.4.jar",
         "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc26.4.jar"
+      },
+      {
+        "name": "friendsandfoes-forge-5.0.7+mc1.20.1.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-forge-5.0.7%2Bmc1.20.1.jar"
+      },
+      {
+        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.1.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.1.jar"
+      },
+      {
+        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.10.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.10.jar"
+      },
+      {
+        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.11.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.11.jar"
+      },
+      {
+        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.4.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.4.jar"
+      },
+      {
+        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.5.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.5.jar"
+      },
+      {
+        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.8.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.8.jar"
+      },
+      {
+        "name": "friendsandfoes-neoforge-5.0.7+mc26.1.2.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc26.1.2.jar"
+      },
+      {
+        "name": "friendsandfoes-neoforge-5.0.7+mc26.2.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc26.2.jar"
+      },
+      {
+        "name": "friendsandfoes-neoforge-5.0.7+mc26.3.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc26.3.jar"
+      },
+      {
+        "name": "friendsandfoes-neoforge-5.0.7+mc26.4.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc26.4.jar"
       }
     ]
   },
@@ -3407,130 +3503,94 @@
     ]
   },
   {
-    "slug": "snow",
-    "repo": "IMB11-Mods/JavaEditionMods",
-    "cur_ver": "3.0.1+26.3-fabric",
-    "gh_tag": "skinshuffle/v2.15.1",
-    "gh_name": "SkinShuffle 2.15.1",
-    "published": "2026-12-09",
-    "prerelease": false,
-    "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/tag/skinshuffle/v2.15.1",
-    "assets": [
-      {
-        "name": "skinshuffle-2.15.1+26.2-fabric-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-fabric-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.2-fabric.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-fabric.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.2-neoforge-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-neoforge-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.2-neoforge.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-neoforge.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-fabric-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-fabric-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-fabric.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-fabric.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-neoforge-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-neoforge-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-neoforge.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-neoforge.jar"
-      }
-    ]
-  },
-  {
     "slug": "soundsbegone",
     "repo": "meza/SoundsBeGone",
     "cur_ver": "1.6.0+fabric-26.3",
-    "gh_tag": "v1.6.0",
-    "gh_name": "v1.6.0",
-    "published": "2026-09-19",
+    "gh_tag": "v1.6.1",
+    "gh_name": "v1.6.1",
+    "published": "2026-12-09",
     "prerelease": false,
-    "url": "https://github.com/meza/SoundsBeGone/releases/tag/v1.6.0",
+    "url": "https://github.com/meza/SoundsBeGone/releases/tag/v1.6.1",
     "assets": [
       {
-        "name": "soundsbegone-fabric-1.6.0+mc1.21.11.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-fabric-1.6.0%2Bmc1.21.11.jar"
+        "name": "soundsbegone-fabric-1.6.1+mc1.21.11.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-fabric-1.6.1%2Bmc1.21.11.jar"
       },
       {
-        "name": "soundsbegone-fabric-1.6.0+mc1.21.4.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-fabric-1.6.0%2Bmc1.21.4.jar"
+        "name": "soundsbegone-fabric-1.6.1+mc1.21.4.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-fabric-1.6.1%2Bmc1.21.4.jar"
       },
       {
-        "name": "soundsbegone-fabric-1.6.0+mc1.21.5.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-fabric-1.6.0%2Bmc1.21.5.jar"
+        "name": "soundsbegone-fabric-1.6.1+mc1.21.5.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-fabric-1.6.1%2Bmc1.21.5.jar"
       },
       {
-        "name": "soundsbegone-fabric-1.6.0+mc1.21.6.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-fabric-1.6.0%2Bmc1.21.6.jar"
+        "name": "soundsbegone-fabric-1.6.1+mc1.21.6.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-fabric-1.6.1%2Bmc1.21.6.jar"
       },
       {
-        "name": "soundsbegone-fabric-1.6.0+mc1.21.9.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-fabric-1.6.0%2Bmc1.21.9.jar"
+        "name": "soundsbegone-fabric-1.6.1+mc1.21.9.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-fabric-1.6.1%2Bmc1.21.9.jar"
       },
       {
-        "name": "soundsbegone-fabric-1.6.0+mc1.21.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-fabric-1.6.0%2Bmc1.21.jar"
+        "name": "soundsbegone-fabric-1.6.1+mc1.21.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-fabric-1.6.1%2Bmc1.21.jar"
       },
       {
-        "name": "soundsbegone-fabric-1.6.0+mc26.1.2.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-fabric-1.6.0%2Bmc26.1.2.jar"
+        "name": "soundsbegone-fabric-1.6.1+mc26.1.2.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-fabric-1.6.1%2Bmc26.1.2.jar"
       },
       {
-        "name": "soundsbegone-fabric-1.6.0+mc26.2.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-fabric-1.6.0%2Bmc26.2.jar"
+        "name": "soundsbegone-fabric-1.6.1+mc26.2.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-fabric-1.6.1%2Bmc26.2.jar"
       },
       {
-        "name": "soundsbegone-fabric-1.6.0+mc26.3.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-fabric-1.6.0%2Bmc26.3.jar"
+        "name": "soundsbegone-fabric-1.6.1+mc26.3.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-fabric-1.6.1%2Bmc26.3.jar"
       },
       {
-        "name": "soundsbegone-neoforge-1.6.0+mc1.21.11.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-neoforge-1.6.0%2Bmc1.21.11.jar"
+        "name": "soundsbegone-fabric-1.6.1+mc26.4.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-fabric-1.6.1%2Bmc26.4.jar"
       },
       {
-        "name": "soundsbegone-neoforge-1.6.0+mc1.21.4.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-neoforge-1.6.0%2Bmc1.21.4.jar"
+        "name": "soundsbegone-neoforge-1.6.1+mc1.21.11.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-neoforge-1.6.1%2Bmc1.21.11.jar"
       },
       {
-        "name": "soundsbegone-neoforge-1.6.0+mc1.21.5.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-neoforge-1.6.0%2Bmc1.21.5.jar"
+        "name": "soundsbegone-neoforge-1.6.1+mc1.21.4.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-neoforge-1.6.1%2Bmc1.21.4.jar"
       },
       {
-        "name": "soundsbegone-neoforge-1.6.0+mc1.21.6.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-neoforge-1.6.0%2Bmc1.21.6.jar"
+        "name": "soundsbegone-neoforge-1.6.1+mc1.21.5.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-neoforge-1.6.1%2Bmc1.21.5.jar"
       },
       {
-        "name": "soundsbegone-neoforge-1.6.0+mc1.21.9.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-neoforge-1.6.0%2Bmc1.21.9.jar"
+        "name": "soundsbegone-neoforge-1.6.1+mc1.21.6.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-neoforge-1.6.1%2Bmc1.21.6.jar"
       },
       {
-        "name": "soundsbegone-neoforge-1.6.0+mc1.21.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-neoforge-1.6.0%2Bmc1.21.jar"
+        "name": "soundsbegone-neoforge-1.6.1+mc1.21.9.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-neoforge-1.6.1%2Bmc1.21.9.jar"
       },
       {
-        "name": "soundsbegone-neoforge-1.6.0+mc26.1.2.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-neoforge-1.6.0%2Bmc26.1.2.jar"
+        "name": "soundsbegone-neoforge-1.6.1+mc1.21.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-neoforge-1.6.1%2Bmc1.21.jar"
       },
       {
-        "name": "soundsbegone-neoforge-1.6.0+mc26.2.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-neoforge-1.6.0%2Bmc26.2.jar"
+        "name": "soundsbegone-neoforge-1.6.1+mc26.1.2.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-neoforge-1.6.1%2Bmc26.1.2.jar"
       },
       {
-        "name": "soundsbegone-neoforge-1.6.0+mc26.3.jar",
-        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.0/soundsbegone-neoforge-1.6.0%2Bmc26.3.jar"
+        "name": "soundsbegone-neoforge-1.6.1+mc26.2.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-neoforge-1.6.1%2Bmc26.2.jar"
+      },
+      {
+        "name": "soundsbegone-neoforge-1.6.1+mc26.3.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-neoforge-1.6.1%2Bmc26.3.jar"
+      },
+      {
+        "name": "soundsbegone-neoforge-1.6.1+mc26.4.jar",
+        "url": "https://github.com/meza/SoundsBeGone/releases/download/v1.6.1/soundsbegone-neoforge-1.6.1%2Bmc26.4.jar"
       }
     ]
   },
@@ -3661,96 +3721,96 @@
   {
     "slug": "carpet-tis-addition",
     "repo": "TISUnion/Carpet-TIS-Addition",
-    "cur_ver": "v1.84.0-mc26.3",
-    "gh_tag": "v1.84.0",
-    "gh_name": "Carpet TIS Addition v1.84.0",
-    "published": "2026-11-24",
+    "cur_ver": "v1.85.0-mc26.3",
+    "gh_tag": "v1.85.0",
+    "gh_name": "Carpet TIS Addition v1.85.0",
+    "published": "2026-12-09",
     "prerelease": false,
-    "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/tag/v1.84.0",
+    "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/tag/v1.85.0",
     "assets": [
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.14.4.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.14.4.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.14.4.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.14.4.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.15.2.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.15.2.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.15.2.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.15.2.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.16.5.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.16.5.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.16.5.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.16.5.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.17.1.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.17.1.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.17.1.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.17.1.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.18.2.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.18.2.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.18.2.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.18.2.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.19.4.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.19.4.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.19.4.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.19.4.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.20.1.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.20.1.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.20.1.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.20.1.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.20.2.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.20.2.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.20.2.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.20.2.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.20.4.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.20.4.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.20.4.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.20.4.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.20.6.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.20.6.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.20.6.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.20.6.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.21.1.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.21.1.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.21.1.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.21.1.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.21.10.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.21.10.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.21.10.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.21.10.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.21.11.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.21.11.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.21.11.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.21.11.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.21.3.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.21.3.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.21.3.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.21.3.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.21.4.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.21.4.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.21.4.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.21.4.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.21.5.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.21.5.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.21.5.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.21.5.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc1.21.8.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc1.21.8.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc1.21.8.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc1.21.8.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc26.1.2.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc26.1.2.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc26.1.2.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc26.1.2.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc26.2.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc26.2.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc26.2.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc26.2.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc26.3.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc26.3.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc26.3.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc26.3.jar"
       },
       {
-        "name": "carpet-tis-addition-v1.84.0-mc26.4-snapshot-10.jar",
-        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.84.0/carpet-tis-addition-v1.84.0-mc26.4-snapshot-10.jar"
+        "name": "carpet-tis-addition-v1.85.0-mc26.4.jar",
+        "url": "https://github.com/TISUnion/Carpet-TIS-Addition/releases/download/v1.85.0/carpet-tis-addition-v1.85.0-mc26.4.jar"
       }
     ]
   },
@@ -4071,50 +4131,6 @@
       {
         "name": "NBTac-NEOFORGE-26.3-2.1.jar",
         "url": "https://github.com/mt1006/mc-nbtac-mod/releases/download/v2.1%2Bmc26.3/NBTac-NEOFORGE-26.3-2.1.jar"
-      }
-    ]
-  },
-  {
-    "slug": "fog",
-    "repo": "IMB11-Mods/JavaEditionMods",
-    "cur_ver": "1.12.1+26.3-fabric",
-    "gh_tag": "skinshuffle/v2.15.1",
-    "gh_name": "SkinShuffle 2.15.1",
-    "published": "2026-12-09",
-    "prerelease": false,
-    "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/tag/skinshuffle/v2.15.1",
-    "assets": [
-      {
-        "name": "skinshuffle-2.15.1+26.2-fabric-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-fabric-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.2-fabric.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-fabric.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.2-neoforge-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-neoforge-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.2-neoforge.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.2-neoforge.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-fabric-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-fabric-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-fabric.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-fabric.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-neoforge-sources.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-neoforge-sources.jar"
-      },
-      {
-        "name": "skinshuffle-2.15.1+26.3-neoforge.jar",
-        "url": "https://github.com/IMB11-Mods/JavaEditionMods/releases/download/skinshuffle/v2.15.1/skinshuffle-2.15.1%2B26.3-neoforge.jar"
       }
     ]
   },
@@ -4916,212 +4932,224 @@
   {
     "slug": "boatview360",
     "repo": "AsOne2020/BoatView360",
-    "cur_ver": "v1.0.6-mc26.3-fabric",
-    "gh_tag": "1.0.6",
-    "gh_name": "1.0.6",
-    "published": "2026-10-07",
+    "cur_ver": "v1.0.7-mc26.3-fabric",
+    "gh_tag": "1.0.7",
+    "gh_name": "1.0.7",
+    "published": "2026-12-10",
     "prerelease": false,
-    "url": "https://github.com/AsOne2020/BoatView360/releases/tag/1.0.6",
+    "url": "https://github.com/AsOne2020/BoatView360/releases/tag/1.0.7",
     "assets": [
       {
-        "name": "boatview360-v1.0.6-mc1.14.4-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.14.4-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.14.4-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.14.4-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.15.2-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.15.2-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.15.2-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.15.2-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.15.2-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.15.2-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.15.2-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.15.2-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.16.5-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.16.5-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.16.5-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.16.5-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.16.5-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.16.5-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.16.5-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.16.5-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.17.1-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.17.1-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.17.1-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.17.1-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.17.1-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.17.1-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.17.1-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.17.1-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.18.2-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.18.2-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.18.2-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.18.2-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.18.2-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.18.2-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.18.2-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.18.2-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.19.4-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.19.4-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.19.4-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.19.4-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.19.4-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.19.4-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.19.4-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.19.4-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.20.1-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.20.1-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.20.1-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.20.1-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.20.1-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.20.1-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.20.1-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.20.1-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.20.2-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.20.2-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.20.2-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.20.2-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.20.2-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.20.2-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.20.2-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.20.2-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.20.4-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.20.4-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.20.4-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.20.4-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.20.4-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.20.4-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.20.4-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.20.4-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.20.6-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.20.6-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.20.6-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.20.6-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.20.6-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.20.6-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.20.6-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.20.6-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.20.6-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.20.6-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc1.20.6-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.20.6-neoforge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.1-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.1-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.21.1-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.1-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.1-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.1-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.1-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.1-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.1-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.1-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.1-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.1-neoforge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.10-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.10-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.21.10-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.10-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.10-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.10-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.10-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.10-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.10-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.10-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.10-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.10-neoforge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.11-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.11-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.21.11-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.11-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.11-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.11-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.11-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.11-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.11-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.11-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.11-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.11-neoforge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.3-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.3-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.21.3-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.3-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.3-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.3-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.3-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.3-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.3-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.3-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.3-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.3-neoforge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.4-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.4-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.21.4-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.4-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.4-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.4-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.4-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.4-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.4-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.4-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.4-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.4-neoforge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.5-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.5-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.21.5-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.5-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.5-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.5-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.5-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.5-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.5-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.5-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.5-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.5-neoforge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.8-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.8-fabric.jar"
+        "name": "boatview360-v1.0.7-mc1.21.8-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.8-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.8-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.8-forge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.8-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.8-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc1.21.8-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc1.21.8-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc1.21.8-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc1.21.8-neoforge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc26.1.2-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc26.1.2-fabric.jar"
+        "name": "boatview360-v1.0.7-mc26.1.2-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.1.2-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc26.1.2-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc26.1.2-forge.jar"
+        "name": "boatview360-v1.0.7-mc26.1.2-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.1.2-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc26.1.2-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc26.1.2-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc26.1.2-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.1.2-neoforge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc26.2-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc26.2-fabric.jar"
+        "name": "boatview360-v1.0.7-mc26.2-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.2-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc26.2-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc26.2-forge.jar"
+        "name": "boatview360-v1.0.7-mc26.2-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.2-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc26.2-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc26.2-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc26.2-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.2-neoforge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc26.3-fabric.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc26.3-fabric.jar"
+        "name": "boatview360-v1.0.7-mc26.3-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.3-fabric.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc26.3-forge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc26.3-forge.jar"
+        "name": "boatview360-v1.0.7-mc26.3-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.3-forge.jar"
       },
       {
-        "name": "boatview360-v1.0.6-mc26.3-neoforge.jar",
-        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.6/boatview360-v1.0.6-mc26.3-neoforge.jar"
+        "name": "boatview360-v1.0.7-mc26.3-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.3-neoforge.jar"
+      },
+      {
+        "name": "boatview360-v1.0.7-mc26.4-fabric.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.4-fabric.jar"
+      },
+      {
+        "name": "boatview360-v1.0.7-mc26.4-forge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.4-forge.jar"
+      },
+      {
+        "name": "boatview360-v1.0.7-mc26.4-neoforge.jar",
+        "url": "https://github.com/AsOne2020/BoatView360/releases/download/1.0.7/boatview360-v1.0.7-mc26.4-neoforge.jar"
       }
     ]
   },
@@ -5848,7 +5876,7 @@
   {
     "slug": "mes-moogs-end-structures",
     "repo": "FinnSetchell/MoogsEndStructures",
-    "cur_ver": "2.2.0",
+    "cur_ver": "2.2.1",
     "gh_tag": "2.2.0-1.21",
     "gh_name": "2.2.0-1.21",
     "published": "2026-12-05",
@@ -6109,6 +6137,106 @@
       {
         "name": "MoogsNetherStructures-universal-1.21-3.1.1.jar",
         "url": "https://github.com/Moog-s-Mods/MoogsNetherStructures2/releases/download/3.1.1-1.21/MoogsNetherStructures-universal-1.21-3.1.1.jar"
+      }
+    ]
+  },
+  {
+    "slug": "friends-and-foes-beekeeper-hut-fabric",
+    "repo": "Faboslav/friends-and-foes-beekeeper-hut",
+    "cur_ver": "fabric-3.0.5+mc26.3",
+    "gh_tag": "3.0.5",
+    "gh_name": "Friends&Foes - Beekeeper Hut 3.0.5",
+    "published": "2026-12-10",
+    "prerelease": false,
+    "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/tag/3.0.5",
+    "assets": [
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc1.20.1.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc1.20.1.jar"
+      },
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc1.21.1.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc1.21.1.jar"
+      },
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc1.21.10.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc1.21.10.jar"
+      },
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc1.21.11.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc1.21.11.jar"
+      },
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc1.21.4.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc1.21.4.jar"
+      },
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc1.21.5.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc1.21.5.jar"
+      },
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc1.21.8.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc1.21.8.jar"
+      },
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc26.1.2.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc26.1.2.jar"
+      },
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc26.2.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc26.2.jar"
+      },
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc26.3.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc26.3.jar"
+      },
+      {
+        "name": "beekeeperhut-fabric-3.0.5+mc26.4.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-fabric-3.0.5%2Bmc26.4.jar"
+      },
+      {
+        "name": "beekeeperhut-forge-3.0.5+mc1.20.1.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-forge-3.0.5%2Bmc1.20.1.jar"
+      },
+      {
+        "name": "beekeeperhut-neoforge-3.0.5+mc1.21.1.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-neoforge-3.0.5%2Bmc1.21.1.jar"
+      },
+      {
+        "name": "beekeeperhut-neoforge-3.0.5+mc1.21.10.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-neoforge-3.0.5%2Bmc1.21.10.jar"
+      },
+      {
+        "name": "beekeeperhut-neoforge-3.0.5+mc1.21.11.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-neoforge-3.0.5%2Bmc1.21.11.jar"
+      },
+      {
+        "name": "beekeeperhut-neoforge-3.0.5+mc1.21.4.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-neoforge-3.0.5%2Bmc1.21.4.jar"
+      },
+      {
+        "name": "beekeeperhut-neoforge-3.0.5+mc1.21.5.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-neoforge-3.0.5%2Bmc1.21.5.jar"
+      },
+      {
+        "name": "beekeeperhut-neoforge-3.0.5+mc1.21.8.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-neoforge-3.0.5%2Bmc1.21.8.jar"
+      },
+      {
+        "name": "beekeeperhut-neoforge-3.0.5+mc26.1.2.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-neoforge-3.0.5%2Bmc26.1.2.jar"
+      },
+      {
+        "name": "beekeeperhut-neoforge-3.0.5+mc26.2.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-neoforge-3.0.5%2Bmc26.2.jar"
+      },
+      {
+        "name": "beekeeperhut-neoforge-3.0.5+mc26.3.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-neoforge-3.0.5%2Bmc26.3.jar"
+      },
+      {
+        "name": "beekeeperhut-neoforge-3.0.5+mc26.4.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes-beekeeper-hut/releases/download/3.0.5/beekeeperhut-neoforge-3.0.5%2Bmc26.4.jar"
       }
     ]
   },
@@ -6419,7 +6547,7 @@
   {
     "slug": "mss-moogs-soaring-structures",
     "repo": "FinnSetchell/MoogsSoaringStructures",
-    "cur_ver": "2.3.0",
+    "cur_ver": "2.3.1",
     "gh_tag": "2.3.0-1.21",
     "gh_name": "2.3.0-1.21",
     "published": "2026-12-05",
@@ -6871,20 +6999,20 @@
   {
     "slug": "rustling-leaves",
     "repo": "Pocky-l/rustling-leaves",
-    "cur_ver": "2.9.0+26.3-fabric",
-    "gh_tag": "v2.9.0+26.3",
-    "gh_name": "Rustling Leaves 2.9.0+26.3",
-    "published": "2026-11-26",
+    "cur_ver": "2.9.2+26.3-fabric",
+    "gh_tag": "v2.9.2+26.3",
+    "gh_name": "Rustling Leaves 2.9.2+26.3",
+    "published": "2026-12-09",
     "prerelease": false,
-    "url": "https://github.com/Pocky-l/rustling-leaves/releases/tag/v2.9.0%2B26.3",
+    "url": "https://github.com/Pocky-l/rustling-leaves/releases/tag/v2.9.2%2B26.3",
     "assets": [
       {
-        "name": "rustling_leaves-fabric-26.3-2.9.0.jar",
-        "url": "https://github.com/Pocky-l/rustling-leaves/releases/download/v2.9.0%2B26.3/rustling_leaves-fabric-26.3-2.9.0.jar"
+        "name": "rustling_leaves-fabric-26.3-2.9.2.jar",
+        "url": "https://github.com/Pocky-l/rustling-leaves/releases/download/v2.9.2%2B26.3/rustling_leaves-fabric-26.3-2.9.2.jar"
       },
       {
-        "name": "rustling_leaves-neoforge-26.3-2.9.0.jar",
-        "url": "https://github.com/Pocky-l/rustling-leaves/releases/download/v2.9.0%2B26.3/rustling_leaves-neoforge-26.3-2.9.0.jar"
+        "name": "rustling_leaves-neoforge-26.3-2.9.2.jar",
+        "url": "https://github.com/Pocky-l/rustling-leaves/releases/download/v2.9.2%2B26.3/rustling_leaves-neoforge-26.3-2.9.2.jar"
       }
     ]
   }

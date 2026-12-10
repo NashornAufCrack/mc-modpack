@@ -10,7 +10,7 @@ hash = "b7a73ce3882ebeec43c6a8ac679d4d6306c71f27f110b0688c07647c911b9ba6"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
-hash = "bb194ec7f1affde2fb2d6d052683e96babe72b693e4c3263dfd8245d3941b701"
+hash = "059937ac8fc830d100a45b0315c61b74d0ee1f10f210e61dd8af68be03a774c6"
 metafile = true
 
 [[files]]
@@ -160,7 +160,7 @@ metafile = true
 
 [[files]]
 file = "mods/fallingleaves.pw.toml"
-hash = "58d5cb5d3361d35f10eb65b5e2801cdbfbb0d8ec522982a6ae68f5d335ee9e06"
+hash = "53af1b1902df11406d11fcb8f0b0dad30b2c020c0c86c0631b188a37a6783113"
 metafile = true
 
 [[files]]
@@ -255,7 +255,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
+hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
 metafile = true
 
 [[files]]
@@ -470,7 +470,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/Modpack/luminous-lanterns.pw.toml"
-hash = "dc517cb59e996ad76bc7b91128b2fb75508b4b4f02b76fd9ed4128f25d99e5c4"
+hash = "54e41a1e5cf5cca1dc8e4968c1187bea78be2d816fdf6e74b1695f7ef366972a"
 metafile = true
 
 [[files]]

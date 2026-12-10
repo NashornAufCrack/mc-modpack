@@ -1,244 +1,157 @@
 [
   {
-    "slug": "forge-config-api-port",
-    "name": "Forge Config API Port",
-    "pt": "mod",
-    "desc": "NeoForge's & Forge's config systems provided to other modding ecosystems. Designed for a multiloader architecture.",
-    "dl": 73805799,
-    "follows": 5213,
-    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
-    "gallery": [],
-    "source_video": {
-      "id": "-s0UlXCmuI0",
-      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
-      "title": "Top 10 Minecraft Mods for 26.3!"
-    },
-    "query": "minecraft mods 26.3 showcase"
-  },
-  {
     "slug": "remove-terralith-intro-message",
     "name": "Remove Stardust Labs Intro Message",
     "pt": "mod",
     "desc": "A datapack/mod to remove the intro message that appears with Stardust Labs projects.",
-    "dl": 4121122,
-    "follows": 281,
+    "dl": 4123159,
+    "follows": 282,
     "icon": "https://cdn.modrinth.com/data/sk4iFZGy/0844e9e08271943a1c3f4d0e2b57533212ffc2e4_96.webp",
     "gallery": [],
     "source_video": {
-      "id": "-s0UlXCmuI0",
-      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
-      "title": "INTRO"
+      "id": "XvPUY46GVBQ",
+      "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
+      "title": "Intro"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "mielons-the-sift",
-    "name": "Mielon's The Sift 2.0",
+    "slug": "skybox-overhaul",
+    "name": "Skybox Overhaul",
     "pt": "mod",
-    "desc": "Explore The Sift: a strange dimension of Ichor, sculk, ancient life and resonant souls.",
-    "dl": 715760,
-    "follows": 412,
-    "icon": "https://cdn.modrinth.com/data/j0IfTxBq/1c915be0e740f0f3bb6c104dc15cee209b038587_96.webp",
+    "desc": "Colourful, realistic skies that stay vanilla: richer day and night gradients, wide layered sunrises and sunsets, twinkling coloured stars and rare comets.",
+    "dl": 594,
+    "follows": 25,
+    "icon": "https://cdn.modrinth.com/data/obLAAbLy/4ca0311e95fc6d3f1a1e0f75b22498cd61e78f8c_96.webp",
     "gallery": [
-      "https://cdn.modrinth.com/data/j0IfTxBq/images/27ee7aebe86ffe0bdb1e0b29ff37f3f708604dc2_350.webp",
-      "https://cdn.modrinth.com/data/j0IfTxBq/images/6c291bb44de69f71b1a4d9431723c3d958c4028a_350.webp",
-      "https://cdn.modrinth.com/data/j0IfTxBq/images/4184d95d1727f1e3567d169f532a180edc8e7327_350.webp",
-      "https://cdn.modrinth.com/data/j0IfTxBq/images/807058c7d164d45f7c05dc2dd7dabcd14b421452_350.webp"
+      "https://cdn.modrinth.com/data/obLAAbLy/images/8ff2fef855abe66cd29ee66098d42115f96a46c7_350.webp",
+      "https://cdn.modrinth.com/data/obLAAbLy/images/c022098ad220886f82434f056e5b75bccc99dd20_350.webp",
+      "https://cdn.modrinth.com/data/obLAAbLy/images/ade2af05776e1461c2b533fa1e8ba34cc34fef4e_350.webp",
+      "https://cdn.modrinth.com/data/obLAAbLy/images/9df6800493877ae3121de7c6b8667c1daca34838_350.webp"
     ],
     "source_video": {
-      "id": "-s0UlXCmuI0",
-      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
-      "title": "Mielon's The Sift"
+      "id": "XvPUY46GVBQ",
+      "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
+      "title": "Skybox Overhaul"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "third-person-maps",
-    "name": "Third Person Maps",
+    "slug": "modern-portal-gun",
+    "name": "Modern Portal Gun",
     "pt": "mod",
-    "desc": "Render those pesky Minecraft Maps in everyone's favorite perspective: third person. #thirdpersongang",
-    "dl": 384171,
-    "follows": 200,
-    "icon": "https://cdn.modrinth.com/data/H0x6CMOI/c5274dd8113e92e622c55c0d3d3a1cccae473f2f_96.webp",
+    "desc": "Faithful see-through Portal Guns from the Portal games for modern Minecraft",
+    "dl": 1692,
+    "follows": 13,
+    "icon": "https://cdn.modrinth.com/data/iyeVvXPA/f1165bd032c0aa94bba688216a2563a578da80c3_96.webp",
     "gallery": [
-      "https://cdn.modrinth.com/data/H0x6CMOI/images/026eb7f757d71f534e2eb6000f84fc742ece7d64_350.webp",
-      "https://cdn.modrinth.com/data/H0x6CMOI/images/731b1ab6f4b85414d19eb63ca329f14f05d35b3c_350.webp"
+      "https://cdn.modrinth.com/data/iyeVvXPA/images/9a7b926625b6491ab81ae41df6b4278569f64b49_350.webp",
+      "https://cdn.modrinth.com/data/iyeVvXPA/images/7ff1c5dec0be5d601f56c82b57c1aea7df3f8639_350.webp"
     ],
     "source_video": {
-      "id": "-s0UlXCmuI0",
-      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
-      "title": "3D Maps"
+      "id": "XvPUY46GVBQ",
+      "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
+      "title": "Modern Portal Gun"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "moogs-glow-up",
-    "name": "Moog's Glow Up",
+    "slug": "walking-generates-the-world-kran101",
+    "name": "Walking Generates The World",
     "pt": "mod",
-    "desc": "I thought glow ink was pretty cool but didn't have enough uses, so I added a bunch of vanilla-feeling features that make it more fun to play around with.",
-    "dl": 328904,
-    "follows": 79,
-    "icon": "https://cdn.modrinth.com/data/iLlwyhcZ/941d94d2690d68769fa206e63190f84ccbd2fa65.gif",
+    "desc": "The world only generates where you walk. Every step, snowball, boat and mob reveals a little more of it. Can you still beat Minecraft?",
+    "dl": 229,
+    "follows": 3,
+    "icon": "https://cdn.modrinth.com/data/LArkFv30/268078d9d6b75879db388a2a7e9d2b77942a44bf_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/LArkFv30/images/a35f0ffceef45e4134fb8f6d250be3de83a8a11c.webp",
+      "https://cdn.modrinth.com/data/LArkFv30/images/a187ff47eda25bd9ec5faf0061365b68febd8c00_350.webp",
+      "https://cdn.modrinth.com/data/LArkFv30/images/717a525c0616971a0737f384922da8d09b30af7a_350.webp",
+      "https://cdn.modrinth.com/data/LArkFv30/images/cb52fc3dd1d27f655879d15c2270d052fbd71324_350.webp"
+    ],
+    "source_video": {
+      "id": "XvPUY46GVBQ",
+      "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
+      "title": "Walking Generates The World"
+    },
+    "query": "minecraft mods 26.3 showcase"
+  },
+  {
+    "slug": "item-particles",
+    "name": "Item Particles",
+    "pt": "mod",
+    "desc": "Beautiful particles for your world items! Dropped, held, frames and shelfs items support!",
+    "dl": 22879,
+    "follows": 95,
+    "icon": "https://cdn.modrinth.com/data/dsnMvk2s/6ba5c552186a3dc89e77feabcbdf1ef219d630eb_96.webp",
     "gallery": [],
     "source_video": {
-      "id": "-s0UlXCmuI0",
-      "url": "https://www.youtube.com/watch?v=-s0UlXCmuI0",
-      "title": "Moog's Glow Up"
+      "id": "XvPUY46GVBQ",
+      "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
+      "title": "Item Particles"
     },
     "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "dynamiccrosshair",
-    "name": "Dynamic Crosshair",
+    "slug": "ragdoll-deaths",
+    "name": "Ragdoll Deaths",
     "pt": "mod",
-    "desc": "A mod that hides or changes the crosshair dependent on context",
-    "dl": 22717550,
-    "follows": 2842,
-    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "desc": "When killed, mobs and players become real physics ragdolls that react to how they died. Client-side and purely visual.",
+    "dl": 7594,
+    "follows": 40,
+    "icon": "https://cdn.modrinth.com/data/1eTrUOwY/934e0d73df41cfbcd4995a149fec701043b0cd2c_96.webp",
     "gallery": [
-      "https://cdn.modrinth.com/data/ZcR9weSm/images/4e5b45fc8447ea844547ea317145a725ae25777f_350.webp",
-      "https://cdn.modrinth.com/data/ZcR9weSm/images/b3579e7d393b58b19cc0968600d6bd8b25e31880_350.webp"
+      "https://cdn.modrinth.com/data/1eTrUOwY/images/7223d04675607fa8f82eefbea9fdbf4110129b65.gif",
+      "https://cdn.modrinth.com/data/1eTrUOwY/images/eab03f0594761816bb9c95e4276e9e5f8395b18e.gif",
+      "https://cdn.modrinth.com/data/1eTrUOwY/images/22a970429fc2eb018f82219f4995b22eaa6f014c.gif",
+      "https://cdn.modrinth.com/data/1eTrUOwY/images/1390e54275f5de6fa405135fa24208ee392d368a.gif"
     ],
     "source_video": {
-      "id": "mQ446547r10",
-      "url": "https://www.youtube.com/watch?v=mQ446547r10",
-      "title": "26 Dynamic Crosshair"
+      "id": "XvPUY46GVBQ",
+      "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
+      "title": "Ragdoll Deaths"
     },
-    "query": "minecraft viral mods tiktok 26.3"
+    "query": "minecraft mods 26.3 showcase"
   },
   {
-    "slug": "chat-plus",
-    "name": "Chat Plus",
+    "slug": "gouge",
+    "name": "Gouge",
     "pt": "mod",
-    "desc": "Movable/resizable chat, chat windows, chat tabs, copy/translate/select/bookmark/screenshot messages, player heads, speech to text, filter messages, scrollbar, etc.",
-    "dl": 990133,
-    "follows": 219,
-    "icon": "https://cdn.modrinth.com/data/cJlZ132G/2f952b372883781ab0194c7a80f763f28d1d109c.png",
-    "gallery": [
-      "https://cdn.modrinth.com/data/cJlZ132G/images/b9cdb9d51263c621b07b8890bd162e9e737d0d7c_350.webp"
-    ],
-    "source_video": {
-      "id": "mQ446547r10",
-      "url": "https://www.youtube.com/watch?v=mQ446547r10",
-      "title": "25 Chat Heads"
-    },
-    "query": "minecraft viral mods tiktok 26.3"
-  },
-  {
-    "slug": "betterf3-spark-module",
-    "name": "BetterF3 - Spark Module",
-    "pt": "mod",
-    "desc": "Adds spark TPS, MSPT, CPU and GC stats to BetterF3 screen",
-    "dl": 3308,
-    "follows": 5,
-    "icon": "https://cdn.modrinth.com/data/iZX8RqTF/066577e53d2af7c77a0dd80020b10108bf082901_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/iZX8RqTF/images/f56e4155b3b961204c63706fe5a1d235b5653bdb_350.webp",
-      "https://cdn.modrinth.com/data/iZX8RqTF/images/79e0e2e7fe3f9ae7604a30cb7b8501f1e24fc8c2_350.webp"
-    ],
-    "source_video": {
-      "id": "mQ446547r10",
-      "url": "https://www.youtube.com/watch?v=mQ446547r10",
-      "title": "23 BetterF3"
-    },
-    "query": "minecraft viral mods tiktok 26.3"
-  },
-  {
-    "slug": "audioplayer",
-    "name": "AudioPlayer",
-    "pt": "mod",
-    "desc": "Put your own audio files on music discs!",
-    "dl": 1583756,
-    "follows": 1114,
-    "icon": "https://cdn.modrinth.com/data/SRlzjEBS/9525c545236accda2b3724df7bf8ffe9025112f0.png",
+    "desc": "Slam your pickaxe into a wall mid-fall to slow your descent or lock yourself in place before you hit the ground.",
+    "dl": 26397,
+    "follows": 85,
+    "icon": "https://cdn.modrinth.com/data/7ZwT9z3D/81598624c26460935d56c7dffb5b815301d020f5_96.webp",
     "gallery": [],
     "source_video": {
-      "id": "4tqrxjSSLX8",
-      "url": "https://www.youtube.com/watch?v=4tqrxjSSLX8",
-      "title": "Audio Mods"
+      "id": "XvPUY46GVBQ",
+      "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
+      "title": "Gouge"
     },
-    "query": "minecraft aesthetic mods 26.3 fabric"
-  },
-  {
-    "slug": "addadd",
-    "name": "Additional Additions: Vanilla+ QoL, Sniffers, Music, Food",
-    "pt": "mod",
-    "desc": "A vanilla+ mod that expands on incomplete parts of Minecraft with additions that truly feel vanilla. Brings improvements to sniffer, music discs, enchanting, farming, food, redstone, and more.",
-    "dl": 1810077,
-    "follows": 726,
-    "icon": "https://cdn.modrinth.com/data/R4TvILfj/c303420fd7c909cd90b7631ee86e214e981af371_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/R4TvILfj/images/caafa0781d4a55ea28dabaf3ff12f9f567ac5de8_350.webp",
-      "https://cdn.modrinth.com/data/R4TvILfj/images/33b6010e8a973681ee6c76089eadc34a3215dcda_350.webp",
-      "https://cdn.modrinth.com/data/R4TvILfj/images/7f9244979fd68c0461eb6c53d9f1f68f66099502_350.webp",
-      "https://cdn.modrinth.com/data/R4TvILfj/images/087b327ae44eae6f0a8b8b3d5d25d5bfc871540d_350.webp"
-    ],
-    "source_video": {
-      "id": "4tqrxjSSLX8",
-      "url": "https://www.youtube.com/watch?v=4tqrxjSSLX8",
-      "title": "QOL Mods"
-    },
-    "query": "minecraft aesthetic mods 26.3 fabric"
-  },
-  {
-    "slug": "moonrise-opt",
-    "name": "Moonrise",
-    "pt": "mod",
-    "desc": "Optimisation mod for the dedicated/integrated server.",
-    "dl": 260989,
-    "follows": 465,
-    "icon": "https://cdn.modrinth.com/data/KOHu7RCS/98af0394452604fc05adf4f851f1216204e03a40_96.webp",
-    "gallery": [],
-    "source_video": {
-      "id": "4tqrxjSSLX8",
-      "url": "https://www.youtube.com/watch?v=4tqrxjSSLX8",
-      "title": "Optimisation"
-    },
-    "query": "minecraft aesthetic mods 26.3 fabric"
-  },
-  {
-    "slug": "textures-plus-mod",
-    "name": "Textures Plus Mod",
-    "pt": "mod",
-    "desc": "This is a mod that auto-updates all of the texture+ mods from their respective github repositories.",
-    "dl": 4877,
-    "follows": 18,
-    "icon": "https://cdn.modrinth.com/data/KsmvFopo/52e5dce46b0286a7e85f04da1756ec766d9dd1a5.png",
-    "gallery": [
-      "https://cdn.modrinth.com/data/KsmvFopo/images/55cb6cd0e438f4e70c023235d143fb152ac67c5b_350.webp",
-      "https://cdn.modrinth.com/data/KsmvFopo/images/c66dbc46b4148eb463ad1bcda560fa423f7d9c7a.png",
-      "https://cdn.modrinth.com/data/KsmvFopo/images/54474c6d1f7992bf8999770a97798c9c3026dea1_350.webp"
-    ],
-    "source_video": {
-      "id": "4tqrxjSSLX8",
-      "url": "https://www.youtube.com/watch?v=4tqrxjSSLX8",
-      "title": "Textures"
-    },
-    "query": "minecraft aesthetic mods 26.3 fabric"
+    "query": "minecraft mods 26.3 showcase"
   },
   {
     "slug": "reimagined-intro",
     "name": "Reimagined Intro v4",
     "pt": "mod",
     "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
-    "dl": 590127,
-    "follows": 692,
+    "dl": 591078,
+    "follows": 694,
     "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
     "gallery": [],
     "source_video": {
-      "id": "fOU0pmI5s6s",
-      "url": "https://www.youtube.com/watch?v=fOU0pmI5s6s",
+      "id": "XvPUY46GVBQ",
+      "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Intro"
     },
-    "query": "minecraft aesthetic mods 26.3 fabric"
+    "query": "minecraft viral mods tiktok 26.3"
   },
   {
     "slug": "lite-shaders",
     "name": "E-LITE shaders (MakeUp edit)",
     "pt": "shader",
     "desc": "A MakeUp - Ultra Fast shaders edit that is highly customizable, beautiful, and fast!",
-    "dl": 1820264,
-    "follows": 399,
+    "dl": 1824400,
+    "follows": 401,
     "icon": "https://cdn.modrinth.com/data/LTvf5Tji/072376c650c8cec851cae74e2686599454d446f8_96.webp",
     "gallery": [
       "https://cdn.modrinth.com/data/LTvf5Tji/images/20136478b4568176829c5af5b16b2f7a32dc8540_350.webp",
@@ -258,7 +171,7 @@
     "name": "Spudlight Shaders",
     "pt": "shader",
     "desc": "A lightweight shader pack with basic shadows, god rays, and waving leaves/water built and tuned for low-end GPUs. It is a fork of Mellow Shaders by TheCMK",
-    "dl": 2559,
+    "dl": 2622,
     "follows": 2,
     "icon": "https://cdn.modrinth.com/data/dSmVRdkN/3c5e694d863d0962576e2b40a414d87c879aedaf_96.webp",
     "gallery": [
@@ -273,153 +186,50 @@
     "query": "best minecraft shaders 26.3 iris"
   },
   {
-    "slug": "faithful-64x-fusion-glowing-ores-addon",
-    "name": "Faithful Fusion Glowing Ores 64x Addon",
+    "slug": "basically-better-vanilla-hud",
+    "name": "Basically Better Vanilla Hud",
     "pt": "resourcepack",
-    "desc": "Addon for Faithful 64x texture pack. Make Ores Glow for non-Optifine users.",
-    "dl": 7080,
-    "follows": 5,
-    "icon": "https://cdn.modrinth.com/data/ph2BmwYS/58244d682337aef22242af72ff8d5c4cf87a8f2d_96.webp",
+    "desc": "this project adds new better enhanced vanilla-like Hud to your game. it looks good and keeps it steady for vanilla ! its taken from my original resource pack called \"basically Vanilla +\" if you want check it out !",
+    "dl": 116,
+    "follows": 1,
+    "icon": "https://cdn.modrinth.com/data/gl1yiTWk/d7e28d7f695b23e42fe6a015630665b57c25b32c_96.webp",
     "gallery": [
-      "https://cdn.modrinth.com/data/ph2BmwYS/images/d566153125f3d6c9fad3dc72c184bec9706897fa_350.webp",
-      "https://cdn.modrinth.com/data/ph2BmwYS/images/5d114b241580ca16a79a5823ebd6c6bf0c4ad3af_350.webp"
+      "https://cdn.modrinth.com/data/gl1yiTWk/images/b792655078ffb91a086265a1852bdf8f6f3efb89_350.webp"
     ],
     "source_video": {
-      "id": "32YTDalzJvY",
-      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
-      "title": "Faithful 64x Texture Pack"
+      "id": "0mwyZNvcRhg",
+      "url": "https://www.youtube.com/watch?v=0mwyZNvcRhg",
+      "title": "Enhanced vanilla looks"
     },
     "query": "minecraft 26.3 resource packs showcase"
   },
   {
-    "slug": "anti-xray-pack",
-    "name": "Anti Xray",
+    "slug": "smart-boost",
+    "name": "SMART BOOST",
     "pt": "resourcepack",
-    "desc": "This is a simple resource pack which tries to prevent xray texture packs in 1.15+ when used as a server resource pack.",
-    "dl": 715642,
-    "follows": 144,
-    "icon": "https://cdn.modrinth.com/data/L6A5jvYc/56997b4c7d05f70664e024b0c0544d5cdeb6aa93_96.webp",
+    "desc": "SMART BOOST is a minimalist texture pack, which is inspired by Minecraft trailer graphics.\nvery minimal and smooth graphics with cool and beautiful looks.\nSMART BOOST is a 16 pixel texture pack.\nversion from 1.16 to latest",
+    "dl": 42811,
+    "follows": 17,
+    "icon": "https://cdn.modrinth.com/data/N7pdPOrX/91fe0dcfdd6a49d81cf0cdc11af79d603ceff1f6.png",
     "gallery": [
-      "https://cdn.modrinth.com/data/L6A5jvYc/images/5ba0d5157bcc3f86dfc91fb0ef6792010230a6bc_350.webp",
-      "https://cdn.modrinth.com/data/L6A5jvYc/images/5919b0394877ba07cbe82a9d04a3b3f43e26eb11_350.webp",
-      "https://cdn.modrinth.com/data/L6A5jvYc/images/328a386dab0b430d8bb2c4e9fd1e0502b95164e8_350.webp",
-      "https://cdn.modrinth.com/data/L6A5jvYc/images/6f0e4e47eebb482a06cdd35414f6f468e812d21b_350.webp"
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/1dc9b07f4e2f84f0217df8e672afdb3d337b5bbe_350.webp",
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/93c30c43b18986319b6397e7fedbb5097882a824_350.webp",
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/670eb91242f6b58e26f6b18637d2c62855c514a9_350.webp",
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/4dbcc68a46acf9337e3b4d0bcbb85e711e92099b_350.webp"
     ],
     "source_video": {
-      "id": "32YTDalzJvY",
-      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
-      "title": "XRay Texture Pack"
+      "id": "0mwyZNvcRhg",
+      "url": "https://www.youtube.com/watch?v=0mwyZNvcRhg",
+      "title": "Trailer-inspired graphics"
     },
     "query": "minecraft 26.3 resource packs showcase"
-  },
-  {
-    "slug": "bare-bones-pbr-x-fresh-animations",
-    "name": "Bare Bones PBR x Fresh Animations",
-    "pt": "resourcepack",
-    "desc": "This pack adds specular texture to Fresh Animations | Reflective and emissive like the trailers !",
-    "dl": 24697,
-    "follows": 22,
-    "icon": "https://cdn.modrinth.com/data/8K3B1T4J/befc1dd4c62b08c347aeee40b60d183a231a2432_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/8K3B1T4J/images/71fccf576e299fdf9268c8a459ae81dcf7e336af_350.webp",
-      "https://cdn.modrinth.com/data/8K3B1T4J/images/1a6ee29f1c29d414caef95179e5e44eb4a81166c_350.webp",
-      "https://cdn.modrinth.com/data/8K3B1T4J/images/dc436e36fb1e1ece7a9dfc79afa41f7dfd7be1ef_350.webp",
-      "https://cdn.modrinth.com/data/8K3B1T4J/images/b3f9ff36e61b08f9f24b295ad0332fe4fd7184d0_350.webp"
-    ],
-    "source_video": {
-      "id": "32YTDalzJvY",
-      "url": "https://www.youtube.com/watch?v=32YTDalzJvY",
-      "title": "Fresh Animations Texture Pack"
-    },
-    "query": "minecraft 26.3 resource packs showcase"
-  },
-  {
-    "slug": "mini-blocks-datapack",
-    "name": "Mini Blocks",
-    "pt": "mod",
-    "desc": "600+ Mini Blocks in survival for both decoration and sound design!",
-    "dl": 53552,
-    "follows": 184,
-    "icon": "https://cdn.modrinth.com/data/sqhvLNrE/a33cac1dcfb1f0d56e26fc5701ab3442858ffb43_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/sqhvLNrE/images/b9d6d519cf6dd1c4150f4e88730dc467d28ca965_350.webp",
-      "https://cdn.modrinth.com/data/sqhvLNrE/images/798bfbcae772190183faed21c46950fafa73e7df_350.webp",
-      "https://cdn.modrinth.com/data/sqhvLNrE/images/3b8e71b6785e6977a3625d279a05dcc15d5c56b6_350.webp"
-    ],
-    "source_video": {
-      "id": "UIqS8TjTBAo",
-      "url": "https://www.youtube.com/watch?v=UIqS8TjTBAo",
-      "title": "Mini Blocks"
-    },
-    "query": "minecraft 26.3 datapacks"
-  },
-  {
-    "slug": "ketkets-displaycases",
-    "name": "Display Cases",
-    "pt": "mod",
-    "desc": "Simple, interactive display cases that can store and showcase items in the world.",
-    "dl": 10667,
-    "follows": 70,
-    "icon": "https://cdn.modrinth.com/data/eZ8HdbsB/5d7dffbc9170769c05d087edd5a1d1a94cc31580_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/eZ8HdbsB/images/ed96034ce4c2e8ef1bcf7a236a71c3af0def6aff.png",
-      "https://cdn.modrinth.com/data/eZ8HdbsB/images/4981af68d734eac162003865dc6d54727137bcf9_350.webp",
-      "https://cdn.modrinth.com/data/eZ8HdbsB/images/284d07e1af4fb19477fecc6559ad9cea7afaa095.png"
-    ],
-    "source_video": {
-      "id": "UIqS8TjTBAo",
-      "url": "https://www.youtube.com/watch?v=UIqS8TjTBAo",
-      "title": "Display Cases"
-    },
-    "query": "minecraft 26.3 datapacks"
-  },
-  {
-    "slug": "fancydoors",
-    "name": "Fancy Doors",
-    "pt": "mod",
-    "desc": "A datapack that adds tools for building smooth-moving doors using block displays.",
-    "dl": 24,
-    "follows": 0,
-    "icon": "https://cdn.modrinth.com/data/16HLWqAO/749ae11bcfc92cfef8dc1a3ce0072818cf052a58_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/16HLWqAO/images/4983d01c14e61bedcd98d978909803db73e57131_350.webp",
-      "https://cdn.modrinth.com/data/16HLWqAO/images/57e47e0d5b2e8196737597eac7b0688d9fff8d81_350.webp",
-      "https://cdn.modrinth.com/data/16HLWqAO/images/2bac4b46cf0aefe2f566aa578b353077f2b0f3ff_350.webp",
-      "https://cdn.modrinth.com/data/16HLWqAO/images/f34352cb758792f3b5fa56970ed36a437ee0ff84_350.webp"
-    ],
-    "source_video": {
-      "id": "UIqS8TjTBAo",
-      "url": "https://www.youtube.com/watch?v=UIqS8TjTBAo",
-      "title": "Fancy Doors"
-    },
-    "query": "minecraft 26.3 datapacks"
-  },
-  {
-    "slug": "ks-bow-trims",
-    "name": "Bow Armor Trims",
-    "pt": "mod",
-    "desc": "Make your bow trimmable just like your armor, choose between 198 different styles !",
-    "dl": 354,
-    "follows": 4,
-    "icon": "https://cdn.modrinth.com/data/cdOOEJ7n/33be107646b9d2e2316e40aed25a8c873fd4b149_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/cdOOEJ7n/images/33be107646b9d2e2316e40aed25a8c873fd4b149.png",
-      "https://cdn.modrinth.com/data/cdOOEJ7n/images/41dd0c2cb26bbcaa65e95c738eeaa65686827162_350.webp",
-      "https://cdn.modrinth.com/data/cdOOEJ7n/images/b1ac7be252bcff212cc1a0ed17bccaeaff16375d_350.webp"
-    ],
-    "source_video": {
-      "id": "UIqS8TjTBAo",
-      "url": "https://www.youtube.com/watch?v=UIqS8TjTBAo",
-      "title": "Bow Trims"
-    },
-    "query": "minecraft 26.3 datapacks"
   },
   {
     "slug": "experience-orb-optimizer",
     "name": "[EOO] Experience Orb Optimizer",
     "pt": "mod",
     "desc": "A lightweight Minecraft datapack that combines nearby experience orbs to reduce entity clutter and keep XP collection more manageable.",
-    "dl": 104,
+    "dl": 107,
     "follows": 0,
     "icon": "https://cdn.modrinth.com/data/zrHftCh7/e2f09d390cd494de09e35218fd8b72bebca77b8c_96.webp",
     "gallery": [
@@ -430,6 +240,27 @@
       "id": "tOAXyCXY7ig",
       "url": "https://www.youtube.com/watch?v=tOAXyCXY7ig",
       "title": "Intro"
+    },
+    "query": "minecraft 26.3 datapacks"
+  },
+  {
+    "slug": "canyons_and_cliffs_and_biomes",
+    "name": "Canyons_and_Cliffs_and_Biomes",
+    "pt": "mod",
+    "desc": "The generation probability of canyons has been adjusted, and their size has been increased, while height limits have been optimized. The maximum height limit is now 1664, and the minimum height limit is -256. The resulting terrain generation will be improv",
+    "dl": 4197,
+    "follows": 7,
+    "icon": "https://cdn.modrinth.com/data/yMddyJ3X/a7d296b383f4a96dd7ceacb87fd6455c68a72f82_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/yMddyJ3X/images/eadb56700ccd28a951451ae463a9e50dcdb975c7_350.webp",
+      "https://cdn.modrinth.com/data/yMddyJ3X/images/449cac6a5d322836c7f574216aff8aa890155397_350.webp",
+      "https://cdn.modrinth.com/data/yMddyJ3X/images/aa89857b99dec7e635f5e264f2c2eccd6e38641c_350.webp",
+      "https://cdn.modrinth.com/data/yMddyJ3X/images/bf3901e927795b34ec8dc4681a2fba50902e5067_350.webp"
+    ],
+    "source_video": {
+      "id": "tOAXyCXY7ig",
+      "url": "https://www.youtube.com/watch?v=tOAXyCXY7ig",
+      "title": "Result"
     },
     "query": "minecraft 26.3 datapacks"
   }

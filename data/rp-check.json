@@ -182,10 +182,10 @@
 "grund": ""
 },
 "luminous-lanterns": {
-"sha1": "38ce9117596e3a676ac9be117a800dca2a1c0c62",
+"sha1": "1ead20cf2a7120615f07fe34d8ac4d9c83ed373f",
 "ok": true,
-"von": 15.0,
-"bis": 128.0,
+"von": "15.0",
+"bis": "128",
 "grund": ""
 },
 "drigo-3d-lanterns-x-punchy": {
@@ -203,10 +203,10 @@
 "grund": ""
 },
 "glowing-3d-totem": {
-"sha1": "ffe36f6464045b09fefbe86cf71d1f425ba31245",
+"sha1": "7940b65bb211e8943b83b59cca5447b6e3136a15",
 "ok": true,
-"von": 46.0,
-"bis": 128.0,
+"von": "46.0",
+"bis": "128",
 "grund": ""
 },
 "refined-buckets": {
@@ -476,10 +476,10 @@
 "grund": ""
 },
 "vanilla-exp": {
-"sha1": "1e0261372bcd3ae294ea073f330302f824918786",
+"sha1": "2b95fad98a74a2117d8c2d80f3d969bf4b9d93ce",
 "ok": true,
-"von": 75.0,
-"bis": 97.0,
+"von": "75.0",
+"bis": "104",
 "grund": ""
 },
 "fancy-beds": {
@@ -602,7 +602,7 @@
 "grund": ""
 },
 "chat-reporting-helper": {
-"sha1": "44019c93133a108eb6307b86d94c083a672ea5cf",
+"sha1": "43c7753b3551d083c2116f56c15562dc14f56bd0",
 "ok": true,
 "von": "18.0",
 "bis": "104",
@@ -794,7 +794,7 @@
 "sha1": "64aaa1c556295cf82ecef9a49f6e8ff5506fb130",
 "ok": true,
 "grund": "nicht prüfbar: Extra data: line 8 column 1 (char 153)",
-"versuche": 2
+"versuche": 3
 },
 "actually-3d-stuff": {
 "sha1": "f1a414190b379292602a3f01c0add6e733fe3849",
@@ -818,10 +818,10 @@
 "grund": ""
 },
 "no-pumpkin-blur": {
-"sha1": "079caf05c2fc2f68b9c4597ad907ebbedb11b052",
+"sha1": "ffaabf7fa22cf7d9932722ebb19172cffde75c90",
 "ok": true,
-"von": 42.0,
-"bis": 97.1,
+"von": "42.0",
+"bis": "104.0",
 "grund": ""
 },
 "default-hd-512x": {
@@ -944,10 +944,10 @@
 "grund": "Pack-Format 15.0–15.0, 26.3 braucht 97.1"
 },
 "c418-songs-only": {
-"sha1": "1edd9216b9232705b911b4a9c6b63f3ba390056d",
+"sha1": "1cfaeaf1d71c2862b11ad13996d2f236674120f6",
 "ok": true,
-"von": 22.0,
-"bis": 97.1,
+"von": "22.0",
+"bis": "104",
 "grund": ""
 },
 "clayful-256x": {
@@ -1007,11 +1007,11 @@
 "grund": ""
 },
 "short-pvp-swords": {
-"sha1": "02aa5e247cf3a909ed69aea588a51edb0f62cec5",
-"ok": false,
-"von": 69.0,
-"bis": 88.0,
-"grund": "Pack-Format 69.0–88.0, 26.3 braucht 97.1"
+"sha1": "9a424f69700c03fff1f80fdc5925b4613c133fdf",
+"ok": true,
+"von": "69.0",
+"bis": "104.0",
+"grund": ""
 },
 "minecarts-with-wheels": {
 "sha1": "a9e0cf050209b5ca2d16eac2f9979174c8c2b3a8",
@@ -1315,10 +1315,10 @@
 "grund": "Pack-Format 65.0–88.0, 26.3 braucht 97.1"
 },
 "animated-ore": {
-"sha1": "1ac12ac39222568b1bc3e89f7a686c8f71f56de9",
+"sha1": "b367d252653bff586453ceae5537208693a991f5",
 "ok": true,
-"von": 15.0,
-"bis": 97.1,
+"von": "15.0",
+"bis": "104.0",
 "grund": ""
 },
 "optimum-realism": {

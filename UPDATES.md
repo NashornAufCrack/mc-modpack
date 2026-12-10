@@ -1,11 +1,9 @@
 # Update-Stand (26.3)
 
-Zuletzt geprüft: 2026-12-09
+Zuletzt geprüft: 2026-12-10
 
 ## Neue Versionen in den letzten 7 Tagen (automatisch übernommen)
 
-- 2026-12-02: **Hotwire** (Mod) 0.9.7-beta+mc26.1-26.3 → 0.9.7.1-beta+mc26.1-26.3 (beta)
-- 2026-12-02: **primes-hd-textures** (Resource Pack) 58 → 59
 - 2026-12-03: **Spatial GUI** (Mod) 1.13.0-fabric+26.3 → 1.13.1-fabric+26.3
 - 2026-12-03: **Matcha Flavoured** (Mod) 1.12.9+mod → 1.12.10+mod
 - 2026-12-03: **Fabric Language Kotlin** (Mod) 1.14.2+kotlin.2.4.21 → 1.14.4+kotlin.2.5.0
@@ -194,15 +192,56 @@ Zuletzt geprüft: 2026-12-09
 - 2026-12-09: **ketkets-furnicraft** (Datapack) 7.6 → 7.7
 - 2026-12-09: **No Enderman Grief** (Datapack) v3.1.1 → v3.1.2
 - 2026-12-09: **banner-flags** (Datapack) 3.2 → 3.3
+- 2026-12-10: **Mod Menu** (Mod) 21.0.2 → 21.0.3
+- 2026-12-10: **Falling Leaves** (Mod) 2.0.8+26.3 → 2.0.9+26.3
+- 2026-12-10: **3D Skin Layers** (Mod) 1.11.4 → 1.12.0
+- 2026-12-10: **Freecam** (Mod) 1.5.1 → 1.6.1
+- 2026-12-10: **Wandering Trader May Leave** (Mod) 26.3.0-2.0-fabric+forge+neo → 26.3.0-2.1-fabric+forge+neo
+- 2026-12-10: **Moog's Voyager Structures** (Mod) 5.2.0 → 5.2.1
+- 2026-12-10: **Collective** (Mod) 26.3.0-8.90-fabric+forge+neo → 26.3.0-8.92-fabric+forge+neo
+- 2026-12-10: **Polytone** (Mod) 26.3-6.9.0 → 26.3-6.9.1 (beta)
+- 2026-12-10: **Moog's Structure Lib (moogs_structures)** (Mod) 4.1.0-fabric-26.3 → 4.1.1-fabric-26.3
+- 2026-12-10: **Raised** (Mod) Fabric-26.3-6.0.2 → Fabric-26.3-6.0.3
+- 2026-12-10: **SuperMartijn642's Core Lib** (Mod) 1.1.27-fabric-mc26.3 → 1.1.27.1-fabric-mc26.3
+- 2026-12-10: **Carpet TIS Addition** (Mod) v1.84.0-mc26.3 → v1.85.0-mc26.3
+- 2026-12-10: **Swinging Lanterns** (Mod) 26.3-2.1.2 → 26.3-2.1.3
+- 2026-12-10: **BoatView360** (Mod) v1.0.6-mc26.3-fabric → v1.0.7-mc26.3-fabric
+- 2026-12-10: **MES - Moog's End Structures** (Mod) 2.2.0 → 2.2.1
+- 2026-12-10: **bridging-mod** (Mod) 2.7.0+26.3.fabric → 2.7.1+26.3.fabric
+- 2026-12-10: **Friends&Foes - Beekeeper Hut (Fabric/Quilt)** (Mod) fabric-3.0.4+mc26.3 → fabric-3.0.5+mc26.3
+- 2026-12-10: **MSS - Moog's Soaring Structures** (Mod) 2.3.0 → 2.3.1
+- 2026-12-10: **inventory-totem** (Mod) 26.3.0-3.6-fabric+forge+neo → 26.3.0-3.7-fabric+forge+neo
+- 2026-12-10: **vivecraft** (Mod) 26.3-1.3.18-fabric → 26.3-1.3.19-fabric
+- 2026-12-10: **friends-and-foes-flowery-mooblooms-fabric** (Mod) fabric-3.0.3+mc26.3 → fabric-3.0.4+mc26.3
+- 2026-12-10: **Wandering Traveler** (Mod) 1.6.0+fabric → 2.0.0+fabric
+- 2026-12-10: **Hotwire** (Mod) 0.9.7.6-beta.2+mc26.1-26.4 → 0.9.7.6-beta.3+mc26.1-26.4 (beta)
+- 2026-12-10: **Rustling Leaves** (Mod) 2.9.0+26.3-fabric → 2.9.2+26.3-fabric
+- 2026-12-10: **Luminous Lanterns x Punchy!** (Resource Pack) 1.1 → 1.1.1
+- 2026-12-10: **Glowing 3D Totem** (Resource Pack) 1.3.2 → 1.3.3
+- 2026-12-10: **Vanilla Experience+** (Resource Pack) v2.0 → v2.1
+- 2026-12-10: **chat-reporting-helper** (Resource Pack) 8.1 → 8.2
+- 2026-12-10: **No Pumpkin Blur** (Resource Pack) 1.4 → 1.5
+- 2026-12-10: **c418-songs-only** (Resource Pack) 4-post.1 → 4-post.2
+- 2026-12-10: **short-pvp-swords** (Resource Pack) 1.0.5 → 1.0.6
+- 2026-12-10: **Animated Ore** (Resource Pack) 0.6.10 → 0.6.11
+- 2026-12-10: **gardeners-dream** (Datapack) 2.6 → 2.6.1
+- 2026-12-10: **amh** (Datapack) V12.2 → V12.3
+- 2026-12-10: **ketkets-furnicraft** (Datapack) 7.7 → 7.8
+- 2026-12-10: **mes-biomes-o-plenty-compat-pack** (Datapack) 4.7.0 → 4.7.1
 
-## Verfügbar, aber nicht automatisch übernommen (23)
+
+## Verfügbar, aber nicht automatisch übernommen (26)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-fabric (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (nvidium erfordert sodium (['0.9.2', '0.9.3']), im Core-Modpack ist aber 0.9.4+mc26.3) – wird täglich neu geprüft)
 - More Culling: 1.9.1 → 1.9.2 (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium mc26.3-0.9.2-fabric (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
+- Reese's Sodium Options: mc26.3-2.2.5+fabric → mc26.3-2.2.9+fabric (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (reeses-sodium-options erfordert sodium (=0.9.4+mc26.3), im Core-Modpack ist aber 0.9.2+mc26.3) – wird täglich neu geprüft)
 - Sodium Extra: mc26.3-0.9.5+fabric → mc26.3-0.9.7+fabric (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (sodium-extra erfordert sodium (0.9.4+mc26.3), im Core-Modpack ist aber 0.9.2+mc26.3) – wird täglich neu geprüft)
 - Iris Shaders: 1.11.7+26.3-fabric → 1.12.3+26.3-fabric (Quarantäne: zurückgehalten: inkompatibel mit Core-Modpack (iris erfordert sodium (['>=0.9.3-']), im Katalog ist aber mc26.3-0.9.2-fabric) – wird täglich neu geprüft)
+- Voxy: 0.2.20-beta → 0.2.21-beta (Quarantäne: zurückgehalten: inkompatibel mit Core-Modpack (voxy erfordert sodium (['=0.9.3', '>=0.9.4- <=0.9.4']), im Katalog ist aber 0.9.2+mc26.3) – wird täglich neu geprüft)
+- Visuality: 0.7.15+26.3 → 0.8.0+26.4 (nur als beta)
 - Chunks fade in: v3.0.29-26.3-fabric → v3.0.30-26.3-fabric (Quarantäne: zurückgehalten: inkompatibel mit Core-Modpack (chunks-fade-in erfordert sodium (>=0.9.4), im Katalog ist aber 0.9.2+mc26.3) – wird täglich neu geprüft)
-- Animatica: 0.6.3+26.3 → 0.7.0+beta.4+26.3-fabric (nur als beta)
+- Make Bubbles Pop: 0.3.4-fabric → 0.4.0-beta.4 (nur als beta)
+- Animatica: 0.6.3+26.3 → 0.7.1+beta.1+26.3-fabric (nur als beta)
 - Detail Armor Bar: 5.3.2-26.3-fabric → 5.3.3-beta.1-26.3-fabric (nur als beta)
 - Immersive Hotbar: 1.3.0-26.3 → 1.4.0.alpha.1-26.3 (nur als alpha)
 - Tectonic: 3.0.32-fabric-26.3 → 3.1.0+beta3-fabric-26.3 (nur als beta)
@@ -218,10 +257,10 @@ Zuletzt geprüft: 2026-12-09
 - gen-assets: 0.7.0 → 0.7.1 (Quarantäne: Pack-Format 42.0–92, 26.3 braucht 97.1)
 - just-colored-lighting: 1.0.2 → 1.0.3 (nur als beta)
 - Zoomify: 2.17.0+mc26.3 → 2.17.2+mc26.3 (Abhängigkeit fehlt für 26.3: KotlinLangForge)
-- Reese's Sodium Options: mc26.3-2.2.5+fabric → mc26.3-2.2.9+fabric (zurückgehalten: Core-Modpack-Inkompatibilität (reeses-sodium-options erfordert sodium (=0.9.4+mc26.3), im Core-Modpack ist aber 0.9.2+mc26.3) – wird täglich neu geprüft)
-- Voxy: 0.2.20-beta → 0.2.21-beta (zurückgehalten: inkompatibel mit Core-Modpack (voxy erfordert sodium (['=0.9.3', '>=0.9.4- <=0.9.4']), im Katalog ist aber 0.9.2+mc26.3) – wird täglich neu geprüft)
+- hyper-realistic-sky: 3.10 → 3.11 (Abhängigkeit fehlt für 26.3: Celestial)
 
-## Ohne neue Version seit über einer Woche (620)
+
+## Ohne neue Version seit über einer Woche (605)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -305,7 +344,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Gentler Weather Sounds: 2.3.0 (seit 2026-09-14)
 - Motschen's Better Leaves: 9.6 (seit 2026-09-14)
 - qrafty's Dappled Villages: 1.0+mod (seit 2026-09-14)
-- Falling Leaves: 2.0.8+26.3 (seit 2026-09-15)
 - Mouse Tweaks: 26.3-2.31-fabric (seit 2026-09-15)
 - Map Preview Icons: 0.2.0+mod (seit 2026-09-15)
 - Bookshelf Inspector: 2.4+26.3 (seit 2026-09-15)
@@ -325,8 +363,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Emissive Trims: 1.6 (seit 2026-09-15)
 - Faithful 64x: Release-15-Wilderness-Bound-Drop (seit 2026-09-15)
 - Faithful 32x: 26.3-september-2026 (seit 2026-09-15)
-- No Pumpkin Blur: 1.4 (seit 2026-09-15)
-- Animated Ore: 0.6.10 (seit 2026-09-15)
 - Hardcore Hearts: 28 (seit 2026-09-15)
 - Sildur's Vibrant Shaders: 2.02 (seit 2026-09-15)
 - Players Drop Heads: 1.1.0 (seit 2026-09-15)
@@ -441,7 +477,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Arrow In The Knee: 1.2.2-fabric+26.3 (seit 2026-09-21)
 - VanitySlots: 3.0.1+26.3 (seit 2026-09-21)
 - Os' Colorful Grasses: Tall-26.3 (seit 2026-09-21)
-- Vanilla Experience+: v2.0 (seit 2026-09-21)
 - Delete Worlds To Trash: 26.3.0 (seit 2026-09-22)
 - Item Highlighter: 1.2.3 (seit 2026-09-22)
 - Legendary Tooltips: 1.6.3 (seit 2026-09-22)
@@ -454,7 +489,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Elytra Physics: 2.6.3_mc26.3 (seit 2026-09-23)
 - Visual Workbench: 26.3.0 (seit 2026-09-23)
 - OrthoCamera: 0.1.11+26.3 (seit 2026-09-23)
-- Raised: Fabric-26.3-6.0.2 (seit 2026-09-23)
 - Fresh Armor Bar: 2.2-26.3 (seit 2026-09-23)
 - 3D Maps: 0.8.2 (seit 2026-09-23)
 - Cut Through: 26.3.0 (seit 2026-09-23)
@@ -475,8 +509,6 @@ Sortiert nach Alter der aktuellen Datei.
 - HD Skins: 6.16.2+26.3 (seit 2026-09-24)
 - Hey Wiki: 1.9.1+26.3 (seit 2026-09-24)
 - Visual: Armor Trims: 4.3 (seit 2026-09-24)
-- Luminous Lanterns x Punchy!: 1.1 (seit 2026-09-24)
-- Glowing 3D Totem: 1.3.2 (seit 2026-09-24)
 - Cherished Worlds: 18.0.0+26.3 (seit 2026-09-25)
 - Biomes O' Plenty: 26.3.0.0.7 (seit 2026-09-25)
 - KleeSlabs: 26.3.0.2+fabric-26.3 (seit 2026-09-25)
@@ -588,7 +620,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Terratonic: 3.0.31 (seit 2026-10-06)
 - Roughly Enough Items (REI): 26.3.824+fabric (seit 2026-10-07)
 - Lucky Blocks: 1.3.3+mod (seit 2026-10-07)
-- BoatView360: v1.0.6-mc26.3-fabric (seit 2026-10-07)
 - Horse Expert: 26.3.1 (seit 2026-10-07)
 - 3D Flint & Steel for Punchy: 26.3 (seit 2026-10-07)
 - Actually 3D Stuff: 1.5 (seit 2026-10-07)
@@ -604,7 +635,6 @@ Sortiert nach Alter der aktuellen Datei.
 - EMF Compat: Not Enough Animations: 1.2.1 (seit 2026-10-09)
 - Ambience: 2.2.0+26.3 (seit 2026-10-09)
 - Shield Fixes: 2.1.0+26.3 (seit 2026-10-09)
-- Friends&Foes - Beekeeper Hut (Fabric/Quilt): fabric-3.0.4+mc26.3 (seit 2026-10-09)
 - Lovely Snails: 1.4.0+26.3 (seit 2026-10-09)
 - Komorebi Shaders: 26.3 (seit 2026-10-09)
 - Particle Interactions: 0.10.5+26.3-fabric (seit 2026-10-10)
@@ -642,11 +672,9 @@ Sortiert nach Alter der aktuellen Datei.
 - Reworked Keep Inventory: 1.1 (seit 2026-10-17)
 - Neruina - Ticking Entity Fixer: 3.3.5 (seit 2026-10-17)
 - Fog: 1.12.1+26.3-fabric (seit 2026-10-17)
-- 3D Skin Layers: 1.11.4 (seit 2026-10-18)
 - Perception: 0.1.6.1+26.3 (seit 2026-10-18)
 - Stack to Nearby Chests: 0.5.20 (seit 2026-10-18)
 - ReplayMod: 26.3-2.6.28 (seit 2026-10-18)
-- Wandering Traveler: 1.6.0+fabric (seit 2026-10-18)
 - AmbientSounds: 6.3.11 (seit 2026-10-19)
 - Immersive UI: 0.3.7+26.3 (seit 2026-10-19)
 - Double Doors: 26.3.0-7.5-fabric+forge+neo (seit 2026-10-19)
@@ -654,12 +682,10 @@ Sortiert nach Alter der aktuellen Datei.
 - Bray's Better Bow & Arrows: 1.2.5 (seit 2026-10-19)
 - Photon: v1.4 (seit 2026-10-19)
 - Katters Structures: 2.9 (seit 2026-10-19)
-- Freecam: 1.5.1 (seit 2026-10-20)
 - ItemPhysic: 1.8.18 (seit 2026-10-20)
 - Cave Spider Spawn: 26.3.0-1.5-fabric+forge+neo (seit 2026-10-20)
 - Nature X (Resource Pack): 26.0.1 (seit 2026-10-20)
 - Grassier Grass: 1.4.5 (seit 2026-10-21)
-- Wandering Trader May Leave: 26.3.0-2.0-fabric+forge+neo (seit 2026-10-21)
 - Naturalist: 2.0.7+26.3-fabric (seit 2026-10-21)
 - Stack Refill: 26.3.0-6.2-fabric+forge+neo (seit 2026-10-21)
 - Universal Enchants: 26.3.2 (seit 2026-10-21)
@@ -812,7 +838,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Smart Block Placement: 2.1 (seit 2026-11-23)
 - CliffTree: 4.0.3-fabric-26.3 (seit 2026-11-24)
 - Zombified Player: 2.0.0-Fabric-mc26.3 (seit 2026-11-24)
-- Carpet TIS Addition: v1.84.0-mc26.3 (seit 2026-11-24)
 - Atmosfera: 2.7.5+mc26.3 (seit 2026-11-24)
 - C2ME: 0.4.2-alpha.0.126+26.3 (seit 2026-11-25)
 - Advanced Loot Info (ALI): 26.3-2.6.0 (seit 2026-11-25)
@@ -823,7 +848,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Immersive Interfaces: 0.8.3 (seit 2026-11-25)
 - Config Manager: 1.1.6 (seit 2026-11-26)
 - Reconnectible Chains: 2.6.1+26.3-fabric (seit 2026-11-26)
-- Rustling Leaves: 2.9.0+26.3-fabric (seit 2026-11-26)
 - ScalableLux: 0.3.0-alpha.0.7+26.3 (seit 2026-11-27)
 - Fancy World Animations: 1.3.12 (seit 2026-11-27)
 - Voxy Server Side: 0.24.0 (seit 2026-11-27)
@@ -836,7 +860,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Grim kingdoms: Lost structures & ruins Vanilla Edition: 2.0.1 (seit 2026-11-29)
 - AR1 Animated Typing: 2.0.1 (seit 2026-11-29)
 - Lumarit: 1.4 (seit 2026-11-29)
-- Mod Menu: 21.0.2 (seit 2026-11-30)
 - Better End Sky: 0.3.2+26.3 (seit 2026-11-30)
 - Presence Footsteps: 1.14.2+26.3 (seit 2026-11-30)
 - Litematica: 0.29.2 (seit 2026-11-30)
@@ -845,51 +868,45 @@ Sortiert nach Alter der aktuellen Datei.
 - Smooth Loading Screen: 1.1.1+26.3 (seit 2026-12-01)
 - Optimized Block Entities [OBE]: 1.2.17 (seit 2026-12-01)
 - Peek: fabric-1.6.2+26.3 (seit 2026-12-01)
+- Matcha Flavoured: 1.12.10+mod (seit 2026-12-02)
 
 ## Nächste Minecraft-Version 26.4
 
-36 von 79 empfohlenen Inhalten sind bereit.
+43 von 79 empfohlenen Inhalten sind bereit.
 
-- fehlt noch: Voxy
-- fehlt noch: AppleSkin
-- fehlt noch: Async
-- fehlt noch: mclo.gs
-- fehlt noch: Server Pinger Fixer
-- fehlt noch: Neruina - Ticking Entity Fixer
-- fehlt noch: Jump Over Fences
-- fehlt noch: Fast IP Ping
-- fehlt noch: ResourcePackCached
-- fehlt noch: Fast Noise
-- fehlt noch: Fluid & Foolish
-- fehlt noch: Particle Rain
-- fehlt noch: kennytvs-epic-force-close-loading-screen-mod-for-fabric
-- fehlt noch: 3D Skin Layers
-- fehlt noch: XXL Packets
-- fehlt noch: Not Enough Crashes
-- fehlt noch: Hold That Chunk V2
-- fehlt noch: Smart Particles
-- fehlt noch: Continuity
 - fehlt noch: I see you over there!
-- fehlt noch: Terralith
-- fehlt noch: Shield Fixes
-- fehlt noch: AmbientSounds
-- fehlt noch: Dungeons and Taverns
-- fehlt noch: Subtle Effects
-- fehlt noch: Structure Layout Optimizer
-- fehlt noch: Presence Footsteps
-- fehlt noch: Controlling
-- fehlt noch: Sodium Extra Information
-- fehlt noch: Nvidium
-- fehlt noch: ModernFix-mVUS
-- fehlt noch: Falling Leaves
 - fehlt noch: Consumable Optimizer
-- fehlt noch: Voxy Seam Fix
-- fehlt noch: Low On Fire
-- fehlt noch: Hyper Punchy
+- fehlt noch: Smart Particles
+- fehlt noch: Hold That Chunk V2
+- fehlt noch: Fast IP Ping
 - fehlt noch: FerriteCore
-- fehlt noch: Fresh Animations
-- fehlt noch: Raise Sound Limit Simplified
-- fehlt noch: Tectonic
-- fehlt noch: Language Reload
-- fehlt noch: Photon
+- fehlt noch: Shield Fixes
+- fehlt noch: Particle Rain
 - fehlt noch: Async Logger
+- fehlt noch: Sodium Extra Information
+- fehlt noch: Continuity
+- fehlt noch: mclo.gs
+- fehlt noch: Voxy
+- fehlt noch: kennytvs-epic-force-close-loading-screen-mod-for-fabric
+- fehlt noch: Voxy Seam Fix
+- fehlt noch: Presence Footsteps
+- fehlt noch: Low On Fire
+- fehlt noch: Fluid & Foolish
+- fehlt noch: Server Pinger Fixer
+- fehlt noch: Raise Sound Limit Simplified
+- fehlt noch: Hyper Punchy
+- fehlt noch: Async
+- fehlt noch: Nvidium
+- fehlt noch: Fast Noise
+- fehlt noch: AppleSkin
+- fehlt noch: XXL Packets
+- fehlt noch: Photon
+- fehlt noch: Language Reload
+- fehlt noch: Not Enough Crashes
+- fehlt noch: Terralith
+- fehlt noch: Jump Over Fences
+- fehlt noch: Tectonic
+- fehlt noch: Fresh Animations
+- fehlt noch: Neruina - Ticking Entity Fixer
+- fehlt noch: ResourcePackCached
+- fehlt noch: Subtle Effects
