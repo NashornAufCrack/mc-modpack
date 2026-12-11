@@ -175,7 +175,7 @@ metafile = true
 
 [[files]]
 file = "mods/fast-ip-ping.pw.toml"
-hash = "43601fa11b99caf00ad82b3e73fa2d7d761e8fada8ad371ef80c1ae653a56c13"
+hash = "d1c15318fab622d8ca02b7e5c2088767a059bb62ef8fa2ca1937af4d29755884"
 metafile = true
 
 [[files]]
@@ -470,7 +470,7 @@ metafile = true
 
 [[files]]
 file = "mods/walksylib.pw.toml"
-hash = "46335518541fba996144d6fd42209592c82be446e049cef0b94e298369b38e8b"
+hash = "9599217b22b79bae090a4f787a7cc0a70f5c8fa9810a36406220f31335979a9a"
 metafile = true
 
 [[files]]

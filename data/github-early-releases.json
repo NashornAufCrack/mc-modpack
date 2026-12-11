@@ -571,6 +571,194 @@
     ]
   },
   {
+    "slug": "first-person-model",
+    "repo": "tr7zw/FirstPersonModel",
+    "cur_ver": "2.8.0",
+    "gh_tag": "2.7.3",
+    "gh_name": "2.7.3(26.3.x-1.16.5)",
+    "published": "2026-09-27",
+    "prerelease": false,
+    "url": "https://github.com/tr7zw/FirstPersonModel/releases/tag/2.7.3",
+    "assets": [
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.16.5.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.16.5.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.18.2.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.18.2.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.19.2.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.19.2.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.19.4.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.19.4.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.20.1.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.20.1.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.20.2.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.20.2.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.20.4.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.20.4.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.20.6.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.20.6.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.21.1.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.21.1.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.21.10.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.21.10.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.21.11.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.21.11.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.21.3.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.21.3.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.21.4.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.21.4.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.21.5.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.21.5.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc1.21.8.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc1.21.8.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc26.1.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc26.1.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc26.2.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc26.2.jar"
+      },
+      {
+        "name": "firstperson-fabric-2.7.3-mc26.3.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-fabric-2.7.3-mc26.3.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.18.2.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.18.2.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.19.2.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.19.2.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.19.4.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.19.4.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.20.1.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.20.1.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.20.2.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.20.2.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.20.4.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.20.4.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.20.6.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.20.6.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.21.1.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.21.1.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.21.10.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.21.10.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.21.3.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.21.3.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.21.4.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.21.4.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.21.5.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.21.5.jar"
+      },
+      {
+        "name": "firstperson-forge-2.7.3-mc1.21.8.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-forge-2.7.3-mc1.21.8.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc1.20.2.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc1.20.2.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc1.20.4.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc1.20.4.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc1.20.6.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc1.20.6.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc1.21.1.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc1.21.1.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc1.21.10.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc1.21.10.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc1.21.11.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc1.21.11.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc1.21.3.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc1.21.3.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc1.21.4.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc1.21.4.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc1.21.5.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc1.21.5.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc1.21.8.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc1.21.8.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc26.1.2.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc26.1.2.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc26.2.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc26.2.jar"
+      },
+      {
+        "name": "firstperson-neoforge-2.7.3-mc26.3.jar",
+        "url": "https://github.com/tr7zw/FirstPersonModel/releases/download/2.7.3/firstperson-neoforge-2.7.3-mc26.3.jar"
+      }
+    ]
+  },
+  {
     "slug": "immediatelyfast",
     "repo": "RaphiMC/ImmediatelyFast",
     "cur_ver": "1.17.1+26.3-fabric",
@@ -1331,25 +1519,9 @@
     ]
   },
   {
-    "slug": "ping-wheel",
-    "repo": "LukenSkyne/Minecraft-Ping-Wheel",
-    "cur_ver": "1.12.2",
-    "gh_tag": "v1.12.2-neoforge-26.3",
-    "gh_name": "v1.12.2 for NeoForge 26.3",
-    "published": "2026-09-20",
-    "prerelease": false,
-    "url": "https://github.com/LukenSkyne/Minecraft-Ping-Wheel/releases/tag/v1.12.2-neoforge-26.3",
-    "assets": [
-      {
-        "name": "Ping-Wheel-1.12.2-neoforge-26.3.jar",
-        "url": "https://github.com/LukenSkyne/Minecraft-Ping-Wheel/releases/download/v1.12.2-neoforge-26.3/Ping-Wheel-1.12.2-neoforge-26.3.jar"
-      }
-    ]
-  },
-  {
     "slug": "shulkerboxtooltip",
     "repo": "MisterPeModder/ShulkerBoxTooltip",
-    "cur_ver": "5.4.3+26.3-fabric",
+    "cur_ver": "5.4.4+26.4-fabric",
     "gh_tag": "v5.4.3+26.3",
     "gh_name": "Release 5.4.3 for Minecraft 26.3",
     "published": "2026-10-25",
@@ -3505,10 +3677,10 @@
   {
     "slug": "soundsbegone",
     "repo": "meza/SoundsBeGone",
-    "cur_ver": "1.6.0+fabric-26.3",
+    "cur_ver": "1.6.1+fabric-26.3",
     "gh_tag": "v1.6.1",
     "gh_name": "v1.6.1",
-    "published": "2026-12-09",
+    "published": "2026-12-10",
     "prerelease": false,
     "url": "https://github.com/meza/SoundsBeGone/releases/tag/v1.6.1",
     "assets": [
@@ -3701,20 +3873,20 @@
   {
     "slug": "tooltip-scroll",
     "repo": "Provismet/Tooltip-Scroll-Fabric",
-    "cur_ver": "1.5.3+26.3",
-    "gh_tag": "1.5.3-mc26.3",
-    "gh_name": "1.5.3 - 26.3",
-    "published": "2026-11-17",
+    "cur_ver": "1.6.0+26.3",
+    "gh_tag": "1.6.0-mc26.3",
+    "gh_name": "1.6.0 - 26.3",
+    "published": "2026-12-10",
     "prerelease": false,
-    "url": "https://github.com/Provismet/Tooltip-Scroll-Fabric/releases/tag/1.5.3-mc26.3",
+    "url": "https://github.com/Provismet/Tooltip-Scroll-Fabric/releases/tag/1.6.0-mc26.3",
     "assets": [
       {
-        "name": "tooltip-scroll-1.5.3+26.3-sources.jar",
-        "url": "https://github.com/Provismet/Tooltip-Scroll-Fabric/releases/download/1.5.3-mc26.3/tooltip-scroll-1.5.3%2B26.3-sources.jar"
+        "name": "tooltip-scroll-1.6.0+26.3-sources.jar",
+        "url": "https://github.com/Provismet/Tooltip-Scroll-Fabric/releases/download/1.6.0-mc26.3/tooltip-scroll-1.6.0%2B26.3-sources.jar"
       },
       {
-        "name": "tooltip-scroll-1.5.3+26.3.jar",
-        "url": "https://github.com/Provismet/Tooltip-Scroll-Fabric/releases/download/1.5.3-mc26.3/tooltip-scroll-1.5.3%2B26.3.jar"
+        "name": "tooltip-scroll-1.6.0+26.3.jar",
+        "url": "https://github.com/Provismet/Tooltip-Scroll-Fabric/releases/download/1.6.0-mc26.3/tooltip-scroll-1.6.0%2B26.3.jar"
       }
     ]
   },
@@ -4396,92 +4568,96 @@
   {
     "slug": "litematica-server-paster",
     "repo": "Fallen-Breath/litematica-server-paster",
-    "cur_ver": "v1.3.14-mc26.3",
-    "gh_tag": "v1.3.14",
+    "cur_ver": "v1.4.0-mc26.3",
+    "gh_tag": "v1.4.0",
     "gh_name": "",
-    "published": "2026-09-26",
+    "published": "2026-12-11",
     "prerelease": false,
-    "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/tag/v1.3.14",
+    "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/tag/v1.4.0",
     "assets": [
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.14.4.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.14.4.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.14.4.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.14.4.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.15.2.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.15.2.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.15.2.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.15.2.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.16.5.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.16.5.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.16.5.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.16.5.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.17.1.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.17.1.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.17.1.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.17.1.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.18.2.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.18.2.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.18.2.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.18.2.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.19.4.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.19.4.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.19.4.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.19.4.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.20.1.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.20.1.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.20.1.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.20.1.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.20.2.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.20.2.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.20.2.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.20.2.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.20.4.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.20.4.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.20.4.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.20.4.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.20.6.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.20.6.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.20.6.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.20.6.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.21.1.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.21.1.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.21.1.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.21.1.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.21.10.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.21.10.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.21.10.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.21.10.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.21.11.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.21.11.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.21.11.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.21.11.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.21.3.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.21.3.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.21.3.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.21.3.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.21.4.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.21.4.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.21.4.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.21.4.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.21.5.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.21.5.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.21.5.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.21.5.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc1.21.8.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc1.21.8.jar"
+        "name": "litematica-server-paster-v1.4.0-mc1.21.8.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc1.21.8.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc26.1.2.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc26.1.2.jar"
+        "name": "litematica-server-paster-v1.4.0-mc26.1.2.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc26.1.2.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc26.2.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc26.2.jar"
+        "name": "litematica-server-paster-v1.4.0-mc26.2.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc26.2.jar"
       },
       {
-        "name": "litematica-server-paster-v1.3.14-mc26.3.jar",
-        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.3.14/litematica-server-paster-v1.3.14-mc26.3.jar"
+        "name": "litematica-server-paster-v1.4.0-mc26.3.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc26.3.jar"
+      },
+      {
+        "name": "litematica-server-paster-v1.4.0-mc26.4.jar",
+        "url": "https://github.com/Fallen-Breath/litematica-server-paster/releases/download/v1.4.0/litematica-server-paster-v1.4.0-mc26.4.jar"
       }
     ]
   },
@@ -4854,6 +5030,26 @@
       {
         "name": "aitk-1.2.2-neoforge+26.3.jar",
         "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B26.3.jar"
+      }
+    ]
+  },
+  {
+    "slug": "chest-tracker-port",
+    "repo": "ponuing/ChestTracker",
+    "cur_ver": "2.8.4+26.3",
+    "gh_tag": "v2.8.4+26.4",
+    "gh_name": "Chest Tracker (Unofficial port) v2.8.4+26.4",
+    "published": "2026-12-11",
+    "prerelease": false,
+    "url": "https://github.com/ponuing/ChestTracker/releases/tag/v2.8.4%2B26.4",
+    "assets": [
+      {
+        "name": "chesttracker-2.8.4+26.4-sources.jar",
+        "url": "https://github.com/ponuing/ChestTracker/releases/download/v2.8.4%2B26.4/chesttracker-2.8.4%2B26.4-sources.jar"
+      },
+      {
+        "name": "chesttracker-2.8.4+26.4.jar",
+        "url": "https://github.com/ponuing/ChestTracker/releases/download/v2.8.4%2B26.4/chesttracker-2.8.4%2B26.4.jar"
       }
     ]
   },
@@ -5600,136 +5796,172 @@
   {
     "slug": "fast-ip-ping",
     "repo": "Fallen-Breath/fast-ip-ping",
-    "cur_ver": "v1.0.12-mc26.3",
-    "gh_tag": "v1.0.12",
+    "cur_ver": "v1.0.13-mc26.3",
+    "gh_tag": "v1.0.13",
     "gh_name": "",
-    "published": "2026-09-17",
+    "published": "2026-12-11",
     "prerelease": false,
-    "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/tag/v1.0.12",
+    "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/tag/v1.0.13",
     "assets": [
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.14.4-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.14.4-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.14.4-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.14.4-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.15.2-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.15.2-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.15.2-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.15.2-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.16.5-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.16.5-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.16.5-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.16.5-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.16.5-forge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.16.5-forge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.16.5-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.16.5-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.17.1-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.17.1-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.17.1-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.17.1-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.17.1-forge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.17.1-forge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.17.1-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.17.1-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.18.2-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.18.2-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.18.2-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.18.2-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.18.2-forge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.18.2-forge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.18.2-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.18.2-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.19.4-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.19.4-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.19.4-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.19.4-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.19.4-forge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.19.4-forge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.19.4-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.19.4-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.20.4-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.20.4-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.20.4-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.20.4-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.20.4-forge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.20.4-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.20.4-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.20.6-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.20.6-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.20.6-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.20.6-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.20.6-neoforge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.20.6-neoforge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.20.6-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.20.6-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.1-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.1-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.20.6-neoforge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.20.6-neoforge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.10-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.10-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.1-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.1-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.10-neoforge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.10-neoforge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.11-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.11-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.10-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.10-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.11-neoforge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.11-neoforge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.10-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.10-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.3-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.3-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.10-neoforge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.10-neoforge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.3-neoforge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.3-neoforge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.11-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.11-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.4-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.4-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.11-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.11-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.4-neoforge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.4-neoforge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.11-neoforge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.11-neoforge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.5-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.5-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.3-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.3-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.5-neoforge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.5-neoforge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.3-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.3-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.8-fabric.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.8-fabric.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.3-neoforge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.3-neoforge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc1.21.8-neoforge.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc1.21.8-neoforge.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.4-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.4-fabric.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc26.1.2.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc26.1.2.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.4-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.4-forge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc26.2.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc26.2.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.4-neoforge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.4-neoforge.jar"
       },
       {
-        "name": "fast-ip-ping-v1.0.12-mc26.3.jar",
-        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.12/fast-ip-ping-v1.0.12-mc26.3.jar"
+        "name": "fast-ip-ping-v1.0.13-mc1.21.5-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.5-fabric.jar"
+      },
+      {
+        "name": "fast-ip-ping-v1.0.13-mc1.21.5-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.5-forge.jar"
+      },
+      {
+        "name": "fast-ip-ping-v1.0.13-mc1.21.5-neoforge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.5-neoforge.jar"
+      },
+      {
+        "name": "fast-ip-ping-v1.0.13-mc1.21.8-fabric.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.8-fabric.jar"
+      },
+      {
+        "name": "fast-ip-ping-v1.0.13-mc1.21.8-forge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.8-forge.jar"
+      },
+      {
+        "name": "fast-ip-ping-v1.0.13-mc1.21.8-neoforge.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc1.21.8-neoforge.jar"
+      },
+      {
+        "name": "fast-ip-ping-v1.0.13-mc26.1.2.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc26.1.2.jar"
+      },
+      {
+        "name": "fast-ip-ping-v1.0.13-mc26.2.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc26.2.jar"
+      },
+      {
+        "name": "fast-ip-ping-v1.0.13-mc26.3.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc26.3.jar"
+      },
+      {
+        "name": "fast-ip-ping-v1.0.13-mc26.4.jar",
+        "url": "https://github.com/Fallen-Breath/fast-ip-ping/releases/download/v1.0.13/fast-ip-ping-v1.0.13-mc26.4.jar"
       }
     ]
   },
@@ -6127,16 +6359,16 @@
   {
     "slug": "mns-moogs-nether-structures",
     "repo": "FinnSetchell/MoogsNetherStructures2",
-    "cur_ver": "3.1.1",
-    "gh_tag": "3.1.1-1.21",
-    "gh_name": "3.1.1-1.21",
-    "published": "2026-09-17",
+    "cur_ver": "3.2.1",
+    "gh_tag": "3.2.0-1.21",
+    "gh_name": "3.2.0-1.21",
+    "published": "2026-12-11",
     "prerelease": false,
-    "url": "https://github.com/Moog-s-Mods/MoogsNetherStructures2/releases/tag/3.1.1-1.21",
+    "url": "https://github.com/Moog-s-Mods/MoogsNetherStructures2/releases/tag/3.2.0-1.21",
     "assets": [
       {
-        "name": "MoogsNetherStructures-universal-1.21-3.1.1.jar",
-        "url": "https://github.com/Moog-s-Mods/MoogsNetherStructures2/releases/download/3.1.1-1.21/MoogsNetherStructures-universal-1.21-3.1.1.jar"
+        "name": "MoogsNetherStructures-universal-1.21-3.2.0.jar",
+        "url": "https://github.com/Moog-s-Mods/MoogsNetherStructures2/releases/download/3.2.0-1.21/MoogsNetherStructures-universal-1.21-3.2.0.jar"
       }
     ]
   },

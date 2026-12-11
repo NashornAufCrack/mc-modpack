@@ -336,10 +336,10 @@
 "grund": "Pack-Format 16.0–93.0, 26.3 braucht 97.1"
 },
 "glowing-3d-armor": {
-"sha1": "543e64622d4a4684da3efaf119417643c1459604",
+"sha1": "92dd29429a239c804dda8323957e74abfa7cdb8b",
 "ok": true,
-"von": 65.0,
-"bis": 128.0,
+"von": "65.0",
+"bis": "128",
 "grund": ""
 },
 "findreks-3d-buckets-and-fish": {
@@ -434,10 +434,10 @@
 "grund": "Pack-Format 34.0–34.0, 26.3 braucht 97.1"
 },
 "als-piglins-revamped-x-fresh-animations": {
-"sha1": "4fa893db916341bce3f0fec9f782af637004bbb6",
+"sha1": "7e5dc5c52ef27d2c988958c045ff319417a05bad",
 "ok": true,
-"von": 55.0,
-"bis": 99.0,
+"von": "84.0",
+"bis": "999",
 "grund": ""
 },
 "als-zombies-revamped-x-fresh-animations": {
@@ -1294,10 +1294,10 @@
 "grund": ""
 },
 "glowing-emissive-ores": {
-"sha1": "ae01792373ea89b6df00b342851ee9c06b405d86",
+"sha1": "81f3fc04931c0b5650ad8204a4e322654b198c6a",
 "ok": true,
-"von": 15.0,
-"bis": 1000.0,
+"von": "15.0",
+"bis": "1000",
 "grund": ""
 },
 "amazing-mace-3d": {
