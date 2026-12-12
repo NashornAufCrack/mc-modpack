@@ -1,26 +1,9 @@
 # Update-Stand (26.3)
 
-Zuletzt geprüft: 2026-12-11
+Zuletzt geprüft: 2026-12-12
 
 ## Neue Versionen in den letzten 7 Tagen (automatisch übernommen)
 
-- 2026-12-04: **Euphoria Patches** (Mod) 1.11.2-r5.10-fabric → 1.11.3-r5.10.1-fabric
-- 2026-12-04: **Distant Horizons** (Mod) 3.3.4-26.3 → 3.4.0-26.3
-- 2026-12-04: **Spatial GUI** (Mod) 1.13.1-fabric+26.3 → 1.13.2-fabric+26.3
-- 2026-12-04: **Clutter No More** (Mod) 3.1.3+26.3-fabric → 3.1.4+26.3-fabric
-- 2026-12-04: **Polymer** (Mod) 0.18.7+26.3 → 0.18.8+26.3
-- 2026-12-04: **TCDCommons API** (Mod) 5.9.1+fn-26.3 → 5.10.0+fn-26.3
-- 2026-12-04: **Better Statistics Screen** (Mod) 5.9.0+fn-26.3 → 5.10.0+fn-26.3
-- 2026-12-04: **Particular ✨ Reforged** (Mod) 1.6.1 → 1.6.2
-- 2026-12-04: **Horseman** (Mod) 1.7.7 → 1.7.8
-- 2026-12-04: **WalksyLib** (Mod) 2.0.7+26.3 → 2.0.8+26.3
-- 2026-12-04: **Swinging Lanterns** (Mod) 26.3-2.1.1 → 26.3-2.1.2
-- 2026-12-04: **essential** (Mod) 1.5.2 → 1.5.2.1
-- 2026-12-04: **Hotwire** (Mod) 0.9.7.1-beta+mc26.1-26.3 → 0.9.7.2-beta+mc26.1-26.3 (beta)
-- 2026-12-04: **Asphodel API** (Mod) 1.4.1+26.3-fabric → 1.4.2+26.3-fabric
-- 2026-12-04: **pacp** (Resource Pack) 2.5.4_01 → 2.5.4_02
-- 2026-12-04: **Complementary Reimagined** (Shader) r5.10 → r5.10.1
-- 2026-12-04: **Complementary Unbound** (Shader) r5.10 → r5.10.1
 - 2026-12-05: **Spatial GUI** (Mod) 1.13.2-fabric+26.3 → 1.13.2-hotfix-fabric+26.3
 - 2026-12-05: **Little Joys** (Mod) 26.3.0.2+fabric-26.3 → 26.3.0.3+fabric-26.3
 - 2026-12-05: **Waystones** (Mod) 26.3.0.3+fabric-26.3 → 26.3.0.4+fabric-26.3
@@ -248,9 +231,36 @@ Zuletzt geprüft: 2026-12-11
 - 2026-12-11: **glowing-emissive-ores** (Resource Pack) v1.117.0 → v1.118.0
 - 2026-12-11: **Mellow** (Shader) 3.5 → 3.5.1
 - 2026-12-11: **Sildur's Vibrant Shaders** (Shader) 2.02 → 2.03
+- 2026-12-12: **Bobby** (Mod) 5.2.16+mc26.3 → 5.2.17+mc26.3
+- 2026-12-12: **Presence Footsteps** (Mod) 1.14.2+26.3 → 1.15.0+26.3
+- 2026-12-12: **Shulker Box Tooltip** (Mod) 5.4.4+26.4-fabric → 5.4.3+26.3-fabric
+- 2026-12-12: **Crawl** (Mod) 0.15.0 → 0.15.2
+- 2026-12-12: **Simple Voice Chat** (Mod) fabric-2.6.27+26.3 → fabric-2.6.28+26.3 (beta)
+- 2026-12-12: **Repurposed Structures** (Mod) 7.8.5+26.3-fabric → 7.8.6+26.3-fabric
+- 2026-12-12: **Chunky** (Mod) 1.5.66 → 1.5.116
+- 2026-12-12: **Collective** (Mod) 26.3.0-8.92-fabric+forge+neo → 26.3.0-8.96-fabric+forge+neo
+- 2026-12-12: **TweakerMore** (Mod) v3.33.3-beta.1-mc26.3 → v3.34.0-mc26.3
+- 2026-12-12: **Auto Clicker** (Mod) 26.3.0.1 → 26.3.0.2
+- 2026-12-12: **Compose Multiplatform** (Mod) v3.1.5 → v3.1.6
+- 2026-12-12: **Consumable Optimizer** (Mod) 2.2.3+26.3 → 2.2.4+26.3
+- 2026-12-12: **Carpet AMS Addition** (Mod) mc26.3-v26.4-beta.4 → mc26.3-v26.4
+- 2026-12-12: **HD Skins** (Mod) 6.16.2+26.3 → 6.17.0+26.3
+- 2026-12-12: **drippy-loading-screen** (Mod) 3.2.0-26.3-fabric → 3.2.1-26.3-fabric
+- 2026-12-12: **axiom** (Mod) 6.2.0 → 6.2.1
+- 2026-12-12: **Shoulder Surfing Reloaded** (Mod) 26.3-5.3.1+fabric → 26.3-5.4.0+fabric
+- 2026-12-12: **starter-kit** (Mod) 26.3.0-9.1-fabric+forge+neo → 26.3.0-9.2-fabric+forge+neo
+- 2026-12-12: **viafabricplus** (Mod) 5.1.4 → 5.1.5
+- 2026-12-12: **Ecologics** (Mod) 2.7.3-NeoFab → 2.7.5-NeoFab
+- 2026-12-12: **female-gender** (Mod) 5.0.0+mc26.3-fabric → 5.1.0+mc26.3-fabric
+- 2026-12-12: **skyblock-profile-viewer** (Mod) 1.10.0 → 1.10.1
+- 2026-12-12: **crosshair-addons-public** (Mod) 2.2.2+26.3 → 2.2.3+26.3
+- 2026-12-12: **viafabric** (Mod) 0.4.22+198-26.x → 0.4.22+203-26.x (alpha)
+- 2026-12-12: **Hotwire** (Mod) 0.9.7.6-beta.3+mc26.1-26.4 → 0.9.7.6-beta.4+mc26.1-26.4 (beta)
+- 2026-12-12: **PolyCompose** (Mod) v3.1.5 → v3.1.6
+- 2026-12-12: **Translations for Sodium** (Resource Pack) v9.3.0 → v9.4.0
 
 
-## Verfügbar, aber nicht automatisch übernommen (24)
+## Verfügbar, aber nicht automatisch übernommen (25)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-fabric (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (nvidium erfordert sodium (['0.9.2', '0.9.3']), im Core-Modpack ist aber 0.9.4+mc26.3) – wird täglich neu geprüft)
 - More Culling: 1.9.1 → 1.9.2 (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium mc26.3-0.9.2-fabric (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
@@ -270,6 +280,7 @@ Zuletzt geprüft: 2026-12-11
 - Async: 0.2.5+alpha-26.3 → 0.2.6-hotfix+alpha-26.3 (Quarantäne: MixinTargetAlreadyLoadedException: utils.FastUtilSynchronizeMixin (Runtime-Start-Test 46575017319))
 - Multi Key Bindings: 1.3.5+26.3 → 1.4.1+26.3 (nur als beta)
 - jei: 31.14.0.72 → 31.25.0.136 (nur als beta)
+- viaversion: 5.13.0 → 5.13.1-SNAPSHOT+1155 (nur als beta)
 - x-plus-autofish: 1.5.1-fabric-mc26.3 → 2.0.0-fabric-mc26.3 (nur als beta)
 - 3D Harnesses x Fresh Animations: 3.0.1 → 3.0.2 (nur als beta)
 - gen-assets: 0.7.0 → 0.7.1 (Quarantäne: Pack-Format 42.0–92, 26.3 braucht 97.1)
@@ -278,7 +289,7 @@ Zuletzt geprüft: 2026-12-11
 - hyper-realistic-sky: 3.10 → 3.11 (Abhängigkeit fehlt für 26.3: Celestial)
 
 
-## Ohne neue Version seit über einer Woche (590)
+## Ohne neue Version seit über einer Woche (586)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -518,7 +529,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Effectual: 1.4.2-26.3 (seit 2026-09-24)
 - Mob Filter: 0.29.0+26.3 (seit 2026-09-24)
 - Rescale (Aspect Ratio): 1.1.0 (seit 2026-09-24)
-- HD Skins: 6.16.2+26.3 (seit 2026-09-24)
 - Hey Wiki: 1.9.1+26.3 (seit 2026-09-24)
 - Visual: Armor Trims: 4.3 (seit 2026-09-24)
 - Cherished Worlds: 18.0.0+26.3 (seit 2026-09-25)
@@ -537,7 +547,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Overflowing Bars: 26.3.0 (seit 2026-09-26)
 - Client Sort: 3.104.1+26.3 (seit 2026-09-26)
 - Leave My Bars Alone: 26.3.0 (seit 2026-09-26)
-- TweakerMore: v3.33.3-beta.1-mc26.3 (seit 2026-09-26)
 - Custom FOV: 15.0.0+26.3 (seit 2026-09-26)
 - Fast Trading: 0.2.5+26.3 (seit 2026-09-26)
 - Wither Spawn Animation: 1.6.2 (seit 2026-09-26)
@@ -547,7 +556,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Eggs N Eyes: 1.0.7 (seit 2026-09-26)
 - ATi Structures: 1.4.7 (seit 2026-09-26)
 - Better Animations Collection: 26.3.0 (seit 2026-09-27)
-- Crawl: 0.15.0 (seit 2026-09-27)
 - Lootr: 1.25.42.124 (seit 2026-09-27)
 - Terralith: 2.6.5+26.3 (seit 2026-09-27)
 - Enchantment Descriptions: 26.3.0.2 (seit 2026-09-27)
@@ -618,10 +626,8 @@ Sortiert nach Alter der aktuellen Datei.
 - Weskerson's Torches: 1.0.3 (seit 2026-10-04)
 - Weskerson's 3D Items: 2.5.5 (seit 2026-10-04)
 - Signpost: 2.04.1 (seit 2026-10-04)
-- Auto Clicker: 26.3.0.1 (seit 2026-10-05)
 - Sodium Extra Information: 2.9.1 (seit 2026-10-05)
 - End Remastered: 6.2.2 (seit 2026-10-05)
-- Bobby: 5.2.16+mc26.3 (seit 2026-10-06)
 - Connected Glass: 1.1.14a-fabric-mc26.3 (seit 2026-10-06)
 - Craftable Notch Apple: 26.3-0.1 (seit 2026-10-06)
 - Rechiseled: 1.2.6a-fabric-mc26.3 (seit 2026-10-06)
@@ -648,7 +654,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Particle Interactions: 0.10.5+26.3-fabric (seit 2026-10-10)
 - Just Enough Breeding (JEBr): 3.4.1 (seit 2026-10-10)
 - Roughly Enough Professions (REP): 10.0.0 (seit 2026-10-10)
-- Consumable Optimizer: 2.2.3+26.3 (seit 2026-10-10)
 - CozyUI+: 1.11 (seit 2026-10-10)
 - MasterCutter: 1.8.1-mc26.3+mod (seit 2026-10-11)
 - Animal Feeding Trough: 1.2.1+26.3 (seit 2026-10-11)
@@ -718,6 +723,7 @@ Sortiert nach Alter der aktuellen Datei.
 - Steadfast: 0.9.0 (seit 2026-10-24)
 - Jutting Ores: 1.1 (seit 2026-10-24)
 - Beautify Shaders: 1.3.5 (seit 2026-10-24)
+- Shulker Box Tooltip: 5.4.3+26.3-fabric (seit 2026-10-25)
 - Tectonic: 3.0.32-fabric-26.3 (seit 2026-10-25)
 - InventoryHUD+: 3.4.37 (seit 2026-10-25)
 - Simple Armor Hud: 1.10.0-26.3 (seit 2026-10-25)
@@ -733,7 +739,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Towns and Towers: 1.13.13 (seit 2026-10-27)
 - The Graveyard (Fabric/Neoforge): 4.0.0+mc26.3-fabric (seit 2026-10-27)
 - Immersive Hotbar: 1.3.0-26.3 (seit 2026-10-28)
-- Simple Voice Chat: fabric-2.6.27+26.3 (seit 2026-10-28)
 - Easy Elytra Takeoff: 26.3.0-5.0-fabric+forge+neo (seit 2026-10-28)
 - Sunbathing Godrays: 1.14 (seit 2026-10-28)
 - Icy's Better Horses: 2.1.8 (seit 2026-10-29)
@@ -764,15 +769,12 @@ Sortiert nach Alter der aktuellen Datei.
 - Crafting Tweaks: 26.3.0.2+fabric-26.3 (seit 2026-11-03)
 - Vocal Villagers: 1.5 (seit 2026-11-03)
 - Drigo 3D Lanterns x Punchy: 1.1.0 (seit 2026-11-03)
-- Chunky: 1.5.66 (seit 2026-11-04)
 - Chunky Border: 1.2.75 (seit 2026-11-04)
 - Enchanting Table Magic Circle: 2.6b (seit 2026-11-04)
 - Paginated Advancements & Custom Frames: 2.9.0+26.3 (seit 2026-11-05)
 - Incendium Biomes Only: 3.2.0-datapack (seit 2026-11-05)
 - Oh The Trees You'll Grow: 12.0.4-fabric (seit 2026-11-06)
-- Ecologics: 2.7.3-NeoFab (seit 2026-11-06)
 - Punchy! x Tiny Takeover: 2.0.5 (seit 2026-11-07)
-- Carpet AMS Addition: mc26.3-v26.4-beta.4 (seit 2026-11-07)
 - [RELEASE] Simple Overlays: 1.1 (seit 2026-11-07)
 - More Culling: 1.9.1 (seit 2026-11-08)
 - Villager Names: 26.3.0-9.0-fabric+forge+neo (seit 2026-11-08)
@@ -784,7 +786,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Easy Shulker Boxes: 26.3.4 (seit 2026-11-09)
 - Shiroi Visuals: 26.3.11 (seit 2026-11-09)
 - Jump Over Fences: 1.14.1 (seit 2026-11-09)
-- Shoulder Surfing Reloaded: 26.3-5.3.1+fabric (seit 2026-11-10)
 - Olafs Relatively Placed Blocks: 2.0.2 (seit 2026-11-10)
 - Lithosphere: 1.9+mod (seit 2026-11-10)
 - Not Enough Recipe Book [NERB]: 0.6.2+26.3 (seit 2026-11-11)
@@ -819,7 +820,6 @@ Sortiert nach Alter der aktuellen Datei.
 - BetterNether: 26.302.2 (seit 2026-11-19)
 - No Chat Reports: Fabric-MC26.3-v2.21.3 (seit 2026-11-20)
 - Inventory Particles: 4.0.0+26.3+fabric (seit 2026-11-20)
-- Repurposed Structures: 7.8.5+26.3-fabric (seit 2026-11-20)
 - Particle Effects: 1.7.0+26.3+fabric (seit 2026-11-20)
 - quick pack: fabric-1.5.2+26.3 (seit 2026-11-20)
 - Inventory Interactions: 2.3.0+26.3+fabric (seit 2026-11-20)
@@ -861,7 +861,6 @@ Sortiert nach Alter der aktuellen Datei.
 - AR1 Animated Typing: 2.0.1 (seit 2026-11-29)
 - Lumarit: 1.4 (seit 2026-11-29)
 - Better End Sky: 0.3.2+26.3 (seit 2026-11-30)
-- Presence Footsteps: 1.14.2+26.3 (seit 2026-11-30)
 - Litematica: 0.29.2 (seit 2026-11-30)
 - Tweakeroo: 0.30.2 (seit 2026-11-30)
 - Spyglass Astronomy: 1.0.28-mc26.3 (seit 2026-12-01)
@@ -872,39 +871,40 @@ Sortiert nach Alter der aktuellen Datei.
 - Particular ✨ Reforged: 1.6.2 (seit 2026-12-03)
 - Complementary Reimagined: r5.10.1 (seit 2026-12-03)
 - Complementary Unbound: r5.10.1 (seit 2026-12-03)
+- Fabric API: 0.169.0+26.3 (seit 2026-12-04)
+- Spatial GUI: 1.13.2-hotfix-fabric+26.3 (seit 2026-12-04)
+- Little Joys: 26.3.0.3+fabric-26.3 (seit 2026-12-04)
+- Waystones: 26.3.0.4+fabric-26.3 (seit 2026-12-04)
+- GGTU: 1.2.4+mc26.3 (seit 2026-12-04)
+- Fusion (Connected Textures): 1.3.17-fabric-mc26.3 (seit 2026-12-04)
+- Better Statistics Screen: 5.10.0+fn-26.3 (seit 2026-12-04)
+- Client Tweaks: 26.3.0.2+fabric-26.3 (seit 2026-12-04)
 
 ## Nächste Minecraft-Version 26.4
 
-48 von 79 empfohlenen Inhalten sind bereit.
+55 von 79 empfohlenen Inhalten sind bereit.
 
-- fehlt noch: Nvidium
-- fehlt noch: Not Enough Crashes
-- fehlt noch: Hold That Chunk V2
 - fehlt noch: Voxy
-- fehlt noch: Async Logger
-- fehlt noch: Presence Footsteps
-- fehlt noch: Low On Fire
-- fehlt noch: Neruina - Ticking Entity Fixer
-- fehlt noch: Jump Over Fences
-- fehlt noch: Async
-- fehlt noch: Hyper Punchy
-- fehlt noch: Consumable Optimizer
-- fehlt noch: Sodium Extra Information
-- fehlt noch: I see you over there!
-- fehlt noch: Shield Fixes
+- fehlt noch: Language Reload
 - fehlt noch: Tectonic
-- fehlt noch: Smart Particles
-- fehlt noch: Particle Rain
-- fehlt noch: Subtle Effects
-- fehlt noch: Fast Noise
 - fehlt noch: Continuity
 - fehlt noch: Voxy Seam Fix
-- fehlt noch: Photon
-- fehlt noch: ResourcePackCached
-- fehlt noch: Fluid & Foolish
+- fehlt noch: Subtle Effects
 - fehlt noch: Terralith
-- fehlt noch: Server Pinger Fixer
-- fehlt noch: Raise Sound Limit Simplified
-- fehlt noch: FerriteCore
-- fehlt noch: Language Reload
+- fehlt noch: Async
+- fehlt noch: Photon
+- fehlt noch: Jump Over Fences
+- fehlt noch: Hold That Chunk V2
 - fehlt noch: AppleSkin
+- fehlt noch: Low On Fire
+- fehlt noch: Neruina - Ticking Entity Fixer
+- fehlt noch: Not Enough Crashes
+- fehlt noch: Particle Rain
+- fehlt noch: Nvidium
+- fehlt noch: Raise Sound Limit Simplified
+- fehlt noch: Async Logger
+- fehlt noch: Fluid & Foolish
+- fehlt noch: Hyper Punchy
+- fehlt noch: Fast Noise
+- fehlt noch: ResourcePackCached
+- fehlt noch: Sodium Extra Information

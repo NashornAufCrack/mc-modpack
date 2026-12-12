@@ -90,7 +90,7 @@ metafile = true
 
 [[files]]
 file = "mods/consumableoptimizer.pw.toml"
-hash = "959f2d644405fa605ecb2739261ae305e90721161a0f6511d5984680b16523bd"
+hash = "2efa322d47a24fbd5e1ac1f23fee7a76c7cbfd3e6eed9295efc26f59b89f3c62"
 metafile = true
 
 [[files]]
@@ -300,7 +300,7 @@ metafile = true
 
 [[files]]
 file = "mods/presence-footsteps.pw.toml"
-hash = "83a9989f44399f82bfcb8ecfd1d8d1363155962d961bace4dfa3afb32da6b00d"
+hash = "7fc9816884ecdca44b67c7862a5949d837b187783a4f9ba1b68fac9cedf57b47"
 metafile = true
 
 [[files]]
