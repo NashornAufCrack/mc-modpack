@@ -75,7 +75,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
+hash = "83e0dd998deba82a665b4a49ed93f144cc2615d10489ce0b2ed75c96040de4f6"
 metafile = true
 
 [[files]]
@@ -125,7 +125,7 @@ metafile = true
 
 [[files]]
 file = "mods/diorama-map.pw.toml"
-hash = "b626a78f6f4216645bab952058cfa69cc3a29acad916ee7d620970813d8cb09d"
+hash = "5ae53837b7c6a1e2247e950d7a215b99c3ade1411ab87eb4291fd4d0672543f3"
 metafile = true
 
 [[files]]
@@ -160,7 +160,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
+hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
 metafile = true
 
 [[files]]
@@ -275,7 +275,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "de91cbe1e4f63c3f240093ac13ad157bad374b1e72707e47175b6843ef276555"
+hash = "f68c04f2c9e9b86df2d9179e2a394b6e3974cf666aec7daa533c352f725c7042"
 metafile = true
 
 [[files]]

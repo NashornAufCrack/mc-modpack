@@ -30,7 +30,7 @@
 ]
 },
 "presence-footsteps": {
-"sha1": "2176b940b625488197c3d9b896e74640a3dbba56",
+"sha1": "d9b01d75484287ad0fb222b8fc1d8a510d74d688",
 "proben": [
 {
 "datei": "sounds/presence-footsteps/1.m4a",
@@ -60,7 +60,7 @@
 ]
 },
 "dripsounds": {
-"sha1": "bdb1da85678ff58b08ea4ac2ac5089ee954d1c5c",
+"sha1": "9f8255c49305918184e73ceca035f3c831d7aa5a",
 "proben": []
 },
 "esf": {
@@ -88,7 +88,7 @@
 "proben": []
 },
 "glowing-glints": {
-"sha1": "8702b133610f4b0eca7a91c45beaae8db48d2a10",
+"sha1": "3f38aac8df4c9ae74dacc94081a156168fdb0a86",
 "proben": []
 },
 "recolourful-containers-gui": {
@@ -200,7 +200,7 @@
 "proben": []
 },
 "luminous-lanterns": {
-"sha1": "38ce9117596e3a676ac9be117a800dca2a1c0c62",
+"sha1": "1ead20cf2a7120615f07fe34d8ac4d9c83ed373f",
 "proben": []
 },
 "drigo-3d-lanterns-x-punchy": {
@@ -212,7 +212,7 @@
 "proben": []
 },
 "glowing-3d-totem": {
-"sha1": "ffe36f6464045b09fefbe86cf71d1f425ba31245",
+"sha1": "7940b65bb211e8943b83b59cca5447b6e3136a15",
 "proben": []
 },
 "refined-buckets": {
@@ -232,11 +232,11 @@
 "proben": []
 },
 "fresh-food": {
-"sha1": "b47aed1d731eee68d7ef258c38d6c946801211ea",
+"sha1": "1f9c35b4a897b2fd0a97b21658207195d5f554dd",
 "proben": []
 },
 "fresh-flowers-and-plants": {
-"sha1": "d714d3b76c8ce5521774ab9fc66c0a872bf422e2",
+"sha1": "b476ff5c3d2e77e53a31877b6024da8863628c8b",
 "proben": []
 },
 "fresh-ores-and-ingots": {
@@ -293,7 +293,7 @@
 "proben": []
 },
 "glowing-3d-armor": {
-"sha1": "543e64622d4a4684da3efaf119417643c1459604",
+"sha1": "92dd29429a239c804dda8323957e74abfa7cdb8b",
 "proben": []
 },
 "findreks-3d-buckets-and-fish": {
@@ -301,7 +301,7 @@
 "proben": []
 },
 "sound-physics-perfected": {
-"sha1": "1c6a0e66f7085043c41c0b67bb0c85c9efa959b0",
+"sha1": "54f4e97e797db533c9bf3d8be030869e27f2d249",
 "proben": []
 },
 "sound-culling": {
@@ -309,7 +309,7 @@
 "proben": []
 },
 "soundsbegone": {
-"sha1": "a61287e9a15e2e5924734654939c7aa00f2457d0",
+"sha1": "fe4a1c4b7fb15ed7fca5bfc613766d4c8bce2a14",
 "proben": []
 },
 "atmosfera": {
@@ -335,7 +335,7 @@
 ]
 },
 "default-dark-mode": {
-"sha1": "fcc1fc604099baa78794ebfac2fd4b6b7a45aee4",
+"sha1": "8e2402fc4f6290243af2222a8e1ea3add960e1d7",
 "proben": []
 },
 "faithful-64x": {
@@ -363,7 +363,7 @@
 "proben": []
 },
 "animated-items": {
-"sha1": "e1932eda40baedcab207975679ac161bd0168b9d",
+"sha1": "30f908e727af6830ad320d63c8d30b00448be81b",
 "proben": []
 },
 "3d-ladders": {
@@ -379,8 +379,13 @@
 "proben": []
 },
 "als-piglins-revamped-x-fresh-animations": {
-"sha1": "4fa893db916341bce3f0fec9f782af637004bbb6",
-"proben": []
+"sha1": "7e5dc5c52ef27d2c988958c045ff319417a05bad",
+"proben": [
+{
+"datei": "sounds/als-piglins-revamped-x-fresh-animations/1.m4a",
+"titel": "Mob \u00b7 piglin brute"
+}
+]
 },
 "als-zombies-revamped-x-fresh-animations": {
 "sha1": "880efe33cf2c12a9b331f1334ca3f588fd8da7d5",
@@ -403,7 +408,7 @@
 "proben": []
 },
 "vanilla-exp": {
-"sha1": "1e0261372bcd3ae294ea073f330302f824918786",
+"sha1": "2b95fad98a74a2117d8c2d80f3d969bf4b9d93ce",
 "proben": []
 },
 "fancy-beds": {
@@ -415,7 +420,7 @@
 "proben": []
 },
 "fresh-skeleton-physics": {
-"sha1": "a6aef13b6c234622f9aff13da90ca971464f232d",
+"sha1": "9161bbac208d1752929b1b3b34dc5e2a666b9fc4",
 "proben": []
 },
 "assorted-allays-x-fresh-animations": {
@@ -427,7 +432,7 @@
 "proben": []
 },
 "fresh-buckets": {
-"sha1": "df48c35512dbc9698abda0d85a21e7f425657fd9",
+"sha1": "ac1ca9cbba6f7eab3194035d9b37c1eef547128f",
 "proben": []
 },
 "xk-redstone-display": {
@@ -439,7 +444,7 @@
 "proben": []
 },
 "3d-default": {
-"sha1": "1653ce04cd71f0dc94c3b2c47013e5d3c6e76dc2",
+"sha1": "fba32684b248c7694e48444c7b6c4e95f8a945d8",
 "proben": []
 },
 "torches-reimagined": {
@@ -447,7 +452,7 @@
 "proben": []
 },
 "fresh-music-discs": {
-"sha1": "0099d91ad6195bc740d4d65d3985e6ac92fc1c32",
+"sha1": "25648719a77540644b5e61cbd2421c42b33580b1",
 "proben": []
 },
 "bray-cyber-3d-enchanted-books": {
@@ -459,7 +464,7 @@
 "proben": []
 },
 "translations-for-sodium": {
-"sha1": "8449f194e4f8913989c1520bd7acbc31084179dd",
+"sha1": "9c59913687216c2235cf6cd58e102cbb5a357d38",
 "proben": []
 },
 "low-fire-pack": {
@@ -471,7 +476,7 @@
 "proben": []
 },
 "unique-dark": {
-"sha1": "03240957f0da9e772886792644c86633a35ec918",
+"sha1": "bc04f054ade7d686b3436138fd2606d30a943054",
 "proben": []
 },
 "cozyui-plus": {
@@ -495,7 +500,7 @@
 "proben": []
 },
 "no-pumpkin-blur": {
-"sha1": "079caf05c2fc2f68b9c4597ad907ebbedb11b052",
+"sha1": "ffaabf7fa22cf7d9932722ebb19172cffde75c90",
 "proben": []
 },
 "bushier-bushes": {
@@ -515,7 +520,7 @@
 "proben": []
 },
 "small-held-items": {
-"sha1": "7e84b0d9eaafcf6d957ef2bbcec4a5a32a1e47b4",
+"sha1": "842dd39b869e87913f11e4d8e74dce43402821f2",
 "proben": []
 },
 "brays-better-3d-bow": {
@@ -523,7 +528,7 @@
 "proben": []
 },
 "minecarts-with-wheels": {
-"sha1": "b9f4ef3197508f9ee326f98c93bec30de1de966a",
+"sha1": "a9e0cf050209b5ca2d16eac2f9979174c8c2b3a8",
 "proben": []
 },
 "default-hd-sun-and-moon": {
@@ -559,7 +564,7 @@
 "proben": []
 },
 "rethoughted-spawn-eggs": {
-"sha1": "e6bbb7ca9580c1df29dc5b013cc155da2fbe29fd",
+"sha1": "017ccb777844294d3f8bf240517cbdd9400d7873",
 "proben": []
 },
 "cubic-leaves": {
@@ -591,7 +596,7 @@
 "proben": []
 },
 "animated-ore": {
-"sha1": "1ac12ac39222568b1bc3e89f7a686c8f71f56de9",
+"sha1": "b367d252653bff586453ceae5537208693a991f5",
 "proben": []
 },
 "rainbows-foliage": {
@@ -657,7 +662,7 @@
 ]
 },
 "immersive-storms": {
-"sha1": "4a825c01ddc426db2275f71d7c687f3ced568f99",
+"sha1": "9a4a3b625aedbb2945b95294de7851b8ce295aa4",
 "proben": [
 {
 "datei": "sounds/immersive-storms/1.m4a",
@@ -737,7 +742,7 @@
 "proben": []
 },
 "rustling-leaves": {
-"sha1": "79a10d146d11b23532222c18ace38538607ea54c",
+"sha1": "28ca5e2fa5cdd98ae3a9adadf46f7f2c4e4ec6e7",
 "proben": [
 {
 "datei": "sounds/rustling-leaves/1.m4a",
