@@ -287,10 +287,10 @@
 "grund": ""
 },
 "connected-paths": {
-"sha1": "2ac657c286ca64c792394dd9593f1971b68e6abd",
+"sha1": "cf1a85b6d3b81c062ff69764f0952e68d50891a3",
 "ok": true,
-"von": 88.0,
-"bis": 97.1,
+"von": "88.0",
+"bis": "97.1",
 "grund": ""
 },
 "just-expressions": {
@@ -399,7 +399,7 @@
 "grund": ""
 },
 "animated-items": {
-"sha1": "30f908e727af6830ad320d63c8d30b00448be81b",
+"sha1": "1ff2c1a87aac66a7f97af4ca0020f3bfa1531af4",
 "ok": true,
 "von": "34.0",
 "bis": "129",
@@ -1063,10 +1063,10 @@
 "grund": ""
 },
 "better-animations": {
-"sha1": "b8d5a77ed7a41b61f9cfbfc02f429072091b4702",
+"sha1": "630a206ce5963eec3af2f611690e0eae8ff279a8",
 "ok": true,
 "von": "42.0",
-"bis": "97.1",
+"bis": "104",
 "grund": ""
 },
 "dimanic-beds": {
@@ -1378,10 +1378,10 @@
 "grund": ""
 },
 "connected-rocks": {
-"sha1": "e1fbf05a601b2be32c63e21f15e0f03f017bf784",
+"sha1": "56c9cf4f47bdb5face359adc71f9a3f750834134",
 "ok": true,
-"von": 88.0,
-"bis": 97.1,
+"von": "88.0",
+"bis": "97.1",
 "grund": ""
 },
 "clean-connected-glass": {

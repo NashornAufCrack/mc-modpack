@@ -200,7 +200,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
+hash = "640dda7b799a6ac12a7c78878faf1cfcaa5c8bd1bff5135a245c1bb1a968ca44"
 metafile = true
 
 [[files]]
@@ -210,7 +210,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "66b2458cdd67910f0d12163ea71968471cafb6452c279c599a662317a7645234"
+hash = "3d12f7f1d9540df394a71d460cc374d46a829e8390b9071ca956aa91b95476f4"
 metafile = true
 
 [[files]]
@@ -280,7 +280,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "f1571cd239395196f549ea503dda7b563cb48e8e0e63670c64f66773064b460f"
+hash = "6520c6703bd2c3f1722b3f900af4eed5a6e6905f3c16abb0f9481e8c522d539e"
 metafile = true
 
 [[files]]
