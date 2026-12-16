@@ -290,7 +290,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "430704e2f5fff3fce0d1c635090cd56542baeecb16b9768e412f041ff6908cf4"
+hash = "8990f820b020321119f928ae0119fc3f85af8d88203af984d2df7c7cba06eca7"
 metafile = true
 
 [[files]]

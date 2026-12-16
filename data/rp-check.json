@@ -259,10 +259,10 @@
 "grund": ""
 },
 "fresh-ores-and-ingots": {
-"sha1": "1ade6dbd5ba0371b5f8de26d16be22476f10276a",
+"sha1": "8737e39d893ae040091bf70586e684356e312fa3",
 "ok": true,
-"von": 46.0,
-"bis": 128.0,
+"von": "46.0",
+"bis": "128",
 "grund": ""
 },
 "low-shield-pack": {
@@ -532,10 +532,10 @@
 "grund": ""
 },
 "xk-redstone-display": {
-"sha1": "8cd6766f06354086fc5d1656164d94cad91507b0",
+"sha1": "f73042de31d7942da5fef30433051d8cef126e43",
 "ok": true,
-"von": 16.0,
-"bis": 999.0,
+"von": "16.0",
+"bis": "999",
 "grund": ""
 },
 "fresh-animations-creepers": {
@@ -1287,7 +1287,7 @@
 "grund": ""
 },
 "realiscraft-je-realistic-default-textures-1.1.0": {
-"sha1": "71c5c36c99f418a1422a4c1148559648de424150",
+"sha1": "0bc56229e0aecb5d151f2c1291f31d15f0bf980b",
 "ok": true,
 "von": "84.0",
 "bis": "99",
@@ -1448,10 +1448,10 @@
 "grund": ""
 },
 "excalibur-fresh-animations": {
-"sha1": "0380c78d4e0086b6cade7597a4b57f14d06616ec",
+"sha1": "40232c87c9001443077b7f38ac4f1fb43ab5f1f4",
 "ok": true,
-"von": 15.0,
-"bis": 999.0,
+"von": "15.0",
+"bis": "999",
 "grund": ""
 },
 "default-style-christmas-pack": {

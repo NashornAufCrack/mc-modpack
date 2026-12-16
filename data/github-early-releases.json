@@ -1029,68 +1029,76 @@
   {
     "slug": "particle-rain",
     "repo": "PigCart/particle-rain",
-    "cur_ver": "v4.0.4+26.3-fabric",
-    "gh_tag": "v4.0.4",
-    "gh_name": "4.0.4",
-    "published": "2026-11-19",
+    "cur_ver": "v4.0.5+26.3-fabric",
+    "gh_tag": "v4.0.5",
+    "gh_name": "4.0.5",
+    "published": "2026-12-14",
     "prerelease": false,
-    "url": "https://github.com/PigCart/particle-rain/releases/tag/v4.0.4",
+    "url": "https://github.com/PigCart/particle-rain/releases/tag/v4.0.5",
     "assets": [
       {
-        "name": "particlerain-4.0.4+1.20.1-fabric.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B1.20.1-fabric.jar"
+        "name": "particlerain-4.0.5+1.20.1-fabric.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B1.20.1-fabric.jar"
       },
       {
-        "name": "particlerain-4.0.4+1.20.1-forge.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B1.20.1-forge.jar"
+        "name": "particlerain-4.0.5+1.20.1-forge.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B1.20.1-forge.jar"
       },
       {
-        "name": "particlerain-4.0.4+1.21.1-fabric.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B1.21.1-fabric.jar"
+        "name": "particlerain-4.0.5+1.21.1-fabric.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B1.21.1-fabric.jar"
       },
       {
-        "name": "particlerain-4.0.4+1.21.1-neoforge.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B1.21.1-neoforge.jar"
+        "name": "particlerain-4.0.5+1.21.1-neoforge.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B1.21.1-neoforge.jar"
       },
       {
-        "name": "particlerain-4.0.4+1.21.11-fabric.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B1.21.11-fabric.jar"
+        "name": "particlerain-4.0.5+1.21.11-fabric.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B1.21.11-fabric.jar"
       },
       {
-        "name": "particlerain-4.0.4+1.21.11-neoforge.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B1.21.11-neoforge.jar"
+        "name": "particlerain-4.0.5+1.21.11-neoforge.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B1.21.11-neoforge.jar"
       },
       {
-        "name": "particlerain-4.0.4+1.21.9-fabric.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B1.21.9-fabric.jar"
+        "name": "particlerain-4.0.5+1.21.9-fabric.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B1.21.9-fabric.jar"
       },
       {
-        "name": "particlerain-4.0.4+1.21.9-neoforge.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B1.21.9-neoforge.jar"
+        "name": "particlerain-4.0.5+1.21.9-neoforge.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B1.21.9-neoforge.jar"
       },
       {
-        "name": "particlerain-4.0.4+26.1-fabric.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B26.1-fabric.jar"
+        "name": "particlerain-4.0.5+26.1-fabric.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B26.1-fabric.jar"
       },
       {
-        "name": "particlerain-4.0.4+26.1-neoforge.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B26.1-neoforge.jar"
+        "name": "particlerain-4.0.5+26.1-neoforge.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B26.1-neoforge.jar"
       },
       {
-        "name": "particlerain-4.0.4+26.2-fabric.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B26.2-fabric.jar"
+        "name": "particlerain-4.0.5+26.2-fabric.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B26.2-fabric.jar"
       },
       {
-        "name": "particlerain-4.0.4+26.2-neoforge.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B26.2-neoforge.jar"
+        "name": "particlerain-4.0.5+26.2-neoforge.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B26.2-neoforge.jar"
       },
       {
-        "name": "particlerain-4.0.4+26.3-fabric.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B26.3-fabric.jar"
+        "name": "particlerain-4.0.5+26.3-fabric.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B26.3-fabric.jar"
       },
       {
-        "name": "particlerain-4.0.4+26.3-neoforge.jar",
-        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.4/particlerain-4.0.4%2B26.3-neoforge.jar"
+        "name": "particlerain-4.0.5+26.3-neoforge.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B26.3-neoforge.jar"
+      },
+      {
+        "name": "particlerain-4.0.5+26.4-fabric.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B26.4-fabric.jar"
+      },
+      {
+        "name": "particlerain-4.0.5+26.4-neoforge.jar",
+        "url": "https://github.com/PigCart/particle-rain/releases/download/v4.0.5/particlerain-4.0.5%2B26.4-neoforge.jar"
       }
     ]
   },
@@ -2208,323 +2216,323 @@
     "slug": "living-horizon",
     "repo": "MC-Skin-Creator/living-horizon",
     "cur_ver": "0.19.0+mc26.3",
-    "gh_tag": "v0.21.0-dev.1177",
-    "gh_name": "v0.21.0-dev.1177 (testing)",
-    "published": "2026-12-13",
-    "prerelease": true,
-    "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/tag/v0.21.0-dev.1177",
+    "gh_tag": "v0.20.1",
+    "gh_name": "v0.20.1 (beta)",
+    "published": "2026-12-15",
+    "prerelease": false,
+    "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/tag/v0.20.1",
     "assets": [
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.1-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.1-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.1-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.1-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.1-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.1-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.1-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.1-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.1.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.1.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.1.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.1.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.2-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.2-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.2-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.2-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.2-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.2-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.2-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.2-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.2.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.2.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.2.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.2.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.4-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.4-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.4-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.4-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.4-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.4-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.4-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.4-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.4.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.4.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.4.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.4.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.6-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.6-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.6-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.6-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.6-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.6-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.6-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.6-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.6-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.6-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.6-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.6-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.20.6.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.20.6.jar"
+        "name": "livinghorizon-0.20.1+mc1.20.6.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.20.6.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.1-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.1-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.1-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.1-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.1-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.1-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.1-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.1-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.1-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.1-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.1-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.1-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.1.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.1.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.1.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.1.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.10-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.10-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.10-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.10-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.10-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.10-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.10-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.10-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.10-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.10-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.10-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.10-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.10.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.10.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.10.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.10.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.11-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.11-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.11-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.11-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.11-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.11-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.11-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.11-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.11-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.11-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.11-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.11-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.11.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.11.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.11.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.11.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.3-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.3-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.3-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.3-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.3-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.3-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.3-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.3-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.3-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.3-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.3-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.3-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.3.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.3.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.3.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.3.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.4-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.4-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.4-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.4-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.4-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.4-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.4-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.4-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.4-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.4-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.4-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.4-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.4.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.4.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.4.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.4.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.5-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.5-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.5-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.5-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.5-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.5-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.5-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.5-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.5-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.5-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.5-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.5-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.5.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.5.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.5.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.5.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.8-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.8-forge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.8-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.8-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.8-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.8-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.8-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.8-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.8-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.8-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.8-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.8-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc1.21.8.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc1.21.8.jar"
+        "name": "livinghorizon-0.20.1+mc1.21.8.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc1.21.8.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.1.2-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.1.2-forge.jar"
+        "name": "livinghorizon-0.20.1+mc26.1.2-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.1.2-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.1.2-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.1.2-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc26.1.2-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.1.2-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.1.2-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.1.2-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc26.1.2-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.1.2-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.1.2.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.1.2.jar"
+        "name": "livinghorizon-0.20.1+mc26.1.2.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.1.2.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.2-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.2-forge.jar"
+        "name": "livinghorizon-0.20.1+mc26.2-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.2-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.2-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.2-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc26.2-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.2-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.2-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.2-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc26.2-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.2-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.2.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.2.jar"
+        "name": "livinghorizon-0.20.1+mc26.2.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.2.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.3-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.3-forge.jar"
+        "name": "livinghorizon-0.20.1+mc26.3-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.3-forge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.3-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.3-neoforge.jar"
+        "name": "livinghorizon-0.20.1+mc26.3-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.3-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.3-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.3-quilt.jar"
+        "name": "livinghorizon-0.20.1+mc26.3-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.3-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.3.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.3.jar"
-      },
-      {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.4-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.4-neoforge.jar"
-      },
-      {
-        "name": "livinghorizon-0.21.0-dev.1177+mc26.4.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.21.0-dev.1177/livinghorizon-0.21.0-dev.1177%2Bmc26.4.jar"
+        "name": "livinghorizon-0.20.1+mc26.3.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.20.1/livinghorizon-0.20.1%2Bmc26.3.jar"
       }
     ]
   },
   {
     "slug": "variants-and-ventures",
     "repo": "Faboslav/variants-and-ventures",
-    "cur_ver": "fabric-1.0.30+mc26.3",
-    "gh_tag": "1.0.30",
-    "gh_name": "Variants&Ventures 1.0.30",
-    "published": "2026-11-16",
+    "cur_ver": "fabric-1.0.31+mc26.3",
+    "gh_tag": "1.0.31",
+    "gh_name": "Variants&Ventures 1.0.31",
+    "published": "2026-12-15",
     "prerelease": false,
-    "url": "https://github.com/Faboslav/variants-and-ventures/releases/tag/1.0.30",
+    "url": "https://github.com/Faboslav/variants-and-ventures/releases/tag/1.0.31",
     "assets": [
       {
-        "name": "variantsandventures-fabric-1.0.30+mc1.20.1.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-fabric-1.0.30%2Bmc1.20.1.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc1.20.1.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc1.20.1.jar"
       },
       {
-        "name": "variantsandventures-fabric-1.0.30+mc1.21.1.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-fabric-1.0.30%2Bmc1.21.1.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc1.21.1.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc1.21.1.jar"
       },
       {
-        "name": "variantsandventures-fabric-1.0.30+mc1.21.10.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-fabric-1.0.30%2Bmc1.21.10.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc1.21.10.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc1.21.10.jar"
       },
       {
-        "name": "variantsandventures-fabric-1.0.30+mc1.21.11.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-fabric-1.0.30%2Bmc1.21.11.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc1.21.11.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc1.21.11.jar"
       },
       {
-        "name": "variantsandventures-fabric-1.0.30+mc1.21.4.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-fabric-1.0.30%2Bmc1.21.4.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc1.21.4.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc1.21.4.jar"
       },
       {
-        "name": "variantsandventures-fabric-1.0.30+mc1.21.5.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-fabric-1.0.30%2Bmc1.21.5.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc1.21.5.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc1.21.5.jar"
       },
       {
-        "name": "variantsandventures-fabric-1.0.30+mc1.21.8.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-fabric-1.0.30%2Bmc1.21.8.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc1.21.8.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc1.21.8.jar"
       },
       {
-        "name": "variantsandventures-fabric-1.0.30+mc26.1.2.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-fabric-1.0.30%2Bmc26.1.2.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc26.1.2.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc26.1.2.jar"
       },
       {
-        "name": "variantsandventures-fabric-1.0.30+mc26.2.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-fabric-1.0.30%2Bmc26.2.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc26.2.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc26.2.jar"
       },
       {
-        "name": "variantsandventures-fabric-1.0.30+mc26.3.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-fabric-1.0.30%2Bmc26.3.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc26.3.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc26.3.jar"
       },
       {
-        "name": "variantsandventures-forge-1.0.30+mc1.20.1.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-forge-1.0.30%2Bmc1.20.1.jar"
+        "name": "variantsandventures-fabric-1.0.31+mc26.4.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-fabric-1.0.31%2Bmc26.4.jar"
       },
       {
-        "name": "variantsandventures-neoforge-1.0.30+mc1.21.1.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-neoforge-1.0.30%2Bmc1.21.1.jar"
+        "name": "variantsandventures-forge-1.0.31+mc1.20.1.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-forge-1.0.31%2Bmc1.20.1.jar"
       },
       {
-        "name": "variantsandventures-neoforge-1.0.30+mc1.21.10.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-neoforge-1.0.30%2Bmc1.21.10.jar"
+        "name": "variantsandventures-neoforge-1.0.31+mc1.21.1.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-neoforge-1.0.31%2Bmc1.21.1.jar"
       },
       {
-        "name": "variantsandventures-neoforge-1.0.30+mc1.21.11.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-neoforge-1.0.30%2Bmc1.21.11.jar"
+        "name": "variantsandventures-neoforge-1.0.31+mc1.21.10.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-neoforge-1.0.31%2Bmc1.21.10.jar"
       },
       {
-        "name": "variantsandventures-neoforge-1.0.30+mc1.21.4.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-neoforge-1.0.30%2Bmc1.21.4.jar"
+        "name": "variantsandventures-neoforge-1.0.31+mc1.21.11.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-neoforge-1.0.31%2Bmc1.21.11.jar"
       },
       {
-        "name": "variantsandventures-neoforge-1.0.30+mc1.21.5.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-neoforge-1.0.30%2Bmc1.21.5.jar"
+        "name": "variantsandventures-neoforge-1.0.31+mc1.21.4.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-neoforge-1.0.31%2Bmc1.21.4.jar"
       },
       {
-        "name": "variantsandventures-neoforge-1.0.30+mc1.21.8.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-neoforge-1.0.30%2Bmc1.21.8.jar"
+        "name": "variantsandventures-neoforge-1.0.31+mc1.21.5.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-neoforge-1.0.31%2Bmc1.21.5.jar"
       },
       {
-        "name": "variantsandventures-neoforge-1.0.30+mc26.1.2.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-neoforge-1.0.30%2Bmc26.1.2.jar"
+        "name": "variantsandventures-neoforge-1.0.31+mc1.21.8.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-neoforge-1.0.31%2Bmc1.21.8.jar"
       },
       {
-        "name": "variantsandventures-neoforge-1.0.30+mc26.2.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-neoforge-1.0.30%2Bmc26.2.jar"
+        "name": "variantsandventures-neoforge-1.0.31+mc26.1.2.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-neoforge-1.0.31%2Bmc26.1.2.jar"
       },
       {
-        "name": "variantsandventures-neoforge-1.0.30+mc26.3.jar",
-        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.30/variantsandventures-neoforge-1.0.30%2Bmc26.3.jar"
+        "name": "variantsandventures-neoforge-1.0.31+mc26.2.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-neoforge-1.0.31%2Bmc26.2.jar"
+      },
+      {
+        "name": "variantsandventures-neoforge-1.0.31+mc26.3.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-neoforge-1.0.31%2Bmc26.3.jar"
+      },
+      {
+        "name": "variantsandventures-neoforge-1.0.31+mc26.4.jar",
+        "url": "https://github.com/Faboslav/variants-and-ventures/releases/download/1.0.31/variantsandventures-neoforge-1.0.31%2Bmc26.4.jar"
       }
     ]
   },
@@ -3277,113 +3285,102 @@
     ]
   },
   {
-    "slug": "fast-better-grass",
-    "repo": "Fabulously-Optimized/fabulously-optimized",
-    "cur_ver": "26.3",
-    "gh_tag": "v15.0.0-beta.6",
-    "gh_name": "15.0.0-beta.6 for 26.3",
-    "published": "2026-12-06",
-    "prerelease": true,
-    "url": "https://github.com/Fabulously-Optimized/fabulously-optimized/releases/tag/v15.0.0-beta.6",
-    "assets": []
-  },
-  {
     "slug": "friends-and-foes",
     "repo": "Faboslav/friends-and-foes",
-    "cur_ver": "fabric-5.0.7+mc26.3",
-    "gh_tag": "5.0.7",
-    "gh_name": "Friends&Foes 5.0.7",
-    "published": "2026-12-09",
+    "cur_ver": "fabric-5.0.8+mc26.3",
+    "gh_tag": "5.0.8",
+    "gh_name": "Friends&Foes 5.0.8",
+    "published": "2026-12-15",
     "prerelease": false,
-    "url": "https://github.com/Faboslav/friends-and-foes/releases/tag/5.0.7",
+    "url": "https://github.com/Faboslav/friends-and-foes/releases/tag/5.0.8",
     "assets": [
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc1.20.1.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc1.20.1.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc1.20.1.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc1.20.1.jar"
       },
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc1.21.1.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc1.21.1.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc1.21.1.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc1.21.1.jar"
       },
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc1.21.10.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc1.21.10.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc1.21.10.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc1.21.10.jar"
       },
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc1.21.11.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc1.21.11.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc1.21.11.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc1.21.11.jar"
       },
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc1.21.4.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc1.21.4.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc1.21.4.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc1.21.4.jar"
       },
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc1.21.5.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc1.21.5.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc1.21.5.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc1.21.5.jar"
       },
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc1.21.8.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc1.21.8.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc1.21.8.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc1.21.8.jar"
       },
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc26.1.2.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc26.1.2.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc26.1.2.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc26.1.2.jar"
       },
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc26.2.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc26.2.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc26.2.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc26.2.jar"
       },
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc26.3.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc26.3.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc26.3.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc26.3.jar"
       },
       {
-        "name": "friendsandfoes-fabric-5.0.7+mc26.4.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-fabric-5.0.7%2Bmc26.4.jar"
+        "name": "friendsandfoes-fabric-5.0.8+mc26.4.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-fabric-5.0.8%2Bmc26.4.jar"
       },
       {
-        "name": "friendsandfoes-forge-5.0.7+mc1.20.1.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-forge-5.0.7%2Bmc1.20.1.jar"
+        "name": "friendsandfoes-forge-5.0.8+mc1.20.1.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-forge-5.0.8%2Bmc1.20.1.jar"
       },
       {
-        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.1.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.1.jar"
+        "name": "friendsandfoes-neoforge-5.0.8+mc1.21.1.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-neoforge-5.0.8%2Bmc1.21.1.jar"
       },
       {
-        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.10.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.10.jar"
+        "name": "friendsandfoes-neoforge-5.0.8+mc1.21.10.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-neoforge-5.0.8%2Bmc1.21.10.jar"
       },
       {
-        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.11.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.11.jar"
+        "name": "friendsandfoes-neoforge-5.0.8+mc1.21.11.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-neoforge-5.0.8%2Bmc1.21.11.jar"
       },
       {
-        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.4.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.4.jar"
+        "name": "friendsandfoes-neoforge-5.0.8+mc1.21.4.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-neoforge-5.0.8%2Bmc1.21.4.jar"
       },
       {
-        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.5.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.5.jar"
+        "name": "friendsandfoes-neoforge-5.0.8+mc1.21.5.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-neoforge-5.0.8%2Bmc1.21.5.jar"
       },
       {
-        "name": "friendsandfoes-neoforge-5.0.7+mc1.21.8.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc1.21.8.jar"
+        "name": "friendsandfoes-neoforge-5.0.8+mc1.21.8.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-neoforge-5.0.8%2Bmc1.21.8.jar"
       },
       {
-        "name": "friendsandfoes-neoforge-5.0.7+mc26.1.2.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc26.1.2.jar"
+        "name": "friendsandfoes-neoforge-5.0.8+mc26.1.2.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-neoforge-5.0.8%2Bmc26.1.2.jar"
       },
       {
-        "name": "friendsandfoes-neoforge-5.0.7+mc26.2.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc26.2.jar"
+        "name": "friendsandfoes-neoforge-5.0.8+mc26.2.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-neoforge-5.0.8%2Bmc26.2.jar"
       },
       {
-        "name": "friendsandfoes-neoforge-5.0.7+mc26.3.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc26.3.jar"
+        "name": "friendsandfoes-neoforge-5.0.8+mc26.3.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-neoforge-5.0.8%2Bmc26.3.jar"
       },
       {
-        "name": "friendsandfoes-neoforge-5.0.7+mc26.4.jar",
-        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.7/friendsandfoes-neoforge-5.0.7%2Bmc26.4.jar"
+        "name": "friendsandfoes-neoforge-5.0.8+mc26.4.jar",
+        "url": "https://github.com/Faboslav/friends-and-foes/releases/download/5.0.8/friendsandfoes-neoforge-5.0.8%2Bmc26.4.jar"
       }
     ]
   },
@@ -4539,22 +4536,6 @@
       {
         "name": "modlistmemory-neoforge-1.104.0+26.3.jar",
         "url": "https://github.com/TerminalMC/ModListMemory/releases/download/v1.104.0%2B26.3-neoforge/modlistmemory-neoforge-1.104.0%2B26.3.jar"
-      }
-    ]
-  },
-  {
-    "slug": "client-commands",
-    "repo": "Earthcomputer/clientcommands",
-    "cur_ver": "2.16.5",
-    "gh_tag": "v2.16.4",
-    "gh_name": "Version 2.16.4 for Minecraft 26.3",
-    "published": "2026-11-09",
-    "prerelease": false,
-    "url": "https://github.com/Earthcomputer/clientcommands/releases/tag/v2.16.4",
-    "assets": [
-      {
-        "name": "clientcommands-2.16.4.jar",
-        "url": "https://github.com/Earthcomputer/clientcommands/releases/download/v2.16.4/clientcommands-2.16.4.jar"
       }
     ]
   },
@@ -6927,7 +6908,7 @@
   {
     "slug": "emotecraft",
     "repo": "KosmX/emotes",
-    "cur_ver": "3.6.0-a.build.181+mc26.1-26.4",
+    "cur_ver": "3.6.0-b.build.182+mc26.1-26.4",
     "gh_tag": "3.6.0-a.build.181",
     "gh_name": "Emotecraft-3.6.0-a.build.181",
     "published": "2026-12-08",
@@ -6951,32 +6932,16 @@
   {
     "slug": "accurate-block-placement-reborn",
     "repo": "KadTheHunter/AccurateBlockPlacement-Reborn",
-    "cur_ver": "1.4.9",
-    "gh_tag": "1.4.8",
-    "gh_name": "Accurate Block Placement Reborn 1.4.8",
-    "published": "2026-10-16",
+    "cur_ver": "1.4.10",
+    "gh_tag": "1.4.9",
+    "gh_name": "Accurate Block Placement Reborn 1.4.9",
+    "published": "2026-12-09",
     "prerelease": false,
-    "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/tag/1.4.8",
+    "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/tag/1.4.9",
     "assets": [
       {
-        "name": "AccurateBlockPlacement-Reborn-1.4.8+mc-1.20.5-1.21.1.jar",
-        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.8/AccurateBlockPlacement-Reborn-1.4.8%2Bmc-1.20.5-1.21.1.jar"
-      },
-      {
-        "name": "AccurateBlockPlacement-Reborn-1.4.8+mc-1.21.2-1.21.8.jar",
-        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.8/AccurateBlockPlacement-Reborn-1.4.8%2Bmc-1.21.2-1.21.8.jar"
-      },
-      {
-        "name": "AccurateBlockPlacement-Reborn-1.4.8+mc-1.21.9-1.21.11.jar",
-        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.8/AccurateBlockPlacement-Reborn-1.4.8%2Bmc-1.21.9-1.21.11.jar"
-      },
-      {
-        "name": "AccurateBlockPlacement-Reborn-1.4.8+mc-26.1-26.2.jar",
-        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.8/AccurateBlockPlacement-Reborn-1.4.8%2Bmc-26.1-26.2.jar"
-      },
-      {
-        "name": "AccurateBlockPlacement-Reborn-1.4.8+mc-26.3.jar",
-        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.8/AccurateBlockPlacement-Reborn-1.4.8%2Bmc-26.3.jar"
+        "name": "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar",
+        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.9/AccurateBlockPlacement-Reborn-1.4.9%2Bmc-26.3-26.4.jar"
       }
     ]
   },
