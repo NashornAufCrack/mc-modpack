@@ -235,7 +235,6 @@ Zuletzt geprüft: 2026-12-16
 - 2026-12-16: **Smooth Loading Screen** (Mod) 1.1.2+26.3 → 1.1.3+26.3
 - 2026-12-16: **Friends & Foes** (Mod) fabric-5.0.7+mc26.3 → fabric-5.0.8+mc26.3
 - 2026-12-16: **Variants & Ventures** (Mod) fabric-1.0.30+mc26.3 → fabric-1.0.31+mc26.3
-- 2026-12-16: **Collective** (Mod) 26.3.0-8.98-fabric+forge+neo → 26.3.0-9.0-fabric+forge+neo
 - 2026-12-16: **libIPN** (Mod) fabric-26.3-6.9.0 → fabric-26.3-6.10.0
 - 2026-12-16: **Advanced Loot Info (ALI)** (Mod) 26.3-2.6.0 → 26.3-3.0.0 (beta)
 - 2026-12-16: **Advanced Core Info (ACI)** (Mod) 26.3-1.6.0 → 26.3-1.7.0 (beta)
@@ -259,6 +258,17 @@ Zuletzt geprüft: 2026-12-16
 - 2026-12-16: **XK Redstone Display** (Resource Pack) 26.3.0 → v26.4
 - 2026-12-16: **realiscraft-je-realistic-default-textures-1.1.0** (Resource Pack) 1.43.1 → 1.43.2
 - 2026-12-16: **Excalibur | Fresh Animations Support** (Resource Pack) 1.10.5_1 → 1.11.2
+- 2026-12-16: **Entity Texture Features** (Mod) 7.2.9-fabric-26.3 → 7.2.10-fabric-26.3
+- 2026-12-16: **Collective** (Mod) 26.3.0-9.0-fabric+forge+neo → 26.3.0-9.1-fabric+forge+neo
+- 2026-12-16: **MossyLib** (Mod) 2.1.0+26.3+fabric → 2.1.1+26.3+fabric
+- 2026-12-16: **Areas** (Mod) 26.3.0-8.0-fabric+forge+neo → 26.3.0-8.1-fabric+forge+neo
+- 2026-12-16: **Countered's Terrain Slabs** (Mod) 3.5.2 → 3.5.3
+- 2026-12-16: **Traveler's Backpack** (Mod) 26.3-11.4.7 → 26.3-11.4.8
+- 2026-12-16: **viaversion** (Mod) 5.13.0 → 5.13.1
+- 2026-12-16: **Healing Campfire** (Mod) 26.3.0-7.1-fabric+forge+neo → 26.3.0-7.2-fabric+forge+neo
+- 2026-12-16: **viabackwards** (Mod) 5.13.0 → 5.13.1
+- 2026-12-16: **Fresh Animations: Extensions** (Resource Pack) 1.10.2 → 1.10.3
+- 2026-12-16: **fresh-animations-details** (Resource Pack) 2.4.1 → 2.4.2
 
 
 ## Verfügbar, aber nicht automatisch übernommen (25)
@@ -279,9 +289,9 @@ Zuletzt geprüft: 2026-12-16
 - Biomes O' Plenty: 26.3.0.0.7 → 26.3.0.0.21 (nur als beta)
 - libjf: 26.3.1 → 26.3.2 (Quarantäne: zurückgehalten: frühes Classloading vor Mixin-Init (libjf-unsafe-v0 lädt Object2LongOpenHashMap vor async FastUtilSynchronizeMixin))
 - Async: 0.2.5+alpha-26.3 → 0.2.6-hotfix+alpha-26.3 (Quarantäne: MixinTargetAlreadyLoadedException: utils.FastUtilSynchronizeMixin (Runtime-Start-Test 46575017319))
+- Fast Noise: 1.1.3+26.3 → 1.1.4+26.3 (nur als beta)
 - Multi Key Bindings: 1.3.5+26.3 → 1.4.1+26.3 (nur als beta)
 - jei: 31.14.0.72 → 31.25.0.136 (nur als beta)
-- viaversion: 5.13.0 → 5.13.1-SNAPSHOT+1164 (nur als beta)
 - x-plus-autofish: 1.5.1-fabric-mc26.3 → 2.0.0-fabric-mc26.3 (nur als beta)
 - 3D Harnesses x Fresh Animations: 3.0.1 → 3.0.2 (nur als beta)
 - gen-assets: 0.7.0 → 0.7.1 (Quarantäne: Pack-Format 42.0–92, 26.3 braucht 97.1)
@@ -290,7 +300,7 @@ Zuletzt geprüft: 2026-12-16
 - hyper-realistic-sky: 3.10 → 3.11 (Abhängigkeit fehlt für 26.3: Celestial)
 
 
-## Ohne neue Version seit über einer Woche (593)
+## Ohne neue Version seit über einer Woche (589)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -722,7 +732,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Just 3D Potions (Punchy!): 1.2 (seit 2026-10-29)
 - Refined Buckets: 3.0 (seit 2026-10-29)
 - Underlay: 1.0.5-hotfix.1 (seit 2026-10-30)
-- Healing Campfire: 26.3.0-7.1-fabric+forge+neo (seit 2026-10-30)
 - Fabrishot: 1.19.0 (seit 2026-10-31)
 - Visual Effects+: 1.4.0 (seit 2026-10-31)
 - rainbow's foliage: polytone: 2.2 (seit 2026-10-31)
@@ -820,7 +829,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Flashback: 0.50.0 (seit 2026-11-28)
 - Living Horizon: 0.19.0+mc26.3 (seit 2026-11-28)
 - Armor Hud: 3.5.1+26.3-fabric (seit 2026-11-28)
-- Countered's Terrain Slabs: 3.5.2 (seit 2026-11-28)
 - MakeUp - Ultra Fast: 9.6b (seit 2026-11-28)
 - Serene Seasons: 26.1.2.0.12 (seit 2026-11-29)
 - AR1 Animated Typing: 2.0.1 (seit 2026-11-29)
@@ -844,7 +852,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Iris Shaders: 1.11.7+26.3-fabric (seit 2026-12-05)
 - Command Keys: 3.104.2+26.3 (seit 2026-12-05)
 - Wilder Flowers: 1.3.1+26.3-fabric (seit 2026-12-05)
-- Fresh Animations: Extensions: 1.10.2 (seit 2026-12-05)
 - Dark Smooth GUI: 0.15.0+26.3.x-purple (seit 2026-12-05)
 - Dynamic Surroundings: 5.3.0 (seit 2026-12-05)
 - Packed Packs: 2.5.0+26.3 (seit 2026-12-06)
@@ -856,7 +863,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Snow Under Trees: v1.7.1 (seit 2026-12-07)
 - Iris/Oculus Shader Folder: 1.4.5-fabric (seit 2026-12-07)
 - Carpet Org Addition: 1.47.0 (seit 2026-12-07)
-- Traveler's Backpack: 26.3-11.4.7 (seit 2026-12-07)
 - Beautify: Refabricated: 3.7.5-fabric+26.3 (seit 2026-12-07)
 - Ice Caves Backport: 0.1.11.1+26.3-fabric (seit 2026-12-07)
 - Lumenite Shaders: 2.29.25 (seit 2026-12-07)
@@ -892,23 +898,23 @@ Sortiert nach Alter der aktuellen Datei.
 
 59 von 79 empfohlenen Inhalten sind bereit.
 
-- fehlt noch: Nvidium
-- fehlt noch: Fluid & Foolish
-- fehlt noch: Voxy Seam Fix
-- fehlt noch: Voxy
-- fehlt noch: Jump Over Fences
-- fehlt noch: Hyper Punchy
-- fehlt noch: AppleSkin
-- fehlt noch: Not Enough Crashes
-- fehlt noch: ResourcePackCached
-- fehlt noch: Raise Sound Limit Simplified
-- fehlt noch: Photon
-- fehlt noch: Neruina - Ticking Entity Fixer
-- fehlt noch: Tectonic
-- fehlt noch: Async
-- fehlt noch: Terralith
-- fehlt noch: Low On Fire
-- fehlt noch: Subtle Effects
 - fehlt noch: Continuity
-- fehlt noch: Fast Noise
+- fehlt noch: Hyper Punchy
+- fehlt noch: Tectonic
+- fehlt noch: Subtle Effects
+- fehlt noch: Terralith
+- fehlt noch: Fluid & Foolish
+- fehlt noch: Not Enough Crashes
+- fehlt noch: Nvidium
+- fehlt noch: Low On Fire
+- fehlt noch: Jump Over Fences
+- fehlt noch: Photon
+- fehlt noch: Raise Sound Limit Simplified
+- fehlt noch: ResourcePackCached
+- fehlt noch: Async
+- fehlt noch: Voxy Seam Fix
+- fehlt noch: Neruina - Ticking Entity Fixer
 - fehlt noch: Language Reload
+- fehlt noch: Voxy
+- fehlt noch: Fast Noise
+- fehlt noch: AppleSkin

@@ -3142,9 +3142,9 @@
     "conflicts": {}
   },
   "collective": {
-    "sha1": "db4653ee6af277a65c697527e990ab986c7653dc",
-    "version": "26.3.0-9.0-fabric+forge+neo",
-    "jar_version": "9.0",
+    "sha1": "f0ecc94f5fe1972b2939d493a465d3fc3cba77dd",
+    "version": "26.3.0-9.1-fabric+forge+neo",
+    "jar_version": "9.1",
     "mod_id": "collective",
     "depends": {
       "fabricloader": ">=0.19.0",
@@ -3245,9 +3245,9 @@
     "conflicts": {}
   },
   "mossylib": {
-    "sha1": "b2269c86573efcaa6b817968a0c29e93ff302062",
-    "version": "2.1.0+26.3+fabric",
-    "jar_version": "2.1.0+26.3+fabric",
+    "sha1": "a3a1cd5584eef1596935d16dc02f3c4dc2a365e8",
+    "version": "2.1.1+26.3+fabric",
+    "jar_version": "2.1.1+26.3+fabric",
     "mod_id": "mossylib",
     "depends": {
       "fabricloader": ">=0.19.3",
@@ -6700,16 +6700,16 @@
     "conflicts": {}
   },
   "areas": {
-    "sha1": "f2e72487d4062bf4f6c50b441743255cf395af6d",
-    "version": "26.3.0-8.0-fabric+forge+neo",
-    "jar_version": "8.0",
+    "sha1": "d8fbd39f5cebc5940095718b19b4ab8c90074950",
+    "version": "26.3.0-8.1-fabric+forge+neo",
+    "jar_version": "8.1",
     "mod_id": "areas",
     "depends": {
       "fabricloader": ">=0.18.0",
       "fabric-api": "*",
       "minecraft": ">=26.3",
       "java": ">=25",
-      "collective": ">=8.98"
+      "collective": ">=9.1"
     },
     "breaks": {},
     "recommends": {},
@@ -7453,9 +7453,9 @@
     "conflicts": {}
   },
   "countereds-terrain-slabs": {
-    "sha1": "84abcce876a30febd1a16109b3b558bc98b5f2cd",
-    "version": "3.5.2",
-    "jar_version": "3.5.2",
+    "sha1": "d24feefdacb698c98f38428e74bcecb19f8179d6",
+    "version": "3.5.3",
+    "jar_version": "3.5.3",
     "mod_id": "terrain_slabs",
     "depends": {
       "fabricloader": ">=0.19.5",
@@ -8951,13 +8951,13 @@
     "conflicts": {}
   },
   "travelersbackpack": {
-    "sha1": "1c855adec326a22711ee50e17ccdf2fa3ef6453a",
-    "version": "26.3-11.4.7",
-    "jar_version": "11.4.7",
+    "sha1": "826073c118e759c1976a6f9cad45b3cc4af911da",
+    "version": "26.3-11.4.8",
+    "jar_version": "11.4.8",
     "mod_id": "travelersbackpack",
     "depends": {
       "fabricloader": ">=0.15.11",
-      "fabric-api": ">=0.120.0",
+      "fabric-api": ">=0.167.0",
       "minecraft": "~26.3",
       "java": ">=25",
       "forgeconfigapiport": "*"
@@ -11526,9 +11526,9 @@
     "conflicts": {}
   },
   "viaversion": {
-    "sha1": "4c26fee68c7372aaa266da16bb887f58b2b03f70",
-    "version": "5.13.0",
-    "jar_version": "5.13.0",
+    "sha1": "67655c59a972e44041495c2d410ca30d2063d146",
+    "version": "5.13.1",
+    "jar_version": "5.13.1",
     "mod_id": "viaversion",
     "depends": {
       "viafabric": ">=0.4.14"
@@ -11715,16 +11715,16 @@
     "conflicts": {}
   },
   "healing-campfire": {
-    "sha1": "308c44f664b463e208f9a02659deb8995f368a92",
-    "version": "26.3.0-7.1-fabric+forge+neo",
-    "jar_version": "7.1",
+    "sha1": "4c04e39e9c6ed89092cf3b259eb42ca6e234ca51",
+    "version": "26.3.0-7.2-fabric+forge+neo",
+    "jar_version": "7.2",
     "mod_id": "healingcampfire",
     "depends": {
       "fabricloader": ">=0.18.0",
       "fabric-api": "*",
       "minecraft": ">=26.3",
       "java": ">=25",
-      "collective": ">=8.71"
+      "collective": ">=9.1"
     },
     "breaks": {},
     "recommends": {},
@@ -12216,9 +12216,9 @@
     "conflicts": {}
   },
   "viabackwards": {
-    "sha1": "8ab1578945fa6497ca589c8b156bd96ace8cf290",
-    "version": "5.13.0",
-    "jar_version": "5.13.0",
+    "sha1": "ba830e80156593dbacb7785de28d806d36a4f7eb",
+    "version": "5.13.1",
+    "jar_version": "5.13.1",
     "mod_id": "viabackwards",
     "depends": {
       "viafabric": ">=0.4.14"
@@ -13701,9 +13701,9 @@
     "conflicts": {}
   },
   "entitytexturefeatures": {
-    "sha1": "8b7ee448cbc708fc23eec9b1dca90d5fd71b2c64",
-    "version": "7.2.9-fabric-26.3",
-    "jar_version": "7.2.9",
+    "sha1": "152a7459f39eb90339a408b3049225fc0f834eb5",
+    "version": "7.2.10-fabric-26.3",
+    "jar_version": "7.2.10",
     "mod_id": "entity_texture_features",
     "depends": {
       "fabricloader": "*",

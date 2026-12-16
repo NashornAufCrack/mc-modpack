@@ -9,63 +9,11 @@
     "icon": "https://cdn.modrinth.com/data/sk4iFZGy/0844e9e08271943a1c3f4d0e2b57533212ffc2e4_96.webp",
     "gallery": [],
     "source_video": {
-      "id": "XperzeV_PkE",
-      "url": "https://www.youtube.com/watch?v=XperzeV_PkE",
-      "title": "Intro"
-    },
-    "query": "minecraft mods 26.3 showcase"
-  },
-  {
-    "slug": "alexs-caves-continued",
-    "name": "Alex's Caves Continued",
-    "pt": "mod",
-    "desc": "Alex's Caves Continued aims to port and update the original mod to keep it alive and working for newer versions.",
-    "dl": 102737,
-    "follows": 74,
-    "icon": "https://cdn.modrinth.com/data/cO2CvXug/3abb43c034ecdbb0ea5c3065168bd6b123c46b55.png",
-    "gallery": [
-      "https://cdn.modrinth.com/data/cO2CvXug/images/b90704353847898eff83fbb0636003a8790d6a48_350.webp",
-      "https://cdn.modrinth.com/data/cO2CvXug/images/ff7cc32a60f95e9b0f28b24a8d673c1025cb8dd6_350.webp",
-      "https://cdn.modrinth.com/data/cO2CvXug/images/dc61c1cb53918ba57f032913870d31f9c09292ac_350.webp"
-    ],
-    "source_video": {
-      "id": "XperzeV_PkE",
-      "url": "https://www.youtube.com/watch?v=XperzeV_PkE",
-      "title": "Alex's Caves Continued (Forge/NeoForge/Fabric)"
-    },
-    "query": "minecraft mods 26.3 showcase"
-  },
-  {
-    "slug": "elytra-chestplate-swapper",
-    "name": "Elytra/Chestplate Swapper",
-    "pt": "mod",
-    "desc": "A simple quality of life mod that swaps between chestplate and elytra on a keystroke.",
-    "dl": 292928,
-    "follows": 135,
-    "icon": "https://cdn.modrinth.com/data/bnA2BmQ7/ab57289fde1e596c68c1c851d6ec15a45c151a63_96.webp",
-    "gallery": [],
-    "source_video": {
-      "id": "XperzeV_PkE",
-      "url": "https://www.youtube.com/watch?v=XperzeV_PkE",
-      "title": "Elytra/Chestplate Swapper (Forge/NeoForge/Fabric)"
-    },
-    "query": "minecraft mods 26.3 showcase"
-  },
-  {
-    "slug": "reimagined-intro",
-    "name": "Reimagined Intro v4",
-    "pt": "mod",
-    "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
-    "dl": 599093,
-    "follows": 700,
-    "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
-    "gallery": [],
-    "source_video": {
       "id": "XvPUY46GVBQ",
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Intro"
     },
-    "query": "minecraft viral mods tiktok 26.3"
+    "query": "minecraft mods 26.3 showcase"
   },
   {
     "slug": "skybox-overhaul",
@@ -86,7 +34,7 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Skybox Overhaul"
     },
-    "query": "minecraft viral mods tiktok 26.3"
+    "query": "minecraft mods 26.3 showcase"
   },
   {
     "slug": "modern-portal-gun",
@@ -105,7 +53,7 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Modern Portal Gun"
     },
-    "query": "minecraft viral mods tiktok 26.3"
+    "query": "minecraft mods 26.3 showcase"
   },
   {
     "slug": "walking-generates-the-world-kran101",
@@ -126,7 +74,7 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Walking Generates The World"
     },
-    "query": "minecraft viral mods tiktok 26.3"
+    "query": "minecraft mods 26.3 showcase"
   },
   {
     "slug": "item-particles",
@@ -142,7 +90,7 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Item Particles"
     },
-    "query": "minecraft viral mods tiktok 26.3"
+    "query": "minecraft mods 26.3 showcase"
   },
   {
     "slug": "ragdoll-deaths",
@@ -163,7 +111,7 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Ragdoll Deaths"
     },
-    "query": "minecraft viral mods tiktok 26.3"
+    "query": "minecraft mods 26.3 showcase"
   },
   {
     "slug": "gouge",
@@ -178,6 +126,22 @@
       "id": "XvPUY46GVBQ",
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Gouge"
+    },
+    "query": "minecraft mods 26.3 showcase"
+  },
+  {
+    "slug": "reimagined-intro",
+    "name": "Reimagined Intro v4",
+    "pt": "mod",
+    "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
+    "dl": 599093,
+    "follows": 700,
+    "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
+    "gallery": [],
+    "source_video": {
+      "id": "XvPUY46GVBQ",
+      "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
+      "title": "Intro"
     },
     "query": "minecraft viral mods tiktok 26.3"
   },
