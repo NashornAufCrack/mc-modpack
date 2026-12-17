@@ -4,23 +4,110 @@
     "name": "Remove Stardust Labs Intro Message",
     "pt": "mod",
     "desc": "A datapack/mod to remove the intro message that appears with Stardust Labs projects.",
-    "dl": 4137452,
-    "follows": 284,
+    "dl": 4139507,
+    "follows": 285,
     "icon": "https://cdn.modrinth.com/data/sk4iFZGy/0844e9e08271943a1c3f4d0e2b57533212ffc2e4_96.webp",
+    "gallery": [],
+    "source_video": {
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+      "title": "Intro"
+    },
+    "query": "minecraft mods 26.3 showcase"
+  },
+  {
+    "slug": "weatherrefind",
+    "name": "WeatherRefind",
+    "pt": "mod",
+    "desc": "Replaces vanilla rain & snow with improved, more polished particles. Less visual clutter, more atmosphere.",
+    "dl": 65325,
+    "follows": 52,
+    "icon": "https://cdn.modrinth.com/data/Qyzsewil/708c58dfc8848bad7dc7022b53615c632f9b4e8f_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/Qyzsewil/images/e78defc53bb3b0c151c2075c3e174343fa8a368b_350.webp",
+      "https://cdn.modrinth.com/data/Qyzsewil/images/2e9b7a2db8fe5c01f0e30d129163ff855bc97607_350.webp",
+      "https://cdn.modrinth.com/data/Qyzsewil/images/2b03b4c86b47ff97fdbd7667617de43b37870b2d_350.webp",
+      "https://cdn.modrinth.com/data/Qyzsewil/images/051ffbdee4444a23e190930be1d178fef725f070_350.webp"
+    ],
+    "source_video": {
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+      "title": "Clutter No More (NeoForge, Fabric)"
+    },
+    "query": "minecraft mods 26.3 showcase"
+  },
+  {
+    "slug": "enderscape-polymer",
+    "name": "Polymer Patch for Enderscape",
+    "pt": "mod",
+    "desc": "A Polymer Patch mod for Enderscape, allowing it to work fully server side!",
+    "dl": 12849,
+    "follows": 20,
+    "icon": "https://cdn.modrinth.com/data/pR93ykIA/924a2732218a2912877cc2b36636825a2d62e7ef.png",
+    "gallery": [
+      "https://cdn.modrinth.com/data/pR93ykIA/images/31b9bc1a29c874f0ee11705377eb68a303bc037d_350.webp"
+    ],
+    "source_video": {
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+      "title": "Enderscape (NeoForge, Fabric)"
+    },
+    "query": "minecraft mods 26.3 showcase"
+  },
+  {
+    "slug": "return-my-gold-farm",
+    "name": "Return my XP farm",
+    "pt": "mod",
+    "desc": "Always drop experience from zombified piglins if they were angry at player",
+    "dl": 8255,
+    "follows": 34,
+    "icon": "https://cdn.modrinth.com/data/kuRpWzg6/1b8786a186a512597a8c061cfb52d76c09b825b0.png",
+    "gallery": [],
+    "source_video": {
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+      "title": "Zombified Player (NeoForge, Fabric)"
+    },
+    "query": "minecraft mods 26.3 showcase"
+  },
+  {
+    "slug": "landmines",
+    "name": "Landmines",
+    "pt": "mod",
+    "desc": "Landmines adds landmines that can explode, teleport, throw potions, and much more!",
+    "dl": 135940,
+    "follows": 51,
+    "icon": "https://cdn.modrinth.com/data/umx3sWHn/6c789b76e035d5585b09e8a351db00d2e7bec57c_96.webp",
+    "gallery": [],
+    "source_video": {
+      "id": "Wk7b_VCPuBU",
+      "url": "https://www.youtube.com/watch?v=Wk7b_VCPuBU",
+      "title": "Landmines (NeoForge, Fabric)"
+    },
+    "query": "minecraft mods 26.3 showcase"
+  },
+  {
+    "slug": "reimagined-intro",
+    "name": "Reimagined Intro v4",
+    "pt": "mod",
+    "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
+    "dl": 600530,
+    "follows": 703,
+    "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
     "gallery": [],
     "source_video": {
       "id": "XvPUY46GVBQ",
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Intro"
     },
-    "query": "minecraft mods 26.3 showcase"
+    "query": "minecraft viral mods tiktok 26.3"
   },
   {
     "slug": "skybox-overhaul",
     "name": "Skybox Overhaul",
     "pt": "mod",
     "desc": "Colourful, realistic skies that stay vanilla: richer day and night gradients, wide layered sunrises and sunsets, twinkling coloured stars and rare comets.",
-    "dl": 1555,
+    "dl": 1639,
     "follows": 60,
     "icon": "https://cdn.modrinth.com/data/obLAAbLy/4ca0311e95fc6d3f1a1e0f75b22498cd61e78f8c_96.webp",
     "gallery": [
@@ -34,14 +121,14 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Skybox Overhaul"
     },
-    "query": "minecraft mods 26.3 showcase"
+    "query": "minecraft viral mods tiktok 26.3"
   },
   {
     "slug": "modern-portal-gun",
     "name": "Modern Portal Gun",
     "pt": "mod",
     "desc": "Faithful see-through Portal Guns from the Portal games for modern Minecraft",
-    "dl": 2424,
+    "dl": 2508,
     "follows": 25,
     "icon": "https://cdn.modrinth.com/data/iyeVvXPA/f1165bd032c0aa94bba688216a2563a578da80c3_96.webp",
     "gallery": [
@@ -53,14 +140,14 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Modern Portal Gun"
     },
-    "query": "minecraft mods 26.3 showcase"
+    "query": "minecraft viral mods tiktok 26.3"
   },
   {
     "slug": "walking-generates-the-world-kran101",
     "name": "Walking Generates The World",
     "pt": "mod",
     "desc": "The world only generates where you walk. Every step, snowball, boat and mob reveals a little more of it. Can you still beat Minecraft?",
-    "dl": 346,
+    "dl": 370,
     "follows": 8,
     "icon": "https://cdn.modrinth.com/data/LArkFv30/268078d9d6b75879db388a2a7e9d2b77942a44bf_96.webp",
     "gallery": [
@@ -74,15 +161,15 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Walking Generates The World"
     },
-    "query": "minecraft mods 26.3 showcase"
+    "query": "minecraft viral mods tiktok 26.3"
   },
   {
     "slug": "item-particles",
     "name": "Item Particles",
     "pt": "mod",
     "desc": "Beautiful particles for your world items! Dropped, held, frames and shelfs items support!",
-    "dl": 25592,
-    "follows": 113,
+    "dl": 25978,
+    "follows": 114,
     "icon": "https://cdn.modrinth.com/data/dsnMvk2s/6ba5c552186a3dc89e77feabcbdf1ef219d630eb_96.webp",
     "gallery": [],
     "source_video": {
@@ -90,15 +177,15 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Item Particles"
     },
-    "query": "minecraft mods 26.3 showcase"
+    "query": "minecraft viral mods tiktok 26.3"
   },
   {
     "slug": "ragdoll-deaths",
     "name": "Ragdoll Deaths",
     "pt": "mod",
     "desc": "When killed, mobs and players become real physics ragdolls that react to how they died. Client-side and purely visual.",
-    "dl": 9645,
-    "follows": 63,
+    "dl": 9983,
+    "follows": 65,
     "icon": "https://cdn.modrinth.com/data/1eTrUOwY/934e0d73df41cfbcd4995a149fec701043b0cd2c_96.webp",
     "gallery": [
       "https://cdn.modrinth.com/data/1eTrUOwY/images/7223d04675607fa8f82eefbea9fdbf4110129b65.gif",
@@ -111,14 +198,14 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Ragdoll Deaths"
     },
-    "query": "minecraft mods 26.3 showcase"
+    "query": "minecraft viral mods tiktok 26.3"
   },
   {
     "slug": "gouge",
     "name": "Gouge",
     "pt": "mod",
     "desc": "Slam your pickaxe into a wall mid-fall to slow your descent or lock yourself in place before you hit the ground.",
-    "dl": 28425,
+    "dl": 28654,
     "follows": 112,
     "icon": "https://cdn.modrinth.com/data/7ZwT9z3D/81598624c26460935d56c7dffb5b815301d020f5_96.webp",
     "gallery": [],
@@ -127,30 +214,55 @@
       "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
       "title": "Gouge"
     },
-    "query": "minecraft mods 26.3 showcase"
+    "query": "minecraft viral mods tiktok 26.3"
   },
   {
-    "slug": "reimagined-intro",
-    "name": "Reimagined Intro v4",
+    "slug": "paladins-furniture",
+    "name": "Paladin's Furniture Mod",
     "pt": "mod",
-    "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
-    "dl": 599093,
-    "follows": 700,
-    "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
-    "gallery": [],
+    "desc": "A Modern Furniture mod for Minecraft where things are functional!",
+    "dl": 1887099,
+    "follows": 914,
+    "icon": "https://cdn.modrinth.com/data/SISz7Qd3/b58200a406964618cfff087e0610d6729b24f784_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/SISz7Qd3/images/e58cb931845b9d22d5c8c62d550a8bda58a6e95e_350.webp",
+      "https://cdn.modrinth.com/data/SISz7Qd3/images/bbc79f8efdb4565da5c4e1045e9a6944778f409f_350.webp",
+      "https://cdn.modrinth.com/data/SISz7Qd3/images/897b410dffd83a5fc6e09ac384f4c2f3a53ddb41_350.webp"
+    ],
     "source_video": {
-      "id": "XvPUY46GVBQ",
-      "url": "https://www.youtube.com/watch?v=XvPUY46GVBQ",
-      "title": "Intro"
+      "id": "YmzPaVewalw",
+      "url": "https://www.youtube.com/watch?v=YmzPaVewalw",
+      "title": "Paladin's Furniture"
     },
-    "query": "minecraft viral mods tiktok 26.3"
+    "query": "minecraft aesthetic mods 26.3 fabric"
+  },
+  {
+    "slug": "ancient-structures",
+    "name": "Ancient Structures",
+    "pt": "mod",
+    "desc": "Adds handcrafted structures from ancient civilizations (Mayan, Roman, Japanese, Germanic) with custom loot, mobs, and secrets",
+    "dl": 103759,
+    "follows": 170,
+    "icon": "https://cdn.modrinth.com/data/gZp8ofn3/cc3bc38a3170b8e7c89fd7467c2bfd1d530058ea_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/gZp8ofn3/images/8d07fb6600ea4cd1d014e9b8300ce6f9e64d3126_350.webp",
+      "https://cdn.modrinth.com/data/gZp8ofn3/images/03d40ed254e2b56b9a75c467c9445d93bd05f3ed_350.webp",
+      "https://cdn.modrinth.com/data/gZp8ofn3/images/c55e1b511f899958990d5d914bf3a47629ede074_350.webp",
+      "https://cdn.modrinth.com/data/gZp8ofn3/images/727ccb63ab15f113f07465d6c71d8557f7da3d4b_350.webp"
+    ],
+    "source_video": {
+      "id": "YmzPaVewalw",
+      "url": "https://www.youtube.com/watch?v=YmzPaVewalw",
+      "title": "Handcrafted"
+    },
+    "query": "minecraft aesthetic mods 26.3 fabric"
   },
   {
     "slug": "lite-shaders",
     "name": "E-LITE shaders (MakeUp edit)",
     "pt": "shader",
     "desc": "A MakeUp - Ultra Fast shaders edit that is highly customizable, beautiful, and fast!",
-    "dl": 1851143,
+    "dl": 1855011,
     "follows": 402,
     "icon": "https://cdn.modrinth.com/data/LTvf5Tji/072376c650c8cec851cae74e2686599454d446f8_96.webp",
     "gallery": [
@@ -171,7 +283,7 @@
     "name": "Spudlight Shaders",
     "pt": "shader",
     "desc": "A lightweight shader pack with basic shadows, god rays, and waving leaves/water built and tuned for low-end GPUs. It is a fork of Mellow Shaders by TheCMK",
-    "dl": 3131,
+    "dl": 3201,
     "follows": 2,
     "icon": "https://cdn.modrinth.com/data/dSmVRdkN/3c5e694d863d0962576e2b40a414d87c879aedaf_96.webp",
     "gallery": [
@@ -208,7 +320,7 @@
     "name": "SMART BOOST",
     "pt": "resourcepack",
     "desc": "SMART BOOST is a minimalist texture pack, which is inspired by Minecraft trailer graphics.\nvery minimal and smooth graphics with cool and beautiful looks.\nSMART BOOST is a 16 pixel texture pack.\nversion from 1.16 to latest",
-    "dl": 43261,
+    "dl": 43341,
     "follows": 17,
     "icon": "https://cdn.modrinth.com/data/N7pdPOrX/91fe0dcfdd6a49d81cf0cdc11af79d603ceff1f6.png",
     "gallery": [
@@ -248,7 +360,7 @@
     "name": "Canyons_and_Cliffs_and_Biomes",
     "pt": "mod",
     "desc": "The generation probability of canyons has been adjusted, and their size has been increased, while height limits have been optimized. The maximum height limit is now 1664, and the minimum height limit is -256. The resulting terrain generation will be improv",
-    "dl": 4287,
+    "dl": 4306,
     "follows": 7,
     "icon": "https://cdn.modrinth.com/data/yMddyJ3X/a7d296b383f4a96dd7ceacb87fd6455c68a72f82_96.webp",
     "gallery": [

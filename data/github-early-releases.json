@@ -3395,7 +3395,7 @@
   {
     "slug": "spawn-animations",
     "repo": "Tschipcraft/spawnanimations",
-    "cur_ver": "1.11.7+mod",
+    "cur_ver": "1.11.7+bump+mod",
     "gh_tag": "v1.11.6",
     "gh_name": "Release v1.11.6",
     "published": "2026-09-29",
@@ -4414,7 +4414,7 @@
   {
     "slug": "smartblockplacement",
     "repo": "Ender-Fake/SmartBlockPlacement",
-    "cur_ver": "2.1",
+    "cur_ver": "2.3",
     "gh_tag": "2.2",
     "gh_name": "2.2",
     "published": "2026-12-09",
@@ -6940,16 +6940,32 @@
   {
     "slug": "accurate-block-placement-reborn",
     "repo": "KadTheHunter/AccurateBlockPlacement-Reborn",
-    "cur_ver": "1.4.10",
-    "gh_tag": "1.4.9",
-    "gh_name": "Accurate Block Placement Reborn 1.4.9",
-    "published": "2026-12-09",
+    "cur_ver": "1.4.11",
+    "gh_tag": "1.4.10",
+    "gh_name": "Accurate Block Placement Reborn 1.4.10",
+    "published": "2026-12-15",
     "prerelease": false,
-    "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/tag/1.4.9",
+    "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/tag/1.4.10",
     "assets": [
       {
-        "name": "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar",
-        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.9/AccurateBlockPlacement-Reborn-1.4.9%2Bmc-26.3-26.4.jar"
+        "name": "AccurateBlockPlacement-Reborn-1.4.10+mc-1.20.5-1.21.1.jar",
+        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.10/AccurateBlockPlacement-Reborn-1.4.10%2Bmc-1.20.5-1.21.1.jar"
+      },
+      {
+        "name": "AccurateBlockPlacement-Reborn-1.4.10+mc-1.21.2-1.21.8.jar",
+        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.10/AccurateBlockPlacement-Reborn-1.4.10%2Bmc-1.21.2-1.21.8.jar"
+      },
+      {
+        "name": "AccurateBlockPlacement-Reborn-1.4.10+mc-1.21.9-1.21.11.jar",
+        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.10/AccurateBlockPlacement-Reborn-1.4.10%2Bmc-1.21.9-1.21.11.jar"
+      },
+      {
+        "name": "AccurateBlockPlacement-Reborn-1.4.10+mc-26.1-26.2.jar",
+        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.10/AccurateBlockPlacement-Reborn-1.4.10%2Bmc-26.1-26.2.jar"
+      },
+      {
+        "name": "AccurateBlockPlacement-Reborn-1.4.10+mc-26.3-26.4.jar",
+        "url": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/releases/download/1.4.10/AccurateBlockPlacement-Reborn-1.4.10%2Bmc-26.3-26.4.jar"
       }
     ]
   },
@@ -7080,6 +7096,17 @@
         "url": "https://github.com/jackhair/ImprovedInventoryTabs/releases/download/1.5.0/improved-inventory-tabs-neoforge-26.2-1.5.0.jar"
       }
     ]
+  },
+  {
+    "slug": "ancient-cities",
+    "repo": "darkstarworks/minecraft-refresh-collection",
+    "cur_ver": "1.6",
+    "gh_tag": "mr-v3.0.1",
+    "gh_name": "Mobs Refreshed v3.0.1",
+    "published": "2026-11-01",
+    "prerelease": false,
+    "url": "https://github.com/ESMP-FUN/minecraft-refresh-collection/releases/tag/mr-v3.0.1",
+    "assets": []
   },
   {
     "slug": "dont-punch-my-tacz",

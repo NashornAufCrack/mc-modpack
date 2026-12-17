@@ -6,7 +6,14 @@
   <atom:link href="https://nashornaufcrack.github.io/mc-modpack/data/updates.xml" rel="self" type="application/rss+xml"/>
   <description>Neue Versionen der Mods, Shader, Resource Packs und Datapacks im Mod-Katalog (Minecraft 26.3, Fabric). Täglich geprüft.</description>
   <language>de-de</language>
-  <lastBuildDate>Wed, 16 Dec 2026 15:21:24 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 10:55:58 GMT</lastBuildDate>
+  <item>
+    <title>17.12.2026: 16 neue Versionen</title>
+    <link>https://nashornaufcrack.github.io/mc-modpack/neu/#updates</link>
+    <guid isPermaLink="false">mc-modpack-updates-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>&lt;ul&gt;&lt;li&gt;&lt;b&gt;Farmer's Delight&lt;/b&gt; (Mod): 26.3-3.6.31 → 26.3-3.6.32&lt;/li&gt;&lt;li&gt;&lt;b&gt;GGTU&lt;/b&gt; (Mod): 1.2.4+mc26.3 → 1.2.5+mc26.3&lt;/li&gt;&lt;li&gt;&lt;b&gt;MossyLib&lt;/b&gt; (Mod): 2.1.1+26.3+fabric → 2.2.0+26.3+fabric&lt;/li&gt;&lt;li&gt;&lt;b&gt;Fusion (Connected Textures)&lt;/b&gt; (Mod): 1.3.17-fabric-mc26.3 → 1.3.17.1-fabric-mc26.3&lt;/li&gt;&lt;li&gt;&lt;b&gt;Spawn Animations&lt;/b&gt; (Mod): 1.11.7+mod → 1.11.7+bump+mod&lt;/li&gt;&lt;li&gt;&lt;b&gt;oneconfig&lt;/b&gt; (Mod): v1.12.0 → v1.12.1&lt;/li&gt;&lt;li&gt;&lt;b&gt;Smart Block Placement&lt;/b&gt; (Mod): 2.1 → 2.3&lt;/li&gt;&lt;li&gt;&lt;b&gt;Interactive Foliage&lt;/b&gt; (Mod): 2.3.0-fabric+26.3 → 2.3.1-fabric+26.3&lt;/li&gt;&lt;li&gt;&lt;b&gt;the-lost-cities&lt;/b&gt; (Mod): 26.3-12.0.3-fabric → 26.3-12.0.4-fabric&lt;/li&gt;&lt;li&gt;&lt;b&gt;ukus-armor-hud&lt;/b&gt; (Mod): 0.14.0+mc26.3-fabric → 0.14.1+mc26.3-fabric&lt;/li&gt;&lt;li&gt;&lt;b&gt;Full Brightness Toggle&lt;/b&gt; (Mod): 26.3.0-5.0-fabric+forge+neo → 26.3.0-5.1-fabric+forge+neo&lt;/li&gt;&lt;li&gt;&lt;b&gt;Accurate Block Placement Reborn&lt;/b&gt; (Mod): 1.4.10 → 1.4.11&lt;/li&gt;&lt;li&gt;&lt;b&gt;viaversion&lt;/b&gt; (Mod): 5.13.1 → 5.13.2&lt;/li&gt;&lt;li&gt;&lt;b&gt;viabackwards&lt;/b&gt; (Mod): 5.13.1 → 5.13.2&lt;/li&gt;&lt;li&gt;&lt;b&gt;modernarch&lt;/b&gt; (Resource Pack): 4.13.1 → 5.0.1&lt;/li&gt;&lt;li&gt;&lt;b&gt;guns_plus_plus&lt;/b&gt; (Datapack): 5.9.6 → 5.9.7&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
   <item>
     <title>16.12.2026: 39 neue Versionen</title>
     <link>https://nashornaufcrack.github.io/mc-modpack/neu/#updates</link>
