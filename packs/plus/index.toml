@@ -125,7 +125,7 @@ metafile = true
 
 [[files]]
 file = "mods/diorama-map.pw.toml"
-hash = "5ae53837b7c6a1e2247e950d7a215b99c3ade1411ab87eb4291fd4d0672543f3"
+hash = "2abba9ac4edafbbc394b3b2baabdfbd6ae182f49d3b317e79e227cb1dd4dce2d"
 metafile = true
 
 [[files]]
@@ -310,7 +310,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "6520c6703bd2c3f1722b3f900af4eed5a6e6905f3c16abb0f9481e8c522d539e"
+hash = "86a03ecfa1f51c2977c14f4f5b2711c3740e46a4b728100812509afb00974249"
 metafile = true
 
 [[files]]

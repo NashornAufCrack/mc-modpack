@@ -69,252 +69,252 @@
   {
     "slug": "cubes-without-borders",
     "repo": "Kira-NT/cubes-without-borders",
-    "cur_ver": "5.0.0+26.3",
-    "gh_tag": "v5.0.0",
-    "gh_name": "v5.0.0",
-    "published": "2026-10-24",
+    "cur_ver": "5.0.1+26.3",
+    "gh_tag": "v5.0.1",
+    "gh_name": "v5.0.1",
+    "published": "2026-12-18",
     "prerelease": false,
-    "url": "https://github.com/Kira-NT/cubes-without-borders/releases/tag/v5.0.0",
+    "url": "https://github.com/Kira-NT/cubes-without-borders/releases/tag/v5.0.1",
     "assets": [
       {
-        "name": "cwb-5.0.0+1.14.0.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.14.0.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.14.0.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.14.0.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.14.0.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.14.0.fabric.jar"
+        "name": "cwb-5.0.1+1.14.0.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.14.0.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.14.0.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.14.0.forge-sources.jar"
+        "name": "cwb-5.0.1+1.14.0.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.14.0.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.14.0.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.14.0.forge.jar"
+        "name": "cwb-5.0.1+1.14.0.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.14.0.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.15.0.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.15.0.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.15.0.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.15.0.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.15.0.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.15.0.fabric.jar"
+        "name": "cwb-5.0.1+1.15.0.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.15.0.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.15.0.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.15.0.forge-sources.jar"
+        "name": "cwb-5.0.1+1.15.0.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.15.0.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.15.0.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.15.0.forge.jar"
+        "name": "cwb-5.0.1+1.15.0.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.15.0.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.16.0.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.16.0.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.16.0.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.16.0.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.16.0.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.16.0.fabric.jar"
+        "name": "cwb-5.0.1+1.16.0.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.16.0.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.16.0.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.16.0.forge-sources.jar"
+        "name": "cwb-5.0.1+1.16.0.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.16.0.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.16.0.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.16.0.forge.jar"
+        "name": "cwb-5.0.1+1.16.0.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.16.0.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.17.0.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.17.0.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.17.0.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.17.0.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.17.0.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.17.0.fabric.jar"
+        "name": "cwb-5.0.1+1.17.0.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.17.0.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.17.0.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.17.0.forge-sources.jar"
+        "name": "cwb-5.0.1+1.17.0.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.17.0.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.17.0.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.17.0.forge.jar"
+        "name": "cwb-5.0.1+1.17.0.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.17.0.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.18.0.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.18.0.forge-sources.jar"
+        "name": "cwb-5.0.1+1.18.0.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.18.0.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.18.0.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.18.0.forge.jar"
+        "name": "cwb-5.0.1+1.18.0.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.18.0.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.18.2.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.18.2.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.18.2.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.18.2.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.18.2.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.18.2.fabric.jar"
+        "name": "cwb-5.0.1+1.18.2.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.18.2.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.19.0.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.19.0.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.19.0.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.19.0.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.19.0.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.19.0.fabric.jar"
+        "name": "cwb-5.0.1+1.19.0.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.19.0.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.19.0.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.19.0.forge-sources.jar"
+        "name": "cwb-5.0.1+1.19.0.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.19.0.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.19.0.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.19.0.forge.jar"
+        "name": "cwb-5.0.1+1.19.0.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.19.0.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.19.3.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.19.3.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.19.3.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.19.3.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.19.3.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.19.3.fabric.jar"
+        "name": "cwb-5.0.1+1.19.3.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.19.3.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.19.3.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.19.3.forge-sources.jar"
+        "name": "cwb-5.0.1+1.19.3.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.19.3.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.19.3.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.19.3.forge.jar"
+        "name": "cwb-5.0.1+1.19.3.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.19.3.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.20.0.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.20.0.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.20.0.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.20.0.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.20.0.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.20.0.fabric.jar"
+        "name": "cwb-5.0.1+1.20.0.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.20.0.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.20.0.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.20.0.forge-sources.jar"
+        "name": "cwb-5.0.1+1.20.0.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.20.0.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.20.0.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.20.0.forge.jar"
+        "name": "cwb-5.0.1+1.20.0.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.20.0.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.20.5.neoforge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.20.5.neoforge-sources.jar"
+        "name": "cwb-5.0.1+1.20.5.neoforge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.20.5.neoforge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.20.5.neoforge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.20.5.neoforge.jar"
+        "name": "cwb-5.0.1+1.20.5.neoforge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.20.5.neoforge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.0.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.0.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.21.0.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.0.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.0.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.0.fabric.jar"
+        "name": "cwb-5.0.1+1.21.0.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.0.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.0.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.0.forge-sources.jar"
+        "name": "cwb-5.0.1+1.21.0.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.0.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.0.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.0.forge.jar"
+        "name": "cwb-5.0.1+1.21.0.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.0.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.0.neoforge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.0.neoforge-sources.jar"
+        "name": "cwb-5.0.1+1.21.0.neoforge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.0.neoforge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.0.neoforge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.0.neoforge.jar"
+        "name": "cwb-5.0.1+1.21.0.neoforge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.0.neoforge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.11.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.11.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.21.11.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.11.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.11.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.11.fabric.jar"
+        "name": "cwb-5.0.1+1.21.11.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.11.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.11.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.11.forge-sources.jar"
+        "name": "cwb-5.0.1+1.21.11.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.11.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.11.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.11.forge.jar"
+        "name": "cwb-5.0.1+1.21.11.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.11.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.11.neoforge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.11.neoforge-sources.jar"
+        "name": "cwb-5.0.1+1.21.11.neoforge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.11.neoforge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.11.neoforge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.11.neoforge.jar"
+        "name": "cwb-5.0.1+1.21.11.neoforge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.11.neoforge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.2.fabric-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.2.fabric-sources.jar"
+        "name": "cwb-5.0.1+1.21.2.fabric-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.2.fabric-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.2.fabric.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.2.fabric.jar"
+        "name": "cwb-5.0.1+1.21.2.fabric.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.2.fabric.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.2.neoforge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.2.neoforge-sources.jar"
+        "name": "cwb-5.0.1+1.21.2.neoforge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.2.neoforge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.2.neoforge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.2.neoforge.jar"
+        "name": "cwb-5.0.1+1.21.2.neoforge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.2.neoforge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.9.forge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.9.forge-sources.jar"
+        "name": "cwb-5.0.1+1.21.9.forge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.9.forge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.9.forge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.9.forge.jar"
+        "name": "cwb-5.0.1+1.21.9.forge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.9.forge.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.9.neoforge-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.9.neoforge-sources.jar"
+        "name": "cwb-5.0.1+1.21.9.neoforge-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.9.neoforge-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+1.21.9.neoforge.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B1.21.9.neoforge.jar"
+        "name": "cwb-5.0.1+1.21.9.neoforge.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B1.21.9.neoforge.jar"
       },
       {
-        "name": "cwb-5.0.0+26.1-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B26.1-sources.jar"
+        "name": "cwb-5.0.1+26.1-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B26.1-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+26.1.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B26.1.jar"
+        "name": "cwb-5.0.1+26.1.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B26.1.jar"
       },
       {
-        "name": "cwb-5.0.0+26.2-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B26.2-sources.jar"
+        "name": "cwb-5.0.1+26.2-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B26.2-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+26.2.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B26.2.jar"
+        "name": "cwb-5.0.1+26.2.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B26.2.jar"
       },
       {
-        "name": "cwb-5.0.0+26.3-sources.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B26.3-sources.jar"
+        "name": "cwb-5.0.1+26.3-sources.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B26.3-sources.jar"
       },
       {
-        "name": "cwb-5.0.0+26.3.jar",
-        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.0/cwb-5.0.0%2B26.3.jar"
+        "name": "cwb-5.0.1+26.3.jar",
+        "url": "https://github.com/Kira-NT/cubes-without-borders/releases/download/v5.0.1/cwb-5.0.1%2B26.3.jar"
       }
     ]
   },
@@ -1725,6 +1725,10 @@
         "url": "https://github.com/squeek502/AppleSkin/releases/download/v3.0.9/appleskin-fabric-mc26.3-3.0.10.jar"
       },
       {
+        "name": "appleskin-fabric-mc26.4-3.0.10.jar",
+        "url": "https://github.com/squeek502/AppleSkin/releases/download/v3.0.9/appleskin-fabric-mc26.4-3.0.10.jar"
+      },
+      {
         "name": "appleskin-neoforge-mc1.21-3.0.9.jar",
         "url": "https://github.com/squeek502/AppleSkin/releases/download/v3.0.9/appleskin-neoforge-mc1.21-3.0.9.jar"
       },
@@ -2599,200 +2603,208 @@
   {
     "slug": "diorama-map",
     "repo": "SunkenInTime/minecraft-orthogonal-map",
-    "cur_ver": "0.14.0+26.3",
-    "gh_tag": "v0.14.0",
-    "gh_name": "Diorama 0.14.0",
-    "published": "2026-12-13",
+    "cur_ver": "0.15.0+26.3",
+    "gh_tag": "v0.15.0",
+    "gh_name": "Diorama 0.15.0",
+    "published": "2026-12-18",
     "prerelease": false,
-    "url": "https://github.com/SunkenInTime/diorama/releases/tag/v0.14.0",
+    "url": "https://github.com/SunkenInTime/diorama/releases/tag/v0.15.0",
     "assets": [
       {
-        "name": "diorama-0.14.0+1.20.1-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.20.1-sources.jar"
+        "name": "diorama-0.15.0+1.20.1-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.20.1-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+1.20.1.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.20.1.jar"
+        "name": "diorama-0.15.0+1.20.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.20.1.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21-1.21.1-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21-1.21.1-sources.jar"
+        "name": "diorama-0.15.0+1.21-1.21.1-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21-1.21.1-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21-1.21.1.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21-1.21.1.jar"
+        "name": "diorama-0.15.0+1.21-1.21.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21-1.21.1.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.11-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.11-sources.jar"
+        "name": "diorama-0.15.0+1.21.11-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.11-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.11.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.11.jar"
+        "name": "diorama-0.15.0+1.21.11.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.11.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.2-1.21.3-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.2-1.21.3-sources.jar"
+        "name": "diorama-0.15.0+1.21.2-1.21.3-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.2-1.21.3-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.2-1.21.3.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.2-1.21.3.jar"
+        "name": "diorama-0.15.0+1.21.2-1.21.3.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.2-1.21.3.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.4-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.4-sources.jar"
+        "name": "diorama-0.15.0+1.21.4-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.4-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.4.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.4.jar"
+        "name": "diorama-0.15.0+1.21.4.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.4.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.5-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.5-sources.jar"
+        "name": "diorama-0.15.0+1.21.5-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.5-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.5.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.5.jar"
+        "name": "diorama-0.15.0+1.21.5.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.5.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.6-1.21.8-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.6-1.21.8-sources.jar"
+        "name": "diorama-0.15.0+1.21.6-1.21.8-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.6-1.21.8-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.6-1.21.8.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.6-1.21.8.jar"
+        "name": "diorama-0.15.0+1.21.6-1.21.8.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.6-1.21.8.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.9-1.21.10-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.9-1.21.10-sources.jar"
+        "name": "diorama-0.15.0+1.21.9-1.21.10-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.9-1.21.10-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+1.21.9-1.21.10.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B1.21.9-1.21.10.jar"
+        "name": "diorama-0.15.0+1.21.9-1.21.10.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.9-1.21.10.jar"
       },
       {
-        "name": "diorama-0.14.0+26.1-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B26.1-sources.jar"
+        "name": "diorama-0.15.0+26.1-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.1-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+26.1.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B26.1.jar"
+        "name": "diorama-0.15.0+26.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.1.jar"
       },
       {
-        "name": "diorama-0.14.0+26.2-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B26.2-sources.jar"
+        "name": "diorama-0.15.0+26.2-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.2-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+26.2.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B26.2.jar"
+        "name": "diorama-0.15.0+26.2.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.2.jar"
       },
       {
-        "name": "diorama-0.14.0+26.3-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B26.3-sources.jar"
+        "name": "diorama-0.15.0+26.3-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.3-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+26.3.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2B26.3.jar"
+        "name": "diorama-0.15.0+26.3.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.3.jar"
       },
       {
-        "name": "diorama-0.14.0+forge-1.20.1-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bforge-1.20.1-sources.jar"
+        "name": "diorama-0.15.0+26.4-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.4-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+forge-1.20.1.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bforge-1.20.1.jar"
+        "name": "diorama-0.15.0+26.4.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.4.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21-sources.jar"
+        "name": "diorama-0.15.0+forge-1.20.1-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bforge-1.20.1-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.1-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.1-sources.jar"
+        "name": "diorama-0.15.0+forge-1.20.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bforge-1.20.1.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.1.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.1.jar"
+        "name": "diorama-0.15.0+neoforge-1.21-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.10-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.10-sources.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.1-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.1-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.10.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.10.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.1.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.11-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.11-sources.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.10-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.10-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.11.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.11.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.10.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.10.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.3-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.3-sources.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.11-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.11-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.3.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.3.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.11.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.11.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.4-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.4-sources.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.3-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.3-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.4.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.4.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.3.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.3.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.5-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.5-sources.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.4-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.4-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.5.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.5.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.4.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.4.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.8-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.8-sources.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.5-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.5-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.8.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.8.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.5.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.5.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-1.21.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-1.21.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.8-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.8-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-26.1.2-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-26.1.2-sources.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.8.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.8.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-26.1.2.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-26.1.2.jar"
+        "name": "diorama-0.15.0+neoforge-1.21.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-26.2-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-26.2-sources.jar"
+        "name": "diorama-0.15.0+neoforge-26.1.2-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.1.2-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-26.2.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-26.2.jar"
+        "name": "diorama-0.15.0+neoforge-26.1.2.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.1.2.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-26.3-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-26.3-sources.jar"
+        "name": "diorama-0.15.0+neoforge-26.2-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.2-sources.jar"
       },
       {
-        "name": "diorama-0.14.0+neoforge-26.3.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-0.14.0%2Bneoforge-26.3.jar"
+        "name": "diorama-0.15.0+neoforge-26.2.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.2.jar"
       },
       {
-        "name": "diorama-bridge-0.14.0.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.14.0/diorama-bridge-0.14.0.jar"
+        "name": "diorama-0.15.0+neoforge-26.3-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.3-sources.jar"
+      },
+      {
+        "name": "diorama-0.15.0+neoforge-26.3.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.3.jar"
+      },
+      {
+        "name": "diorama-bridge-0.15.0.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-bridge-0.15.0.jar"
       }
     ]
   },
@@ -4579,30 +4591,6 @@
     ]
   },
   {
-    "slug": "voxy-server-side",
-    "repo": "VoX/lod-server-support",
-    "cur_ver": "0.24.0",
-    "gh_tag": "v0.24.1-beta.1+mc1.21.1",
-    "gh_name": "v0.24.1-beta.1+mc1.21.1",
-    "published": "2026-12-14",
-    "prerelease": true,
-    "url": "https://github.com/VoX/lod-server-support/releases/tag/v0.24.1-beta.1%2Bmc1.21.1",
-    "assets": [
-      {
-        "name": "lod-server-support-fabric-0.24.1-beta.1+1.21.1.jar",
-        "url": "https://github.com/VoX/lod-server-support/releases/download/v0.24.1-beta.1%2Bmc1.21.1/lod-server-support-fabric-0.24.1-beta.1%2B1.21.1.jar"
-      },
-      {
-        "name": "lod-server-support-neoforge-0.24.1-beta.1+1.21.1.jar",
-        "url": "https://github.com/VoX/lod-server-support/releases/download/v0.24.1-beta.1%2Bmc1.21.1/lod-server-support-neoforge-0.24.1-beta.1%2B1.21.1.jar"
-      },
-      {
-        "name": "lod-server-support-paper-0.24.1-beta.1+1.21.1.jar",
-        "url": "https://github.com/VoX/lod-server-support/releases/download/v0.24.1-beta.1%2Bmc1.21.1/lod-server-support-paper-0.24.1-beta.1%2B1.21.1.jar"
-      }
-    ]
-  },
-  {
     "slug": "multi-key-bindings",
     "repo": "kennybc/multi-key-bindings",
     "cur_ver": "1.3.5+26.3",
@@ -5033,180 +5021,204 @@
   {
     "slug": "aitk",
     "repo": "RazorPlay01/AITK",
-    "cur_ver": "1.2.2-fabric+26.3",
-    "gh_tag": "1.2.2",
-    "gh_name": "1.2.2",
-    "published": "2026-09-21",
+    "cur_ver": "1.3.0-fabric+26.3",
+    "gh_tag": "1.3.0",
+    "gh_name": "1.3.0",
+    "published": "2026-12-18",
     "prerelease": false,
-    "url": "https://github.com/RazorPlay01/AITK/releases/tag/1.2.2",
+    "url": "https://github.com/RazorPlay01/AITK/releases/tag/1.3.0",
     "assets": [
       {
-        "name": "aitk-1.2.2-fabric+1.19.2-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.19.2-javadoc.jar"
+        "name": "aitk-1.3.0-fabric+1.19.2-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.19.2-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.19.2-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.19.2-sources.jar"
+        "name": "aitk-1.3.0-fabric+1.19.2-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.19.2-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.19.2.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.19.2.jar"
+        "name": "aitk-1.3.0-fabric+1.19.2.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.19.2.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.20.1-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.20.1-javadoc.jar"
+        "name": "aitk-1.3.0-fabric+1.20.1-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.20.1-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.20.1-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.20.1-sources.jar"
+        "name": "aitk-1.3.0-fabric+1.20.1-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.20.1-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.20.1.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.20.1.jar"
+        "name": "aitk-1.3.0-fabric+1.20.1.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.20.1.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.21.1-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.21.1-javadoc.jar"
+        "name": "aitk-1.3.0-fabric+1.21.1-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.21.1-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.21.1-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.21.1-sources.jar"
+        "name": "aitk-1.3.0-fabric+1.21.1-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.21.1-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.21.1.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.21.1.jar"
+        "name": "aitk-1.3.0-fabric+1.21.1.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.21.1.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.21.11-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.21.11-javadoc.jar"
+        "name": "aitk-1.3.0-fabric+1.21.11-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.21.11-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.21.11-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.21.11-sources.jar"
+        "name": "aitk-1.3.0-fabric+1.21.11-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.21.11-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+1.21.11.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B1.21.11.jar"
+        "name": "aitk-1.3.0-fabric+1.21.11.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B1.21.11.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+26.1.2-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B26.1.2-javadoc.jar"
+        "name": "aitk-1.3.0-fabric+26.1.2-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.1.2-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+26.1.2-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B26.1.2-sources.jar"
+        "name": "aitk-1.3.0-fabric+26.1.2-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.1.2-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+26.1.2.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B26.1.2.jar"
+        "name": "aitk-1.3.0-fabric+26.1.2.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.1.2.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+26.2-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B26.2-javadoc.jar"
+        "name": "aitk-1.3.0-fabric+26.2-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.2-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+26.2-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B26.2-sources.jar"
+        "name": "aitk-1.3.0-fabric+26.2-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.2-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+26.2.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B26.2.jar"
+        "name": "aitk-1.3.0-fabric+26.2.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.2.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+26.3-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B26.3-javadoc.jar"
+        "name": "aitk-1.3.0-fabric+26.3-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.3-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+26.3-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B26.3-sources.jar"
+        "name": "aitk-1.3.0-fabric+26.3-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.3-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-fabric+26.3.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-fabric%2B26.3.jar"
+        "name": "aitk-1.3.0-fabric+26.3.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.3.jar"
       },
       {
-        "name": "aitk-1.2.2-forge+1.19.2-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-forge%2B1.19.2-javadoc.jar"
+        "name": "aitk-1.3.0-fabric+26.4-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.4-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-forge+1.19.2-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-forge%2B1.19.2-sources.jar"
+        "name": "aitk-1.3.0-fabric+26.4-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.4-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-forge+1.19.2.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-forge%2B1.19.2.jar"
+        "name": "aitk-1.3.0-fabric+26.4.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-fabric%2B26.4.jar"
       },
       {
-        "name": "aitk-1.2.2-forge+1.20.1-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-forge%2B1.20.1-javadoc.jar"
+        "name": "aitk-1.3.0-forge+1.19.2-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-forge%2B1.19.2-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-forge+1.20.1-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-forge%2B1.20.1-sources.jar"
+        "name": "aitk-1.3.0-forge+1.19.2-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-forge%2B1.19.2-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-forge+1.20.1.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-forge%2B1.20.1.jar"
+        "name": "aitk-1.3.0-forge+1.19.2.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-forge%2B1.19.2.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+1.21.1-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B1.21.1-javadoc.jar"
+        "name": "aitk-1.3.0-forge+1.20.1-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-forge%2B1.20.1-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+1.21.1-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B1.21.1-sources.jar"
+        "name": "aitk-1.3.0-forge+1.20.1-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-forge%2B1.20.1-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+1.21.1.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B1.21.1.jar"
+        "name": "aitk-1.3.0-forge+1.20.1.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-forge%2B1.20.1.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+1.21.11-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B1.21.11-javadoc.jar"
+        "name": "aitk-1.3.0-neoforge+1.21.1-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B1.21.1-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+1.21.11-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B1.21.11-sources.jar"
+        "name": "aitk-1.3.0-neoforge+1.21.1-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B1.21.1-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+1.21.11.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B1.21.11.jar"
+        "name": "aitk-1.3.0-neoforge+1.21.1.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B1.21.1.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+26.1.2-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B26.1.2-javadoc.jar"
+        "name": "aitk-1.3.0-neoforge+1.21.11-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B1.21.11-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+26.1.2-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B26.1.2-sources.jar"
+        "name": "aitk-1.3.0-neoforge+1.21.11-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B1.21.11-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+26.1.2.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B26.1.2.jar"
+        "name": "aitk-1.3.0-neoforge+1.21.11.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B1.21.11.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+26.2-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B26.2-javadoc.jar"
+        "name": "aitk-1.3.0-neoforge+26.1.2-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.1.2-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+26.2-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B26.2-sources.jar"
+        "name": "aitk-1.3.0-neoforge+26.1.2-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.1.2-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+26.2.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B26.2.jar"
+        "name": "aitk-1.3.0-neoforge+26.1.2.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.1.2.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+26.3-javadoc.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B26.3-javadoc.jar"
+        "name": "aitk-1.3.0-neoforge+26.2-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.2-javadoc.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+26.3-sources.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B26.3-sources.jar"
+        "name": "aitk-1.3.0-neoforge+26.2-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.2-sources.jar"
       },
       {
-        "name": "aitk-1.2.2-neoforge+26.3.jar",
-        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.2.2/aitk-1.2.2-neoforge%2B26.3.jar"
+        "name": "aitk-1.3.0-neoforge+26.2.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.2.jar"
+      },
+      {
+        "name": "aitk-1.3.0-neoforge+26.3-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.3-javadoc.jar"
+      },
+      {
+        "name": "aitk-1.3.0-neoforge+26.3-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.3-sources.jar"
+      },
+      {
+        "name": "aitk-1.3.0-neoforge+26.3.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.3.jar"
+      },
+      {
+        "name": "aitk-1.3.0-neoforge+26.4-javadoc.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.4-javadoc.jar"
+      },
+      {
+        "name": "aitk-1.3.0-neoforge+26.4-sources.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.4-sources.jar"
+      },
+      {
+        "name": "aitk-1.3.0-neoforge+26.4.jar",
+        "url": "https://github.com/RazorPlay01/AITK/releases/download/1.3.0/aitk-1.3.0-neoforge%2B26.4.jar"
       }
     ]
   },
@@ -6301,36 +6313,36 @@
   {
     "slug": "stoneworks",
     "repo": "Fuzss/stoneworks",
-    "cur_ver": "26.3.4",
-    "gh_tag": "v26.3.4-mc26.3.x",
-    "gh_name": "v26.3.4-mc26.3.x",
-    "published": "2026-11-15",
+    "cur_ver": "26.3.5",
+    "gh_tag": "v26.3.5-mc26.3.x",
+    "gh_name": "v26.3.5-mc26.3.x",
+    "published": "2026-12-17",
     "prerelease": false,
-    "url": "https://github.com/Fuzss/stoneworks/releases/tag/v26.3.4-mc26.3.x",
+    "url": "https://github.com/Fuzss/stoneworks/releases/tag/v26.3.5-mc26.3.x",
     "assets": [
       {
-        "name": "stoneworks-v26.3.4-mc26.3.x+fabric-javadoc.jar",
-        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.4-mc26.3.x/stoneworks-v26.3.4-mc26.3.x%2Bfabric-javadoc.jar"
+        "name": "stoneworks-v26.3.5-mc26.3.x+fabric-javadoc.jar",
+        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.5-mc26.3.x/stoneworks-v26.3.5-mc26.3.x%2Bfabric-javadoc.jar"
       },
       {
-        "name": "stoneworks-v26.3.4-mc26.3.x+fabric-sources.jar",
-        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.4-mc26.3.x/stoneworks-v26.3.4-mc26.3.x%2Bfabric-sources.jar"
+        "name": "stoneworks-v26.3.5-mc26.3.x+fabric-sources.jar",
+        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.5-mc26.3.x/stoneworks-v26.3.5-mc26.3.x%2Bfabric-sources.jar"
       },
       {
-        "name": "stoneworks-v26.3.4-mc26.3.x+fabric.jar",
-        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.4-mc26.3.x/stoneworks-v26.3.4-mc26.3.x%2Bfabric.jar"
+        "name": "stoneworks-v26.3.5-mc26.3.x+fabric.jar",
+        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.5-mc26.3.x/stoneworks-v26.3.5-mc26.3.x%2Bfabric.jar"
       },
       {
-        "name": "stoneworks-v26.3.4-mc26.3.x+neoforge-javadoc.jar",
-        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.4-mc26.3.x/stoneworks-v26.3.4-mc26.3.x%2Bneoforge-javadoc.jar"
+        "name": "stoneworks-v26.3.5-mc26.3.x+neoforge-javadoc.jar",
+        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.5-mc26.3.x/stoneworks-v26.3.5-mc26.3.x%2Bneoforge-javadoc.jar"
       },
       {
-        "name": "stoneworks-v26.3.4-mc26.3.x+neoforge-sources.jar",
-        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.4-mc26.3.x/stoneworks-v26.3.4-mc26.3.x%2Bneoforge-sources.jar"
+        "name": "stoneworks-v26.3.5-mc26.3.x+neoforge-sources.jar",
+        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.5-mc26.3.x/stoneworks-v26.3.5-mc26.3.x%2Bneoforge-sources.jar"
       },
       {
-        "name": "stoneworks-v26.3.4-mc26.3.x+neoforge.jar",
-        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.4-mc26.3.x/stoneworks-v26.3.4-mc26.3.x%2Bneoforge.jar"
+        "name": "stoneworks-v26.3.5-mc26.3.x+neoforge.jar",
+        "url": "https://github.com/Fuzss/stoneworks/releases/download/v26.3.5-mc26.3.x/stoneworks-v26.3.5-mc26.3.x%2Bneoforge.jar"
       }
     ]
   },
@@ -6830,90 +6842,6 @@
     ]
   },
   {
-    "slug": "music-notification",
-    "repo": "KosmoMoustache/MusicNotification",
-    "cur_ver": "3.4.0",
-    "gh_tag": "3.4.0-alpha.1",
-    "gh_name": "MusicNotification 3.4.0-alpha.1",
-    "published": "2026-10-03",
-    "prerelease": true,
-    "url": "https://github.com/KosmoMoustache/MusicNotification/releases/tag/3.4.0-alpha.1",
-    "assets": [
-      {
-        "name": "musicnotification-fabric-3.4.0-alpha.1+mc1.21.1.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-fabric-3.4.0-alpha.1%2Bmc1.21.1.jar"
-      },
-      {
-        "name": "musicnotification-fabric-3.4.0-alpha.1+mc1.21.10.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-fabric-3.4.0-alpha.1%2Bmc1.21.10.jar"
-      },
-      {
-        "name": "musicnotification-fabric-3.4.0-alpha.1+mc1.21.11.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-fabric-3.4.0-alpha.1%2Bmc1.21.11.jar"
-      },
-      {
-        "name": "musicnotification-fabric-3.4.0-alpha.1+mc1.21.4.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-fabric-3.4.0-alpha.1%2Bmc1.21.4.jar"
-      },
-      {
-        "name": "musicnotification-fabric-3.4.0-alpha.1+mc1.21.7.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-fabric-3.4.0-alpha.1%2Bmc1.21.7.jar"
-      },
-      {
-        "name": "musicnotification-fabric-3.4.0-alpha.1+mc1.21.8.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-fabric-3.4.0-alpha.1%2Bmc1.21.8.jar"
-      },
-      {
-        "name": "musicnotification-fabric-3.4.0-alpha.1+mc26.1.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-fabric-3.4.0-alpha.1%2Bmc26.1.jar"
-      },
-      {
-        "name": "musicnotification-fabric-3.4.0-alpha.1+mc26.2.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-fabric-3.4.0-alpha.1%2Bmc26.2.jar"
-      },
-      {
-        "name": "musicnotification-fabric-3.4.0-alpha.1+mc26.3.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-fabric-3.4.0-alpha.1%2Bmc26.3.jar"
-      },
-      {
-        "name": "musicnotification-neoforge-3.4.0-alpha.1+mc1.21.1.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-neoforge-3.4.0-alpha.1%2Bmc1.21.1.jar"
-      },
-      {
-        "name": "musicnotification-neoforge-3.4.0-alpha.1+mc1.21.10.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-neoforge-3.4.0-alpha.1%2Bmc1.21.10.jar"
-      },
-      {
-        "name": "musicnotification-neoforge-3.4.0-alpha.1+mc1.21.11.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-neoforge-3.4.0-alpha.1%2Bmc1.21.11.jar"
-      },
-      {
-        "name": "musicnotification-neoforge-3.4.0-alpha.1+mc1.21.4.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-neoforge-3.4.0-alpha.1%2Bmc1.21.4.jar"
-      },
-      {
-        "name": "musicnotification-neoforge-3.4.0-alpha.1+mc1.21.7.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-neoforge-3.4.0-alpha.1%2Bmc1.21.7.jar"
-      },
-      {
-        "name": "musicnotification-neoforge-3.4.0-alpha.1+mc1.21.8.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-neoforge-3.4.0-alpha.1%2Bmc1.21.8.jar"
-      },
-      {
-        "name": "musicnotification-neoforge-3.4.0-alpha.1+mc26.1.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-neoforge-3.4.0-alpha.1%2Bmc26.1.jar"
-      },
-      {
-        "name": "musicnotification-neoforge-3.4.0-alpha.1+mc26.2.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-neoforge-3.4.0-alpha.1%2Bmc26.2.jar"
-      },
-      {
-        "name": "musicnotification-neoforge-3.4.0-alpha.1+mc26.3.jar",
-        "url": "https://github.com/KosmoMoustache/MusicNotification/releases/download/3.4.0-alpha.1/musicnotification-neoforge-3.4.0-alpha.1%2Bmc26.3.jar"
-      }
-    ]
-  },
-  {
     "slug": "emotecraft",
     "repo": "KosmX/emotes",
     "cur_ver": "3.6.0-b.build.182+mc26.1-26.4",
@@ -7099,7 +7027,7 @@
   },
   {
     "slug": "ancient-cities",
-    "repo": "darkstarworks/minecraft-refresh-collection",
+    "repo": "ESMP-FUN/minecraft-refresh-collection",
     "cur_ver": "1.6",
     "gh_tag": "mr-v3.0.1",
     "gh_name": "Mobs Refreshed v3.0.1",
