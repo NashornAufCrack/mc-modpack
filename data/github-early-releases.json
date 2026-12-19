@@ -2220,231 +2220,231 @@
     "slug": "living-horizon",
     "repo": "MC-Skin-Creator/living-horizon",
     "cur_ver": "0.19.0+mc26.3",
-    "gh_tag": "v0.22.0-dev.1335",
-    "gh_name": "v0.22.0-dev.1335 (testing)",
-    "published": "2026-12-16",
+    "gh_tag": "v0.22.0-dev.1390",
+    "gh_name": "v0.22.0-dev.1390 (testing)",
+    "published": "2026-12-18",
     "prerelease": true,
-    "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/tag/v0.22.0-dev.1335",
+    "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/tag/v0.22.0-dev.1390",
     "assets": [
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.1-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.1-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.1-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.1-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.1-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.1-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.1-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.1-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.1.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.1.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.1.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.1.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.2-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.2-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.2-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.2-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.2-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.2-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.2-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.2-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.2.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.2.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.2.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.2.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.4-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.4-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.4-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.4-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.4-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.4-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.4-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.4-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.4.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.4.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.4.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.4.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.6-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.6-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.6-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.6-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.6-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.6-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.6-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.6-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.6-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.6-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.6-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.6-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.20.6.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.20.6.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.20.6.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.20.6.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.1-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.1-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.1-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.1-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.1-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.1-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.1-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.1-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.1-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.1-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.1-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.1-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.1.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.1.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.1.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.1.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.10-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.10-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.10-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.10-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.10-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.10-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.10-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.10-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.10-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.10-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.10-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.10-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.10.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.10.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.10.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.10.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.11-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.11-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.11-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.11-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.11-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.11-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.11-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.11-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.11-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.11-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.11-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.11-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.11.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.11.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.11.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.11.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.3-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.3-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.3-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.3-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.3-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.3-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.3-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.3-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.3-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.3-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.3-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.3-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.3.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.3.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.3.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.3.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.4-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.4-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.4-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.4-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.4-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.4-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.4-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.4-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.4-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.4-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.4-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.4-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.4.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.4.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.4.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.4.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.5-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.5-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.5-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.5-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.5-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.5-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.5-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.5-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.5-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.5-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.5-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.5-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.5.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.5.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.5.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.5.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.8-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.8-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.8-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.8-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.8-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.8-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.8-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.8-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.8-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.8-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.8-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.8-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc1.21.8.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc1.21.8.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc1.21.8.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc1.21.8.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.1.2-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.1.2-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.1.2-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.1.2-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.1.2-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.1.2-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.1.2-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.1.2-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.1.2-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.1.2-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.1.2-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.1.2-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.1.2.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.1.2.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.1.2.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.1.2.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.2-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.2-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.2-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.2-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.2-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.2-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.2-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.2-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.2-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.2-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.2-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.2-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.2.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.2.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.2.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.2.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.3-forge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.3-forge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.3-forge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.3-forge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.3-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.3-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.3-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.3-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.3-quilt.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.3-quilt.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.3-quilt.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.3-quilt.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.3.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.3.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.3.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.3.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.4-neoforge.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.4-neoforge.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.4-neoforge.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.4-neoforge.jar"
       },
       {
-        "name": "livinghorizon-0.22.0-dev.1335+mc26.4.jar",
-        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1335/livinghorizon-0.22.0-dev.1335%2Bmc26.4.jar"
+        "name": "livinghorizon-0.22.0-dev.1390+mc26.4.jar",
+        "url": "https://github.com/MC-Skin-Creator/living-horizon/releases/download/v0.22.0-dev.1390/livinghorizon-0.22.0-dev.1390%2Bmc26.4.jar"
       }
     ]
   },
@@ -2603,208 +2603,208 @@
   {
     "slug": "diorama-map",
     "repo": "SunkenInTime/minecraft-orthogonal-map",
-    "cur_ver": "0.15.0+26.3",
-    "gh_tag": "v0.15.0",
-    "gh_name": "Diorama 0.15.0",
+    "cur_ver": "0.15.1+26.3",
+    "gh_tag": "v0.15.1",
+    "gh_name": "Diorama 0.15.1",
     "published": "2026-12-18",
     "prerelease": false,
-    "url": "https://github.com/SunkenInTime/diorama/releases/tag/v0.15.0",
+    "url": "https://github.com/SunkenInTime/diorama/releases/tag/v0.15.1",
     "assets": [
       {
-        "name": "diorama-0.15.0+1.20.1-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.20.1-sources.jar"
+        "name": "diorama-0.15.1+1.20.1-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.20.1-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+1.20.1.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.20.1.jar"
+        "name": "diorama-0.15.1+1.20.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.20.1.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21-1.21.1-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21-1.21.1-sources.jar"
+        "name": "diorama-0.15.1+1.21-1.21.1-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21-1.21.1-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21-1.21.1.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21-1.21.1.jar"
+        "name": "diorama-0.15.1+1.21-1.21.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21-1.21.1.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.11-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.11-sources.jar"
+        "name": "diorama-0.15.1+1.21.11-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.11-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.11.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.11.jar"
+        "name": "diorama-0.15.1+1.21.11.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.11.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.2-1.21.3-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.2-1.21.3-sources.jar"
+        "name": "diorama-0.15.1+1.21.2-1.21.3-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.2-1.21.3-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.2-1.21.3.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.2-1.21.3.jar"
+        "name": "diorama-0.15.1+1.21.2-1.21.3.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.2-1.21.3.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.4-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.4-sources.jar"
+        "name": "diorama-0.15.1+1.21.4-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.4-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.4.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.4.jar"
+        "name": "diorama-0.15.1+1.21.4.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.4.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.5-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.5-sources.jar"
+        "name": "diorama-0.15.1+1.21.5-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.5-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.5.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.5.jar"
+        "name": "diorama-0.15.1+1.21.5.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.5.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.6-1.21.8-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.6-1.21.8-sources.jar"
+        "name": "diorama-0.15.1+1.21.6-1.21.8-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.6-1.21.8-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.6-1.21.8.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.6-1.21.8.jar"
+        "name": "diorama-0.15.1+1.21.6-1.21.8.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.6-1.21.8.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.9-1.21.10-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.9-1.21.10-sources.jar"
+        "name": "diorama-0.15.1+1.21.9-1.21.10-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.9-1.21.10-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+1.21.9-1.21.10.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B1.21.9-1.21.10.jar"
+        "name": "diorama-0.15.1+1.21.9-1.21.10.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B1.21.9-1.21.10.jar"
       },
       {
-        "name": "diorama-0.15.0+26.1-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.1-sources.jar"
+        "name": "diorama-0.15.1+26.1-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B26.1-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+26.1.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.1.jar"
+        "name": "diorama-0.15.1+26.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B26.1.jar"
       },
       {
-        "name": "diorama-0.15.0+26.2-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.2-sources.jar"
+        "name": "diorama-0.15.1+26.2-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B26.2-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+26.2.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.2.jar"
+        "name": "diorama-0.15.1+26.2.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B26.2.jar"
       },
       {
-        "name": "diorama-0.15.0+26.3-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.3-sources.jar"
+        "name": "diorama-0.15.1+26.3-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B26.3-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+26.3.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.3.jar"
+        "name": "diorama-0.15.1+26.3.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B26.3.jar"
       },
       {
-        "name": "diorama-0.15.0+26.4-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.4-sources.jar"
+        "name": "diorama-0.15.1+26.4-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B26.4-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+26.4.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2B26.4.jar"
+        "name": "diorama-0.15.1+26.4.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2B26.4.jar"
       },
       {
-        "name": "diorama-0.15.0+forge-1.20.1-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bforge-1.20.1-sources.jar"
+        "name": "diorama-0.15.1+forge-1.20.1-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bforge-1.20.1-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+forge-1.20.1.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bforge-1.20.1.jar"
+        "name": "diorama-0.15.1+forge-1.20.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bforge-1.20.1.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21-sources.jar"
+        "name": "diorama-0.15.1+neoforge-1.21-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.1-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.1-sources.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.1-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.1-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.1.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.1.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.1.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.10-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.10-sources.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.10-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.10-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.10.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.10.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.10.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.10.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.11-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.11-sources.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.11-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.11-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.11.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.11.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.11.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.11.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.3-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.3-sources.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.3-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.3-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.3.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.3.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.3.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.3.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.4-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.4-sources.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.4-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.4-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.4.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.4.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.4.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.4.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.5-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.5-sources.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.5-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.5-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.5.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.5.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.5.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.5.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.8-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.8-sources.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.8-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.8-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.8.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.8.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.8.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.8.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-1.21.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-1.21.jar"
+        "name": "diorama-0.15.1+neoforge-1.21.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-1.21.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-26.1.2-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.1.2-sources.jar"
+        "name": "diorama-0.15.1+neoforge-26.1.2-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-26.1.2-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-26.1.2.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.1.2.jar"
+        "name": "diorama-0.15.1+neoforge-26.1.2.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-26.1.2.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-26.2-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.2-sources.jar"
+        "name": "diorama-0.15.1+neoforge-26.2-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-26.2-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-26.2.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.2.jar"
+        "name": "diorama-0.15.1+neoforge-26.2.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-26.2.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-26.3-sources.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.3-sources.jar"
+        "name": "diorama-0.15.1+neoforge-26.3-sources.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-26.3-sources.jar"
       },
       {
-        "name": "diorama-0.15.0+neoforge-26.3.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-0.15.0%2Bneoforge-26.3.jar"
+        "name": "diorama-0.15.1+neoforge-26.3.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-0.15.1%2Bneoforge-26.3.jar"
       },
       {
-        "name": "diorama-bridge-0.15.0.jar",
-        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.0/diorama-bridge-0.15.0.jar"
+        "name": "diorama-bridge-0.15.1.jar",
+        "url": "https://github.com/SunkenInTime/diorama/releases/download/v0.15.1/diorama-bridge-0.15.1.jar"
       }
     ]
   },

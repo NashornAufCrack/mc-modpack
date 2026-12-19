@@ -595,7 +595,7 @@
 "grund": ""
 },
 "translations-for-sodium": {
-"sha1": "9c59913687216c2235cf6cd58e102cbb5a357d38",
+"sha1": "97fd04a6bf31a944b1947b6c0e8bafa17a4015d0",
 "ok": true,
 "von": "15.0",
 "bis": "104",
@@ -902,7 +902,7 @@
 "grund": ""
 },
 "spbr": {
-"sha1": "13d33ff6a1f6367c3d55efaf73da5e6b02d80b21",
+"sha1": "c54455e5eef198d1ba266374f464ad7a2064ef0b",
 "ok": true,
 "von": "65.0",
 "bis": "120",
@@ -958,7 +958,7 @@
 "grund": ""
 },
 "pacp": {
-"sha1": "b65b4123bbdf132604b727fda9c23f4b40dcc4e0",
+"sha1": "f895bcd8da0c8aaa4029b553ff961b30c92280d8",
 "ok": true,
 "von": "15.0",
 "bis": "104",

@@ -120,7 +120,7 @@ metafile = true
 
 [[files]]
 file = "mods/diorama-map.pw.toml"
-hash = "2abba9ac4edafbbc394b3b2baabdfbd6ae182f49d3b317e79e227cb1dd4dce2d"
+hash = "eda5691693e45cf3cfd0da555d152e110bde15d9eab21d86d8d6bec3a381f87f"
 metafile = true
 
 [[files]]
@@ -150,7 +150,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
+hash = "bcc2fee71fdfe0d65c32796092ad7874d2cec86583a2e69f9785a17ca0df9765"
 metafile = true
 
 [[files]]
@@ -280,7 +280,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "86a03ecfa1f51c2977c14f4f5b2711c3740e46a4b728100812509afb00974249"
+hash = "c97fb5fcc8dd66931cad098dadc8b443202ca32a24f051a758c860565daf3470"
 metafile = true
 
 [[files]]
