@@ -1779,9 +1779,9 @@
     "conflicts": {}
   },
   "smooth-loading-screen": {
-    "sha1": "0d1c171c80e4d29bf44dde628f08804c76654058",
-    "version": "1.1.3+26.3",
-    "jar_version": "1.1.3+26.3",
+    "sha1": "866af47f730888558b571c288a87a2334c1bc96b",
+    "version": "1.1.4+26.3",
+    "jar_version": "1.1.4+26.3",
     "mod_id": "smoothloadingscreen",
     "depends": {
       "fabricloader": ">=0.19.3",
@@ -2261,9 +2261,9 @@
     "conflicts": {}
   },
   "friends-and-foes": {
-    "sha1": "62a42e63c8e5572fb0cb1833240cdf67bb6d2d7d",
-    "version": "fabric-5.0.8+mc26.3",
-    "jar_version": "5.0.8",
+    "sha1": "9cca9b0ef903fceb9eb97084155b7e7475844fdd",
+    "version": "fabric-5.0.9+mc26.3",
+    "jar_version": "5.0.9",
     "mod_id": "friendsandfoes",
     "depends": {
       "minecraft": ">=26.3",
@@ -3142,9 +3142,9 @@
     "conflicts": {}
   },
   "collective": {
-    "sha1": "7e461c84f9b9b976274d657f9d0b8341984a6df1",
-    "version": "26.3.0-9.3-fabric+forge+neo",
-    "jar_version": "9.3",
+    "sha1": "42fa28363d81047ff0de7f50dc6d4181ade06b76",
+    "version": "26.3.0-9.5-fabric+forge+neo",
+    "jar_version": "9.5",
     "mod_id": "collective",
     "depends": {
       "fabricloader": ">=0.19.0",
@@ -4062,12 +4062,12 @@
     "conflicts": {}
   },
   "particle-effects": {
-    "sha1": "20c025df527bcdef2b3b31707a823b0732ba4bd2",
-    "version": "2.0.0+26.3+fabric",
-    "jar_version": "2.0.0+26.3+fabric",
+    "sha1": "6600ef55c6e029f95479285394112fcfb94e51dc",
+    "version": "2.0.1+26.3+fabric",
+    "jar_version": "2.0.1+26.3+fabric",
     "mod_id": "particle_effects",
     "depends": {
-      "fabricloader": ">=0.19.3",
+      "fabricloader": ">=0.20.1",
       "minecraft": ">=26.3",
       "java": ">=25",
       "fabric-api": "*"
@@ -4470,9 +4470,9 @@
     }
   },
   "vmp-fabric": {
-    "sha1": "ef7581bcd175eda07e2ebff0ddfd3094aa36026b",
-    "version": "0.2.0+beta.7.238+26.3",
-    "jar_version": "0.2.0+beta.7.238+26.3",
+    "sha1": "5daf43de47f33b90f758f796e86e4e6e84b8726a",
+    "version": "0.2.0+beta.7.239+26.3",
+    "jar_version": "0.2.0+beta.7.239+26.3",
     "mod_id": "vmp",
     "depends": {
       "fabricloader": ">=0.14.13",
@@ -4815,9 +4815,9 @@
     "conflicts": {}
   },
   "structure-layout-optimizer": {
-    "sha1": "281bb7a953fe41c5ed06380e75da98409ce27f90",
-    "version": "1.1.5+26.3-fabric",
-    "jar_version": "1.1.5+26.3-fabric",
+    "sha1": "39b4a684dcc657e8d7145e7a5d30ba0acea30654",
+    "version": "1.1.7+26.3-fabric",
+    "jar_version": "1.1.7+26.3-fabric",
     "mod_id": "structure_layout_optimizer",
     "depends": {
       "fabricloader": ">=0.19.5",
@@ -5664,9 +5664,9 @@
     "conflicts": {}
   },
   "obe": {
-    "sha1": "05121c52f1808c49ab9f9d95fc1938e38714cf13",
-    "version": "1.3.1",
-    "jar_version": "1.3.1",
+    "sha1": "e7b5134ee035e5a2aae74e48f246560080d9b0b8",
+    "version": "1.3.2",
+    "jar_version": "1.3.2",
     "mod_id": "obe",
     "depends": {
       "fabricloader": ">=0.18.4",
@@ -5839,9 +5839,9 @@
     "conflicts": {}
   },
   "underlay": {
-    "sha1": "41916b6e5e004f3ba83751c8b00f1ee22e6e839d",
-    "version": "1.0.5-hotfix.1",
-    "jar_version": "1.0.5-hotfix.1",
+    "sha1": "774a11da93c668d3cdbdd6c511b7c96a2fa0d810",
+    "version": "1.0.6",
+    "jar_version": "1.0.6",
     "mod_id": "underlay",
     "depends": {
       "fabricloader": ">=0.19.5",
@@ -5871,9 +5871,9 @@
     "conflicts": {}
   },
   "carpet-tis-addition": {
-    "sha1": "90f334aaf680b69c0f35765977f30824717a0c3e",
-    "version": "v1.85.1-mc26.3",
-    "jar_version": "1.85.1",
+    "sha1": "ec4dd57f16935fb1d4fd407b48395fa2b21b6fd5",
+    "version": "v1.85.2-mc26.3",
+    "jar_version": "1.85.2",
     "mod_id": "carpet-tis-addition",
     "depends": {
       "fabricloader": ">=0.14.25",
@@ -5971,9 +5971,9 @@
     "conflicts": {}
   },
   "compose-multiplatform": {
-    "sha1": "8d23066ede963f3fb29e3d17c5f2caa3db9f457d",
-    "version": "v3.2.1",
-    "jar_version": "3.2.1",
+    "sha1": "308ee5b0028b0255f70df7c8fda3af97391c948b",
+    "version": "v3.2.2",
+    "jar_version": "3.2.2",
     "mod_id": "polycompose",
     "depends": {
       "fabricloader": ">=0.19.5",
@@ -9114,9 +9114,9 @@
     "conflicts": {}
   },
   "justenoughcharacters": {
-    "sha1": "26f6dced226937a4e9b014331dfea5452905e1c1",
-    "version": "4.6.9",
-    "jar_version": "4.6.9",
+    "sha1": "a70eaf32733e0ed7e334ab0db660aef4d3e586fc",
+    "version": "5.1.0",
+    "jar_version": "5.1.0",
     "mod_id": "jecharacters",
     "depends": {
       "fabricloader": ">=0.19.2",
@@ -9420,9 +9420,9 @@
     "conflicts": {}
   },
   "the-lost-cities": {
-    "sha1": "56729ba93883b6d08e5ddded99c3ccf6560f7f4e",
-    "version": "26.3-12.0.5-fabric",
-    "jar_version": "26.3-12.0.5-fabric",
+    "sha1": "46cb40d1e49fb3c8783bcd23de83af90c88dd18f",
+    "version": "26.3-12.0.6-fabric",
+    "jar_version": "26.3-12.0.6-fabric",
     "mod_id": "lostcities",
     "depends": {
       "fabricloader": ">=0.19.5",
@@ -11996,16 +11996,16 @@
     "conflicts": {}
   },
   "infinite-trading": {
-    "sha1": "061b16195c12c6400559d94348052d46102a213f",
-    "version": "26.3.0-6.0-fabric+forge+neo",
-    "jar_version": "6.0",
+    "sha1": "49b8e7cee0ab910efcd512e3c70dac9f1ba51457",
+    "version": "26.3.0-6.1-fabric+forge+neo",
+    "jar_version": "6.1",
     "mod_id": "infinitetrading",
     "depends": {
       "fabricloader": ">=0.18.0",
       "fabric-api": "*",
       "minecraft": ">=26.3",
       "java": ">=25",
-      "collective": ">=8.58"
+      "collective": ">=9.4"
     },
     "breaks": {},
     "recommends": {},
@@ -13300,9 +13300,9 @@
     "conflicts": {}
   },
   "mezzconfig": {
-    "sha1": "4d16430bc24ddccfd2e6b9de74332875a19b0209",
-    "version": "0.7.5",
-    "jar_version": "0.7.5",
+    "sha1": "c0cc9fa308b3fe243c8d6b60a4ab7ed74f86a184",
+    "version": "0.7.6",
+    "jar_version": "0.7.6",
     "mod_id": "mezz_config",
     "depends": {
       "fabricloader": ">=0.19.0",
@@ -13703,9 +13703,9 @@
     "conflicts": {}
   },
   "entitytexturefeatures": {
-    "sha1": "152a7459f39eb90339a408b3049225fc0f834eb5",
-    "version": "7.2.10-fabric-26.3",
-    "jar_version": "7.2.10",
+    "sha1": "fb0f338fdef0618b28c6c1473f8fbb86f314b75a",
+    "version": "7.2.11-fabric-26.3",
+    "jar_version": "7.2.11",
     "mod_id": "entity_texture_features",
     "depends": {
       "fabricloader": "*",
@@ -13723,9 +13723,9 @@
     "conflicts": {}
   },
   "entity-model-features": {
-    "sha1": "66860286e2e3a87e684734d238449401b68e4423",
-    "version": "3.3.16-fabric-26.3",
-    "jar_version": "3.3.16",
+    "sha1": "7bfb525117d498ab32f68e6aaf75d1d5bd2d6d00",
+    "version": "3.3.17-fabric-26.3",
+    "jar_version": "3.3.17",
     "mod_id": "entity_model_features",
     "depends": {
       "fabricloader": "*",
@@ -13951,9 +13951,9 @@
     "conflicts": {}
   },
   "irenehotwire": {
-    "sha1": "ef4e3efece16106cbca9717c82578652521352f2",
-    "version": "0.9.8.2-beta.2+mc26.1-26.4",
-    "jar_version": "0.9.8.2-beta.2+mc26.1-26.4",
+    "sha1": "c30dded41cf8a34cfba6228ea9321a7dc28550b5",
+    "version": "0.9.8.2-beta.3+mc26.1-26.4",
+    "jar_version": "0.9.8.2-beta.3+mc26.1-26.4",
     "mod_id": "hotwire",
     "depends": {
       "fabricloader": ">=0.19.3",
@@ -14078,9 +14078,9 @@
     "conflicts": {}
   },
   "polycompose": {
-    "sha1": "8d23066ede963f3fb29e3d17c5f2caa3db9f457d",
-    "version": "v3.2.1",
-    "jar_version": "3.2.1",
+    "sha1": "308ee5b0028b0255f70df7c8fda3af97391c948b",
+    "version": "v3.2.2",
+    "jar_version": "3.2.2",
     "mod_id": "polycompose",
     "depends": {
       "fabricloader": ">=0.19.5",

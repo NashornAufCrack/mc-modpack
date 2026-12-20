@@ -4,7 +4,7 @@
     "name": "Remove Stardust Labs Intro Message",
     "pt": "mod",
     "desc": "A datapack/mod to remove the intro message that appears with Stardust Labs projects.",
-    "dl": 4143999,
+    "dl": 4147920,
     "follows": 285,
     "icon": "https://cdn.modrinth.com/data/sk4iFZGy/0844e9e08271943a1c3f4d0e2b57533212ffc2e4_96.webp",
     "gallery": [],
@@ -20,7 +20,7 @@
     "name": "Skybox Overhaul",
     "pt": "mod",
     "desc": "Colourful, realistic skies that stay vanilla: richer day and night gradients, wide layered sunrises and sunsets, twinkling coloured stars and rare comets.",
-    "dl": 1851,
+    "dl": 1958,
     "follows": 61,
     "icon": "https://cdn.modrinth.com/data/obLAAbLy/4ca0311e95fc6d3f1a1e0f75b22498cd61e78f8c_96.webp",
     "gallery": [
@@ -41,7 +41,7 @@
     "name": "Modern Portal Gun",
     "pt": "mod",
     "desc": "Faithful see-through Portal Guns from the Portal games for modern Minecraft",
-    "dl": 2701,
+    "dl": 2846,
     "follows": 25,
     "icon": "https://cdn.modrinth.com/data/iyeVvXPA/f1165bd032c0aa94bba688216a2563a578da80c3_96.webp",
     "gallery": [
@@ -60,7 +60,7 @@
     "name": "Walking Generates The World",
     "pt": "mod",
     "desc": "The world only generates where you walk. Every step, snowball, boat and mob reveals a little more of it. Can you still beat Minecraft?",
-    "dl": 393,
+    "dl": 414,
     "follows": 8,
     "icon": "https://cdn.modrinth.com/data/LArkFv30/268078d9d6b75879db388a2a7e9d2b77942a44bf_96.webp",
     "gallery": [
@@ -81,8 +81,8 @@
     "name": "Item Particles",
     "pt": "mod",
     "desc": "Beautiful particles for your world items! Dropped, held, frames and shelfs items support!",
-    "dl": 27116,
-    "follows": 117,
+    "dl": 27554,
+    "follows": 119,
     "icon": "https://cdn.modrinth.com/data/dsnMvk2s/6ba5c552186a3dc89e77feabcbdf1ef219d630eb_96.webp",
     "gallery": [],
     "source_video": {
@@ -97,8 +97,8 @@
     "name": "Ragdoll Deaths",
     "pt": "mod",
     "desc": "When killed, mobs and players become real physics ragdolls that react to how they died. Client-side and purely visual.",
-    "dl": 11030,
-    "follows": 66,
+    "dl": 11533,
+    "follows": 67,
     "icon": "https://cdn.modrinth.com/data/1eTrUOwY/934e0d73df41cfbcd4995a149fec701043b0cd2c_96.webp",
     "gallery": [
       "https://cdn.modrinth.com/data/1eTrUOwY/images/7223d04675607fa8f82eefbea9fdbf4110129b65.gif",
@@ -118,7 +118,7 @@
     "name": "Gouge",
     "pt": "mod",
     "desc": "Slam your pickaxe into a wall mid-fall to slow your descent or lock yourself in place before you hit the ground.",
-    "dl": 29406,
+    "dl": 29830,
     "follows": 112,
     "icon": "https://cdn.modrinth.com/data/7ZwT9z3D/81598624c26460935d56c7dffb5b815301d020f5_96.webp",
     "gallery": [],
@@ -134,8 +134,8 @@
     "name": "Reimagined Intro v4",
     "pt": "mod",
     "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
-    "dl": 603086,
-    "follows": 704,
+    "dl": 604473,
+    "follows": 707,
     "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
     "gallery": [],
     "source_video": {
@@ -146,42 +146,41 @@
     "query": "minecraft viral mods tiktok 26.3"
   },
   {
-    "slug": "rains-random-items",
-    "name": "Minecraft, But It Rains Random Items..",
+    "slug": "cinematic-cookery",
+    "name": "Cinematic Cookery",
     "pt": "mod",
-    "desc": "Every item in Minecraft can randomly rain from the sky. Survive the chaos, collect rare loot, and customize the rain speed to create your own challenge.",
-    "dl": 3809,
-    "follows": 8,
-    "icon": "https://cdn.modrinth.com/data/Tk3XTC6b/d1a142462caadd6083d0894a6aaadb5d98524c22_96.webp",
+    "desc": "This is a small mod that adds animations from \"Cinematic Interactions\" to \"Kaleidoscope Cookery Refabricated.\"",
+    "dl": 2061,
+    "follows": 3,
+    "icon": "https://cdn.modrinth.com/data/FmIy1OeK/967dfd447ae910285d3f0accbcc4c1b4a37e598e.png",
     "gallery": [
-      "https://cdn.modrinth.com/data/Tk3XTC6b/images/91979017f67cd9ba29e30f206e810b90f4a063c2_350.webp",
-      "https://cdn.modrinth.com/data/Tk3XTC6b/images/5af3bb1333e6da1bc99d5af8bebe2fe415e92969_350.webp"
+      "https://cdn.modrinth.com/data/FmIy1OeK/images/17999bf7eb8a4b8751f7dffa3dc4edf6da22cbef_350.webp",
+      "https://cdn.modrinth.com/data/FmIy1OeK/images/3bde71f94b7efdc4b93c7fbd340d95ee4e6f8f0f_350.webp",
+      "https://cdn.modrinth.com/data/FmIy1OeK/images/bdc410f21355d57c2c6d4a3811f51eca3789efd4_350.webp",
+      "https://cdn.modrinth.com/data/FmIy1OeK/images/bed6ac8ff3890ce023ecaa3e0a9e500ea78086d5_350.webp"
     ],
     "source_video": {
-      "id": "ozYYRiSdDdI",
-      "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
-      "title": "Create: Sky (NeoForge)"
+      "id": "62d-LDreWlw",
+      "url": "https://www.youtube.com/watch?v=62d-LDreWlw",
+      "title": "Cinematic Interactions [Fabric + Forge + NeoForge]"
     },
     "query": "minecraft aesthetic mods 26.3 fabric"
   },
   {
-    "slug": "cirrus",
-    "name": "Cirrus",
+    "slug": "diorama-maps",
+    "name": "Diorama Maps",
     "pt": "mod",
-    "desc": "Cloud & skybox overhaul mod.",
-    "dl": 158645,
-    "follows": 522,
-    "icon": "https://cdn.modrinth.com/data/SJDzFJH7/d71c242ef0053e5979117d1b0755e35671ee88fb_96.webp",
+    "desc": "Orthographic Style in-game maps, View your map table from a whole new angle",
+    "dl": 3893,
+    "follows": 9,
+    "icon": "https://cdn.modrinth.com/data/wqMqcGsU/dd9ee681f14b84d8c7cf3261cb0098909b8ba5a7_96.webp",
     "gallery": [
-      "https://cdn.modrinth.com/data/SJDzFJH7/images/d71c242ef0053e5979117d1b0755e35671ee88fb_350.webp",
-      "https://cdn.modrinth.com/data/SJDzFJH7/images/b0c6ed3c7841461b7c4234a9fe372889ad58c6a2_350.webp",
-      "https://cdn.modrinth.com/data/SJDzFJH7/images/24f0fbb78731ae7905535bcfbf606086989df85c_350.webp",
-      "https://cdn.modrinth.com/data/SJDzFJH7/images/da07eab86e92eb28d72758a095c05a95b74fd82f_350.webp"
+      "https://cdn.modrinth.com/data/wqMqcGsU/images/e76b9f2b79ae3f04d85ec82fffd19b54ece8ad7e_350.webp"
     ],
     "source_video": {
-      "id": "ozYYRiSdDdI",
-      "url": "https://www.youtube.com/watch?v=ozYYRiSdDdI",
-      "title": "Cirrus (Fabric / NeoForge)"
+      "id": "62d-LDreWlw",
+      "url": "https://www.youtube.com/watch?v=62d-LDreWlw",
+      "title": "Diorama [Fabric + Forge + NeoForge]"
     },
     "query": "minecraft aesthetic mods 26.3 fabric"
   },
@@ -190,8 +189,8 @@
     "name": "E-LITE shaders (MakeUp edit)",
     "pt": "shader",
     "desc": "A MakeUp - Ultra Fast shaders edit that is highly customizable, beautiful, and fast!",
-    "dl": 1863506,
-    "follows": 404,
+    "dl": 1868602,
+    "follows": 403,
     "icon": "https://cdn.modrinth.com/data/LTvf5Tji/072376c650c8cec851cae74e2686599454d446f8_96.webp",
     "gallery": [
       "https://cdn.modrinth.com/data/LTvf5Tji/images/20136478b4568176829c5af5b16b2f7a32dc8540_350.webp",
@@ -211,7 +210,7 @@
     "name": "Spudlight Shaders",
     "pt": "shader",
     "desc": "A lightweight shader pack with basic shadows, god rays, and waving leaves/water built and tuned for low-end GPUs. It is a fork of Mellow Shaders by TheCMK",
-    "dl": 3328,
+    "dl": 3402,
     "follows": 2,
     "icon": "https://cdn.modrinth.com/data/dSmVRdkN/3c5e694d863d0962576e2b40a414d87c879aedaf_96.webp",
     "gallery": [
@@ -226,78 +225,41 @@
     "query": "best minecraft shaders 26.3 iris"
   },
   {
-    "slug": "srcw-mining-intro",
-    "name": "SRCW Mining Intro",
+    "slug": "basically-better-vanilla-hud",
+    "name": "Basically Better Vanilla Hud",
     "pt": "resourcepack",
-    "desc": "Replaces the menu music with the Minecraft World track intro from Sonic Racing: CrossWorlds.",
-    "dl": 295,
-    "follows": 2,
-    "icon": "https://cdn.modrinth.com/data/mMbnOmzv/2aaaf9975badc3208535075bef5fef1d3c522993_96.webp",
-    "gallery": [],
+    "desc": "this project adds new better enhanced vanilla-like Hud to your game. it looks good and keeps it steady for vanilla ! its taken from my original resource pack called \"basically Vanilla +\" if you want check it out !",
+    "dl": 119,
+    "follows": 1,
+    "icon": "https://cdn.modrinth.com/data/gl1yiTWk/d7e28d7f695b23e42fe6a015630665b57c25b32c_96.webp",
+    "gallery": [
+      "https://cdn.modrinth.com/data/gl1yiTWk/images/b792655078ffb91a086265a1852bdf8f6f3efb89_350.webp"
+    ],
     "source_video": {
-      "id": "w-TSN5nN5Ww",
-      "url": "https://www.youtube.com/watch?v=w-TSN5nN5Ww",
-      "title": "Intro"
+      "id": "0mwyZNvcRhg",
+      "url": "https://www.youtube.com/watch?v=0mwyZNvcRhg",
+      "title": "Enhanced vanilla looks"
     },
     "query": "minecraft 26.3 resource packs showcase"
   },
   {
-    "slug": "spunky-pvp-texture-pack",
-    "name": "Spunky PVP Texture Pack",
+    "slug": "smart-boost",
+    "name": "SMART BOOST",
     "pt": "resourcepack",
-    "desc": "A custom PvP texture pack by Spunky Insaan, designed to enhance your Minecraft PvP & SMP experience.",
-    "dl": 2339211,
-    "follows": 266,
-    "icon": "https://cdn.modrinth.com/data/I1HDemew/6c6f9cd115b65efd455b0cb03257ce987a7238f5_96.webp",
+    "desc": "SMART BOOST is a minimalist texture pack, which is inspired by Minecraft trailer graphics.\nvery minimal and smooth graphics with cool and beautiful looks.\nSMART BOOST is a 16 pixel texture pack.\nversion from 1.16 to latest",
+    "dl": 43667,
+    "follows": 17,
+    "icon": "https://cdn.modrinth.com/data/N7pdPOrX/91fe0dcfdd6a49d81cf0cdc11af79d603ceff1f6.png",
     "gallery": [
-      "https://cdn.modrinth.com/data/I1HDemew/images/f79078089eec4cd95907364b359561954def49f1_350.webp"
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/1dc9b07f4e2f84f0217df8e672afdb3d337b5bbe_350.webp",
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/93c30c43b18986319b6397e7fedbb5097882a824_350.webp",
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/670eb91242f6b58e26f6b18637d2c62855c514a9_350.webp",
+      "https://cdn.modrinth.com/data/N7pdPOrX/images/4dbcc68a46acf9337e3b4d0bcbb85e711e92099b_350.webp"
     ],
     "source_video": {
-      "id": "w-TSN5nN5Ww",
-      "url": "https://www.youtube.com/watch?v=w-TSN5nN5Ww",
-      "title": "Texture 1"
-    },
-    "query": "minecraft 26.3 resource packs showcase"
-  },
-  {
-    "slug": "mt-ct-d",
-    "name": "Midnighttigger's Default Connected Textures",
-    "pt": "resourcepack",
-    "desc": "Default Connected Textures with Fusion",
-    "dl": 1442746,
-    "follows": 504,
-    "icon": "https://cdn.modrinth.com/data/TjOXlt9Y/c531089494fc9434cad0dfe963e265605487432f_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/TjOXlt9Y/images/3adc71a58de33ea1a2eea0b5957c2e0d34d2698c_350.webp",
-      "https://cdn.modrinth.com/data/TjOXlt9Y/images/e546cebc825b42d0a1bfd2a1cad62a281b72b8d2_350.webp",
-      "https://cdn.modrinth.com/data/TjOXlt9Y/images/486109b3e0eb15b2160d9d9728a407f05cc0944e_350.webp",
-      "https://cdn.modrinth.com/data/TjOXlt9Y/images/372d3e773853e1292b44f555ea578748a93f7efc_350.webp"
-    ],
-    "source_video": {
-      "id": "w-TSN5nN5Ww",
-      "url": "https://www.youtube.com/watch?v=w-TSN5nN5Ww",
-      "title": "Texture 2"
-    },
-    "query": "minecraft 26.3 resource packs showcase"
-  },
-  {
-    "slug": "brickcraft",
-    "name": "Brickcraft",
-    "pt": "resourcepack",
-    "desc": "Handcrafted 3D plastic-brick resource pack for Minecraft! 1,000+ custom 3D models, realistic LabPBR plastic reflections for shaders, and smooth Vanilla 128x performance (MC 1.20 – 26.1).",
-    "dl": 77308,
-    "follows": 559,
-    "icon": "https://cdn.modrinth.com/data/OXnVT7vC/6ebe37eeebde8e8697796b3bc8fddead5f4625cc_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/OXnVT7vC/images/4e0bf170647e92094fe28df72ebbbccc4adb7a1e_350.webp",
-      "https://cdn.modrinth.com/data/OXnVT7vC/images/a49bd709f782ac2488faf0505ee26b5bb2403492_350.webp",
-      "https://cdn.modrinth.com/data/OXnVT7vC/images/c96a935b785cd3efcadf60c94f91dc9af086a60a_350.webp",
-      "https://cdn.modrinth.com/data/OXnVT7vC/images/f82ac8e00f83ecd69f9fb57ff2316f7d27bbfcc3_350.webp"
-    ],
-    "source_video": {
-      "id": "MZxy2QpISF4",
-      "url": "https://www.youtube.com/watch?v=MZxy2QpISF4",
-      "title": "Brickcraft"
+      "id": "0mwyZNvcRhg",
+      "url": "https://www.youtube.com/watch?v=0mwyZNvcRhg",
+      "title": "Trailer-inspired graphics"
     },
     "query": "minecraft 26.3 resource packs showcase"
   },
@@ -306,7 +268,7 @@
     "name": "[EOO] Experience Orb Optimizer",
     "pt": "mod",
     "desc": "A lightweight Minecraft datapack that combines nearby experience orbs to reduce entity clutter and keep XP collection more manageable.",
-    "dl": 122,
+    "dl": 125,
     "follows": 0,
     "icon": "https://cdn.modrinth.com/data/zrHftCh7/e2f09d390cd494de09e35218fd8b72bebca77b8c_96.webp",
     "gallery": [
@@ -325,7 +287,7 @@
     "name": "Canyons_and_Cliffs_and_Biomes",
     "pt": "mod",
     "desc": "The generation probability of canyons has been adjusted, and their size has been increased, while height limits have been optimized. The maximum height limit is now 1664, and the minimum height limit is -256. The resulting terrain generation will be improv",
-    "dl": 4454,
+    "dl": 4459,
     "follows": 7,
     "icon": "https://cdn.modrinth.com/data/yMddyJ3X/a7d296b383f4a96dd7ceacb87fd6455c68a72f82_96.webp",
     "gallery": [
