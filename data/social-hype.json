@@ -4,8 +4,8 @@
     "name": "Remove Stardust Labs Intro Message",
     "pt": "mod",
     "desc": "A datapack/mod to remove the intro message that appears with Stardust Labs projects.",
-    "dl": 4147920,
-    "follows": 285,
+    "dl": 4153721,
+    "follows": 284,
     "icon": "https://cdn.modrinth.com/data/sk4iFZGy/0844e9e08271943a1c3f4d0e2b57533212ffc2e4_96.webp",
     "gallery": [],
     "source_video": {
@@ -20,7 +20,7 @@
     "name": "Skybox Overhaul",
     "pt": "mod",
     "desc": "Colourful, realistic skies that stay vanilla: richer day and night gradients, wide layered sunrises and sunsets, twinkling coloured stars and rare comets.",
-    "dl": 1958,
+    "dl": 2154,
     "follows": 61,
     "icon": "https://cdn.modrinth.com/data/obLAAbLy/4ca0311e95fc6d3f1a1e0f75b22498cd61e78f8c_96.webp",
     "gallery": [
@@ -41,7 +41,7 @@
     "name": "Modern Portal Gun",
     "pt": "mod",
     "desc": "Faithful see-through Portal Guns from the Portal games for modern Minecraft",
-    "dl": 2846,
+    "dl": 3007,
     "follows": 25,
     "icon": "https://cdn.modrinth.com/data/iyeVvXPA/f1165bd032c0aa94bba688216a2563a578da80c3_96.webp",
     "gallery": [
@@ -60,7 +60,7 @@
     "name": "Walking Generates The World",
     "pt": "mod",
     "desc": "The world only generates where you walk. Every step, snowball, boat and mob reveals a little more of it. Can you still beat Minecraft?",
-    "dl": 414,
+    "dl": 432,
     "follows": 8,
     "icon": "https://cdn.modrinth.com/data/LArkFv30/268078d9d6b75879db388a2a7e9d2b77942a44bf_96.webp",
     "gallery": [
@@ -81,7 +81,7 @@
     "name": "Item Particles",
     "pt": "mod",
     "desc": "Beautiful particles for your world items! Dropped, held, frames and shelfs items support!",
-    "dl": 27554,
+    "dl": 28076,
     "follows": 119,
     "icon": "https://cdn.modrinth.com/data/dsnMvk2s/6ba5c552186a3dc89e77feabcbdf1ef219d630eb_96.webp",
     "gallery": [],
@@ -97,8 +97,8 @@
     "name": "Ragdoll Deaths",
     "pt": "mod",
     "desc": "When killed, mobs and players become real physics ragdolls that react to how they died. Client-side and purely visual.",
-    "dl": 11533,
-    "follows": 67,
+    "dl": 11985,
+    "follows": 70,
     "icon": "https://cdn.modrinth.com/data/1eTrUOwY/934e0d73df41cfbcd4995a149fec701043b0cd2c_96.webp",
     "gallery": [
       "https://cdn.modrinth.com/data/1eTrUOwY/images/7223d04675607fa8f82eefbea9fdbf4110129b65.gif",
@@ -118,8 +118,8 @@
     "name": "Gouge",
     "pt": "mod",
     "desc": "Slam your pickaxe into a wall mid-fall to slow your descent or lock yourself in place before you hit the ground.",
-    "dl": 29830,
-    "follows": 112,
+    "dl": 30165,
+    "follows": 111,
     "icon": "https://cdn.modrinth.com/data/7ZwT9z3D/81598624c26460935d56c7dffb5b815301d020f5_96.webp",
     "gallery": [],
     "source_video": {
@@ -134,8 +134,8 @@
     "name": "Reimagined Intro v4",
     "pt": "mod",
     "desc": "Reimagine your Minecraft startup with a sleek new cinematic sequence!",
-    "dl": 604473,
-    "follows": 707,
+    "dl": 605968,
+    "follows": 708,
     "icon": "https://cdn.modrinth.com/data/BsnF5g7E/eb8770abdaeaa191612c08e737876bb8dafce794.gif",
     "gallery": [],
     "source_video": {
@@ -146,50 +146,11 @@
     "query": "minecraft viral mods tiktok 26.3"
   },
   {
-    "slug": "cinematic-cookery",
-    "name": "Cinematic Cookery",
-    "pt": "mod",
-    "desc": "This is a small mod that adds animations from \"Cinematic Interactions\" to \"Kaleidoscope Cookery Refabricated.\"",
-    "dl": 2061,
-    "follows": 3,
-    "icon": "https://cdn.modrinth.com/data/FmIy1OeK/967dfd447ae910285d3f0accbcc4c1b4a37e598e.png",
-    "gallery": [
-      "https://cdn.modrinth.com/data/FmIy1OeK/images/17999bf7eb8a4b8751f7dffa3dc4edf6da22cbef_350.webp",
-      "https://cdn.modrinth.com/data/FmIy1OeK/images/3bde71f94b7efdc4b93c7fbd340d95ee4e6f8f0f_350.webp",
-      "https://cdn.modrinth.com/data/FmIy1OeK/images/bdc410f21355d57c2c6d4a3811f51eca3789efd4_350.webp",
-      "https://cdn.modrinth.com/data/FmIy1OeK/images/bed6ac8ff3890ce023ecaa3e0a9e500ea78086d5_350.webp"
-    ],
-    "source_video": {
-      "id": "62d-LDreWlw",
-      "url": "https://www.youtube.com/watch?v=62d-LDreWlw",
-      "title": "Cinematic Interactions [Fabric + Forge + NeoForge]"
-    },
-    "query": "minecraft aesthetic mods 26.3 fabric"
-  },
-  {
-    "slug": "diorama-maps",
-    "name": "Diorama Maps",
-    "pt": "mod",
-    "desc": "Orthographic Style in-game maps, View your map table from a whole new angle",
-    "dl": 3893,
-    "follows": 9,
-    "icon": "https://cdn.modrinth.com/data/wqMqcGsU/dd9ee681f14b84d8c7cf3261cb0098909b8ba5a7_96.webp",
-    "gallery": [
-      "https://cdn.modrinth.com/data/wqMqcGsU/images/e76b9f2b79ae3f04d85ec82fffd19b54ece8ad7e_350.webp"
-    ],
-    "source_video": {
-      "id": "62d-LDreWlw",
-      "url": "https://www.youtube.com/watch?v=62d-LDreWlw",
-      "title": "Diorama [Fabric + Forge + NeoForge]"
-    },
-    "query": "minecraft aesthetic mods 26.3 fabric"
-  },
-  {
     "slug": "lite-shaders",
     "name": "E-LITE shaders (MakeUp edit)",
     "pt": "shader",
     "desc": "A MakeUp - Ultra Fast shaders edit that is highly customizable, beautiful, and fast!",
-    "dl": 1868602,
+    "dl": 1873786,
     "follows": 403,
     "icon": "https://cdn.modrinth.com/data/LTvf5Tji/072376c650c8cec851cae74e2686599454d446f8_96.webp",
     "gallery": [
@@ -210,7 +171,7 @@
     "name": "Spudlight Shaders",
     "pt": "shader",
     "desc": "A lightweight shader pack with basic shadows, god rays, and waving leaves/water built and tuned for low-end GPUs. It is a fork of Mellow Shaders by TheCMK",
-    "dl": 3402,
+    "dl": 3494,
     "follows": 2,
     "icon": "https://cdn.modrinth.com/data/dSmVRdkN/3c5e694d863d0962576e2b40a414d87c879aedaf_96.webp",
     "gallery": [
@@ -247,7 +208,7 @@
     "name": "SMART BOOST",
     "pt": "resourcepack",
     "desc": "SMART BOOST is a minimalist texture pack, which is inspired by Minecraft trailer graphics.\nvery minimal and smooth graphics with cool and beautiful looks.\nSMART BOOST is a 16 pixel texture pack.\nversion from 1.16 to latest",
-    "dl": 43667,
+    "dl": 43768,
     "follows": 17,
     "icon": "https://cdn.modrinth.com/data/N7pdPOrX/91fe0dcfdd6a49d81cf0cdc11af79d603ceff1f6.png",
     "gallery": [
@@ -268,7 +229,7 @@
     "name": "[EOO] Experience Orb Optimizer",
     "pt": "mod",
     "desc": "A lightweight Minecraft datapack that combines nearby experience orbs to reduce entity clutter and keep XP collection more manageable.",
-    "dl": 125,
+    "dl": 128,
     "follows": 0,
     "icon": "https://cdn.modrinth.com/data/zrHftCh7/e2f09d390cd494de09e35218fd8b72bebca77b8c_96.webp",
     "gallery": [
@@ -287,7 +248,7 @@
     "name": "Canyons_and_Cliffs_and_Biomes",
     "pt": "mod",
     "desc": "The generation probability of canyons has been adjusted, and their size has been increased, while height limits have been optimized. The maximum height limit is now 1664, and the minimum height limit is -256. The resulting terrain generation will be improv",
-    "dl": 4459,
+    "dl": 4477,
     "follows": 7,
     "icon": "https://cdn.modrinth.com/data/yMddyJ3X/a7d296b383f4a96dd7ceacb87fd6455c68a72f82_96.webp",
     "gallery": [

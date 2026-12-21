@@ -602,7 +602,7 @@
 "grund": ""
 },
 "chat-reporting-helper": {
-"sha1": "43c7753b3551d083c2116f56c15562dc14f56bd0",
+"sha1": "13bd56b99b03e3d2452d0a36f825fa31e25e88e7",
 "ok": true,
 "von": "18.0",
 "bis": "104",
@@ -1322,10 +1322,10 @@
 "grund": ""
 },
 "optimum-realism": {
-"sha1": "ba73a30de205621e72a24d550b907b44f1e85638",
+"sha1": "6fdf1f8c4b1cd17592ff081b85d5977465338315",
 "ok": true,
-"von": 15.0,
-"bis": 130.114514,
+"von": "15.0",
+"bis": "130.114514",
 "grund": ""
 },
 "ore-outlines": {
@@ -1364,11 +1364,11 @@
 "grund": ""
 },
 "festive-mash-up": {
+"sha1": "0236883d2bb1cd9d02aa4d596bde18e9717497a2",
 "ok": true,
-"von": 15.0,
-"bis": 999.0,
-"grund": "",
-"sha1": "ce09f3ade4fed96000e727c3bd5a4f1f8805cd42"
+"von": "18.0",
+"bis": "999",
+"grund": ""
 },
 "rainbows-foliage": {
 "sha1": "bdf87562ae85617ae6f7cdfd41bc4d281ad36a7b",

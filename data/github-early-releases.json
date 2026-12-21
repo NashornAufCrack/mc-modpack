@@ -1357,188 +1357,204 @@
   {
     "slug": "wavey-capes",
     "repo": "tr7zw/WaveyCapes",
-    "cur_ver": "1.11.3",
-    "gh_tag": "1.11.2",
-    "gh_name": "1.11.2(26.3.x-1.16.5)",
-    "published": "2026-09-18",
+    "cur_ver": "1.11.4",
+    "gh_tag": "1.11.3",
+    "gh_name": "1.11.3(26.3.x-1.16.5)",
+    "published": "2026-10-17",
     "prerelease": false,
-    "url": "https://github.com/tr7zw/WaveyCapes/releases/tag/1.11.2",
+    "url": "https://github.com/tr7zw/WaveyCapes/releases/tag/1.11.3",
     "assets": [
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.16.5.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.16.5.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.16.5.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.16.5.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.18.2.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.18.2.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.18.2.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.18.2.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.19.2.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.19.2.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.19.2.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.19.2.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.19.4.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.19.4.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.19.4.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.19.4.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.20.1.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.20.1.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.20.1.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.20.1.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.20.2.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.20.2.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.20.2.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.20.2.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.20.4.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.20.4.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.20.4.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.20.4.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.20.6.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.20.6.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.20.6.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.20.6.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.21.1.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.21.1.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.21.1.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.21.1.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.21.10.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.21.10.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.21.10.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.21.10.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.21.11.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.21.11.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.21.11.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.21.11.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.21.3.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.21.3.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.21.3.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.21.3.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.21.4.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.21.4.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.21.4.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.21.4.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.21.5.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.21.5.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.21.5.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.21.5.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc1.21.8.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc1.21.8.jar"
+        "name": "waveycapes-fabric-1.11.3-mc1.21.8.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc1.21.8.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc26.1.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc26.1.jar"
+        "name": "waveycapes-fabric-1.11.3-mc26.1.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc26.1.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc26.2.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc26.2.jar"
+        "name": "waveycapes-fabric-1.11.3-mc26.2.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc26.2.jar"
       },
       {
-        "name": "waveycapes-fabric-1.11.2-mc26.3.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-fabric-1.11.2-mc26.3.jar"
+        "name": "waveycapes-fabric-1.11.3-mc26.3.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-fabric-1.11.3-mc26.3.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.18.2.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.18.2.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.18.2.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.18.2.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.19.2.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.19.2.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.19.2.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.19.2.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.19.4.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.19.4.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.19.4.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.19.4.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.20.1.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.20.1.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.20.1.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.20.1.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.20.2.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.20.2.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.20.2.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.20.2.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.20.4.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.20.4.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.20.4.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.20.4.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.20.6.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.20.6.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.20.6.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.20.6.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.21.1.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.21.1.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.21.1.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.21.1.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.21.10.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.21.10.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.21.10.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.21.10.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.21.3.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.21.3.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.21.3.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.21.3.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.21.4.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.21.4.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.21.4.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.21.4.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.21.5.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.21.5.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.21.5.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.21.5.jar"
       },
       {
-        "name": "waveycapes-forge-1.11.2-mc1.21.8.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-forge-1.11.2-mc1.21.8.jar"
+        "name": "waveycapes-forge-1.11.3-mc1.21.8.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-forge-1.11.3-mc1.21.8.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc1.20.2.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc1.20.2.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc1.20.2.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc1.20.2.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc1.20.4.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc1.20.4.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc1.20.4.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc1.20.4.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc1.20.6.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc1.20.6.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc1.20.6.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc1.20.6.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc1.21.1.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc1.21.1.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc1.21.1.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc1.21.1.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc1.21.10.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc1.21.10.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc1.21.10.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc1.21.10.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc1.21.11.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc1.21.11.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc1.21.11.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc1.21.11.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc1.21.3.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc1.21.3.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc1.21.3.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc1.21.3.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc1.21.4.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc1.21.4.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc1.21.4.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc1.21.4.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc1.21.5.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc1.21.5.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc1.21.5.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc1.21.5.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc1.21.8.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc1.21.8.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc1.21.8.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc1.21.8.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc26.1.2.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc26.1.2.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc26.1.2.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc26.1.2.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc26.2.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc26.2.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc26.2.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc26.2.jar"
       },
       {
-        "name": "waveycapes-neoforge-1.11.2-mc26.3.jar",
-        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.2/waveycapes-neoforge-1.11.2-mc26.3.jar"
+        "name": "waveycapes-neoforge-1.11.3-mc26.3.jar",
+        "url": "https://github.com/tr7zw/WaveyCapes/releases/download/1.11.3/waveycapes-neoforge-1.11.3-mc26.3.jar"
+      }
+    ]
+  },
+  {
+    "slug": "ping-wheel",
+    "repo": "LukenSkyne/Minecraft-Ping-Wheel",
+    "cur_ver": "1.13.0",
+    "gh_tag": "v1.13.0-neoforge-26.3",
+    "gh_name": "v1.13.0 for NeoForge 26.3",
+    "published": "2026-12-20",
+    "prerelease": false,
+    "url": "https://github.com/LukenSkyne/Minecraft-Ping-Wheel/releases/tag/v1.13.0-neoforge-26.3",
+    "assets": [
+      {
+        "name": "Ping-Wheel-1.13.0-neoforge-26.3.jar",
+        "url": "https://github.com/LukenSkyne/Minecraft-Ping-Wheel/releases/download/v1.13.0-neoforge-26.3/Ping-Wheel-1.13.0-neoforge-26.3.jar"
       }
     ]
   },
@@ -1659,42 +1675,6 @@
       {
         "name": "freecam-neoforge-1.6.0+mc26.4.jar",
         "url": "https://github.com/MinecraftFreecam/Freecam/releases/download/v1.6.0/freecam-neoforge-1.6.0%2Bmc26.4.jar"
-      }
-    ]
-  },
-  {
-    "slug": "better-animations-collection",
-    "repo": "Fuzss/betteranimationscollection",
-    "cur_ver": "26.3.0",
-    "gh_tag": "v26.3.0-mc26.3.x",
-    "gh_name": "v26.3.0-mc26.3.x",
-    "published": "2026-09-27",
-    "prerelease": false,
-    "url": "https://github.com/Fuzss/better-animations-collection/releases/tag/v26.3.0-mc26.3.x",
-    "assets": [
-      {
-        "name": "betteranimationscollection-v26.3.0-mc26.3.x+fabric-javadoc.jar",
-        "url": "https://github.com/Fuzss/better-animations-collection/releases/download/v26.3.0-mc26.3.x/betteranimationscollection-v26.3.0-mc26.3.x%2Bfabric-javadoc.jar"
-      },
-      {
-        "name": "betteranimationscollection-v26.3.0-mc26.3.x+fabric-sources.jar",
-        "url": "https://github.com/Fuzss/better-animations-collection/releases/download/v26.3.0-mc26.3.x/betteranimationscollection-v26.3.0-mc26.3.x%2Bfabric-sources.jar"
-      },
-      {
-        "name": "betteranimationscollection-v26.3.0-mc26.3.x+fabric.jar",
-        "url": "https://github.com/Fuzss/better-animations-collection/releases/download/v26.3.0-mc26.3.x/betteranimationscollection-v26.3.0-mc26.3.x%2Bfabric.jar"
-      },
-      {
-        "name": "betteranimationscollection-v26.3.0-mc26.3.x+neoforge-javadoc.jar",
-        "url": "https://github.com/Fuzss/better-animations-collection/releases/download/v26.3.0-mc26.3.x/betteranimationscollection-v26.3.0-mc26.3.x%2Bneoforge-javadoc.jar"
-      },
-      {
-        "name": "betteranimationscollection-v26.3.0-mc26.3.x+neoforge-sources.jar",
-        "url": "https://github.com/Fuzss/better-animations-collection/releases/download/v26.3.0-mc26.3.x/betteranimationscollection-v26.3.0-mc26.3.x%2Bneoforge-sources.jar"
-      },
-      {
-        "name": "betteranimationscollection-v26.3.0-mc26.3.x+neoforge.jar",
-        "url": "https://github.com/Fuzss/better-animations-collection/releases/download/v26.3.0-mc26.3.x/betteranimationscollection-v26.3.0-mc26.3.x%2Bneoforge.jar"
       }
     ]
   },
@@ -2204,17 +2184,6 @@
         "url": "https://github.com/Fuzss/leaves-be-gone/releases/download/v26.3.0-mc26.3.x/leavesbegone-v26.3.0-mc26.3.x%2Bneoforge.jar"
       }
     ]
-  },
-  {
-    "slug": "matcha-flavoured",
-    "repo": "kleiwright/matcha-flavoured",
-    "cur_ver": "1.12.10+mod",
-    "gh_tag": "full_release",
-    "gh_name": "1.12.5",
-    "published": "2026-10-11",
-    "prerelease": false,
-    "url": "https://github.com/kleiwright/matcha-flavoured/releases/tag/full_release",
-    "assets": []
   },
   {
     "slug": "living-horizon",
@@ -3504,42 +3473,6 @@
     ]
   },
   {
-    "slug": "configured-defaults",
-    "repo": "Fuzss/configureddefaults",
-    "cur_ver": "26.3.0",
-    "gh_tag": "v26.3.0-mc26.3.x",
-    "gh_name": "v26.3.0-mc26.3.x",
-    "published": "2026-09-22",
-    "prerelease": false,
-    "url": "https://github.com/Fuzss/configured-defaults/releases/tag/v26.3.0-mc26.3.x",
-    "assets": [
-      {
-        "name": "configureddefaults-v26.3.0-mc26.3.x+fabric-javadoc.jar",
-        "url": "https://github.com/Fuzss/configured-defaults/releases/download/v26.3.0-mc26.3.x/configureddefaults-v26.3.0-mc26.3.x%2Bfabric-javadoc.jar"
-      },
-      {
-        "name": "configureddefaults-v26.3.0-mc26.3.x+fabric-sources.jar",
-        "url": "https://github.com/Fuzss/configured-defaults/releases/download/v26.3.0-mc26.3.x/configureddefaults-v26.3.0-mc26.3.x%2Bfabric-sources.jar"
-      },
-      {
-        "name": "configureddefaults-v26.3.0-mc26.3.x+fabric.jar",
-        "url": "https://github.com/Fuzss/configured-defaults/releases/download/v26.3.0-mc26.3.x/configureddefaults-v26.3.0-mc26.3.x%2Bfabric.jar"
-      },
-      {
-        "name": "configureddefaults-v26.3.0-mc26.3.x+neoforge-javadoc.jar",
-        "url": "https://github.com/Fuzss/configured-defaults/releases/download/v26.3.0-mc26.3.x/configureddefaults-v26.3.0-mc26.3.x%2Bneoforge-javadoc.jar"
-      },
-      {
-        "name": "configureddefaults-v26.3.0-mc26.3.x+neoforge-sources.jar",
-        "url": "https://github.com/Fuzss/configured-defaults/releases/download/v26.3.0-mc26.3.x/configureddefaults-v26.3.0-mc26.3.x%2Bneoforge-sources.jar"
-      },
-      {
-        "name": "configureddefaults-v26.3.0-mc26.3.x+neoforge.jar",
-        "url": "https://github.com/Fuzss/configured-defaults/releases/download/v26.3.0-mc26.3.x/configureddefaults-v26.3.0-mc26.3.x%2Bneoforge.jar"
-      }
-    ]
-  },
-  {
     "slug": "overflowing-bars",
     "repo": "Fuzss/overflowingbars",
     "cur_ver": "26.3.0",
@@ -3971,42 +3904,6 @@
     ]
   },
   {
-    "slug": "block-runner",
-    "repo": "Fuzss/blockrunner",
-    "cur_ver": "26.3.0",
-    "gh_tag": "v26.3.0-mc26.3.x",
-    "gh_name": "v26.3.0-mc26.3.x",
-    "published": "2026-09-23",
-    "prerelease": false,
-    "url": "https://github.com/Fuzss/block-runner/releases/tag/v26.3.0-mc26.3.x",
-    "assets": [
-      {
-        "name": "blockrunner-v26.3.0-mc26.3.x+fabric-javadoc.jar",
-        "url": "https://github.com/Fuzss/block-runner/releases/download/v26.3.0-mc26.3.x/blockrunner-v26.3.0-mc26.3.x%2Bfabric-javadoc.jar"
-      },
-      {
-        "name": "blockrunner-v26.3.0-mc26.3.x+fabric-sources.jar",
-        "url": "https://github.com/Fuzss/block-runner/releases/download/v26.3.0-mc26.3.x/blockrunner-v26.3.0-mc26.3.x%2Bfabric-sources.jar"
-      },
-      {
-        "name": "blockrunner-v26.3.0-mc26.3.x+fabric.jar",
-        "url": "https://github.com/Fuzss/block-runner/releases/download/v26.3.0-mc26.3.x/blockrunner-v26.3.0-mc26.3.x%2Bfabric.jar"
-      },
-      {
-        "name": "blockrunner-v26.3.0-mc26.3.x+neoforge-javadoc.jar",
-        "url": "https://github.com/Fuzss/block-runner/releases/download/v26.3.0-mc26.3.x/blockrunner-v26.3.0-mc26.3.x%2Bneoforge-javadoc.jar"
-      },
-      {
-        "name": "blockrunner-v26.3.0-mc26.3.x+neoforge-sources.jar",
-        "url": "https://github.com/Fuzss/block-runner/releases/download/v26.3.0-mc26.3.x/blockrunner-v26.3.0-mc26.3.x%2Bneoforge-sources.jar"
-      },
-      {
-        "name": "blockrunner-v26.3.0-mc26.3.x+neoforge.jar",
-        "url": "https://github.com/Fuzss/block-runner/releases/download/v26.3.0-mc26.3.x/blockrunner-v26.3.0-mc26.3.x%2Bneoforge.jar"
-      }
-    ]
-  },
-  {
     "slug": "quick-pack",
     "repo": "DrexHD/quick-pack",
     "cur_ver": "fabric-1.5.2+26.3",
@@ -4025,96 +3922,96 @@
   {
     "slug": "tweakermore",
     "repo": "Fallen-Breath/tweakermore",
-    "cur_ver": "v3.34.0-mc26.3",
-    "gh_tag": "v3.34.0",
-    "gh_name": "TweakerMore v3.34.0",
-    "published": "2026-12-12",
+    "cur_ver": "v3.35.0-mc26.3",
+    "gh_tag": "v3.35.0",
+    "gh_name": "TweakerMore v3.35.0",
+    "published": "2026-12-20",
     "prerelease": false,
-    "url": "https://github.com/Fallen-Breath/tweakermore/releases/tag/v3.34.0",
+    "url": "https://github.com/Fallen-Breath/tweakermore/releases/tag/v3.35.0",
     "assets": [
       {
-        "name": "tweakermore-v3.34.0-mc1.14.4.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.14.4.jar"
+        "name": "tweakermore-v3.35.0-mc1.14.4.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.14.4.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.15.2.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.15.2.jar"
+        "name": "tweakermore-v3.35.0-mc1.15.2.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.15.2.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.16.5.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.16.5.jar"
+        "name": "tweakermore-v3.35.0-mc1.16.5.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.16.5.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.17.1.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.17.1.jar"
+        "name": "tweakermore-v3.35.0-mc1.17.1.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.17.1.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.18.2.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.18.2.jar"
+        "name": "tweakermore-v3.35.0-mc1.18.2.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.18.2.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.19.4.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.19.4.jar"
+        "name": "tweakermore-v3.35.0-mc1.19.4.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.19.4.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.20.1.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.20.1.jar"
+        "name": "tweakermore-v3.35.0-mc1.20.1.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.20.1.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.20.2.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.20.2.jar"
+        "name": "tweakermore-v3.35.0-mc1.20.2.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.20.2.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.20.4.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.20.4.jar"
+        "name": "tweakermore-v3.35.0-mc1.20.4.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.20.4.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.20.6.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.20.6.jar"
+        "name": "tweakermore-v3.35.0-mc1.20.6.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.20.6.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.21.1.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.21.1.jar"
+        "name": "tweakermore-v3.35.0-mc1.21.1.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.21.1.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.21.10.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.21.10.jar"
+        "name": "tweakermore-v3.35.0-mc1.21.10.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.21.10.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.21.11.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.21.11.jar"
+        "name": "tweakermore-v3.35.0-mc1.21.11.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.21.11.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.21.3.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.21.3.jar"
+        "name": "tweakermore-v3.35.0-mc1.21.3.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.21.3.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.21.4.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.21.4.jar"
+        "name": "tweakermore-v3.35.0-mc1.21.4.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.21.4.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.21.5.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.21.5.jar"
+        "name": "tweakermore-v3.35.0-mc1.21.5.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.21.5.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc1.21.8.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc1.21.8.jar"
+        "name": "tweakermore-v3.35.0-mc1.21.8.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc1.21.8.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc26.1.2.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc26.1.2.jar"
+        "name": "tweakermore-v3.35.0-mc26.1.2.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc26.1.2.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc26.2.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc26.2.jar"
+        "name": "tweakermore-v3.35.0-mc26.2.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc26.2.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc26.3.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc26.3.jar"
+        "name": "tweakermore-v3.35.0-mc26.3.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc26.3.jar"
       },
       {
-        "name": "tweakermore-v3.34.0-mc26.4.jar",
-        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.34.0/tweakermore-v3.34.0-mc26.4.jar"
+        "name": "tweakermore-v3.35.0-mc26.4.1.jar",
+        "url": "https://github.com/Fallen-Breath/tweakermore/releases/download/v3.35.0/tweakermore-v3.35.0-mc26.4.1.jar"
       }
     ]
   },
@@ -4157,7 +4054,7 @@
   {
     "slug": "more-mobs",
     "repo": "Tschipcraft/more_mobs",
-    "cur_ver": "1.5.11+mod",
+    "cur_ver": "1.5.12+mod",
     "gh_tag": "v1.5.11",
     "gh_name": "Release v1.5.11",
     "published": "2026-09-15",
@@ -4299,42 +4196,6 @@
       {
         "name": "universalenchants-v26.3.2-mc26.3.x+neoforge.jar",
         "url": "https://github.com/Fuzss/universal-enchants/releases/download/v26.3.2-mc26.3.x/universalenchants-v26.3.2-mc26.3.x%2Bneoforge.jar"
-      }
-    ]
-  },
-  {
-    "slug": "armor-statues",
-    "repo": "Fuzss/armorstatues",
-    "cur_ver": "26.3.0",
-    "gh_tag": "v26.3.0-mc26.3.x",
-    "gh_name": "v26.3.0-mc26.3.x",
-    "published": "2026-09-22",
-    "prerelease": false,
-    "url": "https://github.com/Fuzss/armor-statues/releases/tag/v26.3.0-mc26.3.x",
-    "assets": [
-      {
-        "name": "armorstatues-v26.3.0-mc26.3.x+fabric-javadoc.jar",
-        "url": "https://github.com/Fuzss/armor-statues/releases/download/v26.3.0-mc26.3.x/armorstatues-v26.3.0-mc26.3.x%2Bfabric-javadoc.jar"
-      },
-      {
-        "name": "armorstatues-v26.3.0-mc26.3.x+fabric-sources.jar",
-        "url": "https://github.com/Fuzss/armor-statues/releases/download/v26.3.0-mc26.3.x/armorstatues-v26.3.0-mc26.3.x%2Bfabric-sources.jar"
-      },
-      {
-        "name": "armorstatues-v26.3.0-mc26.3.x+fabric.jar",
-        "url": "https://github.com/Fuzss/armor-statues/releases/download/v26.3.0-mc26.3.x/armorstatues-v26.3.0-mc26.3.x%2Bfabric.jar"
-      },
-      {
-        "name": "armorstatues-v26.3.0-mc26.3.x+neoforge-javadoc.jar",
-        "url": "https://github.com/Fuzss/armor-statues/releases/download/v26.3.0-mc26.3.x/armorstatues-v26.3.0-mc26.3.x%2Bneoforge-javadoc.jar"
-      },
-      {
-        "name": "armorstatues-v26.3.0-mc26.3.x+neoforge-sources.jar",
-        "url": "https://github.com/Fuzss/armor-statues/releases/download/v26.3.0-mc26.3.x/armorstatues-v26.3.0-mc26.3.x%2Bneoforge-sources.jar"
-      },
-      {
-        "name": "armorstatues-v26.3.0-mc26.3.x+neoforge.jar",
-        "url": "https://github.com/Fuzss/armor-statues/releases/download/v26.3.0-mc26.3.x/armorstatues-v26.3.0-mc26.3.x%2Bneoforge.jar"
       }
     ]
   },
@@ -4538,22 +4399,6 @@
       {
         "name": "moremousetweaks-neoforge-2.104.0+26.3.jar",
         "url": "https://github.com/TerminalMC/MoreMouseTweaks/releases/download/v2.104.0%2B26.3-neoforge/moremousetweaks-neoforge-2.104.0%2B26.3.jar"
-      }
-    ]
-  },
-  {
-    "slug": "multi-key-bindings",
-    "repo": "kennybc/multi-key-bindings",
-    "cur_ver": "1.3.5+26.3",
-    "gh_tag": "1.4.1+26.3",
-    "gh_name": "Release 1.4.1+26.3",
-    "published": "2026-11-16",
-    "prerelease": false,
-    "url": "https://github.com/kennybc/multi-key-bindings/releases/tag/1.4.1%2B26.3",
-    "assets": [
-      {
-        "name": "multi-key-bindings-1.4.1+26.3.jar",
-        "url": "https://github.com/kennybc/multi-key-bindings/releases/download/1.4.1%2B26.3/multi-key-bindings-1.4.1%2B26.3.jar"
       }
     ]
   },
@@ -6477,45 +6322,9 @@
     ]
   },
   {
-    "slug": "better-tridents",
-    "repo": "Fuzss/bettertridents",
-    "cur_ver": "26.3.2",
-    "gh_tag": "v26.3.2-mc26.3.x",
-    "gh_name": "v26.3.2-mc26.3.x",
-    "published": "2026-12-06",
-    "prerelease": false,
-    "url": "https://github.com/Fuzss/better-tridents/releases/tag/v26.3.2-mc26.3.x",
-    "assets": [
-      {
-        "name": "bettertridents-v26.3.2-mc26.3.x+fabric-javadoc.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bfabric-javadoc.jar"
-      },
-      {
-        "name": "bettertridents-v26.3.2-mc26.3.x+fabric-sources.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bfabric-sources.jar"
-      },
-      {
-        "name": "bettertridents-v26.3.2-mc26.3.x+fabric.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bfabric.jar"
-      },
-      {
-        "name": "bettertridents-v26.3.2-mc26.3.x+neoforge-javadoc.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bneoforge-javadoc.jar"
-      },
-      {
-        "name": "bettertridents-v26.3.2-mc26.3.x+neoforge-sources.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bneoforge-sources.jar"
-      },
-      {
-        "name": "bettertridents-v26.3.2-mc26.3.x+neoforge.jar",
-        "url": "https://github.com/Fuzss/better-tridents/releases/download/v26.3.2-mc26.3.x/bettertridents-v26.3.2-mc26.3.x%2Bneoforge.jar"
-      }
-    ]
-  },
-  {
     "slug": "mns-moogs-nether-structures",
     "repo": "FinnSetchell/MoogsNetherStructures2",
-    "cur_ver": "3.2.1",
+    "cur_ver": "3.2.2",
     "gh_tag": "3.2.0-1.21",
     "gh_name": "3.2.0-1.21",
     "published": "2026-12-11",
@@ -6919,20 +6728,20 @@
   {
     "slug": "slabbed",
     "repo": "peetsamods/slabbed",
-    "cur_ver": "0.8.0-alpha+26.2-26.3",
-    "gh_tag": "slabbed-0.8.0-alpha+26.2-26.3",
-    "gh_name": "Slabbed 0.8.0-alpha+26.2-26.3",
-    "published": "2026-12-13",
+    "cur_ver": "0.9.0-alpha+26.2-26.3",
+    "gh_tag": "slabbed-0.9.0-alpha+26.2-26.3",
+    "gh_name": "Slabbed 0.9.0-alpha+26.2-26.3",
+    "published": "2026-12-20",
     "prerelease": true,
-    "url": "https://github.com/peetsamods/slabbed/releases/tag/slabbed-0.8.0-alpha%2B26.2-26.3",
+    "url": "https://github.com/peetsamods/slabbed/releases/tag/slabbed-0.9.0-alpha%2B26.2-26.3",
     "assets": [
       {
-        "name": "slabbed-0.8.0-alpha+26.2-26.3-sources.jar",
-        "url": "https://github.com/peetsamods/slabbed/releases/download/slabbed-0.8.0-alpha%2B26.2-26.3/slabbed-0.8.0-alpha%2B26.2-26.3-sources.jar"
+        "name": "slabbed-0.9.0-alpha+26.2-26.3-sources.jar",
+        "url": "https://github.com/peetsamods/slabbed/releases/download/slabbed-0.9.0-alpha%2B26.2-26.3/slabbed-0.9.0-alpha%2B26.2-26.3-sources.jar"
       },
       {
-        "name": "slabbed-0.8.0-alpha+26.2-26.3.jar",
-        "url": "https://github.com/peetsamods/slabbed/releases/download/slabbed-0.8.0-alpha%2B26.2-26.3/slabbed-0.8.0-alpha%2B26.2-26.3.jar"
+        "name": "slabbed-0.9.0-alpha+26.2-26.3.jar",
+        "url": "https://github.com/peetsamods/slabbed/releases/download/slabbed-0.9.0-alpha%2B26.2-26.3/slabbed-0.9.0-alpha%2B26.2-26.3.jar"
       }
     ]
   },
