@@ -448,10 +448,10 @@
 "grund": ""
 },
 "visual-effects-plus": {
-"sha1": "1276f91672f9f7f9a94b3a194c6edaeda54843e2",
+"sha1": "921748255e1b085ff0da0d5527a7d285841c991d",
 "ok": true,
-"von": 97.1,
-"bis": 97.1,
+"von": "97.1",
+"bis": "97.1",
 "grund": ""
 },
 "tools-and-utils": {
@@ -462,7 +462,7 @@
 "grund": ""
 },
 "nautilus3d": {
-"sha1": "762af56acb74c93bb7df4d023354796c1b9f811c",
+"sha1": "99ed8a8e6e426e292142d7ea780f75ca2ad4e91f",
 "ok": true,
 "von": "92.0",
 "bis": "106",
