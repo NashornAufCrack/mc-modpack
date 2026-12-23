@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-22T11:36:27.046Z",
+ "stand": "2026-12-23T11:30:22.877Z",
  "eintraege": 726,
- "mitBildern": 646,
+ "mitBildern": 647,
  "hdOderVideo": 622,
  "mitVideoSicher": 447,
  "mitVideoReview": 305,
@@ -12,6 +12,6 @@
   "YouTube-Suchen in diesem Lauf: 0, noch offen: 0",
   "yt-dlp-Suchen: 0, mit Treffer: 0, noch offen: 0",
   "GitHub-README: 0 Repos geprüft, 0 mit Bildern",
-  "Auflösung gemessen: 0 Bilder"
+  "Auflösung gemessen: 23 Bilder"
  ]
 }

@@ -679,7 +679,7 @@
 "grund": ""
 },
 "ashen": {
-"sha1": "3e5445059463a2ede01ee74fdbc3462c8704aa11",
+"sha1": "103fd85b6fb9117ef60c2d86a9919c2fcc60700f",
 "ok": true,
 "von": "22.0",
 "bis": "1000.0",
@@ -839,7 +839,7 @@
 "grund": ""
 },
 "sophies-enchants": {
-"sha1": "e113c0a26c3b3bd2a00681baef78559a4f9bdbe2",
+"sha1": "eec6f14e752046c5afad2b3fa87623f100eddc93",
 "ok": true,
 "von": "88.0",
 "bis": "900",
@@ -1287,10 +1287,10 @@
 "grund": ""
 },
 "realiscraft-je-realistic-default-textures-1.1.0": {
-"sha1": "0bc56229e0aecb5d151f2c1291f31d15f0bf980b",
+"sha1": "ff58e599a613aa2beedbc30fc90f613c6e3b3c67",
 "ok": true,
 "von": "84.0",
-"bis": "99",
+"bis": "104",
 "grund": ""
 },
 "glowing-emissive-ores": {

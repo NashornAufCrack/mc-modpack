@@ -4402,40 +4402,40 @@
   {
     "slug": "better-boat-movement",
     "repo": "btwonion/better-boat-movement",
-    "cur_ver": "3.2.0-26.3+fabric",
-    "gh_tag": "3.2.0",
-    "gh_name": "v3.2.0",
-    "published": "2026-12-08",
+    "cur_ver": "3.2.1-26.3+fabric",
+    "gh_tag": "3.2.1",
+    "gh_name": "v3.2.1",
+    "published": "2026-12-23",
     "prerelease": false,
-    "url": "https://github.com/btwonion/better-boat-movement/releases/tag/3.2.0",
+    "url": "https://github.com/btwonion/better-boat-movement/releases/tag/3.2.1",
     "assets": [
       {
-        "name": "better-boat-movement-3.2.0-26.1+fabric.jar",
-        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.0/better-boat-movement-3.2.0-26.1%2Bfabric.jar"
+        "name": "better-boat-movement-3.2.1-26.1+fabric.jar",
+        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.1/better-boat-movement-3.2.1-26.1%2Bfabric.jar"
       },
       {
-        "name": "better-boat-movement-3.2.0-26.1+neoforge.jar",
-        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.0/better-boat-movement-3.2.0-26.1%2Bneoforge.jar"
+        "name": "better-boat-movement-3.2.1-26.1+neoforge.jar",
+        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.1/better-boat-movement-3.2.1-26.1%2Bneoforge.jar"
       },
       {
-        "name": "better-boat-movement-3.2.0-26.1+paper.jar",
-        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.0/better-boat-movement-3.2.0-26.1%2Bpaper.jar"
+        "name": "better-boat-movement-3.2.1-26.1+paper.jar",
+        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.1/better-boat-movement-3.2.1-26.1%2Bpaper.jar"
       },
       {
-        "name": "better-boat-movement-3.2.0-26.3+fabric.jar",
-        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.0/better-boat-movement-3.2.0-26.3%2Bfabric.jar"
+        "name": "better-boat-movement-3.2.1-26.3+fabric.jar",
+        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.1/better-boat-movement-3.2.1-26.3%2Bfabric.jar"
       },
       {
-        "name": "better-boat-movement-3.2.0-26.3+neoforge.jar",
-        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.0/better-boat-movement-3.2.0-26.3%2Bneoforge.jar"
+        "name": "better-boat-movement-3.2.1-26.3+neoforge.jar",
+        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.1/better-boat-movement-3.2.1-26.3%2Bneoforge.jar"
       },
       {
-        "name": "better-boat-movement-3.2.0-26.4+fabric.jar",
-        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.0/better-boat-movement-3.2.0-26.4%2Bfabric.jar"
+        "name": "better-boat-movement-3.2.1-26.4+fabric.jar",
+        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.1/better-boat-movement-3.2.1-26.4%2Bfabric.jar"
       },
       {
-        "name": "better-boat-movement-3.2.0-26.4+neoforge.jar",
-        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.0/better-boat-movement-3.2.0-26.4%2Bneoforge.jar"
+        "name": "better-boat-movement-3.2.1-26.4+neoforge.jar",
+        "url": "https://github.com/btwonion/better-boat-movement/releases/download/3.2.1/better-boat-movement-3.2.1-26.4%2Bneoforge.jar"
       }
     ]
   },
@@ -5068,6 +5068,38 @@
       {
         "name": "carpet-ams-addition-v26.4.1-mc26.4.1.jar",
         "url": "https://github.com/Minecraft-AMS/Carpet-AMS-Addition/releases/download/v26.4.1/carpet-ams-addition-v26.4.1-mc26.4.1.jar"
+      }
+    ]
+  },
+  {
+    "slug": "carpet-org-addition",
+    "repo": "fcsailboat/Carpet-Org-Addition",
+    "cur_ver": "1.47.1",
+    "gh_tag": "v1.47.0",
+    "gh_name": "carpet-org-addition-v1.47.0",
+    "published": "2026-12-07",
+    "prerelease": false,
+    "url": "https://github.com/fcsailboat/Carpet-Org-Addition/releases/tag/v1.47.0",
+    "assets": [
+      {
+        "name": "carpet-org-addition-mc26.1.x-v1.47.0-2612072120.jar",
+        "url": "https://github.com/fcsailboat/Carpet-Org-Addition/releases/download/v1.47.0/carpet-org-addition-mc26.1.x-v1.47.0-2612072120.jar"
+      },
+      {
+        "name": "carpet-org-addition-mc26.2.x-v1.47.0-2612072120.jar",
+        "url": "https://github.com/fcsailboat/Carpet-Org-Addition/releases/download/v1.47.0/carpet-org-addition-mc26.2.x-v1.47.0-2612072120.jar"
+      },
+      {
+        "name": "carpet-org-addition-mc26.3.x-v1.47.0-2612072121.jar",
+        "url": "https://github.com/fcsailboat/Carpet-Org-Addition/releases/download/v1.47.0/carpet-org-addition-mc26.3.x-v1.47.0-2612072121.jar"
+      },
+      {
+        "name": "carpet-org-addition-mc26.4.x-v1.47.0-2612091929.jar",
+        "url": "https://github.com/fcsailboat/Carpet-Org-Addition/releases/download/v1.47.0/carpet-org-addition-mc26.4.x-v1.47.0-2612091929.jar"
+      },
+      {
+        "name": "carpet-org-addition-mc26.4.x-v1.47.0-2612182344.jar",
+        "url": "https://github.com/fcsailboat/Carpet-Org-Addition/releases/download/v1.47.0/carpet-org-addition-mc26.4.x-v1.47.0-2612182344.jar"
       }
     ]
   },
@@ -5941,60 +5973,68 @@
   {
     "slug": "beautify-refabricated",
     "repo": "Suel-ki/beautify-stonecutter",
-    "cur_ver": "3.7.5-fabric+26.3",
-    "gh_tag": "3.7.5",
-    "gh_name": "beautify-stonecutter 3.7.5",
-    "published": "2026-12-07",
+    "cur_ver": "3.7.6-fabric+26.3",
+    "gh_tag": "3.7.6",
+    "gh_name": "beautify-stonecutter 3.7.6",
+    "published": "2026-12-23",
     "prerelease": false,
-    "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/tag/3.7.5",
+    "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/tag/3.7.6",
     "assets": [
       {
-        "name": "beautify-3.7.5-fabric+1.20.1-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.20.1-sources.jar"
+        "name": "beautify-3.7.6-fabric+1.20.1-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B1.20.1-sources.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+1.20.1.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.20.1.jar"
+        "name": "beautify-3.7.6-fabric+1.20.1.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B1.20.1.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+1.21.1-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.21.1-sources.jar"
+        "name": "beautify-3.7.6-fabric+1.21.1-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B1.21.1-sources.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+1.21.1.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.21.1.jar"
+        "name": "beautify-3.7.6-fabric+1.21.1.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B1.21.1.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+1.21.11-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.21.11-sources.jar"
+        "name": "beautify-3.7.6-fabric+1.21.11-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B1.21.11-sources.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+1.21.11.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B1.21.11.jar"
+        "name": "beautify-3.7.6-fabric+1.21.11.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B1.21.11.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+26.1.2-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.1.2-sources.jar"
+        "name": "beautify-3.7.6-fabric+26.1.2-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B26.1.2-sources.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+26.1.2.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.1.2.jar"
+        "name": "beautify-3.7.6-fabric+26.1.2.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B26.1.2.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+26.2-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.2-sources.jar"
+        "name": "beautify-3.7.6-fabric+26.2-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B26.2-sources.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+26.2.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.2.jar"
+        "name": "beautify-3.7.6-fabric+26.2.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B26.2.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+26.3-sources.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.3-sources.jar"
+        "name": "beautify-3.7.6-fabric+26.3-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B26.3-sources.jar"
       },
       {
-        "name": "beautify-3.7.5-fabric+26.3.jar",
-        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.5/beautify-3.7.5-fabric%2B26.3.jar"
+        "name": "beautify-3.7.6-fabric+26.3.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B26.3.jar"
+      },
+      {
+        "name": "beautify-3.7.6-fabric+26.4.1-sources.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B26.4.1-sources.jar"
+      },
+      {
+        "name": "beautify-3.7.6-fabric+26.4.1.jar",
+        "url": "https://github.com/Suel-ki/beautify-stonecutter/releases/download/3.7.6/beautify-3.7.6-fabric%2B26.4.1.jar"
       }
     ]
   },

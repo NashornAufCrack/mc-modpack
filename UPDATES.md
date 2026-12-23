@@ -1,6 +1,6 @@
 # Update-Stand (26.3)
 
-Zuletzt geprüft: 2026-12-22
+Zuletzt geprüft: 2026-12-23
 
 ## Neue Versionen in den letzten 7 Tagen (automatisch übernommen)
 
@@ -172,9 +172,23 @@ Zuletzt geprüft: 2026-12-22
 - 2026-12-22: **Visual Effects+** (Resource Pack) 1.4.0 → 1.5.1 (beta)
 - 2026-12-22: **Nautilus 3D** (Resource Pack) 26.3 → 26.4
 - 2026-12-22: **Sit Anywhere!** (Datapack) 3.1.0+mc1.19.4-26.3 → 3.1.0+mc1.19.4-26.4
+- 2026-12-23: **Smooth Scrolling** (Mod) 3.0.3 → 3.0.4
+- 2026-12-23: **Carpet Org Addition** (Mod) 1.47.0 → 1.47.1
+- 2026-12-23: **TT20 (TPS Fixer)** (Mod) 0.9.3 → 0.9.4
+- 2026-12-23: **Better Boat Movement** (Mod) 3.2.0-26.3+fabric → 3.2.1-26.3+fabric
+- 2026-12-23: **BetterEnd** (Mod) 26.302.2 → 26.303.0
+- 2026-12-23: **BetterNether** (Mod) 26.302.2 → 26.303.0
+- 2026-12-23: **Beautify: Refabricated** (Mod) 3.7.5-fabric+26.3 → 3.7.6-fabric+26.3
+- 2026-12-23: **skyocean** (Mod) 1.19.0 → 1.19.1
+- 2026-12-23: **worldweaver** (Mod) 26.302.2 → 26.303.0
+- 2026-12-23: **BCLib** (Mod) 26.302.2 → 26.303.0
+- 2026-12-23: **Hotwire** (Mod) 0.9.8.2-beta.5+mc26.1-26.4 → 0.9.8.2-beta.6+mc26.1-26.4 (beta)
+- 2026-12-23: **ashen** (Resource Pack) 1.18 → 1.18.1
+- 2026-12-23: **sophies-enchants** (Resource Pack) 2.3.2 → 2.3.3
+- 2026-12-23: **realiscraft-je-realistic-default-textures-1.1.0** (Resource Pack) 1.43.2 → 1.43.3
 
 
-## Verfügbar, aber nicht automatisch übernommen (27)
+## Verfügbar, aber nicht automatisch übernommen (28)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-fabric (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (nvidium erfordert sodium (['0.9.2', '0.9.3']), im Core-Modpack ist aber 0.9.4+mc26.3) – wird täglich neu geprüft)
 - More Culling: 1.9.1 → 1.9.2 (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium mc26.3-0.9.2-fabric (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
@@ -195,8 +209,9 @@ Zuletzt geprüft: 2026-12-22
 - Async: 0.2.5+alpha-26.3 → 0.2.6-hotfix+alpha-26.3 (Quarantäne: MixinTargetAlreadyLoadedException: utils.FastUtilSynchronizeMixin (Runtime-Start-Test 46575017319))
 - Fast Noise: 1.1.3+26.3 → 1.1.4+26.3 (nur als beta)
 - jei: 31.14.0.72 → 31.25.0.136 (nur als beta)
-- viaversion: 5.13.2 → 5.13.3-SNAPSHOT+1171 (nur als beta)
+- viaversion: 5.13.2 → 5.13.3-SNAPSHOT+1176 (nur als beta)
 - x-plus-autofish: 1.5.1-fabric-mc26.3 → 2.0.0-fabric-mc26.3 (nur als beta)
+- viabackwards: 5.13.2 → 5.13.3-SNAPSHOT+690 (nur als beta)
 - 3D Harnesses x Fresh Animations: 3.0.1 → 3.0.2 (nur als beta)
 - gen-assets: 0.7.0 → 0.7.1 (Quarantäne: Pack-Format 42.0–92, 26.3 braucht 97.1)
 - just-colored-lighting: 1.0.2 → 1.0.3 (nur als beta)
@@ -677,11 +692,8 @@ Sortiert nach Alter der aktuellen Datei.
 - Subtle Effects: 1.15.3 (seit 2026-11-17)
 - Cinematic Respawn: 26.3-fabric-1.5.0 (seit 2026-11-18)
 - Dungeons and Taverns: 6.2.0+mod (seit 2026-11-18)
-- TT20 (TPS Fixer): 0.9.3 (seit 2026-11-18)
 - Raise Sound Limit Simplified: 1.4.1 (seit 2026-11-19)
 - ServerCore: 1.5.21+26.3 (seit 2026-11-19)
-- BetterEnd: 26.302.2 (seit 2026-11-19)
-- BetterNether: 26.302.2 (seit 2026-11-19)
 - No Chat Reports: Fabric-MC26.3-v2.21.3 (seit 2026-11-20)
 - quick pack: fabric-1.5.2+26.3 (seit 2026-11-20)
 - EnhancedVisuals: 1.8.36 (seit 2026-11-20)
@@ -736,8 +748,6 @@ Sortiert nach Alter der aktuellen Datei.
 - LambDynamicLights: 4.13.1+26.3 (seit 2026-12-07)
 - Snow Under Trees: v1.7.1 (seit 2026-12-07)
 - Iris/Oculus Shader Folder: 1.4.5-fabric (seit 2026-12-07)
-- Carpet Org Addition: 1.47.0 (seit 2026-12-07)
-- Beautify: Refabricated: 3.7.5-fabric+26.3 (seit 2026-12-07)
 - Ice Caves Backport: 0.1.11.1+26.3-fabric (seit 2026-12-07)
 - Lumenite Shaders: 2.29.25 (seit 2026-12-07)
 - Lithium: mc26.3-0.26.6-fabric (seit 2026-12-08)
@@ -754,7 +764,6 @@ Sortiert nach Alter der aktuellen Datei.
 - spark: 1.10.199-fabric (seit 2026-12-08)
 - Horseman: 1.7.9 (seit 2026-12-08)
 - 2032 World Height: 1.4+mod (seit 2026-12-08)
-- Better Boat Movement: 3.2.0-26.3+fabric (seit 2026-12-08)
 - Eroding Stone Entities: 26.3.0-5.0-fabric+forge+neo (seit 2026-12-08)
 - More Armor Trims: 1.5.4.1-26.3 (seit 2026-12-08)
 - Enchantment Outlines: 2.0.1 (seit 2026-12-08)
@@ -853,23 +862,28 @@ Sortiert nach Alter der aktuellen Datei.
 - Rechiseled: 1.3.0-fabric-mc26.3 (seit 2026-12-14)
 - Fresh Ores and Ingots: 1.5 (seit 2026-12-14)
 - Grim kingdoms: Lost structures & ruins Vanilla Edition: 2.0.2 (seit 2026-12-14)
+- Variants & Ventures: fabric-1.0.31+mc26.3 (seit 2026-12-15)
+- Advanced Loot Info (ALI): 26.3-3.0.0 (seit 2026-12-15)
+- Skyboxify: 3.6.1 (seit 2026-12-15)
+- Emotecraft: 3.6.0-b.build.182+mc26.1-26.4 (seit 2026-12-15)
+- XK Redstone Display: v26.4 (seit 2026-12-15)
+- Jacaranda - Enchantment Outlines: 1.2.0 (seit 2026-12-15)
 
 ## Nächste Minecraft-Version 26.4
 
-64 von 79 empfohlenen Inhalten sind bereit.
+65 von 79 empfohlenen Inhalten sind bereit.
 
-- fehlt noch: Not Enough Crashes
-- fehlt noch: Fast Noise
-- fehlt noch: Terralith
-- fehlt noch: ResourcePackCached
-- fehlt noch: Subtle Effects
-- fehlt noch: Photon
-- fehlt noch: Neruina - Ticking Entity Fixer
-- fehlt noch: Voxy
-- fehlt noch: Nvidium
-- fehlt noch: Async
-- fehlt noch: Language Reload
 - fehlt noch: Hyper Punchy
-- fehlt noch: Jump Over Fences
-- fehlt noch: Voxy Seam Fix
+- fehlt noch: Language Reload
 - fehlt noch: Tectonic
+- fehlt noch: Voxy Seam Fix
+- fehlt noch: Jump Over Fences
+- fehlt noch: Fast Noise
+- fehlt noch: Neruina - Ticking Entity Fixer
+- fehlt noch: Not Enough Crashes
+- fehlt noch: Subtle Effects
+- fehlt noch: ResourcePackCached
+- fehlt noch: Voxy
+- fehlt noch: Async
+- fehlt noch: Photon
+- fehlt noch: Terralith
