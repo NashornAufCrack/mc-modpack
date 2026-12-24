@@ -1,48 +1,9 @@
 # Update-Stand (26.3)
 
-Zuletzt geprüft: 2026-12-23
+Zuletzt geprüft: 2026-12-24
 
 ## Neue Versionen in den letzten 7 Tagen (automatisch übernommen)
 
-- 2026-12-16: **Particle Rain** (Mod) v4.0.4+26.3-fabric → v4.0.5+26.3-fabric
-- 2026-12-16: **Wet Sand** (Mod) 0.1.3-26.3-beta → 0.1.4-26.3-beta (beta)
-- 2026-12-16: **Smooth Loading Screen** (Mod) 1.1.2+26.3 → 1.1.3+26.3
-- 2026-12-16: **Friends & Foes** (Mod) fabric-5.0.7+mc26.3 → fabric-5.0.8+mc26.3
-- 2026-12-16: **Variants & Ventures** (Mod) fabric-1.0.30+mc26.3 → fabric-1.0.31+mc26.3
-- 2026-12-16: **libIPN** (Mod) fabric-26.3-6.9.0 → fabric-26.3-6.10.0
-- 2026-12-16: **Advanced Loot Info (ALI)** (Mod) 26.3-2.6.0 → 26.3-3.0.0 (beta)
-- 2026-12-16: **Advanced Core Info (ACI)** (Mod) 26.3-1.6.0 → 26.3-1.7.0 (beta)
-- 2026-12-16: **AutoModpack** (Mod) 5.0.0-rc.8 → 5.0.0-rc.9 (beta)
-- 2026-12-16: **crashpatch** (Mod) v2.3.1 → v2.3.3
-- 2026-12-16: **oneconfig** (Mod) v1.11.3 → v1.12.0
-- 2026-12-16: **Compose Multiplatform** (Mod) v3.1.7 → v3.2.1
-- 2026-12-16: **Swinging Lanterns** (Mod) 26.3-2.1.3 → 26.3-2.1.5
-- 2026-12-16: **Skyboxify** (Mod) 3.6 → 3.6.1
-- 2026-12-16: **xaeroplus** (Mod) 2.37.3+fabric-26.3 → 2.37.4+fabric-26.3
-- 2026-12-16: **Emotecraft** (Mod) 3.6.0-a.build.181+mc26.1-26.4 → 3.6.0-b.build.182+mc26.1-26.4 (beta)
-- 2026-12-16: **Full Brightness Toggle** (Mod) 26.3.0-4.9-fabric+forge+neo → 26.3.0-5.0-fabric+forge+neo
-- 2026-12-16: **Accurate Block Placement Reborn** (Mod) 1.4.9 → 1.4.10
-- 2026-12-16: **gca** (Mod) v2.12.10+build.105 → v2.12.11+build.107
-- 2026-12-16: **Player Animation Library** (Mod) 1.3.0+mc.26.x → 1.3.1+mc.26.x (beta)
-- 2026-12-16: **Hotwire** (Mod) 0.9.7.6-beta.4+mc26.1-26.4 → 0.9.8.1-beta.3+mc26.1-26.4 (beta)
-- 2026-12-16: **Jacaranda - Enchantment Outlines** (Mod) 1.1.0 → 1.2.0 (beta)
-- 2026-12-16: **PolyCompose** (Mod) v3.1.7 → v3.2.1
-- 2026-12-16: **Asphodel API** (Mod) 1.4.3+26.3-fabric → 1.4.4+26.3-fabric
-- 2026-12-16: **Fresh Ores and Ingots** (Resource Pack) 1.4 → 1.5
-- 2026-12-16: **XK Redstone Display** (Resource Pack) 26.3.0 → v26.4
-- 2026-12-16: **realiscraft-je-realistic-default-textures-1.1.0** (Resource Pack) 1.43.1 → 1.43.2
-- 2026-12-16: **Excalibur | Fresh Animations Support** (Resource Pack) 1.10.5_1 → 1.11.2
-- 2026-12-16: **Entity Texture Features** (Mod) 7.2.9-fabric-26.3 → 7.2.10-fabric-26.3
-- 2026-12-16: **Collective** (Mod) 26.3.0-9.0-fabric+forge+neo → 26.3.0-9.1-fabric+forge+neo
-- 2026-12-16: **MossyLib** (Mod) 2.1.0+26.3+fabric → 2.1.1+26.3+fabric
-- 2026-12-16: **Areas** (Mod) 26.3.0-8.0-fabric+forge+neo → 26.3.0-8.1-fabric+forge+neo
-- 2026-12-16: **Countered's Terrain Slabs** (Mod) 3.5.2 → 3.5.3
-- 2026-12-16: **Traveler's Backpack** (Mod) 26.3-11.4.7 → 26.3-11.4.8
-- 2026-12-16: **viaversion** (Mod) 5.13.0 → 5.13.1
-- 2026-12-16: **Healing Campfire** (Mod) 26.3.0-7.1-fabric+forge+neo → 26.3.0-7.2-fabric+forge+neo
-- 2026-12-16: **viabackwards** (Mod) 5.13.0 → 5.13.1
-- 2026-12-16: **Fresh Animations: Extensions** (Resource Pack) 1.10.2 → 1.10.3
-- 2026-12-16: **fresh-animations-details** (Resource Pack) 2.4.1 → 2.4.2
 - 2026-12-17: **Farmer's Delight** (Mod) 26.3-3.6.31 → 26.3-3.6.32
 - 2026-12-17: **GGTU** (Mod) 1.2.4+mc26.3 → 1.2.5+mc26.3
 - 2026-12-17: **MossyLib** (Mod) 2.1.1+26.3+fabric → 2.2.0+26.3+fabric
@@ -186,9 +147,22 @@ Zuletzt geprüft: 2026-12-23
 - 2026-12-23: **ashen** (Resource Pack) 1.18 → 1.18.1
 - 2026-12-23: **sophies-enchants** (Resource Pack) 2.3.2 → 2.3.3
 - 2026-12-23: **realiscraft-je-realistic-default-textures-1.1.0** (Resource Pack) 1.43.2 → 1.43.3
+- 2026-12-24: **C2ME** (Mod) 0.4.2-alpha.0.126+26.3 → 0.4.2-alpha.0.134+26.3 (alpha)
+- 2026-12-24: **Nvidium** (Mod) 0.4.4-beta8-26.3 → 0.4.4-beta9-26.3 (beta)
+- 2026-12-24: **Distant Horizons** (Mod) 3.4.1-26.3 → 3.5.0-26.3
+- 2026-12-24: **Smooth Scrolling** (Mod) 3.0.4 → 3.0.5
+- 2026-12-24: **Collective** (Mod) 26.3.0-9.7-fabric+forge+neo → 26.3.0-9.8-fabric+forge+neo
+- 2026-12-24: **Armor Hud** (Mod) 3.5.1+26.3-fabric → 3.5.3+26.3-fabric
+- 2026-12-24: **Reconnectible Chains** (Mod) 2.7.0+26.3-fabric → 3.0.0+26.3-fabric
+- 2026-12-24: **Carpet AMS Addition** (Mod) mc26.3-v26.4.1 → mc26.3-v26.4.2
+- 2026-12-24: **crate-delight** (Mod) 26.09.15-26.3-fabric → 26.12.22-26.3-fabric
+- 2026-12-24: **chatting** (Mod) v3.2.8 → v3.2.10
+- 2026-12-24: **vanillahud** (Mod) v3.5.25 → v3.5.26
+- 2026-12-24: **Delight Lib** (Mod) 26.09.16-26.3-fabric → 26.12.22-26.2-fabric
+- 2026-12-24: **Ancient Cities** (Mod) 1.6 → 1.7
 
 
-## Verfügbar, aber nicht automatisch übernommen (28)
+## Verfügbar, aber nicht automatisch übernommen (29)
 
 - Sodium: mc26.3-0.9.2-fabric → mc26.3-0.9.4-fabric (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (nvidium erfordert sodium (['0.9.2', '0.9.3']), im Core-Modpack ist aber 0.9.4+mc26.3) – wird täglich neu geprüft)
 - More Culling: 1.9.1 → 1.9.2 (Quarantäne: zurückgehalten: Core-Modpack-Inkompatibilität (moreculling (breaks) schließt Core-Mod sodium mc26.3-0.9.2-fabric (<=0.9.3-beta.1) aus) – wird täglich neu geprüft)
@@ -199,6 +173,7 @@ Zuletzt geprüft: 2026-12-23
 - Visuality: 0.7.15+26.3 → 0.8.0+26.4 (nur als beta)
 - Chunks fade in: v3.0.29-26.3-fabric → v3.0.30-26.3-fabric (Quarantäne: zurückgehalten: inkompatibel mit Core-Modpack (chunks-fade-in erfordert sodium (>=0.9.4), im Katalog ist aber 0.9.2+mc26.3) – wird täglich neu geprüft)
 - Make Bubbles Pop: 0.3.4-fabric → 0.4.0-beta.4 (nur als beta)
+- Streams Reflowing: 2.17.5 → 3.0.0-pre218 (nur als beta)
 - Spyglass Astronomy: 1.0.28-mc26.3 → 1.1.0-mc26.3 (nur als beta)
 - Animatica: 0.6.3+26.3 → 0.7.1+beta.1+26.3-fabric (nur als beta)
 - Detail Armor Bar: 5.3.2-26.3-fabric → 5.3.3-beta.1-26.3-fabric (nur als beta)
@@ -209,9 +184,9 @@ Zuletzt geprüft: 2026-12-23
 - Async: 0.2.5+alpha-26.3 → 0.2.6-hotfix+alpha-26.3 (Quarantäne: MixinTargetAlreadyLoadedException: utils.FastUtilSynchronizeMixin (Runtime-Start-Test 46575017319))
 - Fast Noise: 1.1.3+26.3 → 1.1.4+26.3 (nur als beta)
 - jei: 31.14.0.72 → 31.25.0.136 (nur als beta)
-- viaversion: 5.13.2 → 5.13.3-SNAPSHOT+1176 (nur als beta)
+- viaversion: 5.13.2 → 5.13.3-SNAPSHOT+1180 (nur als beta)
 - x-plus-autofish: 1.5.1-fabric-mc26.3 → 2.0.0-fabric-mc26.3 (nur als beta)
-- viabackwards: 5.13.2 → 5.13.3-SNAPSHOT+690 (nur als beta)
+- viabackwards: 5.13.2 → 5.13.3-SNAPSHOT+693 (nur als beta)
 - 3D Harnesses x Fresh Animations: 3.0.1 → 3.0.2 (nur als beta)
 - gen-assets: 0.7.0 → 0.7.1 (Quarantäne: Pack-Format 42.0–92, 26.3 braucht 97.1)
 - just-colored-lighting: 1.0.2 → 1.0.3 (nur als beta)
@@ -220,7 +195,7 @@ Zuletzt geprüft: 2026-12-23
 - hyper-realistic-sky: 3.10 → 3.11 (Abhängigkeit fehlt für 26.3: Celestial)
 
 
-## Ohne neue Version seit über einer Woche (644)
+## Ohne neue Version seit über einer Woche (645)
 
 Sortiert nach Alter der aktuellen Datei.
 
@@ -561,7 +536,6 @@ Sortiert nach Alter der aktuellen Datei.
 - MasterCutter: 1.8.1-mc26.3+mod (seit 2026-10-11)
 - Animal Feeding Trough: 1.2.1+26.3 (seit 2026-10-11)
 - Fyoncle's 3D Trims: 6.0 (seit 2026-10-11)
-- Ancient Cities: 1.6 (seit 2026-10-11)
 - Incendium: 5.5.4+26.3 (seit 2026-10-12)
 - Distant Horizons SeedGen: 0.9.1 (seit 2026-10-12)
 - Animatica: 0.6.3+26.3 (seit 2026-10-13)
@@ -700,7 +674,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Offgrid: 1.0.7+26.3-fabric (seit 2026-11-21)
 - Extreme sound muffler: 4.06-26.3 (seit 2026-11-21)
 - Colossus : A world generation datapack: 2.0 (seit 2026-11-21)
-- Nvidium: 0.4.4-beta8-26.3 (seit 2026-11-22)
 - Remove Reloading Screen: 5.3.0+mc26.3 (seit 2026-11-22)
 - Chat Heads: 1.3.3 (seit 2026-11-22)
 - RightClickHarvest: 4.7.2+26.3.x (seit 2026-11-22)
@@ -708,7 +681,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Chimes: 2.2.0 (seit 2026-11-22)
 - Zombified Player: 2.0.0-Fabric-mc26.3 (seit 2026-11-24)
 - Atmosfera: 2.7.5+mc26.3 (seit 2026-11-24)
-- C2ME: 0.4.2-alpha.0.126+26.3 (seit 2026-11-25)
 - More Villagers: Re-employed: 1.26.11.2 (seit 2026-11-25)
 - clientcommands: 2.16.5 (seit 2026-11-25)
 - Terrestria: 8.2.0-alpha.2 (seit 2026-11-25)
@@ -718,7 +690,6 @@ Sortiert nach Alter der aktuellen Datei.
 - ScalableLux: 0.3.0-alpha.0.7+26.3 (seit 2026-11-27)
 - Flashback: 0.50.0 (seit 2026-11-28)
 - Living Horizon: 0.19.0+mc26.3 (seit 2026-11-28)
-- Armor Hud: 3.5.1+26.3-fabric (seit 2026-11-28)
 - MakeUp - Ultra Fast: 9.6b (seit 2026-11-28)
 - Serene Seasons: 26.1.2.0.12 (seit 2026-11-29)
 - AR1 Animated Typing: 2.0.1 (seit 2026-11-29)
@@ -773,7 +744,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Armor Stand Arms: v2.7.3 (seit 2026-12-08)
 - No Enderman Grief: v3.1.2 (seit 2026-12-08)
 - Reese's Sodium Options: mc26.3-2.2.5+fabric (seit 2026-12-09)
-- Distant Horizons: 3.4.1-26.3 (seit 2026-12-09)
 - Voxy: 0.2.20-beta (seit 2026-12-09)
 - Elytra Contrails: 1.6.11-26.3 (seit 2026-12-09)
 - Not Enough Animations: 1.12.8 (seit 2026-12-09)
@@ -832,7 +802,6 @@ Sortiert nach Alter der aktuellen Datei.
 - Drip Sounds: 0.6.4+26.3-fabric (seit 2026-12-13)
 - CliffTree: 4.0.4-fabric-26.3 (seit 2026-12-13)
 - Roughly Enough Items (REI): 26.3.825+fabric (seit 2026-12-13)
-- Reconnectible Chains: 2.7.0+26.3-fabric (seit 2026-12-13)
 - Super Resolution: 26.3-0.9.3-alpha.2+vk-fabric (seit 2026-12-13)
 - Inventory Interactions: 2.4.0+26.3+fabric (seit 2026-12-13)
 - Carpet Extra Extras: 26.3-1.5.1 (seit 2026-12-13)
@@ -868,22 +837,27 @@ Sortiert nach Alter der aktuellen Datei.
 - Emotecraft: 3.6.0-b.build.182+mc26.1-26.4 (seit 2026-12-15)
 - XK Redstone Display: v26.4 (seit 2026-12-15)
 - Jacaranda - Enchantment Outlines: 1.2.0 (seit 2026-12-15)
+- Farmer's Delight: 26.3-3.6.32 (seit 2026-12-16)
+- GGTU: 1.2.5+mc26.3 (seit 2026-12-16)
+- Areas: 26.3.0-8.1-fabric+forge+neo (seit 2026-12-16)
+- Countered's Terrain Slabs: 3.5.3 (seit 2026-12-16)
+- Traveler's Backpack: 26.3-11.4.8 (seit 2026-12-16)
+- Healing Campfire: 26.3.0-7.2-fabric+forge+neo (seit 2026-12-16)
+- Fresh Animations: Extensions: 1.10.3 (seit 2026-12-16)
 
 ## Nächste Minecraft-Version 26.4
 
-65 von 79 empfohlenen Inhalten sind bereit.
+67 von 79 empfohlenen Inhalten sind bereit.
 
+- fehlt noch: Neruina - Ticking Entity Fixer
+- fehlt noch: ResourcePackCached
+- fehlt noch: Fast Noise
+- fehlt noch: Voxy Seam Fix
 - fehlt noch: Hyper Punchy
 - fehlt noch: Language Reload
-- fehlt noch: Tectonic
-- fehlt noch: Voxy Seam Fix
-- fehlt noch: Jump Over Fences
-- fehlt noch: Fast Noise
-- fehlt noch: Neruina - Ticking Entity Fixer
-- fehlt noch: Not Enough Crashes
-- fehlt noch: Subtle Effects
-- fehlt noch: ResourcePackCached
-- fehlt noch: Voxy
-- fehlt noch: Async
 - fehlt noch: Photon
-- fehlt noch: Terralith
+- fehlt noch: Voxy
+- fehlt noch: Tectonic
+- fehlt noch: Jump Over Fences
+- fehlt noch: Async
+- fehlt noch: Not Enough Crashes

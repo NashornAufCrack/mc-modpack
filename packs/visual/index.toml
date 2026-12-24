@@ -65,7 +65,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "8c089e35712bc49efad9984486f4a92d62f54d4755ef98531af48a6757d08564"
+hash = "f9e666bb5537f4383a308a35c6bbb88df57dbd1b31e5e6627cd1aa0646afa2f3"
 metafile = true
 
 [[files]]
@@ -275,7 +275,7 @@ metafile = true
 
 [[files]]
 file = "mods/nvidium.pw.toml"
-hash = "2eee80556ec65f23a63ade753ad026ef402a7b3df4481aaf72895792e4d297a3"
+hash = "97b7eea5107727e789da00f2557d9b79db2b25ccf4318a89c94753c1881e41d0"
 metafile = true
 
 [[files]]

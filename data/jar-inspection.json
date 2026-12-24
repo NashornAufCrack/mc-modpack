@@ -200,9 +200,9 @@
     "conflicts": {}
   },
   "c2me-fabric": {
-    "sha1": "de15fbe4ca4357271d07771f0d31507702d0ce27",
-    "version": "0.4.2-alpha.0.126+26.3",
-    "jar_version": "0.4.2-alpha.0.126+26.3",
+    "sha1": "cbc2fd25914f365d3879ab734c60c74603b5419e",
+    "version": "0.4.2-alpha.0.134+26.3",
+    "jar_version": "0.4.2-alpha.0.134+26.3",
     "mod_id": "c2me",
     "depends": {
       "fabricloader": ">=0.18.3",
@@ -238,9 +238,9 @@
     "conflicts": {}
   },
   "nvidium": {
-    "sha1": "9b46b014353ccbded9f258b243598b952cc582b6",
-    "version": "0.4.4-beta8-26.3",
-    "jar_version": "0.4.4-beta8-26.3",
+    "sha1": "e010f9a93446e9d0400a6f42474eb628158b94dc",
+    "version": "0.4.4-beta9-26.3",
+    "jar_version": "0.4.4-beta9-26.3",
     "mod_id": "nvidium",
     "depends": {
       "fabricloader": ">=0.18.4",
@@ -249,7 +249,8 @@
       ],
       "sodium": [
         "0.9.2",
-        "0.9.3"
+        "0.9.3",
+        "0.9.4"
       ]
     },
     "breaks": {},
@@ -586,9 +587,9 @@
     "conflicts": {}
   },
   "distanthorizons": {
-    "sha1": "066aca22525e66eb075699419943de51298cf03b",
-    "version": "3.4.1-26.3",
-    "jar_version": "3.4.1",
+    "sha1": "2fb8bd9dff06aadadc9f95af9454273247b641d2",
+    "version": "3.5.0-26.3",
+    "jar_version": "3.5.0",
     "mod_id": "distanthorizons",
     "depends": {
       "fabricloader": ">=0.19.5",
@@ -1734,9 +1735,9 @@
     "conflicts": {}
   },
   "smooth-scroll": {
-    "sha1": "5363468b572a2bc0f3236bdc6d1da63db1bcee11",
-    "version": "3.0.4",
-    "jar_version": "3.0.4",
+    "sha1": "ce5cf0da8e20192cb15431310f969e580ab15361",
+    "version": "3.0.5",
+    "jar_version": "3.0.5",
     "mod_id": "smoothscroll",
     "depends": {
       "fabricloader": ">=0.19.3",
@@ -3142,9 +3143,9 @@
     "conflicts": {}
   },
   "collective": {
-    "sha1": "c6b2eb4a3121c61042d4a8da13e4e2697832ba2c",
-    "version": "26.3.0-9.7-fabric+forge+neo",
-    "jar_version": "9.7",
+    "sha1": "36bfb90ce41576cb3482bb6f07ae5b7e07b1078f",
+    "version": "26.3.0-9.8-fabric+forge+neo",
+    "jar_version": "9.8",
     "mod_id": "collective",
     "depends": {
       "fabricloader": ">=0.19.0",
@@ -6209,9 +6210,9 @@
     "conflicts": {}
   },
   "armor-hud": {
-    "sha1": "69518ad7a29914517fcf902f6b908ade9d740b32",
-    "version": "3.5.1+26.3-fabric",
-    "jar_version": "3.5.1",
+    "sha1": "5f2a200c926905e84b443d80acda38e2972c403f",
+    "version": "3.5.3+26.3-fabric",
+    "jar_version": "3.5.3",
     "mod_id": "armor_hud",
     "depends": {
       "fabricloader": ">=0.15.0",
@@ -6546,9 +6547,9 @@
     "conflicts": {}
   },
   "reconnectible-chains": {
-    "sha1": "9e541c449cdc8d3cb7ed44aeb4c5c0c432ee0366",
-    "version": "2.7.0+26.3-fabric",
-    "jar_version": "2.7.0+26.3",
+    "sha1": "f3decdceb35c5dc960081b81c7b13fdc478c7262",
+    "version": "3.0.0+26.3-fabric",
+    "jar_version": "3.0.0+26.3",
     "mod_id": "connectiblechains",
     "depends": {
       "fabricloader": ">=0.20.1",
@@ -7388,9 +7389,9 @@
     "conflicts": {}
   },
   "carpet-ams-addition": {
-    "sha1": "0d323264845a3592569bcad36499568f7fabd418",
-    "version": "mc26.3-v26.4.1",
-    "jar_version": "26.4.1",
+    "sha1": "eb3c3fcf168965adece6a627f38fe53db71f1886",
+    "version": "mc26.3-v26.4.2",
+    "jar_version": "26.4.2",
     "mod_id": "carpet-ams-addition",
     "depends": {
       "fabricloader": ">=0.19.5",
@@ -11269,13 +11270,13 @@
     "conflicts": {}
   },
   "crate-delight": {
-    "sha1": "1f23efb23a744832cf1675abfddc326b0306b553",
-    "version": "26.09.15-26.3-fabric",
-    "jar_version": "26.09.15-26.3-fabric",
+    "sha1": "56a2dba40f8bf2ddb24709d7aeefaabcb704f5fa",
+    "version": "26.12.22-26.3-fabric",
+    "jar_version": "26.12.22-26.3-fabric",
     "mod_id": "cratedelight",
     "depends": {
       "fabricloader": ">=0.19.3",
-      "minecraft": "~26.3",
+      "minecraft": ">=26.3 <=26.5",
       "java": ">=25",
       "fabric-api": "*"
     },
@@ -12707,14 +12708,14 @@
     "conflicts": {}
   },
   "chatting": {
-    "sha1": "90e287d60dd481d04e5fbecc91e6e67e5af66520",
-    "version": "v3.2.8",
-    "jar_version": "3.2.8",
+    "sha1": "8e0a471135f37fa6caef30e6253fe148358b62f4",
+    "version": "v3.2.10",
+    "jar_version": "3.2.10",
     "mod_id": "chatting",
     "depends": {
       "minecraft": "~26.3",
       "fabricloader": ">=0.19.3",
-      "oneconfigv1": ">=1.10.2",
+      "oneconfigv1": ">=1.11.2",
       "fabric-language-kotlin": ">=1.14.1+kotlin.2.4.20"
     },
     "breaks": {
@@ -12843,9 +12844,9 @@
     "conflicts": {}
   },
   "vanillahud": {
-    "sha1": "235fd1219d1e044491795c0dfe83573a746ddd54",
-    "version": "v3.5.25",
-    "jar_version": "3.5.25",
+    "sha1": "88e1960b58c0ddf55d87e8659412bde1017092a4",
+    "version": "v3.5.26",
+    "jar_version": "3.5.26",
     "mod_id": "vanillahud",
     "depends": {
       "minecraft": "~26.3",
@@ -13062,13 +13063,13 @@
     "conflicts": {}
   },
   "delight-lib": {
-    "sha1": "393b42752dd42463b8bfea99ebb615742b0ad00b",
-    "version": "26.09.16-26.3-fabric",
-    "jar_version": "26.09.16-26.3-fabric",
+    "sha1": "8b5fa4d498ddbea2c045a1150b56027d7b38e830",
+    "version": "26.12.22-26.2-fabric",
+    "jar_version": "26.12.22-26.2-fabric",
     "mod_id": "delightlib",
     "depends": {
-      "fabricloader": ">=0.19.2",
-      "minecraft": "~26.3",
+      "fabricloader": ">=0.19.3",
+      "minecraft": ">=26.2 <=26.5",
       "java": ">=25",
       "fabric-api": "*",
       "farmersdelight": "*"
@@ -13617,9 +13618,9 @@
     "conflicts": {}
   },
   "ancient-cities": {
-    "sha1": "0baf14733321f00cd9528ac791f12bac67cb3d4e",
-    "version": "1.6",
-    "jar_version": "1.6",
+    "sha1": "804df92baf0e39c2a58778454e1b175ea2c452ed",
+    "version": "1.7",
+    "jar_version": "1.7",
     "mod_id": "ancient_cities",
     "depends": {
       "fabric-resource-loader-v0": "*"
